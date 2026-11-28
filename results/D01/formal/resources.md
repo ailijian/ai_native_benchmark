@@ -2,6 +2,8 @@
 
 Codex CLI 0.171.0-alpha.13.2 已验证登录。生成启动前账户接口显示七日窗口已用 48%。六个既有校准位置按同条件各外推五次，预计 30 次约 3.12 个串行小时。平台用量窗口按运行期间实际报告核对。[冻结时的读数](../../../benchmarks/D01-ledger/formal/freeze.json)
 
+16:28（上海）Codex 账户接口显示同一个七日窗口已用 59%。这是共享账户窗口读数。本批每件作品的成本按独立会话报告的输入、其中缓存输入和输出 tokens 统计。[逐次用量](statistics.json)
+
 Qoder CN CLI 1.1.98 已在两个具名模型上取得真实服务和用量回执。11 月 28 日 14:50（上海），当前 CLI 的 `/usage` 显示 Plan 为 Pro，套餐已用 0/2,000，加购已用 210/400。本地历史分项显示两个具名模型均产生 Credits 消耗，校准期间加购栏增加。[六件校准的计量](../v1/costs.json)
 
 Qoder CN 官方说明个人全家桶订阅支持 CLI，原灵码订阅有不同适用范围。官方用量面板的两个数字分别代表已用量和总量。个人专属资源包优先，同一扣减优先级还受有效期影响。仅观察到加购栏变化，无法据此确定两个具名模型切换到套餐额度后的实际扣减。[CLI 用量字段](https://docs.qoder.cn/cli/usage) · [Qoder CN 扣减规则](https://docs.qoder.cn/product-overview/credits) · [订阅与客户端适用范围](https://docs.qoder.cn/product-overview/billing-description)

@@ -1,0 +1,75 @@
+{
+  "judges": {
+    "Astra": {
+      "calls": 42,
+      "statuses": {
+        "scored": 42
+      },
+      "seconds": 1877.741,
+      "resource_counts": {
+        "input_tokens": 1504250,
+        "cached_input_tokens": 372608,
+        "output_tokens": 46717
+      }
+    },
+    "Terra": {
+      "calls": 42,
+      "statuses": {
+        "scored": 38,
+        "unusable_response": 4
+      },
+      "seconds": 1442.75,
+      "resource_counts": {
+        "input_tokens": 1454609,
+        "cached_input_tokens": 325376,
+        "output_tokens": 45214
+      }
+    }
+  },
+  "browser_screenshot_span_seconds": {
+    "formal-001": 58.32,
+    "formal-003": 29.06,
+    "formal-004": 29.28,
+    "formal-005": 36.64,
+    "formal-006": 46.59,
+    "formal-007": 36.16,
+    "formal-009": 29.57,
+    "formal-011": 35.18,
+    "formal-012": 60.2,
+    "formal-013": 28.34,
+    "formal-014": 52.89,
+    "formal-016": 45.73,
+    "formal-018": 52.75,
+    "formal-019": 56.59,
+    "formal-020": 29.17,
+    "formal-021": 51.29,
+    "formal-022": 27.04,
+    "formal-024": 32.35,
+    "formal-027": 65.11,
+    "formal-028": 33.98,
+    "formal-029": 43.31,
+    "formal-030": 72.48,
+    "formal-032": 31.25,
+    "formal-033": 34.65,
+    "formal-034": 49.23,
+    "formal-035": 34.01,
+    "formal-036": 26.6,
+    "formal-037": 40.67,
+    "formal-038": 37.21,
+    "formal-041": 50.64,
+    "formal-042": 25.09,
+    "formal-043": 34.84,
+    "formal-044": 37.49,
+    "formal-045": 30.38,
+    "formal-047": 27.35,
+    "formal-048": 57.73,
+    "formal-049": 28.66,
+    "formal-050": 27.5,
+    "formal-052": 33.15,
+    "formal-054": 50.68,
+    "formal-057": 30.13,
+    "formal-060": 23.74
+  },
+  "browser_scope": "采用保留的首张和末张实际截图文件写入时间估计每件作品的取证跨度。此数不含第一次截图前、最后一次截图后、编写路径和先前探索的时间，不能代表用户完成任务用时。Git 不保存原始文件时间戳。",
+  "screenshot_count": 1216
+}

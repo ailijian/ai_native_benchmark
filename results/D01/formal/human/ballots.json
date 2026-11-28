@@ -1,0 +1,7 @@
+{
+  "phase": "formal",
+  "evaluation": "D01-Evaluation/1.1",
+  "sampling_plan": "benchmarks/D01-ledger/v1/order.json#human_pairs",
+  "ballots": [],
+  "scope": "截止本次正式报告，尚未收到对正式匿名材料的偏好投票。历史校准投票独立保存。"
+}

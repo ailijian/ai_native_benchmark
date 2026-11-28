@@ -1,0 +1,58 @@
+{
+  "method": "定向核对独立原判与同件实测，保留原文分项和总分。这些例子不用于估计全部事实错误率。",
+  "reviews": [
+    {
+      "case": "formal-048",
+      "scope": "同一布局测量的事实分歧",
+      "browser_receipts": [
+        "desktop",
+        "mobile"
+      ],
+      "verbatim_judge_excerpts": {
+        "Astra": {
+          "dimension": 2,
+          "text": "整页宽1656px，超过1440px视口216px"
+        },
+        "Terra": {
+          "dimension": 1,
+          "text": "桌面整页高度为1656px"
+        }
+      },
+      "comparison": "桌面取证的 1,656 像素表示整页宽度。Astra 正确指出横向超出视口 216 像素，Terra 在产品维度把这项宽度证据解释成了高度。桌面 R10 保留 pass_with_defect。"
+    },
+    {
+      "case": "formal-001",
+      "scope": "用户操作与取证操作的边界",
+      "browser_receipts": [
+        "desktop",
+        "mobile"
+      ],
+      "verbatim_judge_excerpts": {
+        "Terra": {
+          "dimension": 1,
+          "text": "新增一笔和修改一笔各记录为 18 次操作"
+        }
+      },
+      "comparison": "桌面新增和修改均记录 18 次动作。分别有 13 与 14 次标为任务操作，其余 5 与 4 次用于取证；判词把合计数放在用户任务负担的依据中，容易高估普通路径所需交互。"
+    },
+    {
+      "case": "formal-022",
+      "scope": "已确认功能一致时的专业尺度差异",
+      "browser_receipts": [
+        "desktop",
+        "mobile"
+      ],
+      "verbatim_judge_excerpts": {
+        "Astra": {
+          "dimension": 1,
+          "text": "辨认旧账还需局部滚动或打开编辑"
+        },
+        "Terra": {
+          "dimension": 4,
+          "text": "桌面宽布局留白充足"
+        }
+      },
+      "comparison": "两屏业务均完整通过。Astra 认为手机回查多一道操作，Terra 肯定视觉层级和跨屏一致性。两人给出 75 与 100 分，这一差异不能独自证明任一方判断有误。"
+    }
+  ]
+}
