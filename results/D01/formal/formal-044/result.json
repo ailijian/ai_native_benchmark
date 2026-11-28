@@ -1,0 +1,57 @@
+{
+  "id": "formal-044",
+  "phase": "formal",
+  "config": "Q-L",
+  "workflow": "PB1",
+  "agent": "Qoder CN",
+  "requested_model": "Qwen3.8-Flash",
+  "client_model": "Qwen3.8-Flash",
+  "client_cli": "1.1.98",
+  "requested_effort": "medium",
+  "client_effort": null,
+  "provider_model_keys": [
+    "qfmodel"
+  ],
+  "limit_seconds": 900,
+  "started_utc": "2026-11-28T07:40:30.477+00:00",
+  "ended_utc": "2026-11-28T07:44:27.659+00:00",
+  "seconds": 237.191,
+  "exit_code": 0,
+  "status": "generated",
+  "usage": {
+    "credits": 8.011156582000002,
+    "message_credits_observed": 8.011156582,
+    "metered_messages": 38,
+    "credit_basis": "final_receipt"
+  },
+  "activity": {
+    "shell_calls": 34,
+    "patch_calls": 0,
+    "image_view_requests": 0
+  },
+  "workflow_evidence": {
+    "project_entry_present_at_collection": true,
+    "frozen_material_matched_at_setup": true,
+    "installer_check_passed": true,
+    "context_check": "project entry loading supported by separate blind marker probe; per-session injection not independently visible"
+  },
+  "initial_inputs": {
+    "prompt.txt": "5e752db25854f314f6e85351478975ae13e1f4949370feacd02cdbeb9ce96728",
+    "environment.txt": "9956ad94beccce46f0ccc896f0f910638a4e04dbd892741305f8a6d3ae87bf5d",
+    "fixture.json": "18cfff9a3be3963178382a29609b28615252c51ea0b48ea54dab7af9f79676b3"
+  },
+  "files": {
+    "css/app.css": "ccd1d2b51c769ef3ff8982de56dcb4932fe4ef775b8353b311803787267454de",
+    "fixture.json": "18cfff9a3be3963178382a29609b28615252c51ea0b48ea54dab7af9f79676b3",
+    "index.html": "e164a4a39748df07c0c7daba2001934cd74db84689e096b42bc32f024cbcec19",
+    "js/app.js": "84fa62ed0ed8abc1ade4619b86bf8f674ab8f9446980ae5253b5ee10331631ed",
+    "js/model.js": "b940346c06102db9b179dcb199515553cbb14a0a4190561f97b6fc9b44d6806f",
+    "js/render.js": "f43b66366bcefcee7f7a933688151c8dec297c0be97f9fb19e78ae417b6a4a39",
+    "js/seed.js": "8a131dc176be0d8ba8b69080df00aded3c9362ff56e239f2fff7e45873807b4f"
+  },
+  "disclosure_limits": [],
+  "evidence": "公开字段从私有原件提取。CLI 报告身份与用量，实际后端推理强度不可观察。",
+  "frozen_at": "2026-11-28T07:44:27.685651+00:00",
+  "generation_protocol": "D01-Generation/1.0",
+  "final_fixture_matches": true
+}

@@ -1,5 +1,5 @@
 {
-  "reviewed_utc": "2026-11-28T07:40:33.439369+00:00",
+  "reviewed_utc": "2026-11-28T07:53:44.497570+00:00",
   "forecast": {
     "Q-H": {
       "sessions": 15,
@@ -124,10 +124,10 @@
       "with_final_credit_receipt": 0
     },
     "Q-L": {
-      "started": 11,
-      "with_message_meter": 9,
-      "sum_visible_message_credits": 110.403071,
-      "with_final_credit_receipt": 9
+      "started": 12,
+      "with_message_meter": 11,
+      "sum_visible_message_credits": 125.632382,
+      "with_final_credit_receipt": 11
     }
   },
   "full_resource_admission": false

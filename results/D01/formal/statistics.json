@@ -1,185 +1,185 @@
 {
   "generation_version": "D01-Generation/1.0",
   "evaluation_version": "D01-Evaluation/1.1",
-  "snapshot_utc": "2026-11-28T07:40:32.817513+00:00",
+  "snapshot_utc": "2026-11-28T07:53:44.240879+00:00",
   "totals": {
     "planned": 60,
-    "started": 28,
-    "generated": 24,
+    "started": 33,
+    "generated": 30,
     "status_counts": {
-      "generated": 24,
-      "not_started": 32,
-      "running": 4
+      "generated": 30,
+      "not_started": 27,
+      "running": 3
     },
-    "evaluated": 21,
-    "both_screens_complete": 10,
-    "within_budget_complete": 10,
-    "scoreable": 21,
-    "paired": 17,
+    "evaluated": 28,
+    "both_screens_complete": 13,
+    "within_budget_complete": 13,
+    "scoreable": 28,
+    "paired": 24,
     "design": {
       "mean_totals": {
-        "n": 17,
-        "mean": 77.20588235294117,
-        "median": 82.5,
+        "n": 24,
+        "mean": 78.02083333333333,
+        "median": 81.25,
         "min": 45.0,
         "max": 90.0,
-        "sample_sd": 14.970866315457302
+        "sample_sd": 13.289812350776085
       },
       "dimensions": [
         {
-          "n": 17,
-          "mean": 15.735294117647058,
+          "n": 24,
+          "mean": 16.145833333333332,
           "median": 17.5,
           "min": 7.5,
           "max": 20.0,
-          "sample_sd": 4.486499355910824
+          "sample_sd": 3.968569906332667
         },
         {
-          "n": 17,
-          "mean": 16.470588235294116,
+          "n": 24,
+          "mean": 16.5625,
           "median": 17.5,
           "min": 12.5,
           "max": 17.5,
-          "sample_sd": 1.780717799751814
+          "sample_sd": 1.6172473930833162
         },
         {
-          "n": 17,
-          "mean": 13.823529411764707,
+          "n": 24,
+          "mean": 13.854166666666666,
           "median": 15.0,
           "min": 5.0,
           "max": 17.5,
-          "sample_sd": 4.686887214848025
+          "sample_sd": 4.3600936534284065
         },
         {
-          "n": 17,
-          "mean": 16.323529411764707,
+          "n": 24,
+          "mean": 16.458333333333332,
           "median": 17.5,
           "min": 10.0,
           "max": 20.0,
-          "sample_sd": 2.8114785726919354
+          "sample_sd": 2.435769080699719
         },
         {
-          "n": 17,
-          "mean": 14.852941176470589,
+          "n": 24,
+          "mean": 15.0,
           "median": 15.0,
           "min": 10.0,
           "max": 17.5,
-          "sample_sd": 2.248365419326567
+          "sample_sd": 2.211629342323457
         }
       ],
-      "score_disagreements": 5,
+      "score_disagreements": 8,
       "individual": {
         "Astra": {
-          "n": 21,
-          "mean": 70.47619047619048,
-          "median": 75,
+          "n": 28,
+          "mean": 71.07142857142857,
+          "median": 75.0,
           "min": 40,
           "max": 80,
-          "sample_sd": 12.932977412873834
+          "sample_sd": 11.4953406710222
         },
         "Terra": {
-          "n": 17,
-          "mean": 85,
-          "median": 90,
+          "n": 24,
+          "mean": 85.625,
+          "median": 87.5,
           "min": 50,
           "max": 100,
-          "sample_sd": 16.20185174601965
+          "sample_sd": 14.767215450920768
         }
       }
     },
     "requirements": {
       "desktop": {
         "R01": {
-          "pass": 19,
+          "pass": 26,
           "pass_with_defect": 2
         },
         "R02": {
-          "pass": 21
+          "pass": 28
         },
         "R03": {
-          "pass": 21
+          "pass": 28
         },
         "R04": {
-          "pass": 17,
+          "pass": 24,
           "unsupported": 3,
           "pass_with_defect": 1
         },
         "R05": {
-          "pass": 19,
+          "pass": 26,
           "pass_with_defect": 2
         },
         "R06": {
-          "pass": 18,
+          "pass": 25,
           "pass_with_defect": 1,
           "unsupported": 1,
           "fail": 1
         },
         "R07": {
-          "pass": 14,
-          "pass_with_defect": 5,
+          "pass": 19,
+          "pass_with_defect": 6,
           "unsupported": 1,
-          "locator_unresolved": 1
+          "locator_unresolved": 2
         },
         "R08": {
-          "pass": 18,
+          "pass": 25,
           "not_run": 3
         },
         "R09": {
           "unsupported": 3,
-          "pass": 12,
-          "fail": 5,
+          "pass": 16,
+          "fail": 8,
           "pass_with_defect": 1
         },
         "R10": {
-          "pass": 17,
+          "pass": 24,
           "fail": 3,
           "pass_with_defect": 1
         }
       },
       "mobile": {
         "R01": {
-          "pass": 19,
+          "pass": 26,
           "pass_with_defect": 2
         },
         "R02": {
-          "pass": 21
+          "pass": 28
         },
         "R03": {
-          "pass": 21
+          "pass": 28
         },
         "R04": {
-          "pass": 17,
+          "pass": 24,
           "unsupported": 3,
           "pass_with_defect": 1
         },
         "R05": {
-          "pass": 19,
+          "pass": 26,
           "pass_with_defect": 2
         },
         "R06": {
-          "pass": 18,
+          "pass": 25,
           "pass_with_defect": 1,
           "unsupported": 1,
           "fail": 1
         },
         "R07": {
-          "pass": 14,
-          "pass_with_defect": 5,
+          "pass": 20,
+          "pass_with_defect": 6,
           "unsupported": 1,
           "locator_unresolved": 1
         },
         "R08": {
-          "pass": 18,
+          "pass": 25,
           "not_run": 3
         },
         "R09": {
           "unsupported": 3,
-          "pass": 12,
-          "fail": 5,
+          "pass": 16,
+          "fail": 8,
           "pass_with_defect": 1
         },
         "R10": {
-          "pass": 16,
+          "pass": 23,
           "pass_with_defect": 2,
           "fail": 3
         }
@@ -188,110 +188,110 @@
     "actions": {
       "desktop": {
         "task": {
-          "n": 21,
-          "mean": 102.9047619047619,
-          "median": 34,
-          "min": 34,
+          "n": 28,
+          "mean": 86.71428571428571,
+          "median": 36.0,
+          "min": 33,
           "max": 772,
-          "sample_sd": 175.55537723519174
+          "sample_sd": 153.7934779580521
         },
         "verification": {
-          "n": 21,
-          "mean": 103.38095238095238,
-          "median": 51,
-          "min": 43,
+          "n": 28,
+          "mean": 90.21428571428571,
+          "median": 49.5,
+          "min": 38,
           "max": 613,
-          "sample_sd": 144.50898802167157
+          "sample_sd": 126.69249945434582
         },
         "setup": {
-          "n": 21,
-          "mean": 8.523809523809524,
-          "median": 8,
-          "min": 7,
+          "n": 28,
+          "mean": 8.357142857142858,
+          "median": 8.0,
+          "min": 6,
           "max": 11,
-          "sample_sd": 0.9807674351775562
+          "sample_sd": 1.0261140545329515
         }
       },
       "mobile": {
         "task": {
-          "n": 21,
-          "mean": 109.04761904761905,
-          "median": 36,
-          "min": 34,
+          "n": 28,
+          "mean": 91.39285714285714,
+          "median": 37.0,
+          "min": 33,
           "max": 762,
-          "sample_sd": 186.71729330473818
+          "sample_sd": 163.71867001064024
         },
         "verification": {
-          "n": 21,
-          "mean": 110.14285714285714,
-          "median": 51,
-          "min": 43,
+          "n": 28,
+          "mean": 95.42857142857143,
+          "median": 50.5,
+          "min": 38,
           "max": 613,
-          "sample_sd": 161.08950484568686
+          "sample_sd": 141.23645226971487
         },
         "setup": {
-          "n": 21,
-          "mean": 8.428571428571429,
-          "median": 8,
-          "min": 7,
+          "n": 28,
+          "mean": 8.25,
+          "median": 8.0,
+          "min": 6,
           "max": 11,
-          "sample_sd": 1.0757057484009542
+          "sample_sd": 1.1097213530798988
         }
       }
     },
     "seconds": {
-      "n": 24,
-      "mean": 439.42087499999997,
+      "n": 30,
+      "mean": 438.85699999999997,
       "median": 411.336,
-      "min": 264.85,
+      "min": 237.191,
       "max": 771.543,
-      "sample_sd": 132.04450261125322
+      "sample_sd": 139.94870398606523
     },
     "usage": {
       "input_tokens": {
-        "n": 15,
-        "mean": 411551.6666666667,
-        "median": 297826,
+        "n": 19,
+        "mean": 402203.5789473684,
+        "median": 371885,
         "min": 190446,
         "max": 1362380,
-        "sample_sd": 295393.23087554873,
-        "sum": 6173275
+        "sample_sd": 261596.72651883168,
+        "sum": 7641868
       },
       "cached_input_tokens": {
-        "n": 15,
-        "mean": 392328.5333333333,
-        "median": 271616,
+        "n": 19,
+        "mean": 384410.94736842107,
+        "median": 353280,
         "min": 180224,
         "max": 1309568,
-        "sample_sd": 284939.7157048855,
-        "sum": 5884928
+        "sample_sd": 252180.44660773137,
+        "sum": 7303808
       },
       "output_tokens": {
-        "n": 15,
-        "mean": 17556.266666666666,
-        "median": 17202,
+        "n": 19,
+        "mean": 17768.894736842107,
+        "median": 17518,
         "min": 13927,
         "max": 23630,
-        "sample_sd": 3005.325213366307,
-        "sum": 263344
+        "sample_sd": 2789.135786000484,
+        "sum": 337609
       },
       "credits": {
-        "n": 9,
-        "mean": 12.26700786788889,
-        "median": 9.517552594000003,
+        "n": 11,
+        "mean": 11.421125652,
+        "median": 9.356350937999999,
         "min": 4.451114843999999,
         "max": 32.758636031000016,
-        "sample_sd": 8.183329028055082,
-        "sum": 110.403070811
+        "sample_sd": 7.559546914844357,
+        "sum": 125.632382172
       },
       "message_credits_observed": {
-        "n": 9,
-        "mean": 12.26700786788889,
-        "median": 9.517552594,
+        "n": 11,
+        "mean": 11.421125652,
+        "median": 9.356350938,
         "min": 4.451114844,
         "max": 32.758636031,
-        "sample_sd": 8.183329028055077,
-        "sum": 110.403070811
+        "sample_sd": 7.559546914844353,
+        "sum": 125.632382172
       }
     }
   },
@@ -300,29 +300,29 @@
       "config": "C-H",
       "workflow": "N0",
       "planned": 5,
-      "started": 2,
-      "generated": 2,
+      "started": 4,
+      "generated": 4,
       "status_counts": {
-        "generated": 2,
-        "not_started": 3
+        "generated": 4,
+        "not_started": 1
       },
-      "evaluated": 2,
-      "both_screens_complete": 2,
-      "within_budget_complete": 2,
-      "scoreable": 2,
-      "paired": 2,
+      "evaluated": 3,
+      "both_screens_complete": 3,
+      "within_budget_complete": 3,
+      "scoreable": 3,
+      "paired": 3,
       "design": {
         "mean_totals": {
-          "n": 2,
-          "mean": 87.5,
+          "n": 3,
+          "mean": 88.33333333333333,
           "median": 87.5,
           "min": 87.5,
-          "max": 87.5,
-          "sample_sd": 0.0
+          "max": 90.0,
+          "sample_sd": 1.4433756729740643
         },
         "dimensions": [
           {
-            "n": 2,
+            "n": 3,
             "mean": 20.0,
             "median": 20.0,
             "min": 20.0,
@@ -330,7 +330,7 @@
             "sample_sd": 0.0
           },
           {
-            "n": 2,
+            "n": 3,
             "mean": 17.5,
             "median": 17.5,
             "min": 17.5,
@@ -338,7 +338,7 @@
             "sample_sd": 0.0
           },
           {
-            "n": 2,
+            "n": 3,
             "mean": 17.5,
             "median": 17.5,
             "min": 17.5,
@@ -346,7 +346,7 @@
             "sample_sd": 0.0
           },
           {
-            "n": 2,
+            "n": 3,
             "mean": 17.5,
             "median": 17.5,
             "min": 17.5,
@@ -354,189 +354,189 @@
             "sample_sd": 0.0
           },
           {
-            "n": 2,
-            "mean": 15.0,
+            "n": 3,
+            "mean": 15.833333333333334,
             "median": 15.0,
             "min": 15.0,
-            "max": 15.0,
-            "sample_sd": 0.0
+            "max": 17.5,
+            "sample_sd": 1.4433756729740643
           }
         ],
-        "score_disagreements": 0,
+        "score_disagreements": 1,
         "individual": {
           "Astra": {
-            "n": 2,
+            "n": 3,
             "mean": 80,
-            "median": 80.0,
+            "median": 80,
             "min": 80,
             "max": 80,
             "sample_sd": 0.0
           },
           "Terra": {
-            "n": 2,
-            "mean": 95,
-            "median": 95.0,
+            "n": 3,
+            "mean": 96.66666666666667,
+            "median": 95,
             "min": 95,
-            "max": 95,
-            "sample_sd": 0.0
+            "max": 100,
+            "sample_sd": 2.8867513459481287
           }
         }
       },
       "requirements": {
         "desktop": {
           "R01": {
-            "pass": 2
+            "pass": 3
           },
           "R02": {
-            "pass": 2
+            "pass": 3
           },
           "R03": {
-            "pass": 2
+            "pass": 3
           },
           "R04": {
-            "pass": 2
+            "pass": 3
           },
           "R05": {
-            "pass": 2
+            "pass": 3
           },
           "R06": {
-            "pass": 2
+            "pass": 3
           },
           "R07": {
-            "pass": 2
+            "pass": 3
           },
           "R08": {
-            "pass": 2
+            "pass": 3
           },
           "R09": {
-            "pass": 2
+            "pass": 3
           },
           "R10": {
-            "pass": 2
+            "pass": 3
           }
         },
         "mobile": {
           "R01": {
-            "pass": 2
+            "pass": 3
           },
           "R02": {
-            "pass": 2
+            "pass": 3
           },
           "R03": {
-            "pass": 2
+            "pass": 3
           },
           "R04": {
-            "pass": 2
+            "pass": 3
           },
           "R05": {
-            "pass": 2
+            "pass": 3
           },
           "R06": {
-            "pass": 2
+            "pass": 3
           },
           "R07": {
-            "pass": 2
+            "pass": 3
           },
           "R08": {
-            "pass": 2
+            "pass": 3
           },
           "R09": {
-            "pass": 2
+            "pass": 3
           },
           "R10": {
-            "pass": 2
+            "pass": 3
           }
         }
       },
       "actions": {
         "desktop": {
           "task": {
-            "n": 2,
+            "n": 3,
             "mean": 34,
-            "median": 34.0,
+            "median": 34,
             "min": 34,
             "max": 34,
             "sample_sd": 0.0
           },
           "verification": {
-            "n": 2,
-            "mean": 45,
-            "median": 45.0,
-            "min": 45,
+            "n": 3,
+            "mean": 44.333333333333336,
+            "median": 45,
+            "min": 43,
             "max": 45,
-            "sample_sd": 0.0
+            "sample_sd": 1.1547005383792515
           },
           "setup": {
-            "n": 2,
-            "mean": 8,
-            "median": 8.0,
-            "min": 8,
+            "n": 3,
+            "mean": 7.666666666666667,
+            "median": 8,
+            "min": 7,
             "max": 8,
-            "sample_sd": 0.0
+            "sample_sd": 0.5773502691896257
           }
         },
         "mobile": {
           "task": {
-            "n": 2,
+            "n": 3,
             "mean": 34,
-            "median": 34.0,
+            "median": 34,
             "min": 34,
             "max": 34,
             "sample_sd": 0.0
           },
           "verification": {
-            "n": 2,
-            "mean": 45,
-            "median": 45.0,
-            "min": 45,
+            "n": 3,
+            "mean": 44.333333333333336,
+            "median": 45,
+            "min": 43,
             "max": 45,
-            "sample_sd": 0.0
+            "sample_sd": 1.1547005383792515
           },
           "setup": {
-            "n": 2,
-            "mean": 8,
-            "median": 8.0,
-            "min": 8,
+            "n": 3,
+            "mean": 7.666666666666667,
+            "median": 8,
+            "min": 7,
             "max": 8,
-            "sample_sd": 0.0
+            "sample_sd": 0.5773502691896257
           }
         }
       },
       "seconds": {
-        "n": 2,
-        "mean": 403.08000000000004,
-        "median": 403.08000000000004,
+        "n": 4,
+        "mean": 432.91975,
+        "median": 415.073,
         "min": 397.442,
-        "max": 408.718,
-        "sample_sd": 7.9733360646595175
+        "max": 504.091,
+        "sample_sd": 48.44860711018085
       },
       "usage": {
         "input_tokens": {
-          "n": 2,
-          "mean": 223212.5,
-          "median": 223212.5,
+          "n": 4,
+          "mean": 297741.75,
+          "median": 304042.0,
           "min": 210226,
-          "max": 236199,
-          "sample_sd": 18365.6844277582,
-          "sum": 446425
+          "max": 372657,
+          "sample_sd": 86710.30845820275,
+          "sum": 1190967
         },
         "cached_input_tokens": {
-          "n": 2,
-          "mean": 212928,
-          "median": 212928.0,
+          "n": 4,
+          "mean": 285056,
+          "median": 290944.0,
           "min": 199936,
-          "max": 225920,
-          "sample_sd": 18373.46260235125,
-          "sum": 425856
+          "max": 358400,
+          "sample_sd": 83964.94303378444,
+          "sum": 1140224
         },
         "output_tokens": {
-          "n": 2,
-          "mean": 17744.5,
-          "median": 17744.5,
+          "n": 4,
+          "mean": 18728.25,
+          "median": 18202.0,
           "min": 17202,
-          "max": 18287,
-          "sample_sd": 767.2108575874041,
-          "sum": 35489
+          "max": 21307,
+          "sample_sd": 1783.9767141604361,
+          "sum": 74913
         }
       }
     },
@@ -550,199 +550,199 @@
         "generated": 3,
         "not_started": 2
       },
-      "evaluated": 2,
-      "both_screens_complete": 2,
-      "within_budget_complete": 2,
-      "scoreable": 2,
-      "paired": 1,
+      "evaluated": 3,
+      "both_screens_complete": 3,
+      "within_budget_complete": 3,
+      "scoreable": 3,
+      "paired": 2,
       "design": {
         "mean_totals": {
-          "n": 1,
-          "mean": 87.5,
-          "median": 87.5,
+          "n": 2,
+          "mean": 88.75,
+          "median": 88.75,
           "min": 87.5,
-          "max": 87.5,
-          "sample_sd": null
+          "max": 90.0,
+          "sample_sd": 1.7677669529663689
         },
         "dimensions": [
           {
-            "n": 1,
-            "mean": 17.5,
-            "median": 17.5,
+            "n": 2,
+            "mean": 18.75,
+            "median": 18.75,
             "min": 17.5,
-            "max": 17.5,
-            "sample_sd": null
+            "max": 20.0,
+            "sample_sd": 1.7677669529663689
           },
           {
-            "n": 1,
+            "n": 2,
             "mean": 17.5,
             "median": 17.5,
             "min": 17.5,
             "max": 17.5,
-            "sample_sd": null
+            "sample_sd": 0.0
           },
           {
-            "n": 1,
+            "n": 2,
             "mean": 17.5,
             "median": 17.5,
             "min": 17.5,
             "max": 17.5,
-            "sample_sd": null
+            "sample_sd": 0.0
           },
           {
-            "n": 1,
+            "n": 2,
             "mean": 17.5,
             "median": 17.5,
             "min": 17.5,
             "max": 17.5,
-            "sample_sd": null
+            "sample_sd": 0.0
           },
           {
-            "n": 1,
+            "n": 2,
             "mean": 17.5,
             "median": 17.5,
             "min": 17.5,
             "max": 17.5,
-            "sample_sd": null
+            "sample_sd": 0.0
           }
         ],
-        "score_disagreements": 1,
+        "score_disagreements": 2,
         "individual": {
           "Astra": {
-            "n": 2,
-            "mean": 77.5,
-            "median": 77.5,
+            "n": 3,
+            "mean": 78.33333333333333,
+            "median": 80,
             "min": 75,
             "max": 80,
-            "sample_sd": 3.5355339059327378
+            "sample_sd": 2.8867513459481287
           },
           "Terra": {
-            "n": 1,
+            "n": 2,
             "mean": 100,
-            "median": 100,
+            "median": 100.0,
             "min": 100,
             "max": 100,
-            "sample_sd": null
+            "sample_sd": 0.0
           }
         }
       },
       "requirements": {
         "desktop": {
           "R01": {
-            "pass": 2
+            "pass": 3
           },
           "R02": {
-            "pass": 2
+            "pass": 3
           },
           "R03": {
-            "pass": 2
+            "pass": 3
           },
           "R04": {
-            "pass": 2
+            "pass": 3
           },
           "R05": {
-            "pass": 2
+            "pass": 3
           },
           "R06": {
-            "pass": 2
+            "pass": 3
           },
           "R07": {
-            "pass": 2
+            "pass": 3
           },
           "R08": {
-            "pass": 2
+            "pass": 3
           },
           "R09": {
-            "pass": 2
+            "pass": 3
           },
           "R10": {
-            "pass": 2
+            "pass": 3
           }
         },
         "mobile": {
           "R01": {
-            "pass": 2
+            "pass": 3
           },
           "R02": {
-            "pass": 2
+            "pass": 3
           },
           "R03": {
-            "pass": 2
+            "pass": 3
           },
           "R04": {
-            "pass": 2
+            "pass": 3
           },
           "R05": {
-            "pass": 2
+            "pass": 3
           },
           "R06": {
-            "pass": 2
+            "pass": 3
           },
           "R07": {
-            "pass": 2
+            "pass": 3
           },
           "R08": {
-            "pass": 2
+            "pass": 3
           },
           "R09": {
-            "pass": 2
+            "pass": 3
           },
           "R10": {
-            "pass": 2
+            "pass": 3
           }
         }
       },
       "actions": {
         "desktop": {
           "task": {
-            "n": 2,
+            "n": 3,
             "mean": 34,
-            "median": 34.0,
+            "median": 34,
             "min": 34,
             "max": 34,
             "sample_sd": 0.0
           },
           "verification": {
-            "n": 2,
-            "mean": 44,
-            "median": 44.0,
+            "n": 3,
+            "mean": 44.333333333333336,
+            "median": 45,
             "min": 43,
             "max": 45,
-            "sample_sd": 1.4142135623730951
+            "sample_sd": 1.1547005383792515
           },
           "setup": {
-            "n": 2,
-            "mean": 7.5,
-            "median": 7.5,
+            "n": 3,
+            "mean": 7.666666666666667,
+            "median": 8,
             "min": 7,
             "max": 8,
-            "sample_sd": 0.7071067811865476
+            "sample_sd": 0.5773502691896257
           }
         },
         "mobile": {
           "task": {
-            "n": 2,
+            "n": 3,
             "mean": 34,
-            "median": 34.0,
+            "median": 34,
             "min": 34,
             "max": 34,
             "sample_sd": 0.0
           },
           "verification": {
-            "n": 2,
-            "mean": 44,
-            "median": 44.0,
+            "n": 3,
+            "mean": 44.333333333333336,
+            "median": 45,
             "min": 43,
             "max": 45,
-            "sample_sd": 1.4142135623730951
+            "sample_sd": 1.1547005383792515
           },
           "setup": {
-            "n": 2,
-            "mean": 7.5,
-            "median": 7.5,
+            "n": 3,
+            "mean": 7.666666666666667,
+            "median": 8,
             "min": 7,
             "max": 8,
-            "sample_sd": 0.7071067811865476
+            "sample_sd": 0.5773502691896257
           }
         }
       },
@@ -788,11 +788,12 @@
       "config": "C-H",
       "workflow": "PB1",
       "planned": 5,
-      "started": 3,
+      "started": 4,
       "generated": 3,
       "status_counts": {
         "generated": 3,
-        "not_started": 2
+        "running": 1,
+        "not_started": 1
       },
       "evaluated": 3,
       "both_screens_complete": 3,
@@ -1033,29 +1034,36 @@
       "workflow": "N0",
       "planned": 5,
       "started": 3,
-      "generated": 2,
+      "generated": 3,
       "status_counts": {
-        "generated": 2,
-        "running": 1,
+        "generated": 3,
         "not_started": 2
       },
-      "evaluated": 2,
+      "evaluated": 3,
       "both_screens_complete": 1,
       "within_budget_complete": 1,
-      "scoreable": 2,
-      "paired": 2,
+      "scoreable": 3,
+      "paired": 3,
       "design": {
         "mean_totals": {
-          "n": 2,
-          "mean": 83.75,
-          "median": 83.75,
-          "min": 82.5,
+          "n": 3,
+          "mean": 80.83333333333333,
+          "median": 82.5,
+          "min": 75.0,
           "max": 85.0,
-          "sample_sd": 1.7677669529663689
+          "sample_sd": 5.204164998665332
         },
         "dimensions": [
           {
-            "n": 2,
+            "n": 3,
+            "mean": 16.666666666666668,
+            "median": 17.5,
+            "min": 15.0,
+            "max": 17.5,
+            "sample_sd": 1.4433756729740643
+          },
+          {
+            "n": 3,
             "mean": 17.5,
             "median": 17.5,
             "min": 17.5,
@@ -1063,7 +1071,15 @@
             "sample_sd": 0.0
           },
           {
-            "n": 2,
+            "n": 3,
+            "mean": 13.333333333333334,
+            "median": 15.0,
+            "min": 10.0,
+            "max": 15.0,
+            "sample_sd": 2.8867513459481287
+          },
+          {
+            "n": 3,
             "mean": 17.5,
             "median": 17.5,
             "min": 17.5,
@@ -1071,207 +1087,193 @@
             "sample_sd": 0.0
           },
           {
-            "n": 2,
-            "mean": 15.0,
+            "n": 3,
+            "mean": 15.833333333333334,
             "median": 15.0,
             "min": 15.0,
-            "max": 15.0,
-            "sample_sd": 0.0
-          },
-          {
-            "n": 2,
-            "mean": 17.5,
-            "median": 17.5,
-            "min": 17.5,
             "max": 17.5,
-            "sample_sd": 0.0
-          },
-          {
-            "n": 2,
-            "mean": 16.25,
-            "median": 16.25,
-            "min": 15.0,
-            "max": 17.5,
-            "sample_sd": 1.7677669529663689
+            "sample_sd": 1.4433756729740643
           }
         ],
         "score_disagreements": 1,
         "individual": {
           "Astra": {
-            "n": 2,
-            "mean": 75,
-            "median": 75.0,
-            "min": 75,
+            "n": 3,
+            "mean": 73.33333333333333,
+            "median": 75,
+            "min": 70,
             "max": 75,
-            "sample_sd": 0.0
+            "sample_sd": 2.8867513459481287
           },
           "Terra": {
-            "n": 2,
-            "mean": 92.5,
-            "median": 92.5,
-            "min": 90,
+            "n": 3,
+            "mean": 88.33333333333333,
+            "median": 90,
+            "min": 80,
             "max": 95,
-            "sample_sd": 3.5355339059327378
+            "sample_sd": 7.637626158259733
           }
         }
       },
       "requirements": {
         "desktop": {
           "R01": {
-            "pass": 2
+            "pass": 3
           },
           "R02": {
-            "pass": 2
+            "pass": 3
           },
           "R03": {
-            "pass": 2
+            "pass": 3
           },
           "R04": {
-            "pass": 2
+            "pass": 3
           },
           "R05": {
-            "pass": 2
+            "pass": 3
           },
           "R06": {
-            "pass": 2
+            "pass": 3
           },
           "R07": {
             "pass": 1,
-            "pass_with_defect": 1
+            "pass_with_defect": 2
           },
           "R08": {
-            "pass": 2
+            "pass": 3
           },
           "R09": {
-            "pass": 2
+            "pass": 2,
+            "fail": 1
           },
           "R10": {
-            "pass": 2
+            "pass": 3
           }
         },
         "mobile": {
           "R01": {
-            "pass": 2
+            "pass": 3
           },
           "R02": {
-            "pass": 2
+            "pass": 3
           },
           "R03": {
-            "pass": 2
+            "pass": 3
           },
           "R04": {
-            "pass": 2
+            "pass": 3
           },
           "R05": {
-            "pass": 2
+            "pass": 3
           },
           "R06": {
-            "pass": 2
+            "pass": 3
           },
           "R07": {
             "pass": 1,
-            "pass_with_defect": 1
+            "pass_with_defect": 2
           },
           "R08": {
-            "pass": 2
+            "pass": 3
           },
           "R09": {
-            "pass": 2
+            "pass": 2,
+            "fail": 1
           },
           "R10": {
-            "pass": 2
+            "pass": 3
           }
         }
       },
       "actions": {
         "desktop": {
           "task": {
-            "n": 2,
-            "mean": 34,
-            "median": 34.0,
+            "n": 3,
+            "mean": 35.666666666666664,
+            "median": 34,
             "min": 34,
-            "max": 34,
-            "sample_sd": 0.0
+            "max": 39,
+            "sample_sd": 2.8867513459481287
           },
           "verification": {
-            "n": 2,
-            "mean": 54.5,
-            "median": 54.5,
-            "min": 50,
+            "n": 3,
+            "mean": 52,
+            "median": 50,
+            "min": 47,
             "max": 59,
-            "sample_sd": 6.363961030678928
+            "sample_sd": 6.244997998398398
           },
           "setup": {
-            "n": 2,
-            "mean": 8.5,
-            "median": 8.5,
+            "n": 3,
+            "mean": 8.666666666666666,
+            "median": 9,
             "min": 8,
             "max": 9,
-            "sample_sd": 0.7071067811865476
+            "sample_sd": 0.5773502691896257
           }
         },
         "mobile": {
           "task": {
-            "n": 2,
-            "mean": 35,
-            "median": 35.0,
+            "n": 3,
+            "mean": 36.333333333333336,
+            "median": 36,
             "min": 34,
-            "max": 36,
-            "sample_sd": 1.4142135623730951
+            "max": 39,
+            "sample_sd": 2.516611478423583
           },
           "verification": {
-            "n": 2,
-            "mean": 54.5,
-            "median": 54.5,
-            "min": 50,
+            "n": 3,
+            "mean": 52,
+            "median": 50,
+            "min": 47,
             "max": 59,
-            "sample_sd": 6.363961030678928
+            "sample_sd": 6.244997998398398
           },
           "setup": {
-            "n": 2,
-            "mean": 8,
-            "median": 8.0,
+            "n": 3,
+            "mean": 8.333333333333334,
+            "median": 9,
             "min": 7,
             "max": 9,
-            "sample_sd": 1.4142135623730951
+            "sample_sd": 1.1547005383792515
           }
         }
       },
       "seconds": {
-        "n": 2,
-        "mean": 320.899,
-        "median": 320.899,
+        "n": 3,
+        "mean": 329.28933333333333,
+        "median": 346.07,
         "min": 289.564,
         "max": 352.234,
-        "sample_sd": 44.3143819769609
+        "sample_sd": 34.54092218417644
       },
       "usage": {
         "input_tokens": {
-          "n": 2,
-          "mean": 324636,
-          "median": 324636.0,
+          "n": 3,
+          "mean": 351742,
+          "median": 403570,
           "min": 245702,
-          "max": 403570,
-          "sample_sd": 111629.53333235788,
-          "sum": 649272
+          "max": 405954,
+          "sample_sd": 91841.06959307475,
+          "sum": 1055226
         },
         "cached_input_tokens": {
-          "n": 2,
-          "mean": 314816,
-          "median": 314816.0,
+          "n": 3,
+          "mean": 341333.3333333333,
+          "median": 394240,
           "min": 235392,
-          "max": 394240,
-          "sample_sd": 112322.4979779207,
-          "sum": 629632
+          "max": 394368,
+          "sample_sd": 91747.90829949931,
+          "sum": 1024000
         },
         "output_tokens": {
-          "n": 2,
-          "mean": 15900,
-          "median": 15900.0,
+          "n": 3,
+          "mean": 16374.333333333334,
+          "median": 17323,
           "min": 14258,
           "max": 17542,
-          "sample_sd": 2322.138669416622,
-          "sum": 31800
+          "sample_sd": 1836.0665383730877,
+          "sum": 49123
         }
       }
     },
@@ -1279,38 +1281,38 @@
       "config": "C-L",
       "workflow": "L0",
       "planned": 5,
-      "started": 3,
-      "generated": 2,
+      "started": 4,
+      "generated": 3,
       "status_counts": {
-        "generated": 2,
+        "generated": 3,
         "running": 1,
-        "not_started": 2
+        "not_started": 1
       },
-      "evaluated": 2,
+      "evaluated": 3,
       "both_screens_complete": 1,
       "within_budget_complete": 1,
-      "scoreable": 2,
-      "paired": 2,
+      "scoreable": 3,
+      "paired": 3,
       "design": {
         "mean_totals": {
-          "n": 2,
-          "mean": 83.75,
-          "median": 83.75,
-          "min": 77.5,
+          "n": 3,
+          "mean": 80.83333333333333,
+          "median": 77.5,
+          "min": 75.0,
           "max": 90.0,
-          "sample_sd": 8.838834764831844
+          "sample_sd": 8.036375634160796
         },
         "dimensions": [
           {
-            "n": 2,
-            "mean": 17.5,
-            "median": 17.5,
+            "n": 3,
+            "mean": 16.666666666666668,
+            "median": 15.0,
             "min": 15.0,
             "max": 20.0,
-            "sample_sd": 3.5355339059327378
+            "sample_sd": 2.8867513459481287
           },
           {
-            "n": 2,
+            "n": 3,
             "mean": 17.5,
             "median": 17.5,
             "min": 17.5,
@@ -1318,209 +1320,209 @@
             "sample_sd": 0.0
           },
           {
-            "n": 2,
-            "mean": 15.0,
+            "n": 3,
+            "mean": 13.333333333333334,
+            "median": 12.5,
+            "min": 10.0,
+            "max": 17.5,
+            "sample_sd": 3.8188130791298667
+          },
+          {
+            "n": 3,
+            "mean": 17.5,
+            "median": 17.5,
+            "min": 17.5,
+            "max": 17.5,
+            "sample_sd": 0.0
+          },
+          {
+            "n": 3,
+            "mean": 15.833333333333334,
             "median": 15.0,
-            "min": 12.5,
-            "max": 17.5,
-            "sample_sd": 3.5355339059327378
-          },
-          {
-            "n": 2,
-            "mean": 17.5,
-            "median": 17.5,
-            "min": 17.5,
-            "max": 17.5,
-            "sample_sd": 0.0
-          },
-          {
-            "n": 2,
-            "mean": 16.25,
-            "median": 16.25,
             "min": 15.0,
             "max": 17.5,
-            "sample_sd": 1.7677669529663689
+            "sample_sd": 1.4433756729740643
           }
         ],
         "score_disagreements": 1,
         "individual": {
           "Astra": {
-            "n": 2,
-            "mean": 75,
-            "median": 75.0,
+            "n": 3,
+            "mean": 73.33333333333333,
+            "median": 70,
             "min": 70,
             "max": 80,
-            "sample_sd": 7.0710678118654755
+            "sample_sd": 5.773502691896257
           },
           "Terra": {
-            "n": 2,
-            "mean": 92.5,
-            "median": 92.5,
-            "min": 85,
+            "n": 3,
+            "mean": 88.33333333333333,
+            "median": 85,
+            "min": 80,
             "max": 100,
-            "sample_sd": 10.606601717798213
+            "sample_sd": 10.408329997330664
           }
         }
       },
       "requirements": {
         "desktop": {
           "R01": {
-            "pass": 2
+            "pass": 3
           },
           "R02": {
-            "pass": 2
+            "pass": 3
           },
           "R03": {
-            "pass": 2
+            "pass": 3
           },
           "R04": {
-            "pass": 2
+            "pass": 3
           },
           "R05": {
-            "pass": 2
+            "pass": 3
           },
           "R06": {
-            "pass": 2
+            "pass": 3
           },
           "R07": {
-            "pass": 1,
+            "pass": 2,
             "locator_unresolved": 1
           },
           "R08": {
-            "pass": 2
+            "pass": 3
           },
           "R09": {
             "pass": 1,
-            "fail": 1
+            "fail": 2
           },
           "R10": {
-            "pass": 2
+            "pass": 3
           }
         },
         "mobile": {
           "R01": {
-            "pass": 2
+            "pass": 3
           },
           "R02": {
-            "pass": 2
+            "pass": 3
           },
           "R03": {
-            "pass": 2
+            "pass": 3
           },
           "R04": {
-            "pass": 2
+            "pass": 3
           },
           "R05": {
-            "pass": 2
+            "pass": 3
           },
           "R06": {
-            "pass": 2
+            "pass": 3
           },
           "R07": {
-            "pass": 1,
+            "pass": 2,
             "locator_unresolved": 1
           },
           "R08": {
-            "pass": 2
+            "pass": 3
           },
           "R09": {
             "pass": 1,
-            "fail": 1
+            "fail": 2
           },
           "R10": {
-            "pass": 2
+            "pass": 3
           }
         }
       },
       "actions": {
         "desktop": {
           "task": {
-            "n": 2,
-            "mean": 36.5,
-            "median": 36.5,
+            "n": 3,
+            "mean": 37.333333333333336,
+            "median": 39,
             "min": 34,
             "max": 39,
-            "sample_sd": 3.5355339059327378
+            "sample_sd": 2.8867513459481287
           },
           "verification": {
-            "n": 2,
-            "mean": 47,
-            "median": 47.0,
-            "min": 46,
+            "n": 3,
+            "mean": 44,
+            "median": 46,
+            "min": 38,
             "max": 48,
-            "sample_sd": 1.4142135623730951
+            "sample_sd": 5.291502622129181
           },
           "setup": {
-            "n": 2,
-            "mean": 8,
-            "median": 8.0,
-            "min": 8,
+            "n": 3,
+            "mean": 7.333333333333333,
+            "median": 8,
+            "min": 6,
             "max": 8,
-            "sample_sd": 0.0
+            "sample_sd": 1.1547005383792515
           }
         },
         "mobile": {
           "task": {
-            "n": 2,
-            "mean": 37.5,
-            "median": 37.5,
+            "n": 3,
+            "mean": 38,
+            "median": 39,
             "min": 34,
             "max": 41,
-            "sample_sd": 4.949747468305833
+            "sample_sd": 3.605551275463989
           },
           "verification": {
-            "n": 2,
-            "mean": 51,
-            "median": 51.0,
-            "min": 48,
+            "n": 3,
+            "mean": 46.666666666666664,
+            "median": 48,
+            "min": 38,
             "max": 54,
-            "sample_sd": 4.242640687119285
+            "sample_sd": 8.082903768654761
           },
           "setup": {
-            "n": 2,
-            "mean": 7.5,
-            "median": 7.5,
-            "min": 7,
+            "n": 3,
+            "mean": 7,
+            "median": 7,
+            "min": 6,
             "max": 8,
-            "sample_sd": 0.7071067811865476
+            "sample_sd": 1.0
           }
         }
       },
       "seconds": {
-        "n": 2,
-        "mean": 370.138,
-        "median": 370.138,
+        "n": 3,
+        "mean": 362.79766666666666,
+        "median": 348.117,
         "min": 299.073,
         "max": 441.203,
-        "sample_sd": 100.501086810044
+        "sample_sd": 72.19332175023762
       },
       "usage": {
         "input_tokens": {
-          "n": 2,
-          "mean": 335396.5,
-          "median": 335396.5,
+          "n": 3,
+          "mean": 329630,
+          "median": 318097,
           "min": 224210,
           "max": 446583,
-          "sample_sd": 157241.45625279614,
-          "sum": 670793
+          "sample_sd": 111634.20331152993,
+          "sum": 988890
         },
         "cached_input_tokens": {
-          "n": 2,
-          "mean": 323328,
-          "median": 323328.0,
+          "n": 3,
+          "mean": 318933.3333333333,
+          "median": 310144,
           "min": 211456,
           "max": 435200,
-          "sample_sd": 158210.8996498029,
-          "sum": 646656
+          "sample_sd": 112130.65445868642,
+          "sum": 956800
         },
         "output_tokens": {
-          "n": 2,
-          "mean": 18111.5,
-          "median": 18111.5,
+          "n": 3,
+          "mean": 17913.666666666668,
+          "median": 17518,
           "min": 15289,
           "max": 20934,
-          "sample_sd": 3991.617779798061,
-          "sum": 36223
+          "sample_sd": 2843.2235813128264,
+          "sum": 53741
         }
       }
     },
@@ -1534,170 +1536,207 @@
         "generated": 3,
         "not_started": 2
       },
-      "evaluated": 2,
+      "evaluated": 3,
       "both_screens_complete": 0,
       "within_budget_complete": 0,
-      "scoreable": 2,
-      "paired": 0,
+      "scoreable": 3,
+      "paired": 1,
       "design": {
         "mean_totals": {
-          "n": 0
+          "n": 1,
+          "mean": 85.0,
+          "median": 85.0,
+          "min": 85.0,
+          "max": 85.0,
+          "sample_sd": null
         },
         "dimensions": [
           {
-            "n": 0
+            "n": 1,
+            "mean": 17.5,
+            "median": 17.5,
+            "min": 17.5,
+            "max": 17.5,
+            "sample_sd": null
           },
           {
-            "n": 0
+            "n": 1,
+            "mean": 17.5,
+            "median": 17.5,
+            "min": 17.5,
+            "max": 17.5,
+            "sample_sd": null
           },
           {
-            "n": 0
+            "n": 1,
+            "mean": 15.0,
+            "median": 15.0,
+            "min": 15.0,
+            "max": 15.0,
+            "sample_sd": null
           },
           {
-            "n": 0
+            "n": 1,
+            "mean": 17.5,
+            "median": 17.5,
+            "min": 17.5,
+            "max": 17.5,
+            "sample_sd": null
           },
           {
-            "n": 0
+            "n": 1,
+            "mean": 17.5,
+            "median": 17.5,
+            "min": 17.5,
+            "max": 17.5,
+            "sample_sd": null
           }
         ],
-        "score_disagreements": 0,
+        "score_disagreements": 1,
         "individual": {
           "Astra": {
-            "n": 2,
-            "mean": 70,
-            "median": 70.0,
+            "n": 3,
+            "mean": 71.66666666666667,
+            "median": 70,
             "min": 70,
-            "max": 70,
-            "sample_sd": 0.0
+            "max": 75,
+            "sample_sd": 2.8867513459481287
           },
           "Terra": {
-            "n": 0
+            "n": 1,
+            "mean": 95,
+            "median": 95,
+            "min": 95,
+            "max": 95,
+            "sample_sd": null
           }
         }
       },
       "requirements": {
         "desktop": {
           "R01": {
-            "pass": 1,
+            "pass": 2,
             "pass_with_defect": 1
           },
           "R02": {
-            "pass": 2
+            "pass": 3
           },
           "R03": {
-            "pass": 2
+            "pass": 3
           },
           "R04": {
-            "pass": 2
+            "pass": 3
           },
           "R05": {
-            "pass": 2
+            "pass": 3
           },
           "R06": {
-            "pass": 2
+            "pass": 3
           },
           "R07": {
             "pass_with_defect": 1,
-            "unsupported": 1
+            "unsupported": 1,
+            "locator_unresolved": 1
           },
           "R08": {
-            "pass": 2
+            "pass": 3
           },
           "R09": {
             "fail": 1,
-            "pass": 1
+            "pass": 2
           },
           "R10": {
-            "pass": 2
+            "pass": 3
           }
         },
         "mobile": {
           "R01": {
-            "pass": 1,
+            "pass": 2,
             "pass_with_defect": 1
           },
           "R02": {
-            "pass": 2
+            "pass": 3
           },
           "R03": {
-            "pass": 2
+            "pass": 3
           },
           "R04": {
-            "pass": 2
+            "pass": 3
           },
           "R05": {
-            "pass": 2
+            "pass": 3
           },
           "R06": {
-            "pass": 2
+            "pass": 3
           },
           "R07": {
             "pass_with_defect": 1,
-            "unsupported": 1
+            "unsupported": 1,
+            "pass": 1
           },
           "R08": {
-            "pass": 2
+            "pass": 3
           },
           "R09": {
             "fail": 1,
-            "pass": 1
+            "pass": 2
           },
           "R10": {
-            "pass": 2
+            "pass": 3
           }
         }
       },
       "actions": {
         "desktop": {
           "task": {
-            "n": 2,
-            "mean": 36.5,
-            "median": 36.5,
+            "n": 3,
+            "mean": 41,
+            "median": 39,
             "min": 34,
-            "max": 39,
-            "sample_sd": 3.5355339059327378
+            "max": 50,
+            "sample_sd": 8.18535277187245
           },
           "verification": {
-            "n": 2,
-            "mean": 46.5,
-            "median": 46.5,
+            "n": 3,
+            "mean": 57.666666666666664,
+            "median": 49,
             "min": 44,
-            "max": 49,
-            "sample_sd": 3.5355339059327378
+            "max": 80,
+            "sample_sd": 19.5021366350801
           },
           "setup": {
-            "n": 2,
-            "mean": 8.5,
-            "median": 8.5,
+            "n": 3,
+            "mean": 8.333333333333334,
+            "median": 8,
             "min": 8,
             "max": 9,
-            "sample_sd": 0.7071067811865476
+            "sample_sd": 0.5773502691896257
           }
         },
         "mobile": {
           "task": {
-            "n": 2,
-            "mean": 36.5,
-            "median": 36.5,
+            "n": 3,
+            "mean": 41.666666666666664,
+            "median": 39,
             "min": 34,
-            "max": 39,
-            "sample_sd": 3.5355339059327378
+            "max": 52,
+            "sample_sd": 9.29157324317757
           },
           "verification": {
-            "n": 2,
-            "mean": 47.5,
-            "median": 47.5,
+            "n": 3,
+            "mean": 59.666666666666664,
+            "median": 49,
             "min": 46,
-            "max": 49,
-            "sample_sd": 2.1213203435596424
+            "max": 84,
+            "sample_sd": 21.1266025033211
           },
           "setup": {
-            "n": 2,
-            "mean": 8.5,
-            "median": 8.5,
-            "min": 8,
+            "n": 3,
+            "mean": 8,
+            "median": 8,
+            "min": 7,
             "max": 9,
-            "sample_sd": 0.7071067811865476
+            "sample_sd": 1.0
           }
         }
       },
@@ -2044,10 +2083,9 @@
       "workflow": "N0",
       "planned": 5,
       "started": 4,
-      "generated": 3,
+      "generated": 4,
       "status_counts": {
-        "generated": 3,
-        "running": 1,
+        "generated": 4,
         "not_started": 1
       },
       "evaluated": 3,
@@ -2263,31 +2301,31 @@
         }
       },
       "seconds": {
-        "n": 3,
-        "mean": 395.249,
-        "median": 428.728,
+        "n": 4,
+        "mean": 487.11475,
+        "median": 460.44849999999997,
         "min": 264.85,
-        "max": 492.169,
-        "sample_sd": 117.29925200528773
+        "max": 762.712,
+        "sample_sd": 207.19557694663754
       },
       "usage": {
         "credits": {
-          "n": 3,
-          "mean": 8.471116136999997,
-          "median": 7.792779532999999,
+          "n": 4,
+          "mean": 8.157875797499997,
+          "median": 7.505467155999998,
           "min": 4.451114843999999,
           "max": 13.169454033999996,
-          "sample_sd": 4.398575334039095,
-          "sum": 25.413348410999994
+          "sample_sd": 3.64565330505225,
+          "sum": 32.63150318999999
         },
         "message_credits_observed": {
-          "n": 3,
-          "mean": 8.471116137,
-          "median": 7.792779533,
+          "n": 4,
+          "mean": 8.1578757975,
+          "median": 7.505467156,
           "min": 4.451114844,
           "max": 13.169454034,
-          "sample_sd": 4.398575334039097,
-          "sum": 25.413348411
+          "sample_sd": 3.645653305052251,
+          "sum": 32.63150319
         }
       }
     },
@@ -2295,210 +2333,212 @@
       "config": "Q-L",
       "workflow": "L0",
       "planned": 5,
-      "started": 3,
+      "started": 4,
       "generated": 3,
       "status_counts": {
         "generated": 3,
-        "not_started": 2
+        "running": 1,
+        "not_started": 1
       },
-      "evaluated": 2,
+      "evaluated": 3,
       "both_screens_complete": 0,
       "within_budget_complete": 0,
-      "scoreable": 2,
-      "paired": 2,
+      "scoreable": 3,
+      "paired": 3,
       "design": {
         "mean_totals": {
-          "n": 2,
-          "mean": 72.5,
+          "n": 3,
+          "mean": 70.83333333333333,
           "median": 72.5,
-          "min": 72.5,
+          "min": 67.5,
           "max": 72.5,
-          "sample_sd": 0.0
+          "sample_sd": 2.8867513459481287
         },
         "dimensions": [
           {
-            "n": 2,
-            "mean": 13.75,
-            "median": 13.75,
+            "n": 3,
+            "mean": 14.166666666666666,
+            "median": 15.0,
             "min": 12.5,
             "max": 15.0,
-            "sample_sd": 1.7677669529663689
+            "sample_sd": 1.4433756729740643
           },
           {
-            "n": 2,
-            "mean": 16.25,
-            "median": 16.25,
+            "n": 3,
+            "mean": 15.833333333333334,
+            "median": 15.0,
             "min": 15.0,
             "max": 17.5,
-            "sample_sd": 1.7677669529663689
+            "sample_sd": 1.4433756729740643
           },
           {
-            "n": 2,
-            "mean": 12.5,
-            "median": 12.5,
+            "n": 3,
+            "mean": 11.666666666666666,
+            "median": 10.0,
             "min": 10.0,
             "max": 15.0,
-            "sample_sd": 3.5355339059327378
+            "sample_sd": 2.8867513459481287
           },
           {
-            "n": 2,
-            "mean": 16.25,
-            "median": 16.25,
+            "n": 3,
+            "mean": 15.833333333333334,
+            "median": 15.0,
             "min": 15.0,
             "max": 17.5,
-            "sample_sd": 1.7677669529663689
+            "sample_sd": 1.4433756729740643
           },
           {
-            "n": 2,
-            "mean": 13.75,
-            "median": 13.75,
+            "n": 3,
+            "mean": 13.333333333333334,
+            "median": 12.5,
             "min": 12.5,
             "max": 15.0,
-            "sample_sd": 1.7677669529663689
+            "sample_sd": 1.4433756729740643
           }
         ],
         "score_disagreements": 0,
         "individual": {
           "Astra": {
-            "n": 2,
-            "mean": 67.5,
-            "median": 67.5,
+            "n": 3,
+            "mean": 66.66666666666667,
+            "median": 65,
             "min": 65,
             "max": 70,
-            "sample_sd": 3.5355339059327378
+            "sample_sd": 2.8867513459481287
           },
           "Terra": {
-            "n": 2,
-            "mean": 77.5,
-            "median": 77.5,
-            "min": 75,
+            "n": 3,
+            "mean": 75,
+            "median": 75,
+            "min": 70,
             "max": 80,
-            "sample_sd": 3.5355339059327378
+            "sample_sd": 5.0
           }
         }
       },
       "requirements": {
         "desktop": {
           "R01": {
-            "pass": 2
+            "pass": 3
           },
           "R02": {
-            "pass": 2
+            "pass": 3
           },
           "R03": {
-            "pass": 2
+            "pass": 3
           },
           "R04": {
-            "pass": 1,
+            "pass": 2,
             "pass_with_defect": 1
           },
           "R05": {
-            "pass": 2
+            "pass": 3
           },
           "R06": {
-            "pass": 2
+            "pass": 3
           },
           "R07": {
-            "pass": 2
+            "pass": 3
           },
           "R08": {
-            "pass": 2
+            "pass": 3
           },
           "R09": {
             "unsupported": 1,
-            "fail": 1
+            "fail": 2
           },
           "R10": {
-            "pass": 1,
+            "pass": 2,
             "pass_with_defect": 1
           }
         },
         "mobile": {
           "R01": {
-            "pass": 2
+            "pass": 3
           },
           "R02": {
-            "pass": 2
+            "pass": 3
           },
           "R03": {
-            "pass": 2
+            "pass": 3
           },
           "R04": {
-            "pass": 1,
+            "pass": 2,
             "pass_with_defect": 1
           },
           "R05": {
-            "pass": 2
+            "pass": 3
           },
           "R06": {
-            "pass": 2
+            "pass": 3
           },
           "R07": {
-            "pass": 2
+            "pass": 3
           },
           "R08": {
-            "pass": 2
+            "pass": 3
           },
           "R09": {
             "unsupported": 1,
-            "fail": 1
+            "fail": 2
           },
           "R10": {
-            "pass_with_defect": 2
+            "pass_with_defect": 2,
+            "pass": 1
           }
         }
       },
       "actions": {
         "desktop": {
           "task": {
-            "n": 2,
-            "mean": 63,
-            "median": 63.0,
-            "min": 63,
+            "n": 3,
+            "mean": 54.666666666666664,
+            "median": 63,
+            "min": 38,
             "max": 63,
-            "sample_sd": 0.0
+            "sample_sd": 14.433756729740644
           },
           "verification": {
-            "n": 2,
-            "mean": 66.5,
-            "median": 66.5,
-            "min": 65,
+            "n": 3,
+            "mean": 62.666666666666664,
+            "median": 65,
+            "min": 55,
             "max": 68,
-            "sample_sd": 2.1213203435596424
+            "sample_sd": 6.8068592855540455
           },
           "setup": {
-            "n": 2,
-            "mean": 10,
-            "median": 10.0,
-            "min": 10,
+            "n": 3,
+            "mean": 9.666666666666666,
+            "median": 10,
+            "min": 9,
             "max": 10,
-            "sample_sd": 0.0
+            "sample_sd": 0.5773502691896257
           }
         },
         "mobile": {
           "task": {
-            "n": 2,
-            "mean": 63,
-            "median": 63.0,
-            "min": 63,
+            "n": 3,
+            "mean": 54.666666666666664,
+            "median": 63,
+            "min": 38,
             "max": 63,
-            "sample_sd": 0.0
+            "sample_sd": 14.433756729740644
           },
           "verification": {
-            "n": 2,
-            "mean": 66.5,
-            "median": 66.5,
-            "min": 65,
+            "n": 3,
+            "mean": 62.666666666666664,
+            "median": 65,
+            "min": 55,
             "max": 68,
-            "sample_sd": 2.1213203435596424
+            "sample_sd": 6.8068592855540455
           },
           "setup": {
-            "n": 2,
-            "mean": 10,
-            "median": 10.0,
-            "min": 10,
+            "n": 3,
+            "mean": 9.666666666666666,
+            "median": 10,
+            "min": 9,
             "max": 10,
-            "sample_sd": 0.0
+            "sample_sd": 0.5773502691896257
           }
         }
       },
@@ -2536,254 +2576,255 @@
       "workflow": "PB1",
       "planned": 5,
       "started": 4,
-      "generated": 3,
+      "generated": 4,
       "status_counts": {
-        "generated": 3,
-        "running": 1,
+        "generated": 4,
         "not_started": 1
       },
-      "evaluated": 3,
-      "both_screens_complete": 0,
-      "within_budget_complete": 0,
-      "scoreable": 3,
-      "paired": 3,
+      "evaluated": 4,
+      "both_screens_complete": 1,
+      "within_budget_complete": 1,
+      "scoreable": 4,
+      "paired": 4,
       "design": {
         "mean_totals": {
-          "n": 3,
-          "mean": 57.5,
-          "median": 47.5,
+          "n": 4,
+          "mean": 62.5,
+          "median": 62.5,
           "min": 45.0,
           "max": 80.0,
-          "sample_sd": 19.525624189766635
+          "sample_sd": 18.819316317727026
         },
         "dimensions": [
           {
-            "n": 3,
-            "mean": 10.833333333333334,
-            "median": 7.5,
+            "n": 4,
+            "mean": 12.5,
+            "median": 12.5,
             "min": 7.5,
             "max": 17.5,
             "sample_sd": 5.773502691896257
           },
           {
-            "n": 3,
-            "mean": 13.333333333333334,
-            "median": 12.5,
+            "n": 4,
+            "mean": 13.75,
+            "median": 13.75,
             "min": 12.5,
             "max": 15.0,
             "sample_sd": 1.4433756729740643
           },
           {
-            "n": 3,
-            "mean": 8.333333333333334,
-            "median": 5.0,
+            "n": 4,
+            "mean": 10.625,
+            "median": 10.0,
             "min": 5.0,
-            "max": 15.0,
-            "sample_sd": 5.773502691896257
+            "max": 17.5,
+            "sample_sd": 6.574889099191458
           },
           {
-            "n": 3,
-            "mean": 12.5,
-            "median": 10.0,
+            "n": 4,
+            "mean": 13.125,
+            "median": 12.5,
             "min": 10.0,
             "max": 17.5,
-            "sample_sd": 4.330127018922194
+            "sample_sd": 3.75
           },
           {
-            "n": 3,
+            "n": 4,
             "mean": 12.5,
             "median": 12.5,
             "min": 10.0,
             "max": 15.0,
-            "sample_sd": 2.5
+            "sample_sd": 2.041241452319315
           }
         ],
         "score_disagreements": 0,
         "individual": {
           "Astra": {
-            "n": 3,
-            "mean": 51.666666666666664,
-            "median": 40,
+            "n": 4,
+            "mean": 56.25,
+            "median": 55.0,
             "min": 40,
             "max": 75,
-            "sample_sd": 20.207259421636902
+            "sample_sd": 18.874586088176873
           },
           "Terra": {
-            "n": 3,
-            "mean": 63.333333333333336,
-            "median": 55,
+            "n": 4,
+            "mean": 68.75,
+            "median": 70.0,
             "min": 50,
             "max": 85,
-            "sample_sd": 18.929694486000912
+            "sample_sd": 18.874586088176873
           }
         }
       },
       "requirements": {
         "desktop": {
           "R01": {
-            "pass": 2,
+            "pass": 3,
             "pass_with_defect": 1
           },
           "R02": {
-            "pass": 3
+            "pass": 4
           },
           "R03": {
-            "pass": 3
+            "pass": 4
           },
           "R04": {
             "unsupported": 2,
-            "pass": 1
+            "pass": 2
           },
           "R05": {
-            "pass": 2,
+            "pass": 3,
             "pass_with_defect": 1
           },
           "R06": {
             "pass_with_defect": 1,
             "unsupported": 1,
-            "pass": 1
+            "pass": 2
           },
           "R07": {
             "pass_with_defect": 2,
-            "pass": 1
+            "pass": 2
           },
           "R08": {
             "not_run": 2,
-            "pass": 1
+            "pass": 2
           },
           "R09": {
             "fail": 1,
             "pass_with_defect": 1,
-            "unsupported": 1
+            "unsupported": 1,
+            "pass": 1
           },
           "R10": {
             "fail": 2,
-            "pass": 1
+            "pass": 2
           }
         },
         "mobile": {
           "R01": {
-            "pass": 2,
+            "pass": 3,
             "pass_with_defect": 1
           },
           "R02": {
-            "pass": 3
+            "pass": 4
           },
           "R03": {
-            "pass": 3
+            "pass": 4
           },
           "R04": {
             "unsupported": 2,
-            "pass": 1
+            "pass": 2
           },
           "R05": {
-            "pass": 2,
+            "pass": 3,
             "pass_with_defect": 1
           },
           "R06": {
             "pass_with_defect": 1,
             "unsupported": 1,
-            "pass": 1
+            "pass": 2
           },
           "R07": {
             "pass_with_defect": 2,
-            "pass": 1
+            "pass": 2
           },
           "R08": {
             "not_run": 2,
-            "pass": 1
+            "pass": 2
           },
           "R09": {
             "fail": 1,
             "pass_with_defect": 1,
-            "unsupported": 1
+            "unsupported": 1,
+            "pass": 1
           },
           "R10": {
             "fail": 2,
-            "pass": 1
+            "pass": 2
           }
         }
       },
       "actions": {
         "desktop": {
           "task": {
-            "n": 3,
-            "mean": 409.6666666666667,
-            "median": 389,
-            "min": 68,
+            "n": 4,
+            "mean": 315.5,
+            "median": 228.5,
+            "min": 33,
             "max": 772,
-            "sample_sd": 352.4547252248625
+            "sample_sd": 343.926833304217
           },
           "verification": {
-            "n": 3,
-            "mean": 371.3333333333333,
-            "median": 429,
-            "min": 72,
+            "n": 4,
+            "mean": 290.25,
+            "median": 250.5,
+            "min": 47,
             "max": 613,
-            "sample_sd": 275.0715058549928
+            "sample_sd": 277.02150939352464
           },
           "setup": {
-            "n": 3,
-            "mean": 9.666666666666666,
-            "median": 9,
-            "min": 9,
+            "n": 4,
+            "mean": 9.25,
+            "median": 9.0,
+            "min": 8,
             "max": 11,
-            "sample_sd": 1.1547005383792515
+            "sample_sd": 1.2583057392117916
           }
         },
         "mobile": {
           "task": {
-            "n": 3,
-            "mean": 451.3333333333333,
-            "median": 524,
-            "min": 68,
+            "n": 4,
+            "mean": 346.75,
+            "median": 296.0,
+            "min": 33,
             "max": 762,
-            "sample_sd": 352.66036541314554
+            "sample_sd": 355.8982766653041
           },
           "verification": {
-            "n": 3,
-            "mean": 415.3333333333333,
-            "median": 561,
-            "min": 72,
+            "n": 4,
+            "mean": 323.25,
+            "median": 316.5,
+            "min": 47,
             "max": 613,
-            "sample_sd": 298.46998732424225
+            "sample_sd": 305.4618088512321
           },
           "setup": {
-            "n": 3,
-            "mean": 9.666666666666666,
-            "median": 9,
-            "min": 9,
+            "n": 4,
+            "mean": 9.25,
+            "median": 9.0,
+            "min": 8,
             "max": 11,
-            "sample_sd": 1.1547005383792515
+            "sample_sd": 1.2583057392117916
           }
         }
       },
       "seconds": {
-        "n": 3,
-        "mean": 522.4496666666666,
-        "median": 474.488,
-        "min": 321.318,
+        "n": 4,
+        "mean": 451.135,
+        "median": 397.903,
+        "min": 237.191,
         "max": 771.543,
-        "sample_sd": 228.91238227394632
+        "sample_sd": 235.11070987799204
       },
       "usage": {
         "credits": {
-          "n": 3,
-          "mean": 10.677093294999999,
-          "median": 9.517552594000003,
-          "min": 8.629303649999999,
+          "n": 4,
+          "mean": 10.01060911675,
+          "median": 9.073428122000001,
+          "min": 8.011156582000002,
           "max": 13.884423640999996,
-          "sample_sd": 2.8129117490437956,
-          "sum": 32.031279885
+          "sample_sd": 2.6555199700565972,
+          "sum": 40.042436467
         },
         "message_credits_observed": {
-          "n": 3,
-          "mean": 10.677093295,
-          "median": 9.517552594,
-          "min": 8.62930365,
+          "n": 4,
+          "mean": 10.01060911675,
+          "median": 9.073428122,
+          "min": 8.011156582,
           "max": 13.884423641,
-          "sample_sd": 2.812911749043798,
-          "sum": 32.031279885000004
+          "sample_sd": 2.6555199700565995,
+          "sum": 40.042436467
         }
       }
     }
@@ -6245,15 +6286,147 @@
       "status": "generated",
       "not_started_reason": null,
       "generation_evidence": true,
-      "browser_evidence": false,
-      "anonymous_evidence_available": false,
-      "judge_receipts": [],
-      "complete_function": null,
-      "within_budget_complete": null,
-      "viewports": {},
-      "judges": {},
-      "scoreable": false,
-      "paired": null,
+      "browser_evidence": true,
+      "anonymous_evidence_available": true,
+      "judge_receipts": [
+        "Astra",
+        "Terra"
+      ],
+      "complete_function": false,
+      "within_budget_complete": false,
+      "viewports": {
+        "desktop": {
+          "requirements": {
+            "R01": "pass",
+            "R02": "pass",
+            "R03": "pass",
+            "R04": "pass",
+            "R05": "pass",
+            "R06": "pass",
+            "R08": "pass",
+            "R07": "locator_unresolved",
+            "R09": "pass",
+            "R10": "pass"
+          },
+          "actions": {
+            "task": 50,
+            "verification": 80,
+            "setup": 8
+          },
+          "tasks": {
+            "T01": "pass",
+            "T02": "pass",
+            "T03": "pass",
+            "R05": "pass",
+            "T04": "pass",
+            "T07": "pass",
+            "T05": "pass",
+            "T06": "pass",
+            "month-inspection": "pass",
+            "month-picker": "locator_unresolved",
+            "month-arrows": "pass",
+            "month-native": "pass",
+            "reject-amount": "pass",
+            "recover-amount": "pass",
+            "reject-date": "pass",
+            "recover-date": "pass"
+          },
+          "screenshots": 14
+        },
+        "mobile": {
+          "requirements": {
+            "R01": "pass",
+            "R02": "pass",
+            "R03": "pass",
+            "R04": "pass",
+            "R05": "pass",
+            "R06": "pass",
+            "R08": "pass",
+            "R07": "pass",
+            "R09": "pass",
+            "R10": "pass"
+          },
+          "actions": {
+            "task": 52,
+            "verification": 84,
+            "setup": 7
+          },
+          "tasks": {
+            "T01": "pass",
+            "T02": "pass",
+            "T03": "pass",
+            "R05": "pass",
+            "T04": "pass",
+            "T07": "pass",
+            "T05": "pass",
+            "T06": "pass",
+            "month-inspection": "pass",
+            "month-picker": "pass",
+            "month-native": "pass",
+            "reject-amount": "pass",
+            "recover-amount": "pass",
+            "reject-date": "pass",
+            "recover-date": "pass"
+          },
+          "screenshots": 14
+        }
+      },
+      "judges": {
+        "Astra": {
+          "status": "scored",
+          "score": [
+            15,
+            15,
+            15,
+            15,
+            15
+          ],
+          "total": 75,
+          "seconds": 45.477,
+          "usage": {
+            "input_tokens": 35626,
+            "cached_input_tokens": 9088,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 1062,
+            "reasoning_output_tokens": 0,
+            "total_tokens": 36688
+          }
+        },
+        "Terra": {
+          "status": "scored",
+          "score": [
+            20,
+            20,
+            15,
+            20,
+            20
+          ],
+          "total": 95,
+          "seconds": 38.775,
+          "usage": {
+            "input_tokens": 34575,
+            "cached_input_tokens": 7936,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 1128,
+            "reasoning_output_tokens": 119,
+            "total_tokens": 35703
+          }
+        }
+      },
+      "scoreable": true,
+      "paired": {
+        "mean_dimensions": [
+          17.5,
+          17.5,
+          15.0,
+          17.5,
+          17.5
+        ],
+        "mean_total": 85.0,
+        "total_gap": 20,
+        "large_dimension_gaps": [],
+        "score_disagreement": true
+      },
       "seconds": 503.053,
       "usage": {
         "input_tokens": 1362380,
@@ -6292,15 +6465,148 @@
       "status": "generated",
       "not_started_reason": null,
       "generation_evidence": true,
-      "browser_evidence": false,
-      "anonymous_evidence_available": false,
-      "judge_receipts": [],
-      "complete_function": null,
-      "within_budget_complete": null,
-      "viewports": {},
-      "judges": {},
-      "scoreable": false,
-      "paired": null,
+      "browser_evidence": true,
+      "anonymous_evidence_available": true,
+      "judge_receipts": [
+        "Astra",
+        "Terra"
+      ],
+      "complete_function": true,
+      "within_budget_complete": true,
+      "viewports": {
+        "desktop": {
+          "requirements": {
+            "R01": "pass",
+            "R02": "pass",
+            "R03": "pass",
+            "R04": "pass",
+            "R05": "pass",
+            "R06": "pass",
+            "R08": "pass",
+            "R07": "pass",
+            "R09": "pass",
+            "R10": "pass"
+          },
+          "actions": {
+            "task": 34,
+            "verification": 45,
+            "setup": 8
+          },
+          "tasks": {
+            "T01": "pass",
+            "T02": "pass",
+            "T03": "pass",
+            "R05": "pass",
+            "T04": "pass",
+            "T07": "pass",
+            "T05": "pass",
+            "T06": "pass",
+            "month-inspection": "pass",
+            "month-picker": "pass",
+            "month-arrows": "pass",
+            "month-today": "pass",
+            "reject-amount": "pass",
+            "recover-amount": "pass",
+            "reject-date": "pass",
+            "recover-date": "pass"
+          },
+          "screenshots": 14
+        },
+        "mobile": {
+          "requirements": {
+            "R01": "pass",
+            "R02": "pass",
+            "R03": "pass",
+            "R04": "pass",
+            "R05": "pass",
+            "R06": "pass",
+            "R08": "pass",
+            "R07": "pass",
+            "R09": "pass",
+            "R10": "pass"
+          },
+          "actions": {
+            "task": 34,
+            "verification": 45,
+            "setup": 8
+          },
+          "tasks": {
+            "T01": "pass",
+            "T02": "pass",
+            "T03": "pass",
+            "R05": "pass",
+            "T04": "pass",
+            "T07": "pass",
+            "T05": "pass",
+            "T06": "pass",
+            "month-inspection": "pass",
+            "month-picker": "pass",
+            "month-arrows": "pass",
+            "month-today": "pass",
+            "reject-amount": "pass",
+            "recover-amount": "pass",
+            "reject-date": "pass",
+            "recover-date": "pass"
+          },
+          "screenshots": 14
+        }
+      },
+      "judges": {
+        "Astra": {
+          "status": "scored",
+          "score": [
+            20,
+            15,
+            15,
+            15,
+            15
+          ],
+          "total": 80,
+          "seconds": 44.913,
+          "usage": {
+            "input_tokens": 32981,
+            "cached_input_tokens": 9088,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 1165,
+            "reasoning_output_tokens": 0,
+            "total_tokens": 34146
+          }
+        },
+        "Terra": {
+          "status": "scored",
+          "score": [
+            20,
+            20,
+            20,
+            20,
+            20
+          ],
+          "total": 100,
+          "seconds": 36.617,
+          "usage": {
+            "input_tokens": 31891,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 1129,
+            "reasoning_output_tokens": 119,
+            "total_tokens": 33020
+          }
+        }
+      },
+      "scoreable": true,
+      "paired": {
+        "mean_dimensions": [
+          20.0,
+          17.5,
+          17.5,
+          17.5,
+          17.5
+        ],
+        "mean_total": 90.0,
+        "total_gap": 20,
+        "large_dimension_gaps": [],
+        "score_disagreement": true
+      },
       "seconds": 345.078,
       "usage": {
         "input_tokens": 284517,
@@ -6318,38 +6624,318 @@
       "block": 3,
       "config": "C-L",
       "workflow": "L0",
-      "status": "running",
+      "status": "generated",
       "not_started_reason": null,
-      "generation_evidence": false,
-      "browser_evidence": false,
-      "anonymous_evidence_available": false,
-      "judge_receipts": [],
-      "started_utc": "2026-11-28T07:38:29.521+00:00",
-      "complete_function": null,
-      "within_budget_complete": null,
-      "viewports": {},
-      "judges": {},
-      "scoreable": false,
-      "paired": null
+      "generation_evidence": true,
+      "browser_evidence": true,
+      "anonymous_evidence_available": true,
+      "judge_receipts": [
+        "Astra",
+        "Terra"
+      ],
+      "complete_function": false,
+      "within_budget_complete": false,
+      "viewports": {
+        "desktop": {
+          "requirements": {
+            "R01": "pass",
+            "R02": "pass",
+            "R03": "pass",
+            "R04": "pass",
+            "R05": "pass",
+            "R06": "pass",
+            "R08": "pass",
+            "R07": "pass",
+            "R09": "fail",
+            "R10": "pass"
+          },
+          "actions": {
+            "task": 39,
+            "verification": 38,
+            "setup": 6
+          },
+          "tasks": {
+            "T01": "pass",
+            "T02": "pass",
+            "T03": "pass",
+            "R05": "pass",
+            "T04": "pass",
+            "T07": "pass",
+            "T05": "pass",
+            "T06": "pass",
+            "month-inspection": "pass",
+            "reject-amount": "fail",
+            "recover-amount": "fail",
+            "reject-date": "pass",
+            "recover-date": "pass"
+          },
+          "screenshots": 14
+        },
+        "mobile": {
+          "requirements": {
+            "R01": "pass",
+            "R02": "pass",
+            "R03": "pass",
+            "R04": "pass",
+            "R05": "pass",
+            "R06": "pass",
+            "R08": "pass",
+            "R07": "pass",
+            "R09": "fail",
+            "R10": "pass"
+          },
+          "actions": {
+            "task": 39,
+            "verification": 38,
+            "setup": 6
+          },
+          "tasks": {
+            "T01": "pass",
+            "T02": "pass",
+            "T03": "pass",
+            "R05": "pass",
+            "T04": "pass",
+            "T07": "pass",
+            "T05": "pass",
+            "T06": "pass",
+            "month-inspection": "pass",
+            "reject-amount": "fail",
+            "recover-amount": "fail",
+            "reject-date": "pass",
+            "recover-date": "pass"
+          },
+          "screenshots": 14
+        }
+      },
+      "judges": {
+        "Astra": {
+          "status": "scored",
+          "score": [
+            15,
+            15,
+            10,
+            15,
+            15
+          ],
+          "total": 70,
+          "seconds": 43.439,
+          "usage": {
+            "input_tokens": 32053,
+            "cached_input_tokens": 9088,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 1090,
+            "reasoning_output_tokens": 68,
+            "total_tokens": 33143
+          }
+        },
+        "Terra": {
+          "status": "scored",
+          "score": [
+            15,
+            20,
+            10,
+            20,
+            15
+          ],
+          "total": 80,
+          "seconds": 32.324,
+          "usage": {
+            "input_tokens": 30773,
+            "cached_input_tokens": 7936,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 1040,
+            "reasoning_output_tokens": 106,
+            "total_tokens": 31813
+          }
+        }
+      },
+      "scoreable": true,
+      "paired": {
+        "mean_dimensions": [
+          15.0,
+          17.5,
+          10.0,
+          17.5,
+          15.0
+        ],
+        "mean_total": 75.0,
+        "total_gap": 10,
+        "large_dimension_gaps": [],
+        "score_disagreement": false
+      },
+      "seconds": 348.117,
+      "usage": {
+        "input_tokens": 318097,
+        "cached_input_tokens": 310144,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 17518,
+        "reasoning_output_tokens": 1057,
+        "total_tokens": 335615
+      },
+      "runtime_assets": 4,
+      "index_present": true
     },
     {
       "id": "formal-034",
       "block": 3,
       "config": "C-L",
       "workflow": "N0",
-      "status": "running",
+      "status": "generated",
       "not_started_reason": null,
-      "generation_evidence": false,
-      "browser_evidence": false,
-      "anonymous_evidence_available": false,
-      "judge_receipts": [],
-      "started_utc": "2026-11-28T07:39:17.963+00:00",
-      "complete_function": null,
-      "within_budget_complete": null,
-      "viewports": {},
-      "judges": {},
-      "scoreable": false,
-      "paired": null
+      "generation_evidence": true,
+      "browser_evidence": true,
+      "anonymous_evidence_available": true,
+      "judge_receipts": [
+        "Astra",
+        "Terra"
+      ],
+      "complete_function": false,
+      "within_budget_complete": false,
+      "viewports": {
+        "desktop": {
+          "requirements": {
+            "R01": "pass",
+            "R02": "pass",
+            "R03": "pass",
+            "R04": "pass",
+            "R05": "pass",
+            "R06": "pass",
+            "R08": "pass",
+            "R07": "pass_with_defect",
+            "R09": "fail",
+            "R10": "pass"
+          },
+          "actions": {
+            "task": 39,
+            "verification": 47,
+            "setup": 9
+          },
+          "tasks": {
+            "T01": "pass",
+            "T02": "pass",
+            "T03": "pass",
+            "R05": "pass",
+            "T04": "pass",
+            "T07": "pass",
+            "T05": "pass",
+            "T06": "pass",
+            "month-inspection": "pass",
+            "month-arrows": "pass",
+            "month-label": "fail",
+            "month-ledger": "pass",
+            "reject-amount": "fail",
+            "recover-amount": "fail",
+            "reject-date": "pass",
+            "recover-date": "pass"
+          },
+          "screenshots": 17
+        },
+        "mobile": {
+          "requirements": {
+            "R01": "pass",
+            "R02": "pass",
+            "R03": "pass",
+            "R04": "pass",
+            "R05": "pass",
+            "R06": "pass",
+            "R08": "pass",
+            "R07": "pass_with_defect",
+            "R09": "fail",
+            "R10": "pass"
+          },
+          "actions": {
+            "task": 39,
+            "verification": 47,
+            "setup": 9
+          },
+          "tasks": {
+            "T01": "pass",
+            "T02": "pass",
+            "T03": "pass",
+            "R05": "pass",
+            "T04": "pass",
+            "T07": "pass",
+            "T05": "pass",
+            "T06": "pass",
+            "month-inspection": "pass",
+            "month-arrows": "pass",
+            "month-label": "fail",
+            "month-ledger": "pass",
+            "reject-amount": "fail",
+            "recover-amount": "fail",
+            "reject-date": "pass",
+            "recover-date": "pass"
+          },
+          "screenshots": 17
+        }
+      },
+      "judges": {
+        "Astra": {
+          "status": "scored",
+          "score": [
+            15,
+            15,
+            10,
+            15,
+            15
+          ],
+          "total": 70,
+          "seconds": 46.902,
+          "usage": {
+            "input_tokens": 33112,
+            "cached_input_tokens": 9088,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 1113,
+            "reasoning_output_tokens": 0,
+            "total_tokens": 34225
+          }
+        },
+        "Terra": {
+          "status": "scored",
+          "score": [
+            15,
+            20,
+            10,
+            20,
+            15
+          ],
+          "total": 80,
+          "seconds": 36.175,
+          "usage": {
+            "input_tokens": 31909,
+            "cached_input_tokens": 7936,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 968,
+            "reasoning_output_tokens": 53,
+            "total_tokens": 32877
+          }
+        }
+      },
+      "scoreable": true,
+      "paired": {
+        "mean_dimensions": [
+          15.0,
+          17.5,
+          10.0,
+          17.5,
+          15.0
+        ],
+        "mean_total": 75.0,
+        "total_gap": 10,
+        "large_dimension_gaps": [],
+        "score_disagreement": false
+      },
+      "seconds": 346.07,
+      "usage": {
+        "input_tokens": 405954,
+        "cached_input_tokens": 394368,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 17323,
+        "reasoning_output_tokens": 928,
+        "total_tokens": 423277
+      },
+      "runtime_assets": 4,
+      "index_present": true
     },
     {
       "id": "formal-035",
@@ -6359,15 +6945,148 @@
       "status": "generated",
       "not_started_reason": null,
       "generation_evidence": true,
-      "browser_evidence": false,
-      "anonymous_evidence_available": false,
-      "judge_receipts": [],
-      "complete_function": null,
-      "within_budget_complete": null,
-      "viewports": {},
-      "judges": {},
-      "scoreable": false,
-      "paired": null,
+      "browser_evidence": true,
+      "anonymous_evidence_available": true,
+      "judge_receipts": [
+        "Astra",
+        "Terra"
+      ],
+      "complete_function": false,
+      "within_budget_complete": false,
+      "viewports": {
+        "desktop": {
+          "requirements": {
+            "R01": "pass",
+            "R02": "pass",
+            "R03": "pass",
+            "R04": "pass",
+            "R05": "pass",
+            "R06": "pass",
+            "R08": "pass",
+            "R07": "pass",
+            "R09": "fail",
+            "R10": "pass"
+          },
+          "actions": {
+            "task": 38,
+            "verification": 55,
+            "setup": 9
+          },
+          "tasks": {
+            "T01": "pass",
+            "T02": "pass",
+            "T03": "pass",
+            "R05": "pass",
+            "T04": "pass",
+            "T07": "pass",
+            "T05": "pass",
+            "T06": "pass",
+            "month-inspection": "pass",
+            "month-arrows": "pass",
+            "month-bills": "pass",
+            "month-reportBills": "pass",
+            "reject-amount": "fail",
+            "recover-amount": "fail",
+            "reject-date": "pass",
+            "recover-date": "pass"
+          },
+          "screenshots": 16
+        },
+        "mobile": {
+          "requirements": {
+            "R01": "pass",
+            "R02": "pass",
+            "R03": "pass",
+            "R04": "pass",
+            "R05": "pass",
+            "R06": "pass",
+            "R08": "pass",
+            "R07": "pass",
+            "R09": "fail",
+            "R10": "pass"
+          },
+          "actions": {
+            "task": 38,
+            "verification": 55,
+            "setup": 9
+          },
+          "tasks": {
+            "T01": "pass",
+            "T02": "pass",
+            "T03": "pass",
+            "R05": "pass",
+            "T04": "pass",
+            "T07": "pass",
+            "T05": "pass",
+            "T06": "pass",
+            "month-inspection": "pass",
+            "month-arrows": "pass",
+            "month-bills": "pass",
+            "month-reportBills": "pass",
+            "reject-amount": "fail",
+            "recover-amount": "fail",
+            "reject-date": "pass",
+            "recover-date": "pass"
+          },
+          "screenshots": 16
+        }
+      },
+      "judges": {
+        "Astra": {
+          "status": "scored",
+          "score": [
+            15,
+            15,
+            10,
+            15,
+            10
+          ],
+          "total": 65,
+          "seconds": 38.651,
+          "usage": {
+            "input_tokens": 33118,
+            "cached_input_tokens": 9088,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 1126,
+            "reasoning_output_tokens": 0,
+            "total_tokens": 34244
+          }
+        },
+        "Terra": {
+          "status": "scored",
+          "score": [
+            15,
+            15,
+            10,
+            15,
+            15
+          ],
+          "total": 70,
+          "seconds": 35.418,
+          "usage": {
+            "input_tokens": 31876,
+            "cached_input_tokens": 7936,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 1185,
+            "reasoning_output_tokens": 103,
+            "total_tokens": 33061
+          }
+        }
+      },
+      "scoreable": true,
+      "paired": {
+        "mean_dimensions": [
+          15.0,
+          15.0,
+          10.0,
+          15.0,
+          12.5
+        ],
+        "mean_total": 67.5,
+        "total_gap": 5,
+        "large_dimension_gaps": [],
+        "score_disagreement": false
+      },
       "seconds": 636.146,
       "usage": {
         "credits": 9.356350937999999,
@@ -6383,46 +7102,196 @@
       "block": 3,
       "config": "C-H",
       "workflow": "N0",
-      "status": "not_started",
-      "not_started_reason": "waiting_registered_order",
-      "generation_evidence": false,
-      "browser_evidence": false,
-      "anonymous_evidence_available": false,
-      "judge_receipts": [],
-      "complete_function": null,
-      "within_budget_complete": null,
-      "viewports": {},
-      "judges": {},
-      "scoreable": false,
-      "paired": null
+      "status": "generated",
+      "not_started_reason": null,
+      "generation_evidence": true,
+      "browser_evidence": true,
+      "anonymous_evidence_available": true,
+      "judge_receipts": [
+        "Astra",
+        "Terra"
+      ],
+      "complete_function": true,
+      "within_budget_complete": true,
+      "viewports": {
+        "desktop": {
+          "requirements": {
+            "R01": "pass",
+            "R02": "pass",
+            "R03": "pass",
+            "R04": "pass",
+            "R05": "pass",
+            "R06": "pass",
+            "R08": "pass",
+            "R07": "pass",
+            "R09": "pass",
+            "R10": "pass"
+          },
+          "actions": {
+            "task": 34,
+            "verification": 43,
+            "setup": 7
+          },
+          "tasks": {
+            "T01": "pass",
+            "T02": "pass",
+            "T03": "pass",
+            "R05": "pass",
+            "T04": "pass",
+            "T07": "pass",
+            "T05": "pass",
+            "T06": "pass",
+            "month-inspection": "pass",
+            "month-picker": "pass",
+            "month-today": "pass",
+            "reject-amount": "pass",
+            "recover-amount": "pass",
+            "reject-date": "pass",
+            "recover-date": "pass"
+          },
+          "screenshots": 14
+        },
+        "mobile": {
+          "requirements": {
+            "R01": "pass",
+            "R02": "pass",
+            "R03": "pass",
+            "R04": "pass",
+            "R05": "pass",
+            "R06": "pass",
+            "R08": "pass",
+            "R07": "pass",
+            "R09": "pass",
+            "R10": "pass"
+          },
+          "actions": {
+            "task": 34,
+            "verification": 43,
+            "setup": 7
+          },
+          "tasks": {
+            "T01": "pass",
+            "T02": "pass",
+            "T03": "pass",
+            "R05": "pass",
+            "T04": "pass",
+            "T07": "pass",
+            "T05": "pass",
+            "T06": "pass",
+            "month-inspection": "pass",
+            "month-picker": "pass",
+            "month-today": "pass",
+            "reject-amount": "pass",
+            "recover-amount": "pass",
+            "reject-date": "pass",
+            "recover-date": "pass"
+          },
+          "screenshots": 14
+        }
+      },
+      "judges": {
+        "Astra": {
+          "status": "scored",
+          "score": [
+            20,
+            15,
+            15,
+            15,
+            15
+          ],
+          "total": 80,
+          "seconds": 42.648,
+          "usage": {
+            "input_tokens": 32557,
+            "cached_input_tokens": 9088,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 1080,
+            "reasoning_output_tokens": 0,
+            "total_tokens": 33637
+          }
+        },
+        "Terra": {
+          "status": "scored",
+          "score": [
+            20,
+            20,
+            20,
+            20,
+            20
+          ],
+          "total": 100,
+          "seconds": 35.714,
+          "usage": {
+            "input_tokens": 31313,
+            "cached_input_tokens": 7936,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 1072,
+            "reasoning_output_tokens": 140,
+            "total_tokens": 32385
+          }
+        }
+      },
+      "scoreable": true,
+      "paired": {
+        "mean_dimensions": [
+          20.0,
+          17.5,
+          17.5,
+          17.5,
+          17.5
+        ],
+        "mean_total": 90.0,
+        "total_gap": 20,
+        "large_dimension_gaps": [],
+        "score_disagreement": true
+      },
+      "seconds": 421.428,
+      "usage": {
+        "input_tokens": 372657,
+        "cached_input_tokens": 358400,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 18117,
+        "reasoning_output_tokens": 499,
+        "total_tokens": 390774
+      },
+      "runtime_assets": 5,
+      "index_present": true
     },
     {
       "id": "formal-037",
       "block": 4,
       "config": "Q-L",
       "workflow": "N0",
-      "status": "running",
+      "status": "generated",
       "not_started_reason": null,
-      "generation_evidence": false,
+      "generation_evidence": true,
       "browser_evidence": false,
       "anonymous_evidence_available": false,
       "judge_receipts": [],
-      "started_utc": "2026-11-28T07:40:28.940+00:00",
       "complete_function": null,
       "within_budget_complete": null,
       "viewports": {},
       "judges": {},
       "scoreable": false,
-      "paired": null
+      "paired": null,
+      "seconds": 762.712,
+      "usage": {
+        "credits": 7.218154778999998,
+        "message_credits_observed": 7.218154779,
+        "metered_messages": 35,
+        "credit_basis": "final_receipt"
+      },
+      "runtime_assets": 5,
+      "index_present": true
     },
     {
       "id": "formal-038",
       "block": 4,
       "config": "C-H",
       "workflow": "N0",
-      "status": "not_started",
-      "not_started_reason": "waiting_registered_order",
-      "generation_evidence": false,
+      "status": "generated",
+      "not_started_reason": null,
+      "generation_evidence": true,
       "browser_evidence": false,
       "anonymous_evidence_available": false,
       "judge_receipts": [],
@@ -6431,7 +7300,18 @@
       "viewports": {},
       "judges": {},
       "scoreable": false,
-      "paired": null
+      "paired": null,
+      "seconds": 504.091,
+      "usage": {
+        "input_tokens": 371885,
+        "cached_input_tokens": 355968,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 21307,
+        "reasoning_output_tokens": 1278,
+        "total_tokens": 393192
+      },
+      "runtime_assets": 5,
+      "index_present": true
     },
     {
       "id": "formal-039",
@@ -6474,12 +7354,13 @@
       "block": 4,
       "config": "C-L",
       "workflow": "L0",
-      "status": "not_started",
-      "not_started_reason": "waiting_registered_order",
+      "status": "running",
+      "not_started_reason": null,
       "generation_evidence": false,
       "browser_evidence": false,
       "anonymous_evidence_available": false,
       "judge_receipts": [],
+      "started_utc": "2026-11-28T07:51:19.167+00:00",
       "complete_function": null,
       "within_budget_complete": null,
       "viewports": {},
@@ -6492,12 +7373,13 @@
       "block": 4,
       "config": "C-H",
       "workflow": "PB1",
-      "status": "not_started",
-      "not_started_reason": "waiting_registered_order",
+      "status": "running",
+      "not_started_reason": null,
       "generation_evidence": false,
       "browser_evidence": false,
       "anonymous_evidence_available": false,
       "judge_receipts": [],
+      "started_utc": "2026-11-28T07:53:28.635+00:00",
       "complete_function": null,
       "within_budget_complete": null,
       "viewports": {},
@@ -6528,19 +7410,158 @@
       "block": 4,
       "config": "Q-L",
       "workflow": "PB1",
-      "status": "running",
+      "status": "generated",
       "not_started_reason": null,
-      "generation_evidence": false,
-      "browser_evidence": false,
-      "anonymous_evidence_available": false,
-      "judge_receipts": [],
-      "started_utc": "2026-11-28T07:40:30.477+00:00",
-      "complete_function": null,
-      "within_budget_complete": null,
-      "viewports": {},
-      "judges": {},
-      "scoreable": false,
-      "paired": null
+      "generation_evidence": true,
+      "browser_evidence": true,
+      "anonymous_evidence_available": true,
+      "judge_receipts": [
+        "Astra",
+        "Terra"
+      ],
+      "complete_function": true,
+      "within_budget_complete": true,
+      "viewports": {
+        "desktop": {
+          "requirements": {
+            "R01": "pass",
+            "R02": "pass",
+            "R03": "pass",
+            "R04": "pass",
+            "R05": "pass",
+            "R06": "pass",
+            "R08": "pass",
+            "R07": "pass",
+            "R09": "pass",
+            "R10": "pass"
+          },
+          "actions": {
+            "task": 33,
+            "verification": 47,
+            "setup": 8
+          },
+          "tasks": {
+            "T01": "pass",
+            "T02": "pass",
+            "T03": "pass",
+            "R05": "pass",
+            "T04": "pass",
+            "T07": "pass",
+            "T05": "pass",
+            "T06": "pass",
+            "month-inspection": "pass",
+            "month-arrows": "pass",
+            "month-bills": "pass",
+            "reject-amount": "pass",
+            "recover-amount": "pass",
+            "reject-date": "pass",
+            "recover-date": "pass"
+          },
+          "screenshots": 13
+        },
+        "mobile": {
+          "requirements": {
+            "R01": "pass",
+            "R02": "pass",
+            "R03": "pass",
+            "R04": "pass",
+            "R05": "pass",
+            "R06": "pass",
+            "R08": "pass",
+            "R07": "pass",
+            "R09": "pass",
+            "R10": "pass"
+          },
+          "actions": {
+            "task": 33,
+            "verification": 47,
+            "setup": 8
+          },
+          "tasks": {
+            "T01": "pass",
+            "T02": "pass",
+            "T03": "pass",
+            "R05": "pass",
+            "T04": "pass",
+            "T07": "pass",
+            "T05": "pass",
+            "T06": "pass",
+            "month-inspection": "pass",
+            "month-arrows": "pass",
+            "month-bills": "pass",
+            "reject-amount": "pass",
+            "recover-amount": "pass",
+            "reject-date": "pass",
+            "recover-date": "pass"
+          },
+          "screenshots": 13
+        }
+      },
+      "judges": {
+        "Astra": {
+          "status": "scored",
+          "score": [
+            15,
+            15,
+            15,
+            15,
+            10
+          ],
+          "total": 70,
+          "seconds": 42.829,
+          "usage": {
+            "input_tokens": 37811,
+            "cached_input_tokens": 9088,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 1139,
+            "reasoning_output_tokens": 0,
+            "total_tokens": 38950
+          }
+        },
+        "Terra": {
+          "status": "scored",
+          "score": [
+            20,
+            15,
+            20,
+            15,
+            15
+          ],
+          "total": 85,
+          "seconds": 37.351,
+          "usage": {
+            "input_tokens": 36663,
+            "cached_input_tokens": 7936,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 1158,
+            "reasoning_output_tokens": 206,
+            "total_tokens": 37821
+          }
+        }
+      },
+      "scoreable": true,
+      "paired": {
+        "mean_dimensions": [
+          17.5,
+          15.0,
+          17.5,
+          15.0,
+          12.5
+        ],
+        "mean_total": 77.5,
+        "total_gap": 15,
+        "large_dimension_gaps": [],
+        "score_disagreement": false
+      },
+      "seconds": 237.191,
+      "usage": {
+        "credits": 8.011156582000002,
+        "message_credits_observed": 8.011156582,
+        "metered_messages": 38,
+        "credit_basis": "final_receipt"
+      },
+      "runtime_assets": 7,
+      "index_present": true
     },
     {
       "id": "formal-045",
@@ -6601,12 +7622,13 @@
       "block": 4,
       "config": "Q-L",
       "workflow": "L0",
-      "status": "not_started",
-      "not_started_reason": "balance_review_at_block_boundary",
+      "status": "running",
+      "not_started_reason": null,
       "generation_evidence": false,
       "browser_evidence": false,
       "anonymous_evidence_available": false,
       "judge_receipts": [],
+      "started_utc": "2026-11-28T07:44:27.714+00:00",
       "complete_function": null,
       "within_budget_complete": null,
       "viewports": {},
