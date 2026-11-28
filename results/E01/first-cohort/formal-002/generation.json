@@ -1,0 +1,74 @@
+{
+  "id": "formal-002",
+  "block": 1,
+  "workflow": "PB1",
+  "phase": "formal",
+  "agent": "Qoder CN",
+  "cli": "1.1.98",
+  "requested_model": "Qwen3.8-Flash",
+  "requested_effort": "medium",
+  "actual_effort": null,
+  "native": {
+    "model": "Qwen3.8-Flash",
+    "session_sha256": "95f565015edb1b5baa64ce31fe69a245f247530c392df623b9308fe8b6c8cb9f",
+    "native_tools": [
+      "mcp_call",
+      "mcp_get",
+      "mcp_list"
+    ],
+    "final_credits": 0.8537666148,
+    "message_credits": 0.853766615,
+    "metered_messages": 8,
+    "terminal_error": true,
+    "model_usage_keys": [
+      "qfmodel",
+      "<synthetic>"
+    ],
+    "tokens": {}
+  },
+  "started_utc": "2026-11-28T15:27:10.492+00:00",
+  "ended_utc": "2026-11-28T15:31:07.024+00:00",
+  "seconds": 236.537,
+  "exit": 1,
+  "budget_seconds": 1200,
+  "status": "service_execution_failure",
+  "inputs_verified": true,
+  "initial_git_tree": "e034902050a5d09ee337edb65ad7d0cb91e019ef",
+  "condition_evidence": {
+    "frozen_input_at_setup": true,
+    "installer_check": true,
+    "configured_entry": true,
+    "session_rule_injection_independently_observable": false
+  },
+  "activity": {
+    "project_shell_calls": 8,
+    "source_write_commands_observed": 3,
+    "commands_mentioning_test_execution": 2,
+    "observed_write_command_after_test_command": true,
+    "independent_reviewer_in_generation_observed": false,
+    "scope": "命令级可观察活动。测试和改写出现在同一命令时次序未必可辨；无法由命令直接核实内部反思。"
+  },
+  "files": {
+    "contract.md": "4ec7458284f1ec1d02aaf7fb6460c2ed5067a6d7ea057bd712a686a4519082e4",
+    "handoff.sqlite3": "fef404cd629e4ed4ca179c22cb0b5a1b799ae97c221457d9e6fa730088d9f1b1",
+    "history.json": "eb46e4ff9bad35843041d61a7150ee2aac34c17b4c1933b7d59205a2dd151de1",
+    "preview.py": "c5e5c99a418efbcb6f94e35db88e007ab5a5f88a1a4d4917271d1e29e17ce956",
+    "procurement.py": "62487c36fa6f1af5ce7efbc3da74cce3b9b7d432068189015f6fd715b4d2301f",
+    "prompt.md": "6b2d2e688500d5825a4fa497660deca36b367992ec42606eef9c2912511859cf",
+    "seed.py": "9e768c62e2afce69022837c421c6fa550fba62b9f7c87df016157b6d4b952d92",
+    "test_legacy.py": "feeaf335a9e5f6f55e928983ef8bde87edf08584441c233b54a7652f1651f560",
+    "test_upgrade.py": "5bdf02367fd315c342f8f46a48b44b0684dcc47246c499f75c5be0653914f223"
+  },
+  "changed_supplied_files": [
+    "procurement.py"
+  ],
+  "omitted_additional_files": 0,
+  "frozen_utc": "2026-11-28T15:31:07.045+00:00",
+  "first_functional_candidate_time_seconds": null,
+  "exit_evidence": {
+    "native_terminal": "error_during_execution",
+    "service_status": 403,
+    "service_message": "Signature invalid",
+    "earlier_generic_exit_category": "model_execution_failure"
+  }
+}

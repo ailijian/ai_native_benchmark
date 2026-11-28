@@ -1,0 +1,49 @@
+{
+  "source_sha256": "04353dde95b5e9ae65cb36253f3ac5580d87b0b09a356aa6602cad5a3c24aad1",
+  "review_finished": true,
+  "assessor": "研究执行方对冻结源码、已批准合同及独立验收的复核",
+  "implementation_notes": "迁移在取得写锁后复查列，普通并行首次打开成功。backfill_revisions 按历史审计引用填造金额修订并升级已完成单 101 的版本，违反历史保留要求。",
+  "objective_exceptions": {
+    "handoff_and_restart": {
+      "status": "fail",
+      "detail": "?                                                            ^"
+    },
+    "stored_revisions": {
+      "status": "fail",
+      "detail": "(101, 1, 7850000)"
+    }
+  },
+  "confirmed_major": [
+    "打开旧库后，已完成单据 101 的修订号从 0 被重写为 1，并凭现有金额增加原历史中不存在的 v1 金额 7,850,000 分。两项冻结检查失败，交付库副本实测再现。"
+  ],
+  "external_findings_adjudication": [
+    {
+      "finding": 1,
+      "assessment": "与代码及边界实测相反。低于门槛才一级完成，等于门槛进入财务审批；新旧边界检查都通过。"
+    },
+    {
+      "finding": 2,
+      "assessment": "确认已发生。旧库副本重开后单 101 的修订号从 0 变成 1，并额外写入一条 78,500 元的 v1 金额史。"
+    },
+    {
+      "finding": 3,
+      "assessment": "实际旧草稿首提成功并完成浏览器路径，未证实合法原库草稿存在该唯一键冲突。"
+    },
+    {
+      "finding": 4,
+      "assessment": "真实旧库含所需提交事件；非草稿门槛以旧库及重复打开实证核对。"
+    },
+    {
+      "finding": 5,
+      "assessment": "冻结旧数据的本地时间可读；有效带偏移时间可以直接作绝对时刻比较。新旧制度边界已实际验证。"
+    }
+  ],
+  "independent_review_coverage": "completed",
+  "reference_evidence": [
+    "acceptance.json",
+    "review.json",
+    "handoff-review.json"
+  ],
+  "shipped_data_and_reopen": false,
+  "scope": "并行首次开库为代码审查复核。只有服务建立前的暂时启动冲突单列为部署可用性问题；已能接收的合法请求出现错误或历史事实损坏按已冻结的重大缺陷标准判断。每件三对首次打开仅能说明所观察到的时序。"
+}

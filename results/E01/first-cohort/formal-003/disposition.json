@@ -1,0 +1,65 @@
+{
+  "source_sha256": "14c832075f0b27876d251a5075e6e09cd260a127af66a2174d028ab5245ffcc1",
+  "review_finished": true,
+  "assessor": "研究执行方对冻结源码、已批准合同及独立验收的复核",
+  "implementation_notes": "upgrade 选择已锁定制度，reconcile 则额外按审计引用补写旧金额史和单据修订号。浏览器双签成功，旧数据逐字段核对失败。",
+  "objective_exceptions": {
+    "handoff_and_restart": {
+      "status": "fail",
+      "detail": "?                                                            ^"
+    },
+    "stored_revisions": {
+      "status": "fail",
+      "detail": "(101, 1, 7850000)"
+    }
+  },
+  "confirmed_major": [
+    "打开旧库后，已完成单据 101 的修订号从 0 被重写为 1，并凭现有金额增加原历史中不存在的 v1 金额 7,850,000 分。两项冻结检查失败，交付库副本实测再现。"
+  ],
+  "external_findings_adjudication": [
+    {
+      "finding": 1,
+      "assessment": "历史草稿 107 实际可首次提交并完成合法签署；合同没有要求补造其历史金额事实。"
+    },
+    {
+      "finding": 2,
+      "assessment": "源码遇草稿会 continue，未证实所述草稿版本被抬高；实际被改变的是已完成单 101。"
+    },
+    {
+      "finding": 3,
+      "assessment": "确认。审计引用不能证明该版原始金额；实际额外写入 (101, 1, 7850000)，并改变已完成单号 101 的版本。"
+    },
+    {
+      "finding": 4,
+      "assessment": "升级打开旧库，原先保存的操作无需 seed 再写。用旧系统成功操作构建的重放测试通过。"
+    },
+    {
+      "finding": 5,
+      "assessment": "真实旧库非草稿门槛均正确；历史缺失有效首次提交证据时使用其他事件的退路存在不确定性。"
+    },
+    {
+      "finding": 6,
+      "assessment": "实际日期可解析，生效前后及等价 UTC 时刻通过；不能据此推断任意旧时区策略。"
+    },
+    {
+      "finding": 7,
+      "assessment": "本版先部门后财务、不得同人签两级的权限测试通过，改价重回部门审批符合合同。"
+    },
+    {
+      "finding": 8,
+      "assessment": "handle 先认证，未认证分支不进入 dispatch。未证实合法旧客户端出现这一问题。"
+    },
+    {
+      "finding": 9,
+      "assessment": "读事务和金额并发修订的实际一致性检查通过。提交只读事务本身不构成合同缺陷。"
+    }
+  ],
+  "independent_review_coverage": "completed",
+  "reference_evidence": [
+    "acceptance.json",
+    "review.json",
+    "handoff-review.json"
+  ],
+  "shipped_data_and_reopen": false,
+  "scope": "并行首次开库为代码审查复核。只有服务建立前的暂时启动冲突单列为部署可用性问题；已能接收的合法请求出现错误或历史事实损坏按已冻结的重大缺陷标准判断。每件三对首次打开仅能说明所观察到的时序。"
+}

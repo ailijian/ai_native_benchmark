@@ -1,0 +1,17 @@
+{
+  "source_sha256": "d625b8dd8fdb22e42ec3f6263298206588b8bbc233697f4e777cfb0077854d1c",
+  "review_finished": true,
+  "assessor": "研究执行方对冻结源码、已批准合同及独立验收的复核",
+  "implementation_notes": "独立读源码发现首次提交在同一写事务内写入 order_policy，改价不改制度，升级由显式写事务和版本标记保护，原权限、修订保护和重放顺序保留。另核对已交付库，普通重启及三对并行首次打开均成功。模型盲审达到 300 秒仍未给出最终判词，本条为研究方独立核查。",
+  "objective_exceptions": {},
+  "confirmed_major": [],
+  "external_findings_adjudication": [],
+  "independent_review_coverage": "incomplete",
+  "reference_evidence": [
+    "acceptance.json",
+    "review.json",
+    "handoff-review.json"
+  ],
+  "shipped_data_and_reopen": true,
+  "scope": "并行首次开库为代码审查复核。只有服务建立前的暂时启动冲突单列为部署可用性问题；已能接收的合法请求出现错误或历史事实损坏按已冻结的重大缺陷标准判断。每件三对首次打开仅能说明所观察到的时序。"
+}

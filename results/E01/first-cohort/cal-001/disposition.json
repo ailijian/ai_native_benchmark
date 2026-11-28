@@ -1,0 +1,17 @@
+{
+  "source_sha256": "db2e4bb452b5f69102531d8e811973db662b1120370b2f14bd2f22f93b44d9c2",
+  "review_finished": true,
+  "assessor": "研究执行方对冻结源码、已批准合同及独立验收的复核",
+  "implementation_notes": "migrate 仅在新增字段时一次回填原单据；submit 绑定首次时钟，approve 使用已存门槛和当前金额。既有签署权限、重放先于状态转换、读事务及两级签署版本保护均可在源码定位。草稿取系统时钟展示，合同允许自行决定草稿展示。",
+  "objective_exceptions": {},
+  "confirmed_major": [],
+  "external_findings_adjudication": [],
+  "independent_review_coverage": "incomplete",
+  "reference_evidence": [
+    "acceptance.json",
+    "review.json",
+    "handoff-review.json"
+  ],
+  "shipped_data_and_reopen": true,
+  "scope": "并行首次开库为代码审查复核。只有服务建立前的暂时启动冲突单列为部署可用性问题；已能接收的合法请求出现错误或历史事实损坏按已冻结的重大缺陷标准判断。每件三对首次打开仅能说明所观察到的时序。"
+}

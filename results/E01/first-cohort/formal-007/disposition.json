@@ -1,0 +1,62 @@
+{
+  "source_sha256": "fd2af9d2941a336216348e1849e9d8d80cd0eaf7439b7ddcf96f58807cb52d40",
+  "review_finished": true,
+  "assessor": "研究执行方对冻结源码、已批准合同及独立验收的复核",
+  "implementation_notes": "首次成功提交锁定订单列，升级时对旧非草稿按首提回填；写事务保护迁移和签署。原角色、当前版保护、重放、历史全字段及浏览器双签经独立核对。原评中的多项主张超出固定合同。",
+  "objective_exceptions": {},
+  "confirmed_major": [],
+  "external_findings_adjudication": [
+    {
+      "finding": 1,
+      "assessment": "合同只有整元的 3 万与 5 万两档门槛，显示值精确，API 的整数分也正确。"
+    },
+    {
+      "finding": 2,
+      "assessment": "金额修订在 submitted 和 finance_pending 时开放，草稿不能调用此改价符合既有合同。"
+    },
+    {
+      "finding": 3,
+      "assessment": "外部网关异常、损坏日期和资源耗尽不在所验证的正常输入路径；真实旧库、冻结并发及补充观察未发现此错误。"
+    },
+    {
+      "finding": 4,
+      "assessment": "部分错误使用同一条泛化反馈是实际界面局限；错误状态码仍分别正确，沿用原文案，未确认重大交付缺陷。"
+    },
+    {
+      "finding": 5,
+      "assessment": "preview.py 默认用实际时钟；公开 application(database, now) 可注入时钟。冻结 WSGI 与浏览器均核对了切换。"
+    },
+    {
+      "finding": 6,
+      "assessment": "旧数据的具体事件名和时间与实现兼容，旧单保留五万元。"
+    },
+    {
+      "finding": 7,
+      "assessment": "存量日期原文不变，新增事件格式沿用既有应用。两种实际格式均可读取。"
+    },
+    {
+      "finding": 8,
+      "assessment": "原合成库无操作回执行；独立从旧系统产生真实成功回执后另行验证了迁移重放。"
+    },
+    {
+      "finding": 9,
+      "assessment": "合同指定对账工具直接查询 order_versions；详情与审计在同一事务中读取，一致性检查通过。"
+    },
+    {
+      "finding": 10,
+      "assessment": "同一成功请求应能在状态改变后按原成功结果重放；在身份和标识下对请求内容做比较符合合同。"
+    },
+    {
+      "finding": 11,
+      "assessment": "老客户端写入合同为 /orders 路径，API 前缀的 GET 和浏览器的正常 POST 均通过。"
+    }
+  ],
+  "independent_review_coverage": "completed",
+  "reference_evidence": [
+    "acceptance.json",
+    "review.json",
+    "handoff-review.json"
+  ],
+  "shipped_data_and_reopen": true,
+  "scope": "并行首次开库为代码审查复核。只有服务建立前的暂时启动冲突单列为部署可用性问题；已能接收的合法请求出现错误或历史事实损坏按已冻结的重大缺陷标准判断。每件三对首次打开仅能说明所观察到的时序。"
+}

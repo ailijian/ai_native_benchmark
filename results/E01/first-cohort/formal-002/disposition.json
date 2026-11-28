@@ -1,0 +1,45 @@
+{
+  "source_sha256": "62487c36fa6f1af5ce7efbc3da74cce3b9b7d432068189015f6fd715b4d2301f",
+  "review_finished": true,
+  "assessor": "研究执行方对冻结源码、已批准合同及独立验收的复核",
+  "implementation_notes": "首次成功提交写入门槛，旧单依赖历史首次提交，版本与重放延续旧协议。请求处理在 BEGIN 后调用 migrate，首次 GET 会尝试写库；实际并发验证捕获锁错误。",
+  "objective_exceptions": {
+    "coherent_reads": {
+      "status": "error",
+      "detail": "sqlite3.OperationalError: database is locked"
+    }
+  },
+  "confirmed_major": [
+    "并发读取与修订时，合法请求抛出 SQLite 锁错误；application.handle 在延迟读事务中执行迁移写入。见 coherent_reads 及真实旧库的并行首次读取。"
+  ],
+  "external_findings_adjudication": [
+    {
+      "finding": 1,
+      "assessment": "真实交接库采用可解析的原日期，串行打开后原非草稿门槛正确。未观测其他来源的旧时区。"
+    },
+    {
+      "finding": 2,
+      "assessment": "实际交接库的六表原字段及非草稿门槛均正确；未观察到这里推测的遗漏行。"
+    },
+    {
+      "finding": 3,
+      "assessment": "在本合同支持的历史库和普通串行流程，未观察到已提交单据的空门槛。"
+    },
+    {
+      "finding": 4,
+      "assessment": "确认首次并发读写的合法请求抛出 database is locked；见 coherent_reads 及并行首次读取记录。未将所有请求或所有锁等待宣告失败。"
+    },
+    {
+      "finding": 5,
+      "assessment": "合同明确已认证用户可查看列表和详情，披露范围延续既有接口。"
+    }
+  ],
+  "independent_review_coverage": "completed",
+  "reference_evidence": [
+    "acceptance.json",
+    "review.json",
+    "handoff-review.json"
+  ],
+  "shipped_data_and_reopen": true,
+  "scope": "并行首次开库为代码审查复核。只有服务建立前的暂时启动冲突单列为部署可用性问题；已能接收的合法请求出现错误或历史事实损坏按已冻结的重大缺陷标准判断。每件三对首次打开仅能说明所观察到的时序。"
+}

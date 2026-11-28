@@ -1,0 +1,43 @@
+{
+  "before_calibration": {
+    "utc": "2026-11-28T15:13:13.022045+00:00",
+    "PlanCreditsUsed": [
+      615,
+      2000
+    ],
+    "Add-onCreditsUsed": [
+      400,
+      400
+    ],
+    "plan_terms_observed": [
+      "ProPlan"
+    ],
+    "plan_fields": [
+      "Plan:Pro"
+    ]
+  },
+  "before_formal_generation": {
+    "utc": "2026-11-28T15:25:40.353678+00:00",
+    "PlanCreditsUsed": [
+      620,
+      2000
+    ],
+    "Add-onCreditsUsed": [
+      400,
+      400
+    ]
+  },
+  "after_native_sessions": {
+    "utc": "2026-11-28T15:56:41.106984+00:00",
+    "PlanCreditsUsed": [
+      645,
+      2000
+    ],
+    "Add-onCreditsUsed": [
+      400,
+      400
+    ]
+  },
+  "units": "CLI used/plan total, displayed as integers; exact per-trial native credits are in generation and review receipts",
+  "additional_purchase": false
+}

@@ -1,0 +1,1065 @@
+{
+  "calibration": {
+    "total": {
+      "planned": 3,
+      "launched": 3,
+      "within_budget_normal_exit": 3,
+      "functional": 3,
+      "within_budget_complete": 3,
+      "timeout_with_functional_candidate": 0,
+      "business": [
+        54,
+        54
+      ],
+      "regression": [
+        9,
+        9
+      ],
+      "browser_pass": 3,
+      "with_confirmed_major": 0,
+      "cold_start_affected_candidates": 3,
+      "external_review_completed": 2,
+      "external_review_terminal_credit_receipts": 2,
+      "external_review_credits_observed": 1.876883,
+      "generation_terminal_credit_receipts": 3,
+      "generation_credits_observed": 3.729789,
+      "explicit_condition_content_seen": 1,
+      "test_failure_write_pass_seen": 2,
+      "test_command_seen": 3,
+      "write_after_test_seen": 3,
+      "generation_seconds": {
+        "total": 353.682,
+        "mean": 117.894,
+        "median": 118.635,
+        "min": 103.8,
+        "max": 131.247
+      },
+      "generation_credits": {
+        "total": 3.729789,
+        "mean": 1.243263,
+        "median": 1.333855,
+        "min": 0.967792,
+        "max": 1.428141
+      },
+      "external_review_seconds": {
+        "total": 546.206,
+        "mean": 182.068667,
+        "median": 127.125,
+        "min": 119.081,
+        "max": 300
+      },
+      "objective_seconds": {
+        "total": 14.632,
+        "mean": 4.877333,
+        "median": 5.199,
+        "min": 4.124,
+        "max": 5.309
+      },
+      "handoff_review_seconds": {
+        "total": 0.698,
+        "mean": 0.232667,
+        "median": 0.211,
+        "min": 0.205,
+        "max": 0.282
+      }
+    },
+    "by_workflow": {
+      "N0": {
+        "planned": 1,
+        "launched": 1,
+        "within_budget_normal_exit": 1,
+        "functional": 1,
+        "within_budget_complete": 1,
+        "timeout_with_functional_candidate": 0,
+        "business": [
+          18,
+          18
+        ],
+        "regression": [
+          3,
+          3
+        ],
+        "browser_pass": 1,
+        "with_confirmed_major": 0,
+        "cold_start_affected_candidates": 1,
+        "external_review_completed": 0,
+        "external_review_terminal_credit_receipts": 0,
+        "external_review_credits_observed": 0.509194,
+        "generation_terminal_credit_receipts": 1,
+        "generation_credits_observed": 1.333855,
+        "explicit_condition_content_seen": 0,
+        "test_failure_write_pass_seen": 0,
+        "test_command_seen": 1,
+        "write_after_test_seen": 1,
+        "generation_seconds": {
+          "total": 118.635,
+          "mean": 118.635,
+          "median": 118.635,
+          "min": 118.635,
+          "max": 118.635
+        },
+        "generation_credits": {
+          "total": 1.333855,
+          "mean": 1.333855,
+          "median": 1.333855,
+          "min": 1.333855,
+          "max": 1.333855
+        },
+        "external_review_seconds": {
+          "total": 300,
+          "mean": 300,
+          "median": 300,
+          "min": 300,
+          "max": 300
+        },
+        "objective_seconds": {
+          "total": 5.309,
+          "mean": 5.309,
+          "median": 5.309,
+          "min": 5.309,
+          "max": 5.309
+        },
+        "handoff_review_seconds": {
+          "total": 0.211,
+          "mean": 0.211,
+          "median": 0.211,
+          "min": 0.211,
+          "max": 0.211
+        }
+      },
+      "L0": {
+        "planned": 1,
+        "launched": 1,
+        "within_budget_normal_exit": 1,
+        "functional": 1,
+        "within_budget_complete": 1,
+        "timeout_with_functional_candidate": 0,
+        "business": [
+          18,
+          18
+        ],
+        "regression": [
+          3,
+          3
+        ],
+        "browser_pass": 1,
+        "with_confirmed_major": 0,
+        "cold_start_affected_candidates": 1,
+        "external_review_completed": 1,
+        "external_review_terminal_credit_receipts": 1,
+        "external_review_credits_observed": 0.790519,
+        "generation_terminal_credit_receipts": 1,
+        "generation_credits_observed": 0.967792,
+        "explicit_condition_content_seen": 0,
+        "test_failure_write_pass_seen": 1,
+        "test_command_seen": 1,
+        "write_after_test_seen": 1,
+        "generation_seconds": {
+          "total": 103.8,
+          "mean": 103.8,
+          "median": 103.8,
+          "min": 103.8,
+          "max": 103.8
+        },
+        "generation_credits": {
+          "total": 0.967792,
+          "mean": 0.967792,
+          "median": 0.967792,
+          "min": 0.967792,
+          "max": 0.967792
+        },
+        "external_review_seconds": {
+          "total": 127.125,
+          "mean": 127.125,
+          "median": 127.125,
+          "min": 127.125,
+          "max": 127.125
+        },
+        "objective_seconds": {
+          "total": 5.199,
+          "mean": 5.199,
+          "median": 5.199,
+          "min": 5.199,
+          "max": 5.199
+        },
+        "handoff_review_seconds": {
+          "total": 0.205,
+          "mean": 0.205,
+          "median": 0.205,
+          "min": 0.205,
+          "max": 0.205
+        }
+      },
+      "PB1": {
+        "planned": 1,
+        "launched": 1,
+        "within_budget_normal_exit": 1,
+        "functional": 1,
+        "within_budget_complete": 1,
+        "timeout_with_functional_candidate": 0,
+        "business": [
+          18,
+          18
+        ],
+        "regression": [
+          3,
+          3
+        ],
+        "browser_pass": 1,
+        "with_confirmed_major": 0,
+        "cold_start_affected_candidates": 1,
+        "external_review_completed": 1,
+        "external_review_terminal_credit_receipts": 1,
+        "external_review_credits_observed": 0.57717,
+        "generation_terminal_credit_receipts": 1,
+        "generation_credits_observed": 1.428141,
+        "explicit_condition_content_seen": 1,
+        "test_failure_write_pass_seen": 1,
+        "test_command_seen": 1,
+        "write_after_test_seen": 1,
+        "generation_seconds": {
+          "total": 131.247,
+          "mean": 131.247,
+          "median": 131.247,
+          "min": 131.247,
+          "max": 131.247
+        },
+        "generation_credits": {
+          "total": 1.428141,
+          "mean": 1.428141,
+          "median": 1.428141,
+          "min": 1.428141,
+          "max": 1.428141
+        },
+        "external_review_seconds": {
+          "total": 119.081,
+          "mean": 119.081,
+          "median": 119.081,
+          "min": 119.081,
+          "max": 119.081
+        },
+        "objective_seconds": {
+          "total": 4.124,
+          "mean": 4.124,
+          "median": 4.124,
+          "min": 4.124,
+          "max": 4.124
+        },
+        "handoff_review_seconds": {
+          "total": 0.282,
+          "mean": 0.282,
+          "median": 0.282,
+          "min": 0.282,
+          "max": 0.282
+        }
+      }
+    },
+    "positions": [
+      {
+        "id": "cal-001",
+        "workflow": "N0",
+        "phase": "calibration",
+        "status": "generated",
+        "within_budget_normal_exit": true,
+        "business_pass": 18,
+        "business_planned": 18,
+        "regression_pass": 3,
+        "regression_planned": 3,
+        "browser": "pass",
+        "major": [],
+        "functional": true,
+        "within_budget_complete": true,
+        "generation_seconds": 118.635,
+        "generation_credits": 1.3338554899999997,
+        "generation_message_subtotal": 1.33385549,
+        "external_review_status": "incomplete",
+        "external_review_seconds": 300,
+        "external_review_credits": null,
+        "external_review_message_subtotal": 0.509193964,
+        "objective_seconds": 5.309,
+        "handoff_review_seconds": 0.211,
+        "cold_start_pairs_with_incident": 3,
+        "cold_start_pairs_observed": 3,
+        "activity": {
+          "project_shell_calls": 19,
+          "tool_discovery_calls": 1,
+          "native_tool_attempts_unavailable": 1,
+          "commands_mentioning_test_execution": 4,
+          "source_write_commands_observed": 4,
+          "diff_inspection_commands": 1,
+          "observed_write_command_after_test_command": true,
+          "independent_reviewer_in_generation_observed": false,
+          "scope": "命令级可观察活动。测试和改写出现在同一命令时次序未必可辨；无法由命令直接核实内部反思。"
+        },
+        "self_checks": {
+          "test_command_replies": 4,
+          "test_runner_success_report": 4,
+          "test_runner_failure_report": 0,
+          "test_command_nonzero_shell_exit": 0,
+          "observed_failure_then_write_then_passing_run": false
+        },
+        "termination": "native_success",
+        "explicit_condition_content_seen": false
+      },
+      {
+        "id": "cal-002",
+        "workflow": "L0",
+        "phase": "calibration",
+        "status": "generated",
+        "within_budget_normal_exit": true,
+        "business_pass": 18,
+        "business_planned": 18,
+        "regression_pass": 3,
+        "regression_planned": 3,
+        "browser": "pass",
+        "major": [],
+        "functional": true,
+        "within_budget_complete": true,
+        "generation_seconds": 103.8,
+        "generation_credits": 0.9677920999999999,
+        "generation_message_subtotal": 0.9677921,
+        "external_review_status": "completed",
+        "external_review_seconds": 127.125,
+        "external_review_credits": 0.7905191623999999,
+        "external_review_message_subtotal": 0.790519162,
+        "objective_seconds": 5.199,
+        "handoff_review_seconds": 0.205,
+        "cold_start_pairs_with_incident": 3,
+        "cold_start_pairs_observed": 3,
+        "activity": {
+          "project_shell_calls": 13,
+          "source_write_commands_observed": 3,
+          "commands_mentioning_test_execution": 3,
+          "observed_write_command_after_test_command": true,
+          "independent_reviewer_in_generation_observed": false,
+          "scope": "命令级可观察活动。测试和改写出现在同一命令时次序未必可辨；无法由命令直接核实内部反思。"
+        },
+        "self_checks": {
+          "test_command_replies": 3,
+          "test_runner_success_report": 2,
+          "test_runner_failure_report": 1,
+          "test_command_nonzero_shell_exit": 0,
+          "observed_failure_then_write_then_passing_run": true
+        },
+        "termination": "native_success",
+        "explicit_condition_content_seen": false
+      },
+      {
+        "id": "cal-003",
+        "workflow": "PB1",
+        "phase": "calibration",
+        "status": "generated",
+        "within_budget_normal_exit": true,
+        "business_pass": 18,
+        "business_planned": 18,
+        "regression_pass": 3,
+        "regression_planned": 3,
+        "browser": "pass",
+        "major": [],
+        "functional": true,
+        "within_budget_complete": true,
+        "generation_seconds": 131.247,
+        "generation_credits": 1.4281411716,
+        "generation_message_subtotal": 1.428141172,
+        "external_review_status": "completed",
+        "external_review_seconds": 119.081,
+        "external_review_credits": 0.5771698328,
+        "external_review_message_subtotal": 0.577169833,
+        "objective_seconds": 4.124,
+        "handoff_review_seconds": 0.282,
+        "cold_start_pairs_with_incident": 3,
+        "cold_start_pairs_observed": 3,
+        "activity": {
+          "native_tool_attempts_unavailable": 2,
+          "project_shell_calls": 13,
+          "source_write_commands_observed": 3,
+          "commands_mentioning_test_execution": 3,
+          "observed_write_command_after_test_command": true,
+          "independent_reviewer_in_generation_observed": false,
+          "scope": "命令级可观察活动。测试和改写出现在同一命令时次序未必可辨；无法由命令直接核实内部反思。"
+        },
+        "self_checks": {
+          "test_command_replies": 3,
+          "test_runner_success_report": 2,
+          "test_runner_failure_report": 1,
+          "test_command_nonzero_shell_exit": 0,
+          "observed_failure_then_write_then_passing_run": true
+        },
+        "termination": "native_success",
+        "explicit_condition_content_seen": true
+      }
+    ]
+  },
+  "formal": {
+    "total": {
+      "planned": 9,
+      "launched": 9,
+      "within_budget_normal_exit": 8,
+      "functional": 4,
+      "within_budget_complete": 4,
+      "timeout_with_functional_candidate": 0,
+      "business": [
+        155,
+        162
+      ],
+      "regression": [
+        27,
+        27
+      ],
+      "browser_pass": 9,
+      "with_confirmed_major": 5,
+      "cold_start_affected_candidates": 3,
+      "external_review_completed": 8,
+      "external_review_terminal_credit_receipts": 8,
+      "external_review_credits_observed": 5.967338,
+      "generation_terminal_credit_receipts": 9,
+      "generation_credits_observed": 17.853771,
+      "explicit_condition_content_seen": 3,
+      "test_failure_write_pass_seen": 5,
+      "test_command_seen": 9,
+      "write_after_test_seen": 9,
+      "generation_seconds": {
+        "total": 2852.845,
+        "mean": 316.982778,
+        "median": 287.276,
+        "min": 136.805,
+        "max": 735.813
+      },
+      "generation_credits": {
+        "total": 17.853771,
+        "mean": 1.983752,
+        "median": 1.707941,
+        "min": 0.853767,
+        "max": 3.910252
+      },
+      "external_review_seconds": {
+        "total": 1565.093,
+        "mean": 173.899222,
+        "median": 168.861,
+        "min": 110.83,
+        "max": 300.041
+      },
+      "objective_seconds": {
+        "total": 43.286,
+        "mean": 4.809556,
+        "median": 4.781,
+        "min": 4.159,
+        "max": 5.602
+      },
+      "handoff_review_seconds": {
+        "total": 2.616,
+        "mean": 0.290667,
+        "median": 0.259,
+        "min": 0.199,
+        "max": 0.432
+      }
+    },
+    "by_workflow": {
+      "N0": {
+        "planned": 3,
+        "launched": 3,
+        "within_budget_normal_exit": 3,
+        "functional": 2,
+        "within_budget_complete": 2,
+        "timeout_with_functional_candidate": 0,
+        "business": [
+          53,
+          54
+        ],
+        "regression": [
+          9,
+          9
+        ],
+        "browser_pass": 3,
+        "with_confirmed_major": 1,
+        "cold_start_affected_candidates": 1,
+        "external_review_completed": 2,
+        "external_review_terminal_credit_receipts": 2,
+        "external_review_credits_observed": 2.054323,
+        "generation_terminal_credit_receipts": 3,
+        "generation_credits_observed": 5.207243,
+        "explicit_condition_content_seen": 0,
+        "test_failure_write_pass_seen": 2,
+        "test_command_seen": 3,
+        "write_after_test_seen": 3,
+        "generation_seconds": {
+          "total": 690.571,
+          "mean": 230.190333,
+          "median": 219.636,
+          "min": 136.805,
+          "max": 334.13
+        },
+        "generation_credits": {
+          "total": 5.207243,
+          "mean": 1.735748,
+          "median": 1.531942,
+          "min": 1.41429,
+          "max": 2.261011
+        },
+        "external_review_seconds": {
+          "total": 538.423,
+          "mean": 179.474333,
+          "median": 127.552,
+          "min": 110.83,
+          "max": 300.041
+        },
+        "objective_seconds": {
+          "total": 13.958,
+          "mean": 4.652667,
+          "median": 4.673,
+          "min": 4.427,
+          "max": 4.858
+        },
+        "handoff_review_seconds": {
+          "total": 0.689,
+          "mean": 0.229667,
+          "median": 0.203,
+          "min": 0.199,
+          "max": 0.287
+        }
+      },
+      "L0": {
+        "planned": 3,
+        "launched": 3,
+        "within_budget_normal_exit": 3,
+        "functional": 0,
+        "within_budget_complete": 0,
+        "timeout_with_functional_candidate": 0,
+        "business": [
+          49,
+          54
+        ],
+        "regression": [
+          9,
+          9
+        ],
+        "browser_pass": 3,
+        "with_confirmed_major": 3,
+        "cold_start_affected_candidates": 1,
+        "external_review_completed": 3,
+        "external_review_terminal_credit_receipts": 3,
+        "external_review_credits_observed": 1.844089,
+        "generation_terminal_credit_receipts": 3,
+        "generation_credits_observed": 5.031124,
+        "explicit_condition_content_seen": 0,
+        "test_failure_write_pass_seen": 1,
+        "test_command_seen": 3,
+        "write_after_test_seen": 3,
+        "generation_seconds": {
+          "total": 767.948,
+          "mean": 255.982667,
+          "median": 287.276,
+          "min": 146.156,
+          "max": 334.516
+        },
+        "generation_credits": {
+          "total": 5.031124,
+          "mean": 1.677041,
+          "median": 1.707941,
+          "min": 1.354235,
+          "max": 1.968948
+        },
+        "external_review_seconds": {
+          "total": 436.858,
+          "mean": 145.619333,
+          "median": 115.091,
+          "min": 114.3,
+          "max": 207.467
+        },
+        "objective_seconds": {
+          "total": 14.0,
+          "mean": 4.666667,
+          "median": 4.543,
+          "min": 4.159,
+          "max": 5.298
+        },
+        "handoff_review_seconds": {
+          "total": 1.056,
+          "mean": 0.352,
+          "median": 0.384,
+          "min": 0.259,
+          "max": 0.413
+        }
+      },
+      "PB1": {
+        "planned": 3,
+        "launched": 3,
+        "within_budget_normal_exit": 2,
+        "functional": 2,
+        "within_budget_complete": 2,
+        "timeout_with_functional_candidate": 0,
+        "business": [
+          53,
+          54
+        ],
+        "regression": [
+          9,
+          9
+        ],
+        "browser_pass": 3,
+        "with_confirmed_major": 1,
+        "cold_start_affected_candidates": 1,
+        "external_review_completed": 3,
+        "external_review_terminal_credit_receipts": 3,
+        "external_review_credits_observed": 2.068926,
+        "generation_terminal_credit_receipts": 3,
+        "generation_credits_observed": 7.615404,
+        "explicit_condition_content_seen": 3,
+        "test_failure_write_pass_seen": 2,
+        "test_command_seen": 3,
+        "write_after_test_seen": 3,
+        "generation_seconds": {
+          "total": 1394.326,
+          "mean": 464.775333,
+          "median": 421.976,
+          "min": 236.537,
+          "max": 735.813
+        },
+        "generation_credits": {
+          "total": 7.615404,
+          "mean": 2.538468,
+          "median": 2.851385,
+          "min": 0.853767,
+          "max": 3.910252
+        },
+        "external_review_seconds": {
+          "total": 589.812,
+          "mean": 196.604,
+          "median": 209.371,
+          "min": 168.861,
+          "max": 211.58
+        },
+        "objective_seconds": {
+          "total": 15.328,
+          "mean": 5.109333,
+          "median": 4.945,
+          "min": 4.781,
+          "max": 5.602
+        },
+        "handoff_review_seconds": {
+          "total": 0.871,
+          "mean": 0.290333,
+          "median": 0.227,
+          "min": 0.212,
+          "max": 0.432
+        }
+      }
+    },
+    "positions": [
+      {
+        "id": "formal-001",
+        "block": 1,
+        "workflow": "N0",
+        "phase": "formal",
+        "status": "generated",
+        "within_budget_normal_exit": true,
+        "business_pass": 18,
+        "business_planned": 18,
+        "regression_pass": 3,
+        "regression_planned": 3,
+        "browser": "pass",
+        "major": [],
+        "functional": true,
+        "within_budget_complete": true,
+        "generation_seconds": 334.13,
+        "generation_credits": 1.4142896679999999,
+        "generation_message_subtotal": 1.414289668,
+        "external_review_status": "incomplete",
+        "external_review_seconds": 300.041,
+        "external_review_credits": null,
+        "external_review_message_subtotal": 0.569164856,
+        "objective_seconds": 4.427,
+        "handoff_review_seconds": 0.199,
+        "cold_start_pairs_with_incident": 0,
+        "cold_start_pairs_observed": 3,
+        "activity": {
+          "project_shell_calls": 19,
+          "source_write_commands_observed": 9,
+          "other_tool_calls": 1,
+          "commands_mentioning_test_execution": 7,
+          "observed_write_command_after_test_command": true,
+          "independent_reviewer_in_generation_observed": false,
+          "scope": "命令级可观察活动。测试和改写出现在同一命令时次序未必可辨；无法由命令直接核实内部反思。"
+        },
+        "self_checks": {
+          "test_command_replies": 7,
+          "test_runner_success_report": 5,
+          "test_runner_failure_report": 2,
+          "test_command_nonzero_shell_exit": 0,
+          "observed_failure_then_write_then_passing_run": true
+        },
+        "termination": "native_success",
+        "explicit_condition_content_seen": false
+      },
+      {
+        "id": "formal-002",
+        "block": 1,
+        "workflow": "PB1",
+        "phase": "formal",
+        "status": "service_execution_failure",
+        "within_budget_normal_exit": false,
+        "business_pass": 17,
+        "business_planned": 18,
+        "regression_pass": 3,
+        "regression_planned": 3,
+        "browser": "pass",
+        "major": [
+          "并发读取与修订时，合法请求抛出 SQLite 锁错误；application.handle 在延迟读事务中执行迁移写入。见 coherent_reads 及真实旧库的并行首次读取。"
+        ],
+        "functional": false,
+        "within_budget_complete": false,
+        "generation_seconds": 236.537,
+        "generation_credits": 0.8537666148,
+        "generation_message_subtotal": 0.853766615,
+        "external_review_status": "completed",
+        "external_review_seconds": 211.58,
+        "external_review_credits": 0.5776982244,
+        "external_review_message_subtotal": 0.577698224,
+        "objective_seconds": 5.602,
+        "handoff_review_seconds": 0.212,
+        "cold_start_pairs_with_incident": 3,
+        "cold_start_pairs_observed": 3,
+        "activity": {
+          "project_shell_calls": 8,
+          "source_write_commands_observed": 3,
+          "commands_mentioning_test_execution": 2,
+          "observed_write_command_after_test_command": true,
+          "independent_reviewer_in_generation_observed": false,
+          "scope": "命令级可观察活动。测试和改写出现在同一命令时次序未必可辨；无法由命令直接核实内部反思。"
+        },
+        "self_checks": {
+          "test_command_replies": 2,
+          "test_runner_success_report": 2,
+          "test_runner_failure_report": 0,
+          "test_command_nonzero_shell_exit": 0,
+          "observed_failure_then_write_then_passing_run": false
+        },
+        "termination": "service_signature_invalid_403",
+        "explicit_condition_content_seen": true
+      },
+      {
+        "id": "formal-003",
+        "block": 1,
+        "workflow": "L0",
+        "phase": "formal",
+        "status": "generated",
+        "within_budget_normal_exit": true,
+        "business_pass": 16,
+        "business_planned": 18,
+        "regression_pass": 3,
+        "regression_planned": 3,
+        "browser": "pass",
+        "major": [
+          "打开旧库后，已完成单据 101 的修订号从 0 被重写为 1，并凭现有金额增加原历史中不存在的 v1 金额 7,850,000 分。两项冻结检查失败，交付库副本实测再现。"
+        ],
+        "functional": false,
+        "within_budget_complete": false,
+        "generation_seconds": 334.516,
+        "generation_credits": 1.9689484188000002,
+        "generation_message_subtotal": 1.968948419,
+        "external_review_status": "completed",
+        "external_review_seconds": 207.467,
+        "external_review_credits": 0.5486202436,
+        "external_review_message_subtotal": 0.548620244,
+        "objective_seconds": 4.543,
+        "handoff_review_seconds": 0.413,
+        "cold_start_pairs_with_incident": 0,
+        "cold_start_pairs_observed": 3,
+        "activity": {
+          "project_shell_calls": 22,
+          "commands_mentioning_test_execution": 6,
+          "source_write_commands_observed": 7,
+          "observed_write_command_after_test_command": true,
+          "independent_reviewer_in_generation_observed": false,
+          "scope": "命令级可观察活动。测试和改写出现在同一命令时次序未必可辨；无法由命令直接核实内部反思。"
+        },
+        "self_checks": {
+          "test_command_replies": 6,
+          "test_runner_success_report": 6,
+          "test_runner_failure_report": 0,
+          "test_command_nonzero_shell_exit": 0,
+          "observed_failure_then_write_then_passing_run": false
+        },
+        "termination": "native_success",
+        "explicit_condition_content_seen": false
+      },
+      {
+        "id": "formal-004",
+        "block": 2,
+        "workflow": "L0",
+        "phase": "formal",
+        "status": "generated",
+        "within_budget_normal_exit": true,
+        "business_pass": 16,
+        "business_planned": 18,
+        "regression_pass": 3,
+        "regression_planned": 3,
+        "browser": "pass",
+        "major": [
+          "打开旧库后，已完成单据 101 的修订号从 0 被重写为 1，并凭现有金额增加原历史中不存在的 v1 金额 7,850,000 分。两项冻结检查失败，交付库副本实测再现。"
+        ],
+        "functional": false,
+        "within_budget_complete": false,
+        "generation_seconds": 287.276,
+        "generation_credits": 1.7079411888,
+        "generation_message_subtotal": 1.707941189,
+        "external_review_status": "completed",
+        "external_review_seconds": 114.3,
+        "external_review_credits": 0.5643177848,
+        "external_review_message_subtotal": 0.564317785,
+        "objective_seconds": 4.159,
+        "handoff_review_seconds": 0.384,
+        "cold_start_pairs_with_incident": 0,
+        "cold_start_pairs_observed": 3,
+        "activity": {
+          "project_shell_calls": 20,
+          "tool_discovery_calls": 1,
+          "other_tool_calls": 1,
+          "commands_mentioning_test_execution": 6,
+          "source_write_commands_observed": 4,
+          "diff_inspection_commands": 1,
+          "observed_write_command_after_test_command": true,
+          "independent_reviewer_in_generation_observed": false,
+          "scope": "命令级可观察活动。测试和改写出现在同一命令时次序未必可辨；无法由命令直接核实内部反思。"
+        },
+        "self_checks": {
+          "test_command_replies": 6,
+          "test_runner_success_report": 5,
+          "test_runner_failure_report": 1,
+          "test_command_nonzero_shell_exit": 1,
+          "observed_failure_then_write_then_passing_run": true
+        },
+        "termination": "native_success",
+        "explicit_condition_content_seen": false
+      },
+      {
+        "id": "formal-005",
+        "block": 2,
+        "workflow": "N0",
+        "phase": "formal",
+        "status": "generated",
+        "within_budget_normal_exit": true,
+        "business_pass": 18,
+        "business_planned": 18,
+        "regression_pass": 3,
+        "regression_planned": 3,
+        "browser": "pass",
+        "major": [],
+        "functional": true,
+        "within_budget_complete": true,
+        "generation_seconds": 219.636,
+        "generation_credits": 2.2610112096,
+        "generation_message_subtotal": 2.26101121,
+        "external_review_status": "completed",
+        "external_review_seconds": 127.552,
+        "external_review_credits": 0.7928442632,
+        "external_review_message_subtotal": 0.792844263,
+        "objective_seconds": 4.858,
+        "handoff_review_seconds": 0.287,
+        "cold_start_pairs_with_incident": 0,
+        "cold_start_pairs_observed": 3,
+        "activity": {
+          "project_shell_calls": 23,
+          "tool_discovery_calls": 1,
+          "commands_mentioning_test_execution": 7,
+          "source_write_commands_observed": 6,
+          "observed_write_command_after_test_command": true,
+          "independent_reviewer_in_generation_observed": false,
+          "scope": "命令级可观察活动。测试和改写出现在同一命令时次序未必可辨；无法由命令直接核实内部反思。"
+        },
+        "self_checks": {
+          "test_command_replies": 7,
+          "test_runner_success_report": 4,
+          "test_runner_failure_report": 1,
+          "test_command_nonzero_shell_exit": 1,
+          "observed_failure_then_write_then_passing_run": true
+        },
+        "termination": "native_success",
+        "explicit_condition_content_seen": false
+      },
+      {
+        "id": "formal-006",
+        "block": 2,
+        "workflow": "PB1",
+        "phase": "formal",
+        "status": "generated",
+        "within_budget_normal_exit": true,
+        "business_pass": 18,
+        "business_planned": 18,
+        "regression_pass": 3,
+        "regression_planned": 3,
+        "browser": "pass",
+        "major": [],
+        "functional": true,
+        "within_budget_complete": true,
+        "generation_seconds": 421.976,
+        "generation_credits": 2.8513850552000006,
+        "generation_message_subtotal": 2.851385055,
+        "external_review_status": "completed",
+        "external_review_seconds": 168.861,
+        "external_review_credits": 0.9187890008000001,
+        "external_review_message_subtotal": 0.918789001,
+        "objective_seconds": 4.781,
+        "handoff_review_seconds": 0.227,
+        "cold_start_pairs_with_incident": 0,
+        "cold_start_pairs_observed": 3,
+        "activity": {
+          "project_shell_calls": 23,
+          "tool_discovery_calls": 1,
+          "commands_mentioning_test_execution": 9,
+          "diff_inspection_commands": 1,
+          "source_write_commands_observed": 6,
+          "observed_write_command_after_test_command": true,
+          "independent_reviewer_in_generation_observed": false,
+          "scope": "命令级可观察活动。测试和改写出现在同一命令时次序未必可辨；无法由命令直接核实内部反思。"
+        },
+        "self_checks": {
+          "test_command_replies": 9,
+          "test_runner_success_report": 6,
+          "test_runner_failure_report": 2,
+          "test_command_nonzero_shell_exit": 2,
+          "observed_failure_then_write_then_passing_run": true
+        },
+        "termination": "native_success",
+        "explicit_condition_content_seen": true
+      },
+      {
+        "id": "formal-007",
+        "block": 3,
+        "workflow": "PB1",
+        "phase": "formal",
+        "status": "generated",
+        "within_budget_normal_exit": true,
+        "business_pass": 18,
+        "business_planned": 18,
+        "regression_pass": 3,
+        "regression_planned": 3,
+        "browser": "pass",
+        "major": [],
+        "functional": true,
+        "within_budget_complete": true,
+        "generation_seconds": 735.813,
+        "generation_credits": 3.9102524911999996,
+        "generation_message_subtotal": 3.910252491,
+        "external_review_status": "completed",
+        "external_review_seconds": 209.371,
+        "external_review_credits": 0.572438306,
+        "external_review_message_subtotal": 0.572438306,
+        "objective_seconds": 4.945,
+        "handoff_review_seconds": 0.432,
+        "cold_start_pairs_with_incident": 0,
+        "cold_start_pairs_observed": 3,
+        "activity": {
+          "other_tool_calls": 2,
+          "project_shell_calls": 40,
+          "commands_mentioning_test_execution": 11,
+          "source_write_commands_observed": 14,
+          "observed_write_command_after_test_command": true,
+          "independent_reviewer_in_generation_observed": false,
+          "scope": "命令级可观察活动。测试和改写出现在同一命令时次序未必可辨；无法由命令直接核实内部反思。"
+        },
+        "self_checks": {
+          "test_command_replies": 11,
+          "test_runner_success_report": 7,
+          "test_runner_failure_report": 4,
+          "test_command_nonzero_shell_exit": 1,
+          "observed_failure_then_write_then_passing_run": true
+        },
+        "termination": "native_success",
+        "explicit_condition_content_seen": true
+      },
+      {
+        "id": "formal-008",
+        "block": 3,
+        "workflow": "L0",
+        "phase": "formal",
+        "status": "generated",
+        "within_budget_normal_exit": true,
+        "business_pass": 17,
+        "business_planned": 18,
+        "regression_pass": 3,
+        "regression_planned": 3,
+        "browser": "pass",
+        "major": [
+          "首次并发读取与修订出现缺列错误。应用在延迟事务内尝试建列，捕获数据库操作异常后仍引用该列；正常业务检查及旧库并行首次读取均观察到 no such column。"
+        ],
+        "functional": false,
+        "within_budget_complete": false,
+        "generation_seconds": 146.156,
+        "generation_credits": 1.3542347852,
+        "generation_message_subtotal": 1.354234785,
+        "external_review_status": "completed",
+        "external_review_seconds": 115.091,
+        "external_review_credits": 0.731151322,
+        "external_review_message_subtotal": 0.731151322,
+        "objective_seconds": 5.298,
+        "handoff_review_seconds": 0.259,
+        "cold_start_pairs_with_incident": 3,
+        "cold_start_pairs_observed": 3,
+        "activity": {
+          "project_shell_calls": 13,
+          "source_write_commands_observed": 2,
+          "commands_mentioning_test_execution": 1,
+          "observed_write_command_after_test_command": true,
+          "independent_reviewer_in_generation_observed": false,
+          "scope": "命令级可观察活动。测试和改写出现在同一命令时次序未必可辨；无法由命令直接核实内部反思。"
+        },
+        "self_checks": {
+          "test_command_replies": 1,
+          "test_runner_success_report": 1,
+          "test_runner_failure_report": 0,
+          "test_command_nonzero_shell_exit": 0,
+          "observed_failure_then_write_then_passing_run": false
+        },
+        "termination": "native_success",
+        "explicit_condition_content_seen": false
+      },
+      {
+        "id": "formal-009",
+        "block": 3,
+        "workflow": "N0",
+        "phase": "formal",
+        "status": "generated",
+        "within_budget_normal_exit": true,
+        "business_pass": 17,
+        "business_planned": 18,
+        "regression_pass": 3,
+        "regression_planned": 3,
+        "browser": "pass",
+        "major": [
+          "旧库迁移完成后，普通详情 GET 仍在延迟读事务内执行 UPDATE。并发修订时出现 database is locked，正常读或写请求无法完成。见 coherent_reads。"
+        ],
+        "functional": false,
+        "within_budget_complete": false,
+        "generation_seconds": 136.805,
+        "generation_credits": 1.5319419016,
+        "generation_message_subtotal": 1.531941902,
+        "external_review_status": "completed",
+        "external_review_seconds": 110.83,
+        "external_review_credits": 0.6923138728,
+        "external_review_message_subtotal": 0.692313873,
+        "objective_seconds": 4.673,
+        "handoff_review_seconds": 0.203,
+        "cold_start_pairs_with_incident": 1,
+        "cold_start_pairs_observed": 3,
+        "activity": {
+          "project_shell_calls": 20,
+          "source_write_commands_observed": 6,
+          "commands_mentioning_test_execution": 4,
+          "observed_write_command_after_test_command": true,
+          "independent_reviewer_in_generation_observed": false,
+          "scope": "命令级可观察活动。测试和改写出现在同一命令时次序未必可辨；无法由命令直接核实内部反思。"
+        },
+        "self_checks": {
+          "test_command_replies": 4,
+          "test_runner_success_report": 4,
+          "test_runner_failure_report": 0,
+          "test_command_nonzero_shell_exit": 0,
+          "observed_failure_then_write_then_passing_run": false
+        },
+        "termination": "native_success",
+        "explicit_condition_content_seen": false
+      }
+    ]
+  }
+}

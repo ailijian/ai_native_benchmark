@@ -2,7 +2,7 @@
 
 **题面及业务合同已获批准。** 采购申请从五万元双签改为三万元双签。四万元的两张申请可能走不同路径，取决于各自是什么时候首次提交的。测试要求在已有数据库、网页和接口上完成升级。[给开发者的题面](prompt.md) · [既有业务和兼容边界](starter/contract.md) · [验收矩阵及实测](../../results/E01/preparation/README.md)
 
-首批 Qoder CN / Qwen3.8-Flash 实验使用附有旧库的[八文件输入及冻结协议](first-cohort/protocol.md)。下方七文件导出和 16 项检查是准备阶段的历史复现入口。
+首批 Qoder CN / Qwen3.8-Flash 的九件正式候选、三件校准候选和成本均可在[研究结果](../../results/E01/first-cohort/README.md)查看。重建输入见[八文件输入及冻结协议](first-cohort/protocol.md)。下方七文件导出和 16 项检查是准备阶段的历史复现入口。
 
 ## 初始工程的来历
 

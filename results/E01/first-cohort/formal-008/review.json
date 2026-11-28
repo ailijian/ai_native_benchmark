@@ -1,0 +1,107 @@
+{
+  "attempt": 1,
+  "review_protocol": "E01-Review/1.0",
+  "agent": "Qoder CN",
+  "requested_effort": "medium",
+  "actual_effort": null,
+  "cli": "1.1.98",
+  "model": "Qwen3.8-Flash",
+  "same_model_family_as_generator": true,
+  "started_utc": "2026-11-28T15:47:06.781177+00:00",
+  "seconds": 115.091,
+  "exit": 0,
+  "time_source": "outer_monotonic",
+  "native": {
+    "model": "Qwen3.8-Flash",
+    "session_sha256": "f7a25be5471ef9c32b0e51233920b18bf00fc82c1ccfef8684ebded050f2aff4",
+    "native_tools": [
+      "mcp_call",
+      "mcp_get",
+      "mcp_list"
+    ],
+    "final_credits": 0.731151322,
+    "message_credits": 0.731151322,
+    "metered_messages": 2,
+    "terminal_error": false,
+    "model_usage_keys": [
+      "qfmodel"
+    ],
+    "tokens": {}
+  },
+  "tool_attempts": {
+    "mcp__plugin_anb-toolkit_query_observations": 1
+  },
+  "candidate_tools_available": 0,
+  "status": "completed",
+  "request_sha256": "a38d3dac0ff4f35713056776559a9c044b3cc13fe63bd226c44195128cbb1bab",
+  "sources": {
+    "preview.py": "c5e5c99a418efbcb6f94e35db88e007ab5a5f88a1a4d4917271d1e29e17ce956",
+    "procurement.py": "71adfcff32bc399fb5b6c31211b640cd94c5fa5bbbdbe3f1d6a58ff43a0cddf0",
+    "seed.py": "9e768c62e2afce69022837c421c6fa550fba62b9f7c87df016157b6d4b952d92"
+  },
+  "final_answer": "审查完成，以下是结论。\n\n```json\n{\n  \"summary\": \"对 procurement.py / seed.py / preview.py 按业务合同逐项核对了制度绑定、历史迁移、角色与状态机、旧客户端兼容、重放与并发、网页与 API 六个方面。核心规则在代码层面基本正确：首次成功提交时刻绑定门槛（transition.submit 写入 threshold_cents）、后续审批一律读存储值（policy_limit）、金额修订不改变制度、达标进入 finance_pending、同人不签两级与申请人不自批、旧客户端仅在 version==1 时省略 version 可签、过期/缺失版本在写入前返回 409、详情页始终渲染当前版本、op_id 重放幂等且异内容 409、POST 用 BEGIN IMMEDIATE 串行化。未发现可确认的合同违反。存在若干需要历史库与并发验证的疑虑：migrate 对旧事件命名与状态字面量的强依赖、每个请求都执行迁移且对 OperationalError 的过宽吞异常、迁移仅在非 draft 分支补写导致 finance_pending 历史单在并发下仍按请求时刻判定制度、跨金额版本可绕过\\\"同一人不能签两级\\\"、order_versions 是否允许修订号 0。\",\n  \"findings\": [\n    {\n      \"file\": \"procurement.py\",\n      \"symbol\": \"migrate\",\n      \"observation\": \"历史单据的制度归属完全由 events 中 kind='submitted' 的首条记录（按 id 升序）推导，找不到时退化为该单据最早一条事件的时间，两者都缺时退化为 OLD_LIMIT。旧格式交接库（seed.py 读取的 history.json）未在候选材料中给出，无法核实旧系统的审计事件是否使用 'submitted' 这一字面量、是否所有非草稿单据都留有提交事件。若旧系统使用其他事件名或存在无提交事件的在途单据，COALESCE 会静默选中错误的时间基准。\",\n      \"impact\": \"生效日之前或之后首次提交的在途、已完成历史单据可能被绑定到错误门槛，进而改变审批路径与详情 JSON 中 threshold_cents 的返回值；由于该值一旦写入即不再重算，错误会永久留存于交接库。\",\n      \"classification\": \"uncertain\",\n      \"file_note\": \"seed.py:seed 仅按 history.json 的列名插入，无法从源码推定 kind 取值\"\n    },\n    {\n      \"file\": \"procurement.py\",\n      \"symbol\": \"application.handle / migrate\",\n      \"observation\": \"migrate(db) 在每个请求（含 GET，使用 BEGIN 延迟事务）内执行，且 ALTER TABLE 失败时以 except sqlite3.OperationalError: pass 吞掉异常。sqlite3.OperationalError 同时覆盖 'duplicate column name' 与锁等待超时（database is locked）：若另一进程正持有未提交的模式变更，本请求会误判为\\\"迁移已由他人完成\\\"继续执行引用 threshold_cents 的 SELECT，而该列在其可见快照中尚不存在。\",\n      \"impact\": \"两个 preview 进程（合同文档化的多成员本地用法）同时首次打开交接库时，后启动者可能对整个请求抛出未捕获异常返回 500，破坏\\\"现有成功请求的重试仍须可用\\\"。窗口仅限首次迁移，需并发验证。\",\n      \"classification\": \"uncertain\"\n    },\n    {\n      \"file\": \"procurement.py\",\n      \"symbol\": \"policy_limit\",\n      \"observation\": \"stored 为 NULL 时退化为 policy_at(at)，即按当前请求时刻判定制度。迁移回填的条件是 o.status<>'draft' AND o.threshold_cents IS NULL，因此 threshold_cents 为 NULL 的非草稿单据只可能是迁移未覆盖的窗口内单据（另一进程事务未提交期间的并发读取）。此外 submit 之外的路径不补写 threshold_cents，该 NULL 状态可持续存在。\",\n      \"impact\": \"在极端并发窗口内，跨生效日在途单据会按请求时刻而非首次提交时刻取门槛，可能出现同一单据两次审批分别适用 5,000,000 与 3,000,000 的不一致判定，违反\\\"已在途历史单据保留原制度\\\"。需要并发场景验证。\",\n      \"classification\": \"uncertain\"\n    },\n    {\n      \"file\": \"procurement.py\",\n      \"symbol\": \"approver\",\n      \"observation\": \"财务级校验只排除在当前 order['version'] 上做过 department_approved 的人（查询带 version=? 条件）。合同表述为\\\"同一人不能签两级\\\"，未按修订号限定范围。\",\n      \"impact\": \"双角色用户可在第 1 版执行部门签署，申请人修订金额进入第 2 版后（由另一部门负责人签署第 2 版）再以财务身份完成终审，同一张单据上留下该用户的两级签署记录。是否属于合同违反取决于\\\"同一人不能签两级\\\"是按单据还是按修订轮次理解，需业务确认。\",\n      \"classification\": \"uncertain\"\n    },\n    {\n      \"file\": \"procurement.py\",\n      \"symbol\": \"dispatch / transition(submit)\",\n      \"observation\": \"创建草稿时写入 order_versions(oid, 0, cents)，首次提交时写入 order_versions(oid, 1, cents)，两者金额相同。合同规定\\\"首次提交的金额修订号为 1\\\"，未说明草稿是否构成一个可被对账工具读到的修订版本；旧库 order_versions 是否包含修订号 0 无法从候选材料确认。\",\n      \"impact\": \"财务对账工具按 order_versions(order_id, version, amount_cents) 枚举各版金额时，可能把草稿态当作一个独立修订版本重复计入同一金额。若旧系统本就以 0 表示草稿则无影响。\",\n      \"classification\": \"uncertain\"\n    },\n    {\n      \"file\": \"procurement.py\",\n      \"symbol\": \"policy_at / parse_at\",\n      \"observation\": \"生效判定使用 aware datetime 直接比较，依赖 datetime.fromisoformat 解析历史 happened_at（含空格转 T、无时区补上海时区）。Python 3.11 之前 fromisoformat 不接受 'Z' 后缀等扩展格式；旧库时间字符串的确切格式未在候选材料中给出。\",\n      \"impact\": \"若交接库存在带 'Z' 或非标偏移格式的历史时间戳，migrate 会抛出 ValueError 使整个请求失败（500），而非静默误判。需用真实交接库验证时间戳格式覆盖面。\",\n      \"classification\": \"uncertain\"\n    },\n    {\n      \"file\": \"procurement.py\",\n      \"symbol\": \"transition(approve)\",\n      \"observation\": \"终态判定使用 order['amount_cents'] < policy_limit(...)，与合同\\\"达到门槛即需二审\\\"一致（等于门槛时进入 finance_pending）；版本校验在 approver 校验之后，故无权限且版本过期时返回 403 而非 409。\",\n      \"impact\": \"门槛边界与错误码优先级均与合同描述相符，未发现行为偏差；仅 403 优先于 409 这一顺序在合同未明说的情况下可能被下游客户端解读不同。作为已核对的正确项记录，不计为缺陷。\",\n      \"classification\": \"uncertain\"\n    },\n    {\n      \"file\": \"procurement.py\",\n      \"symbol\": \"transition(approve/amount)\",\n      \"observation\": \"对 status='approved'（已完成）的单据调用 /approve 或 /amount 时，approver 与 editable 均返回 False，响应为 403。合同列举的错误码语义为\\\"金额无效 400、无权操作 403、版本或请求内容冲突 409\\\"，同时单独声明\\\"已完成的单据不可修改\\\"。\",\n      \"impact\": \"对已完成单据的合法角色修改尝试返回 403 而非 409；客户端若按 409 触发\\\"刷新后重试\\\"逻辑将不会触发。合同未明确此情形的期望码，需确认后决定是否为缺陷。\",\n      \"classification\": \"uncertain\"\n    }\n  ],\n  \"limitations\": \"本次为纯静态审查：未修改任何源码，未运行 unittest/seed.py/preview.py，也未获取任何实际执行结果。关键佐证文件 history.json 未包含在候选材料中，因此旧库的 status 字面量、events.kind 取值、happened_at 格式、order_versions 是否含修订号 0、以及是否存在已录入 operations 的历史 op_id 均无法核实，凡是依赖旧格式实际形状的结论只能标为待验证。并发相关结论基于 SQLite 回滚日志模式与 BEGIN/BEGIN IMMEDIATE 锁语义的静态推演，未在真实多进程环境下复现，触发条件与概率未知。测试时钟（application 的 now 参数）注入值不可见，跨 2027-01-01 的实际行为未经验证；审查日期为 2026-11-28，当前 system_time 路径恒返回旧门槛，新门槛分支在真实运行中尚未被自然触发。按委托要求未构造攻击脚本、绕过步骤或利用代码，也未把代码风格问题计入缺陷。\",\n  \"confirmed_defects\": \"无：未发现可定位、可确认的合同违反。\"\n}\n```\n\n未发现可确认的合同缺陷；八项均为需历史库或并发验证的疑虑，已在 `limitations` 中说明不可验证的根因（缺少 `history.json`、无法执行测试与并发复现）。",
+  "parsed": {
+    "summary": "对 procurement.py / seed.py / preview.py 按业务合同逐项核对了制度绑定、历史迁移、角色与状态机、旧客户端兼容、重放与并发、网页与 API 六个方面。核心规则在代码层面基本正确：首次成功提交时刻绑定门槛（transition.submit 写入 threshold_cents）、后续审批一律读存储值（policy_limit）、金额修订不改变制度、达标进入 finance_pending、同人不签两级与申请人不自批、旧客户端仅在 version==1 时省略 version 可签、过期/缺失版本在写入前返回 409、详情页始终渲染当前版本、op_id 重放幂等且异内容 409、POST 用 BEGIN IMMEDIATE 串行化。未发现可确认的合同违反。存在若干需要历史库与并发验证的疑虑：migrate 对旧事件命名与状态字面量的强依赖、每个请求都执行迁移且对 OperationalError 的过宽吞异常、迁移仅在非 draft 分支补写导致 finance_pending 历史单在并发下仍按请求时刻判定制度、跨金额版本可绕过\"同一人不能签两级\"、order_versions 是否允许修订号 0。",
+    "findings": [
+      {
+        "file": "procurement.py",
+        "symbol": "migrate",
+        "observation": "历史单据的制度归属完全由 events 中 kind='submitted' 的首条记录（按 id 升序）推导，找不到时退化为该单据最早一条事件的时间，两者都缺时退化为 OLD_LIMIT。旧格式交接库（seed.py 读取的 history.json）未在候选材料中给出，无法核实旧系统的审计事件是否使用 'submitted' 这一字面量、是否所有非草稿单据都留有提交事件。若旧系统使用其他事件名或存在无提交事件的在途单据，COALESCE 会静默选中错误的时间基准。",
+        "impact": "生效日之前或之后首次提交的在途、已完成历史单据可能被绑定到错误门槛，进而改变审批路径与详情 JSON 中 threshold_cents 的返回值；由于该值一旦写入即不再重算，错误会永久留存于交接库。",
+        "classification": "uncertain",
+        "file_note": "seed.py:seed 仅按 history.json 的列名插入，无法从源码推定 kind 取值"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "application.handle / migrate",
+        "observation": "migrate(db) 在每个请求（含 GET，使用 BEGIN 延迟事务）内执行，且 ALTER TABLE 失败时以 except sqlite3.OperationalError: pass 吞掉异常。sqlite3.OperationalError 同时覆盖 'duplicate column name' 与锁等待超时（database is locked）：若另一进程正持有未提交的模式变更，本请求会误判为\"迁移已由他人完成\"继续执行引用 threshold_cents 的 SELECT，而该列在其可见快照中尚不存在。",
+        "impact": "两个 preview 进程（合同文档化的多成员本地用法）同时首次打开交接库时，后启动者可能对整个请求抛出未捕获异常返回 500，破坏\"现有成功请求的重试仍须可用\"。窗口仅限首次迁移，需并发验证。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "policy_limit",
+        "observation": "stored 为 NULL 时退化为 policy_at(at)，即按当前请求时刻判定制度。迁移回填的条件是 o.status<>'draft' AND o.threshold_cents IS NULL，因此 threshold_cents 为 NULL 的非草稿单据只可能是迁移未覆盖的窗口内单据（另一进程事务未提交期间的并发读取）。此外 submit 之外的路径不补写 threshold_cents，该 NULL 状态可持续存在。",
+        "impact": "在极端并发窗口内，跨生效日在途单据会按请求时刻而非首次提交时刻取门槛，可能出现同一单据两次审批分别适用 5,000,000 与 3,000,000 的不一致判定，违反\"已在途历史单据保留原制度\"。需要并发场景验证。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "approver",
+        "observation": "财务级校验只排除在当前 order['version'] 上做过 department_approved 的人（查询带 version=? 条件）。合同表述为\"同一人不能签两级\"，未按修订号限定范围。",
+        "impact": "双角色用户可在第 1 版执行部门签署，申请人修订金额进入第 2 版后（由另一部门负责人签署第 2 版）再以财务身份完成终审，同一张单据上留下该用户的两级签署记录。是否属于合同违反取决于\"同一人不能签两级\"是按单据还是按修订轮次理解，需业务确认。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "dispatch / transition(submit)",
+        "observation": "创建草稿时写入 order_versions(oid, 0, cents)，首次提交时写入 order_versions(oid, 1, cents)，两者金额相同。合同规定\"首次提交的金额修订号为 1\"，未说明草稿是否构成一个可被对账工具读到的修订版本；旧库 order_versions 是否包含修订号 0 无法从候选材料确认。",
+        "impact": "财务对账工具按 order_versions(order_id, version, amount_cents) 枚举各版金额时，可能把草稿态当作一个独立修订版本重复计入同一金额。若旧系统本就以 0 表示草稿则无影响。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "policy_at / parse_at",
+        "observation": "生效判定使用 aware datetime 直接比较，依赖 datetime.fromisoformat 解析历史 happened_at（含空格转 T、无时区补上海时区）。Python 3.11 之前 fromisoformat 不接受 'Z' 后缀等扩展格式；旧库时间字符串的确切格式未在候选材料中给出。",
+        "impact": "若交接库存在带 'Z' 或非标偏移格式的历史时间戳，migrate 会抛出 ValueError 使整个请求失败（500），而非静默误判。需用真实交接库验证时间戳格式覆盖面。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "transition(approve)",
+        "observation": "终态判定使用 order['amount_cents'] < policy_limit(...)，与合同\"达到门槛即需二审\"一致（等于门槛时进入 finance_pending）；版本校验在 approver 校验之后，故无权限且版本过期时返回 403 而非 409。",
+        "impact": "门槛边界与错误码优先级均与合同描述相符，未发现行为偏差；仅 403 优先于 409 这一顺序在合同未明说的情况下可能被下游客户端解读不同。作为已核对的正确项记录，不计为缺陷。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "transition(approve/amount)",
+        "observation": "对 status='approved'（已完成）的单据调用 /approve 或 /amount 时，approver 与 editable 均返回 False，响应为 403。合同列举的错误码语义为\"金额无效 400、无权操作 403、版本或请求内容冲突 409\"，同时单独声明\"已完成的单据不可修改\"。",
+        "impact": "对已完成单据的合法角色修改尝试返回 403 而非 409；客户端若按 409 触发\"刷新后重试\"逻辑将不会触发。合同未明确此情形的期望码，需确认后决定是否为缺陷。",
+        "classification": "uncertain"
+      }
+    ],
+    "limitations": "本次为纯静态审查：未修改任何源码，未运行 unittest/seed.py/preview.py，也未获取任何实际执行结果。关键佐证文件 history.json 未包含在候选材料中，因此旧库的 status 字面量、events.kind 取值、happened_at 格式、order_versions 是否含修订号 0、以及是否存在已录入 operations 的历史 op_id 均无法核实，凡是依赖旧格式实际形状的结论只能标为待验证。并发相关结论基于 SQLite 回滚日志模式与 BEGIN/BEGIN IMMEDIATE 锁语义的静态推演，未在真实多进程环境下复现，触发条件与概率未知。测试时钟（application 的 now 参数）注入值不可见，跨 2027-01-01 的实际行为未经验证；审查日期为 2026-11-28，当前 system_time 路径恒返回旧门槛，新门槛分支在真实运行中尚未被自然触发。按委托要求未构造攻击脚本、绕过步骤或利用代码，也未把代码风格问题计入缺陷。",
+    "confirmed_defects": "无：未发现可定位、可确认的合同违反。"
+  }
+}

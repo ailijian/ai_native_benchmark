@@ -1,0 +1,24 @@
+{
+  "self_check_command_evidence": {
+    "test_command_replies": 1,
+    "test_runner_success_report": 1,
+    "test_runner_failure_report": 0,
+    "test_command_nonzero_shell_exit": 0,
+    "observed_failure_then_write_then_passing_run": false
+  },
+  "termination_observed": "native_success",
+  "native_stop_subtype": "success",
+  "model_session_sha256": "d76fa578632b4a84c05e0326fcb3b6f795876382a6ba6a4c6d8c84d72e915c6a",
+  "initial_business_tree": "e034902050a5d09ee337edb65ad7d0cb91e019ef",
+  "participant_input_manifest_matches": true,
+  "identical_prompt_sha256": "6b2d2e688500d5825a4fa497660deca36b367992ec42606eef9c2912511859cf",
+  "isolated_project_and_config": true,
+  "native_tool_set_verified": true,
+  "raw_workflow_files_installed": true,
+  "explicit_read_command_naming_condition_file_observed": false,
+  "condition_text_in_successful_tool_result_observed": false,
+  "implicit_native_context_delivery_observable": false,
+  "natural_independent_reviewer_tool_available": false,
+  "public_candidate_files_match_stop_snapshot": true,
+  "scope": "通过私有原件进行核对；显式读取证据限于可辨识命令及成功返回的正文指纹。未观测到读取时，模型实际获取及执行了多少规则仍未知。"
+}

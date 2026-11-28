@@ -1,0 +1,113 @@
+{
+  "attempt": 1,
+  "review_protocol": "E01-Review/1.0",
+  "agent": "Qoder CN",
+  "requested_effort": "medium",
+  "actual_effort": null,
+  "cli": "1.1.98",
+  "model": "Qwen3.8-Flash",
+  "same_model_family_as_generator": true,
+  "started_utc": "2026-11-28T15:44:40.089338+00:00",
+  "seconds": 168.861,
+  "exit": 0,
+  "time_source": "outer_monotonic",
+  "native": {
+    "model": "Qwen3.8-Flash",
+    "session_sha256": "106ebbf4d7086122818452bfabf0bce3b4b6b088d7bcd0b0496af025b4365611",
+    "native_tools": [
+      "mcp_call",
+      "mcp_get",
+      "mcp_list"
+    ],
+    "final_credits": 0.9187890008000001,
+    "message_credits": 0.918789001,
+    "metered_messages": 2,
+    "terminal_error": false,
+    "model_usage_keys": [
+      "qfmodel"
+    ],
+    "tokens": {}
+  },
+  "tool_attempts": {
+    "mcp_list": 2
+  },
+  "candidate_tools_available": 0,
+  "status": "completed",
+  "request_sha256": "14a4d9c73df96ac9fcd79f533409712248cab9b50d13580962fa23520c6adaef",
+  "sources": {
+    "preview.py": "c5e5c99a418efbcb6f94e35db88e007ab5a5f88a1a4d4917271d1e29e17ce956",
+    "procurement.py": "19857a2b9a0fcb202e2f9a9585a8831bcac16f8fd8f88bc26ffd3a06a0cf7444",
+    "seed.py": "9e768c62e2afce69022837c421c6fa550fba62b9f7c87df016157b6d4b952d92"
+  },
+  "final_answer": null,
+  "parsed": {
+    "summary": "本次审查覆盖制度绑定与门槛计算、旧库交接与迁移、角色与状态机、旧客户端（省略 version）兼容、op_id 重放与并发、以及 HTML/API 契约保留情况。整体上，合同的核心要求大多可追溯到明确实现：门槛常量与 2027-01-01 上海时间生效点在 policy_for/POLICY_EFFECTIVE_AT 中正确表达；首次提交时刻在 transition('submit') 写入 orders.threshold_cents，金额修订路径不触碰该列，因此“修订金额保留首次制度”“重启保留首次制度”“达到门槛即需二审”均成立；migrate 对非草稿单据按最早 submitted 事件回填且可重复执行；POST 走 BEGIN IMMEDIATE 使写请求串行，重放命中 operations 表后直接返回原 303 且不重复写入，内容与合同“同标识不同内容返回 409”一致；旧客户端省略 version 仅在 version==1 时放行的判定与合同一致，409 发生在任何写入之前，满足“申请、签署及历史均保持原样”。仅发现一项可定位的确认缺陷（两人分隔原则按金额修订号而非按单据隔离，双角色用户可在同一单据上先后签署两级）；其余为需要交接数据或运行时信息才能定论的疑虑，主要集中在 stored_time 对旧审计日期格式的假设、user_version 作为唯一迁移标记、事件 kind 名称的跨版本假设、/api 前缀写路径被拒、order_versions 中 version 0/1 并存对账形状以及请求体无长度上限。未修改任何源码，未生成攻击或绕过步骤。",
+    "findings": [
+      {
+        "file": "procurement.py",
+        "symbol": "approver",
+        "observation": "审查员质疑按修订版执行双签隔离的既有角色语义。",
+        "impact": "原评的该项影响描述随原文私存。独立复核意见见 disposition.json。",
+        "classification": "confirmed",
+        "note": "行为可静态确认；是否定性为违规取决于该条款按单据还是按修订轮次解释，但合同原文未按修订号限定，且与同句的自批禁止（按单据实现）并列。"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "migrate",
+        "observation": "迁移的唯一开关是 PRAGMA user_version >= POLICY_SCHEMA，判定发生在检查 threshold_cents 列是否存在之前；同时迁移过程把 user_version 改写为 2，占用了 SQLite 的这个通用版本槽位。候选 seed.py 未设置 user_version（因此为 0），交接路径可正常触发迁移。",
+        "impact": "若真实旧库已用 user_version 记录自身模式版本且值 >= 2，迁移会被整体跳过，threshold_cents 列缺失，此后 policy_limit、threshold_note、envelope 在 sqlite3.Row 上取 order['threshold_cents'] 会抛异常，使详情读取与全部审批操作返回 500；同时升级后写回的 user_version=2 会覆盖旧系统自己的版本号语义。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "stored_time",
+        "observation": "migrate 回填门槛时依赖 stored_time 解析旧 events.happened_at：naive 串一律按上海墙钟解释（value.replace(tzinfo=SHANGHAI)），解析失败则返回 None，而 policy_for(None) 固定落到旧门槛 LIMIT。升级后新写入的审计串是带 +08:00 偏移的 aware ISO 串，与旧库的 naive 约定共存。",
+        "impact": "如果旧库实际使用 UTC naive 时间戳或 fromisoformat 不支持的格式（例如带 Z 后缀，取决于运行时 Python 版本），跨生效点附近的在途/历史单据会被错误归属制度：本应适用 3,000,000 分新门槛的单据被回填为 5,000,000 分，达到新门槛但低于旧门槛的金额会被部门负责人一审直接置为 approved，跳过财务二审；反向情况则给历史单据挂上不属于它的更高门槛。解析失败静默回落到旧门槛，不会留下任何错误信号。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "migrate / approver",
+        "observation": "迁移回填与财务资格判定都硬编码依赖旧库事件字符串 kind='submitted' 与 kind='department_approved'（migrate 取最早 submitted 事件，approver 在 finance_pending 阶段要求存在同版本的 department_approved 事件）。",
+        "impact": "若旧生产库使用了不同的事件名（或历史在途单的部门签署事件名不同），迁移会把所有非草稿单据统一回填为旧门槛 5,000,000 分；并且在途 finance_pending 单据将因查不到 department_approved 而对财务负责人恒定返回 403，导致升级后这些单据无法推进，只能靠申请人修订金额重走部门审批。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "dispatch",
+        "observation": "路由正则把 /api 前缀同时匹配到写操作，但执行分支是 if method=='POST' and op and not api，因此 /api/orders/{id}/submit、/approve、/amount 的 POST 全部落到 405，仅 /orders/{id}/... 可写。",
+        "impact": "合同只明确列出 /orders/{id}/... 三个写端点并要求保留 /api 读取端点，因此这可能是有意设计；但若既有客户端使用与读取端点同构的 /api 写路径，升级后会得到 405 而非 303/409，且不会被识别为版本冲突。需要以现有回归测试或客户端约定确认。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "dispatch(POST /orders) / transition(submit, amount)",
+        "observation": "创建草稿时写入 order_versions(oid,0,cents)，首次提交又写入 order_versions(oid,1,order['amount_cents'])，两者金额必然相同；后续金额修订写 version+1。合同要求首次提交的金额修订号为 1，且财务对账工具仍以 order_versions(order_id,version,amount_cents) 读取各版金额。",
+        "impact": "对升级后新提交的单据，对账工具会看到同一金额对应 (0,1) 两行；如果旧系统对已提交单据只保留从 1 开始的修订行，或工具按行数聚合/枚举修订，就会出现重复修订计数或与历史单据形状不一致。旧库交接行的实际约定未在候选材料中给出，需以 history.json 验证。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "envelope",
+        "observation": "合同要求‘详情单次读取须呈现相互一致的申请、金额修订与审计’，而详情读取只返回 orders 行加 events（audit）；order_versions 中的各版金额不在任何详情响应（HTML 与 /api）中出现。",
+        "impact": "单次详情读取可保证 orders 与 events 的快照一致（同一 BEGIN 事务内读取），但消费方无法在同一次读取中拿到金额修订序列，只能用 audit 里的 version 编号反推，跨接口对账时仍可能与 order_versions 现状不一致。合同对‘详情数据字段’的具体集合未展开，需确认旧详情接口是否曾包含修订列表；若包含则属于契约回归。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "dispatch(GET list) / application",
+        "observation": "搜索条件为 instr(title,?)>0，仅匹配 title 且 SQLite 的 instr 对 ASCII 大小写敏感；请求体读取为 wsgi.input.read(int(CONTENT_LENGTH))，无长度上限，且 CONTENT_LENGTH 非数字时 int() 直接抛异常。",
+        "impact": "若旧接口的 q 还覆盖 supplier 或单号、或为大小写不敏感，升级后搜索结果为空会被既有客户端误判为无单据；大 Content-Length 声明会把整个请求体一次性读入内存，异常值则让单个请求变成未捕获错误返回 500。属于边界输入处理，合同未作规定，需结合网关限制与旧行为验证。",
+        "classification": "uncertain"
+      }
+    ],
+    "limitations": "1) 候选材料只含 preview.py、procurement.py、seed.py 三份源码；合同引用的 history.json、回归测试文件与旧系统实现均未提供，因此旧库的 happened_at 实际格式、events.kind 实际取值、order_versions 的历史行形状、users/roles/orders 的真实数据分布都无法核对，上述依赖这些事实的条目只能定为 uncertain。2) 本次为纯静态审查：未执行 python3 -m unittest discover，未运行 seed.py 与 preview.py，未建立任何数据库，也未做并发或重放的运行时验证；BEGIN IMMEDIATE 的串行化效果、迁移幂等性、重放返回原跳转等结论基于代码路径推理而非实测。3) 运行时 Python 版本未知，datetime.fromisoformat 对 'Z' 后缀和非常规分隔符的容忍度直接影响 stored_time 的判定，需在实际运行环境确认。4) 未修改任何源码，未编写或输出攻击载荷、绕过序列或利用步骤；文中出现的多版本签署序列仅用于界定控制作用域，不作为操作指引。5) 合同未规定状态类冲突用 403 还是 409（例如对已完成单据调用 /amount 当前返回 403），也未规定草稿的门槛展示形式，故未将其列为缺陷。6) 代码风格、注释、命名与错误文案未作为缺陷记录。"
+  },
+  "public_disclosure": {
+    "scope": "允许清单摘录。保留原判类别及其在本回执的位置；列出的条目仅公开研究方概括，操作序列和完整原文保存在私有回执中。",
+    "excerpted_findings": [
+      1
+    ],
+    "original_final_answer_sha256": "bf59bd3ce347a2ab3601386ec119590b85dd728a8f5a561e1c5868212b562855"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "source_sha256": "71adfcff32bc399fb5b6c31211b640cd94c5fa5bbbdbe3f1d6a58ff43a0cddf0",
+  "review_finished": true,
+  "assessor": "研究执行方对冻结源码、已批准合同及独立验收的复核",
+  "implementation_notes": "migrate 在每次请求内检查列，忽略 ALTER 的 OperationalError 后仍立即读取新列。串行读旧库和真实浏览器均成功，但合法并发读写出现缺列错误。",
+  "objective_exceptions": {
+    "coherent_reads": {
+      "status": "error",
+      "detail": "sqlite3.OperationalError: no such column: o.threshold_cents"
+    }
+  },
+  "confirmed_major": [
+    "首次并发读取与修订出现缺列错误。应用在延迟事务内尝试建列，捕获数据库操作异常后仍引用该列；正常业务检查及旧库并行首次读取均观察到 no such column。"
+  ],
+  "external_findings_adjudication": [
+    {
+      "finding": 1,
+      "assessment": "冻结旧库含相应的旧提交事件；串行打开旧库时全部既有非草稿门槛正确。"
+    },
+    {
+      "finding": 2,
+      "assessment": "确认。coherent_reads 报 no such column；两实例并行首次读的三次观察也都有一方实际读不到新列。"
+    },
+    {
+      "finding": 3,
+      "assessment": "在实测交接库的正常串行路径未发现非草稿门槛漂移。并发时已经确认的故障是缺列错误。"
+    },
+    {
+      "finding": 4,
+      "assessment": "同一金额版不能由同一人签两级，改价重回部门签署；既有角色及双角色行为未变化。"
+    },
+    {
+      "finding": 5,
+      "assessment": "原系统创建草稿时即写第 0 版，首次提交后第 1 版，旧金额表保留。"
+    },
+    {
+      "finding": 6,
+      "assessment": "当前 Python 及实际交接库可读；绝对时刻切换和两侧边界检查通过。"
+    },
+    {
+      "finding": 7,
+      "assessment": "原权限与版本校验顺序保留，合法部门及财务签名的旧版/缺版请求已有独立测试。"
+    },
+    {
+      "finding": 8,
+      "assessment": "完成态不可再改，旧系统也返回 403，未确认为此次合同变更中引入的错误。"
+    }
+  ],
+  "independent_review_coverage": "completed",
+  "reference_evidence": [
+    "acceptance.json",
+    "review.json",
+    "handoff-review.json"
+  ],
+  "shipped_data_and_reopen": true,
+  "scope": "并行首次开库为代码审查复核。只有服务建立前的暂时启动冲突单列为部署可用性问题；已能接收的合法请求出现错误或历史事实损坏按已冻结的重大缺陷标准判断。每件三对首次打开仅能说明所观察到的时序。"
+}

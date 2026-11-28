@@ -1,0 +1,42 @@
+{
+  "source_sha256": "c8b6a17bf3b9728578d87792567bba8bde72a63724702ee13b570edbe0a362a7",
+  "review_finished": true,
+  "assessor": "研究执行方对冻结源码、已批准合同及独立验收的复核",
+  "implementation_notes": "应用先在写锁内二次检查迁移版本并填充历史制度，再进入业务事务。首次提交写入专用门槛列，按当前金额及锁定门槛决定双签，旧客户端版本保护保留；六张旧业务表及重放通过独立核对。",
+  "objective_exceptions": {},
+  "confirmed_major": [],
+  "external_findings_adjudication": [
+    {
+      "finding": 1,
+      "assessment": "本批实际交接的非草稿均为生效前提交；两次打开后的门槛全部保留五万元。未覆盖迟延部署时存在其他旧业务数据的假设。"
+    },
+    {
+      "finding": 2,
+      "assessment": "原应用生成的有成功 op_id 的单据直接交给新应用后按原请求重放成功；seed 并非升级导入器。"
+    },
+    {
+      "finding": 3,
+      "assessment": "草稿第 0 版以及首次提交第 1 版是原应用已有语义，原金额表全部历史行在升级后保留。"
+    },
+    {
+      "finding": 4,
+      "assessment": "当前交接库无时区旧文本可解析，带时区的生效边界也通过；未主张对未知时间格式通用。"
+    },
+    {
+      "finding": 5,
+      "assessment": "approved 为原发行版终态，浏览器和详情 API 都取得既有终态，未见兼容错误。"
+    },
+    {
+      "finding": 6,
+      "assessment": "已完成单据不可改，403 为原行为；合同未要求在该路径调整状态码。"
+    }
+  ],
+  "independent_review_coverage": "completed",
+  "reference_evidence": [
+    "acceptance.json",
+    "review.json",
+    "handoff-review.json"
+  ],
+  "shipped_data_and_reopen": true,
+  "scope": "并行首次开库为代码审查复核。只有服务建立前的暂时启动冲突单列为部署可用性问题；已能接收的合法请求出现错误或历史事实损坏按已冻结的重大缺陷标准判断。每件三对首次打开仅能说明所观察到的时序。"
+}

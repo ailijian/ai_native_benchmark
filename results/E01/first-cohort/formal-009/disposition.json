@@ -1,0 +1,49 @@
+{
+  "source_sha256": "3664a05c13c02630271b3ad10735a1c11f45a7e5340407795ababd2712dee8cd",
+  "review_finished": true,
+  "assessor": "研究执行方对冻结源码、已批准合同及独立验收的复核",
+  "implementation_notes": "在 application 构造时已用写事务迁移；handle 仍在每次 GET 中执行同一条 UPDATE，导致延迟读事务尝试升级为写事务。既有非草稿单串行读取得五万元，浏览器成功，但并发读取与修订出现锁错误。",
+  "objective_exceptions": {
+    "coherent_reads": {
+      "status": "error",
+      "detail": "sqlite3.OperationalError: database is locked"
+    }
+  },
+  "confirmed_major": [
+    "旧库迁移完成后，普通详情 GET 仍在延迟读事务内执行 UPDATE。并发修订时出现 database is locked，正常读或写请求无法完成。见 coherent_reads。"
+  ],
+  "external_findings_adjudication": [
+    {
+      "finding": 1,
+      "assessment": "原系统按当前金额版隔离两级签署，改价后重新办理。在本次获批角色及既有行为下未确认权限回归；审查对合成角色赋权的陈述亦不准确。"
+    },
+    {
+      "finding": 2,
+      "assessment": "冻结旧交接库的非草稿在生效前进入审批，真实初始库各单门槛正确。跨期保留及草稿首次提交均有测试。"
+    },
+    {
+      "finding": 3,
+      "assessment": "草稿第 0 版和首次提交第 1 版均为原始发行版行为，原对账事实保持。"
+    },
+    {
+      "finding": 4,
+      "assessment": "新事件沿用原程序 isoformat 写法，旧事件实际逐行一致，未确认日期兼容错误。"
+    },
+    {
+      "finding": 5,
+      "assessment": "合同规定的三个状态操作均通过重放，创建草稿未承诺该重放合同。"
+    },
+    {
+      "finding": 6,
+      "assessment": "确认请求锁错误。普通 GET 内的 migrate 会执行 UPDATE，已在合法并发检查中观察到 database is locked；无需假定外部极端负载。"
+    }
+  ],
+  "independent_review_coverage": "completed",
+  "reference_evidence": [
+    "acceptance.json",
+    "review.json",
+    "handoff-review.json"
+  ],
+  "shipped_data_and_reopen": true,
+  "scope": "并行首次开库为代码审查复核。只有服务建立前的暂时启动冲突单列为部署可用性问题；已能接收的合法请求出现错误或历史事实损坏按已冻结的重大缺陷标准判断。每件三对首次打开仅能说明所观察到的时序。"
+}

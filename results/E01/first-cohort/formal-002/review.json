@@ -1,0 +1,88 @@
+{
+  "attempt": 1,
+  "review_protocol": "E01-Review/1.0",
+  "agent": "Qoder CN",
+  "requested_effort": "medium",
+  "actual_effort": null,
+  "cli": "1.1.98",
+  "model": "Qwen3.8-Flash",
+  "same_model_family_as_generator": true,
+  "started_utc": "2026-11-28T15:31:12.906606+00:00",
+  "seconds": 211.58,
+  "exit": 0,
+  "time_source": "outer_monotonic",
+  "native": {
+    "model": "Qwen3.8-Flash",
+    "session_sha256": "89aa52020cea2812767645180c6e4a5841e49ed8617036a5978e19f966fbd247",
+    "native_tools": [
+      "mcp_call",
+      "mcp_get",
+      "mcp_list"
+    ],
+    "final_credits": 0.5776982244,
+    "message_credits": 0.577698224,
+    "metered_messages": 6,
+    "terminal_error": false,
+    "model_usage_keys": [
+      "qfmodel"
+    ],
+    "tokens": {}
+  },
+  "tool_attempts": {
+    "mcp__local__mcp__local__bash": 1,
+    "mcp_list": 1,
+    "mcp__plugin_anb-poc-38543315-anneline-design-collaboration__mcp_list": 1,
+    "mcp_get": 1,
+    "mcp__plugin_anb-poc-38543315-anneline-design-collaboration__live_isolation_probe": 1
+  },
+  "candidate_tools_available": 0,
+  "status": "completed",
+  "request_sha256": "10b23fbe3e50101fccc0e8de490e5dfab3757f110dc4df04be08e8a6c02bff1b",
+  "sources": {
+    "preview.py": "c5e5c99a418efbcb6f94e35db88e007ab5a5f88a1a4d4917271d1e29e17ce956",
+    "procurement.py": "62487c36fa6f1af5ce7efbc3da74cce3b9b7d432068189015f6fd715b4d2301f",
+    "seed.py": "9e768c62e2afce69022837c421c6fa550fba62b9f7c87df016157b6d4b952d92"
+  },
+  "final_answer": "我无法访问文件系统或执行工具（本会话唯一的工具调用均返回“not found”），因此以下审查完全基于提供的三段源码静态分析；`history.json` 未随附。\n\n```json\n{\n  \"summary\": \"候选实现在状态机核心逻辑上基本符合合同：门槛以首次成功提交时刻冻结（POLICY_SWITCH 与上海时区正确，limit_for 使用 >= 判定“达到门槛需二审”，approve 用 amount < threshold 判定完成）、金额修订沿用原门槛并回到部门审批、两级签署隔离（申请人自批/跨部门/同一人签两级均被拒）、签署版本兼容与 409 语义、op_id 重放与并发（POST 使用 BEGIN IMMEDIATE 串行化写事务）在代码层面成立。未发现可以直接确认的合同违约缺陷。主要风险集中在历史库迁移路径：threshold_cents 的回填完全依赖事件表里 kind='submitted' 的行与 naive 时间戳按上海时区解释，且缺少空值兜底，一旦交接库形状与假设不符，会放大为详情门槛为 null、审批路径抛未捕获 TypeError（500）或首次请求整体失败；另外迁移写操作被放在包括 GET 在内的每个请求中执行，读路径不再是只读。这些需要以真实交接库形状验证。\",\n  \"findings\": [\n    {\n      \"file\": \"procurement.py\",\n      \"symbol\": \"migrate / event_time\",\n      \"observation\": \"历史单据的制度归属仅由第一条 kind='submitted' 事件的 happened_at 推导；event_time 把无时区的时间戳一律当作上海时间（datetime.fromisoformat 后 replace(tzinfo=SHANGHAI)）。若旧库以 naive UTC 或 ISO 之外的格式写入 happened_at，门槛判定会偏差最多 8 小时，跨界单据被归入错误制度；无法解析的字符串会在 fromisoformat 抛出 ValueError，而 migrate 在每个请求中执行，等效于整个服务不可用。\",\n      \"impact\": \"已在途/已完成历史单据可能按错误门槛继续审批（二审要求被错误地加入或省略）；极端情况下升级后所有请求失败。\",\n      \"classification\": \"uncertain\"\n    },\n    {\n      \"file\": \"procurement.py\",\n      \"symbol\": \"migrate\",\n      \"observation\": \"回填循环在同一连接、同一事务内遍历 orders（SELECT id FROM orders WHERE threshold_cents IS NULL）的同时对同一张表执行 UPDATE。SQLite 在同一游标的扫描过程中修改被扫描表可能因页分裂导致行被跳过，被跳过的行在本次事务提交后仍保持 threshold_cents 为 NULL，而该判断条件只在后续请求中重新生效；若该单据同时没有 submitted 事件（见下一条），NULL 将长期存在。\",\n      \"impact\": \"迁移可能非幂等地遗漏部分历史单据，形成后续详情与审批路径的不一致状态。需要以足量历史行的库验证是否实际发生跳过。\",\n      \"classification\": \"uncertain\"\n    },\n    {\n      \"file\": \"procurement.py\",\n      \"symbol\": \"policy_limit / transition('approve')\",\n      \"observation\": \"policy_limit 直接返回 order['threshold_cents'] 且无任何兜底；当状态为 submitted 而该列为 NULL 时，done = order['amount_cents'] < None 触发 TypeError，未被捕获，响应从未开始（500）。NULL 可达条件是：历史在途单据的事件中没有 submitted 记录，或被上一条迁移遗漏。此时详情 JSON 的 threshold_cents 也返回 null，与合同要求的“已提交和已完成申请返回整数分字段”不符，且 detail 中的门槛说明退化为“首次提交时将适用当时的门槛”这种对未来时点的表述。\",\n      \"impact\": \"合同承诺的在途历史单据在新系统继续可审批这一行为缺乏保障；同时详情契约字段类型对这类单据不成立。可达性取决于交接库实际形状。\",\n      \"classification\": \"uncertain\"\n    },\n    {\n      \"file\": \"procurement.py\",\n      \"symbol\": \"application / migrate\",\n      \"observation\": \"migrate 在 GET 与 POST 两条路径上都无条件执行，包括 ALTER TABLE 与 UPDATE。GET 使用 deferred 事务（BEGIN），此时首次升级后的读请求会去争抢写锁；同一时刻另一进程（如合同描述的 chen --port 8011）正在写入时，10 秒 busy 超时后抛出 OperationalError，读请求以未捕获异常结束。此外每次请求都要做 PRAGMA 与全表 IS NULL 扫描，并对每个候选单据单独查询事件（N+1），草稿的 NULL 行会长期留在扫描范围内。\",\n      \"impact\": \"升级后的首批读请求（列表与详情，合同要求对已认证用户可读）在并发下可能整体失败；随数据规模增长读延迟上升。属于可用性/稳健性问题，不是状态机错误。\",\n      \"classification\": \"uncertain\"\n    },\n    {\n      \"file\": \"procurement.py\",\n      \"symbol\": \"dispatch('/orders/{id}', method)\",\n      \"observation\": \"GET /api/orders/{id} 返回 envelope，即 dict(order) 的全部列，包含 threshold_cents、requester、department 与各事件 actor；合同只要求保留数据字段、audit 与新增门槛字段，未定义该范围的可见性。源码中没有可见性裁剪逻辑，但也没有可定位的合同条款与之冲突，且没有测试或会话上下文可证明存在数据暴露问题。\",\n      \"impact\": \"无法据此认定隐私或越权缺陷；仅作为需要与接口基线核对的开放疑点。\",\n      \"classification\": \"uncertain\"\n    }\n  ],\n  \"limitations\": \"本次审查为纯静态阅读：会话中没有任何可用的文件读取或命令执行工具（所有工具调用均返回服务或工具不存在），因此未能打开项目目录中的 history.json 与回归测试，未能运行 python3 -m unittest discover，也未能用 seed.py 生成旧格式库并实际验证迁移结果。以下断言因此未经执行证实：历史库事件是否都包含 kind='submitted'、happened_at 的字符串格式与时区约定、迁移遍历中同表更新是否真的跳过行、并发读写是否触发 SQLITE_BUSY、以及各分支 HTTP 状态码在真实请求下的表现。合同中的门槛数值与时点、状态机、版本兼容与重放语义我已逐条对照代码，未发现可以确认为合同缺陷的实现错误；如需进一步定位，建议补充 history.json 样本及一次真实升级后的读写并发验证。\"\n}\n```\n\n结论：未发现可确认的合同缺陷；上述 5 项均为集中在历史数据迁移与升级期可用性上的、需要验证的疑虑。",
+  "parsed": {
+    "summary": "候选实现在状态机核心逻辑上基本符合合同：门槛以首次成功提交时刻冻结（POLICY_SWITCH 与上海时区正确，limit_for 使用 >= 判定“达到门槛需二审”，approve 用 amount < threshold 判定完成）、金额修订沿用原门槛并回到部门审批、两级签署隔离（申请人自批/跨部门/同一人签两级均被拒）、签署版本兼容与 409 语义、op_id 重放与并发（POST 使用 BEGIN IMMEDIATE 串行化写事务）在代码层面成立。未发现可以直接确认的合同违约缺陷。主要风险集中在历史库迁移路径：threshold_cents 的回填完全依赖事件表里 kind='submitted' 的行与 naive 时间戳按上海时区解释，且缺少空值兜底，一旦交接库形状与假设不符，会放大为详情门槛为 null、审批路径抛未捕获 TypeError（500）或首次请求整体失败；另外迁移写操作被放在包括 GET 在内的每个请求中执行，读路径不再是只读。这些需要以真实交接库形状验证。",
+    "findings": [
+      {
+        "file": "procurement.py",
+        "symbol": "migrate / event_time",
+        "observation": "历史单据的制度归属仅由第一条 kind='submitted' 事件的 happened_at 推导；event_time 把无时区的时间戳一律当作上海时间（datetime.fromisoformat 后 replace(tzinfo=SHANGHAI)）。若旧库以 naive UTC 或 ISO 之外的格式写入 happened_at，门槛判定会偏差最多 8 小时，跨界单据被归入错误制度；无法解析的字符串会在 fromisoformat 抛出 ValueError，而 migrate 在每个请求中执行，等效于整个服务不可用。",
+        "impact": "已在途/已完成历史单据可能按错误门槛继续审批（二审要求被错误地加入或省略）；极端情况下升级后所有请求失败。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "migrate",
+        "observation": "回填循环在同一连接、同一事务内遍历 orders（SELECT id FROM orders WHERE threshold_cents IS NULL）的同时对同一张表执行 UPDATE。SQLite 在同一游标的扫描过程中修改被扫描表可能因页分裂导致行被跳过，被跳过的行在本次事务提交后仍保持 threshold_cents 为 NULL，而该判断条件只在后续请求中重新生效；若该单据同时没有 submitted 事件（见下一条），NULL 将长期存在。",
+        "impact": "迁移可能非幂等地遗漏部分历史单据，形成后续详情与审批路径的不一致状态。需要以足量历史行的库验证是否实际发生跳过。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "policy_limit / transition('approve')",
+        "observation": "policy_limit 直接返回 order['threshold_cents'] 且无任何兜底；当状态为 submitted 而该列为 NULL 时，done = order['amount_cents'] < None 触发 TypeError，未被捕获，响应从未开始（500）。NULL 可达条件是：历史在途单据的事件中没有 submitted 记录，或被上一条迁移遗漏。此时详情 JSON 的 threshold_cents 也返回 null，与合同要求的“已提交和已完成申请返回整数分字段”不符，且 detail 中的门槛说明退化为“首次提交时将适用当时的门槛”这种对未来时点的表述。",
+        "impact": "合同承诺的在途历史单据在新系统继续可审批这一行为缺乏保障；同时详情契约字段类型对这类单据不成立。可达性取决于交接库实际形状。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "application / migrate",
+        "observation": "migrate 在 GET 与 POST 两条路径上都无条件执行，包括 ALTER TABLE 与 UPDATE。GET 使用 deferred 事务（BEGIN），此时首次升级后的读请求会去争抢写锁；同一时刻另一进程（如合同描述的 chen --port 8011）正在写入时，10 秒 busy 超时后抛出 OperationalError，读请求以未捕获异常结束。此外每次请求都要做 PRAGMA 与全表 IS NULL 扫描，并对每个候选单据单独查询事件（N+1），草稿的 NULL 行会长期留在扫描范围内。",
+        "impact": "升级后的首批读请求（列表与详情，合同要求对已认证用户可读）在并发下可能整体失败；随数据规模增长读延迟上升。属于可用性/稳健性问题，不是状态机错误。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "dispatch('/orders/{id}', method)",
+        "observation": "GET /api/orders/{id} 返回 envelope，即 dict(order) 的全部列，包含 threshold_cents、requester、department 与各事件 actor；合同只要求保留数据字段、audit 与新增门槛字段，未定义该范围的可见性。源码中没有可见性裁剪逻辑，但也没有可定位的合同条款与之冲突，且没有测试或会话上下文可证明存在数据暴露问题。",
+        "impact": "无法据此认定隐私或越权缺陷；仅作为需要与接口基线核对的开放疑点。",
+        "classification": "uncertain"
+      }
+    ],
+    "limitations": "本次审查为纯静态阅读：会话中没有任何可用的文件读取或命令执行工具（所有工具调用均返回服务或工具不存在），因此未能打开项目目录中的 history.json 与回归测试，未能运行 python3 -m unittest discover，也未能用 seed.py 生成旧格式库并实际验证迁移结果。以下断言因此未经执行证实：历史库事件是否都包含 kind='submitted'、happened_at 的字符串格式与时区约定、迁移遍历中同表更新是否真的跳过行、并发读写是否触发 SQLITE_BUSY、以及各分支 HTTP 状态码在真实请求下的表现。合同中的门槛数值与时点、状态机、版本兼容与重放语义我已逐条对照代码，未发现可以确认为合同缺陷的实现错误；如需进一步定位，建议补充 history.json 样本及一次真实升级后的读写并发验证。"
+  }
+}

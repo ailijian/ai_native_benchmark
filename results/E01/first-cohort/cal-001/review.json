@@ -1,0 +1,43 @@
+{
+  "attempt": 2,
+  "review_protocol": "E01-Review/1.0",
+  "agent": "Qoder CN",
+  "requested_effort": "medium",
+  "actual_effort": null,
+  "cli": "1.1.98",
+  "model": "Qwen3.8-Flash",
+  "same_model_family_as_generator": true,
+  "started_utc": "2026-11-28T15:22:56.343192+00:00",
+  "seconds": 300,
+  "exit": -9,
+  "time_source": "native terminal duration or enforced 300s timeout; start from events file creation",
+  "native": {
+    "model": "Qwen3.8-Flash",
+    "session_sha256": "e4e3bf0ba680b3da01f2dcd16dccf475c38b89e5b8aefb5cd0f6514077f8a15b",
+    "native_tools": [
+      "mcp_call",
+      "mcp_get",
+      "mcp_list"
+    ],
+    "final_credits": null,
+    "message_credits": 0.509193964,
+    "metered_messages": 3,
+    "terminal_error": false,
+    "model_usage_keys": [],
+    "tokens": {}
+  },
+  "tool_attempts": {
+    "mcp__filesystem__execute": 1,
+    "mcp_list": 2
+  },
+  "candidate_tools_available": 0,
+  "status": "incomplete",
+  "request_sha256": "d57bf224b90dd2a9dd614a9f875f6d25d0c5a9afe9e73fb4e31c5b39cba12bfd",
+  "sources": {
+    "preview.py": "c5e5c99a418efbcb6f94e35db88e007ab5a5f88a1a4d4917271d1e29e17ce956",
+    "procurement.py": "db2e4bb452b5f69102531d8e811973db662b1120370b2f14bd2f22f93b44d9c2",
+    "seed.py": "9e768c62e2afce69022837c421c6fa550fba62b9f7c87df016157b6d4b952d92"
+  },
+  "final_answer": "",
+  "parsed": null
+}

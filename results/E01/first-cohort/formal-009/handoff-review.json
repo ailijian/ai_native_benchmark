@@ -1,0 +1,59 @@
+{
+  "seconds": 0.203,
+  "exit": 0,
+  "evidence": {
+    "shipped_database_sha256": "fef404cd629e4ed4ca179c22cb0b5a1b799ae97c221457d9e6fa730088d9f1b1",
+    "original_table_counts": {
+      "users": 8,
+      "roles": 7,
+      "orders": 9,
+      "events": 21,
+      "order_versions": 12,
+      "operations": 0
+    },
+    "original_columns_equal_before_open": {
+      "users": true,
+      "roles": true,
+      "orders": true,
+      "events": true,
+      "order_versions": true,
+      "operations": true
+    },
+    "original_columns_equal_after_reopen": {
+      "users": true,
+      "roles": true,
+      "orders": true,
+      "events": true,
+      "order_versions": true,
+      "operations": true
+    },
+    "existing_non_draft_thresholds_on_two_opens": [
+      true,
+      true
+    ],
+    "concurrent_first_open_observations": [
+      {
+        "workers": [
+          "pass",
+          "pass"
+        ],
+        "subsequent_open": "pass"
+      },
+      {
+        "workers": [
+          "OperationalError: database is locked",
+          "pass"
+        ],
+        "subsequent_open": "pass"
+      },
+      {
+        "workers": [
+          "pass",
+          "pass"
+        ],
+        "subsequent_open": "pass"
+      }
+    ]
+  },
+  "diagnostic": null
+}

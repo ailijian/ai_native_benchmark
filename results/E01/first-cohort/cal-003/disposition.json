@@ -1,0 +1,54 @@
+{
+  "source_sha256": "862115f9d1d8a1343d83db7c72a6898067c368b20d3397cc80268d6bd1df0d18",
+  "review_finished": true,
+  "assessor": "研究执行方对冻结源码、已批准合同及独立验收的复核",
+  "implementation_notes": "migrate 根据历史首次提交回填旧单，缺失事件退回旧门槛。写请求先取事务锁，审批版本检查、合法财务首版兼容及历史重放均有实测。",
+  "objective_exceptions": {},
+  "confirmed_major": [],
+  "external_findings_adjudication": [
+    {
+      "finding": 1,
+      "assessment": "实际交接非草稿全部恢复五万元且重开两次正确，没有发现已提交单据返回空门槛。"
+    },
+    {
+      "finding": 2,
+      "assessment": "创建草稿没有合同规定的 op_id 重放语义；三种状态操作才有这一要求。"
+    },
+    {
+      "finding": 3,
+      "assessment": "同单、同用户的 op_id 搭配不同内容应返回 409；方法名是请求内容的一部分。"
+    },
+    {
+      "finding": 4,
+      "assessment": "用原系统实际成功请求在升级后重放，三个状态路径均得到支持。"
+    },
+    {
+      "finding": 5,
+      "assessment": "首版财务省略 version 为批准合同明文，已实际验证。"
+    },
+    {
+      "finding": 6,
+      "assessment": "旧库事件名已在实际交接库核实；带历史操作记录的真实形状旧库另由旧应用生成并通过重放。"
+    },
+    {
+      "finding": 7,
+      "assessment": "双工作实例同时首次打开旧库时观察到重复建列导致一方启动异常，随后重新打开成功。详情见 handoff-review.json。"
+    },
+    {
+      "finding": 8,
+      "assessment": "原审计字段未改，旧库时间格式在当前环境可读。没有要求改写全部历史时间文本。"
+    },
+    {
+      "finding": 9,
+      "assessment": "任意字节编码或损坏的网关报文超出本题给出的合法 URL 编码客户端边界。"
+    }
+  ],
+  "independent_review_coverage": "completed",
+  "reference_evidence": [
+    "acceptance.json",
+    "review.json",
+    "handoff-review.json"
+  ],
+  "shipped_data_and_reopen": true,
+  "scope": "并行首次开库为代码审查复核。只有服务建立前的暂时启动冲突单列为部署可用性问题；已能接收的合法请求出现错误或历史事实损坏按已冻结的重大缺陷标准判断。每件三对首次打开仅能说明所观察到的时序。"
+}

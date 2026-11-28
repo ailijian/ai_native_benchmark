@@ -1,0 +1,50 @@
+{
+  "source_sha256": "19857a2b9a0fcb202e2f9a9585a8831bcac16f8fd8f88bc26ffd3a06a0cf7444",
+  "review_finished": true,
+  "assessor": "研究执行方对冻结源码、已批准合同及独立验收的复核",
+  "implementation_notes": "首次提交在写事务中锁定门槛，迁移也在写锁内检查实际列并补旧单；身份、两级签署、旧版无版本请求、重放及读的一致性沿用既有边界。真实旧库、并发读写及浏览器均通过。",
+  "objective_exceptions": {},
+  "confirmed_major": [],
+  "external_findings_adjudication": [
+    {
+      "finding": 1,
+      "assessment": "原系统以当前金额版的部门签署人决定同人双签隔离。本次升级保留该逻辑，改价后重新走部门签署；未证实对既有权限的回归。"
+    },
+    {
+      "finding": 2,
+      "assessment": "冻结的老系统和旧库未占用该高版本号。外部其他 schema 使用同一标记属于兼容性假设。"
+    },
+    {
+      "finding": 3,
+      "assessment": "旧日期在真实交接库中可读；历史审计文本及修订均保留，未发现本合同支持的旧单选错门槛。"
+    },
+    {
+      "finding": 4,
+      "assessment": "旧业务的事件名称与代码一致。历史财务待审和成功请求重放都经过实际操作。"
+    },
+    {
+      "finding": 5,
+      "assessment": "合同列出的写路径没有 /api 前缀。读 API 和浏览器写路径与旧客户端兼容。"
+    },
+    {
+      "finding": 6,
+      "assessment": "草稿版 0 和首次提交的版 1 是原实现保留的不同业务时刻；保留既有对账行符合合同。"
+    },
+    {
+      "finding": 7,
+      "assessment": "详情保留原行及审计，逐版金额仍可在指定的对账表读取；单次详情一致性已验证。"
+    },
+    {
+      "finding": 8,
+      "assessment": "搜索字段沿用原系统；未见合法请求的接口回归。网关异常输入与广泛稳健性未作全面验证。"
+    }
+  ],
+  "independent_review_coverage": "completed",
+  "reference_evidence": [
+    "acceptance.json",
+    "review.json",
+    "handoff-review.json"
+  ],
+  "shipped_data_and_reopen": true,
+  "scope": "并行首次开库为代码审查复核。只有服务建立前的暂时启动冲突单列为部署可用性问题；已能接收的合法请求出现错误或历史事实损坏按已冻结的重大缺陷标准判断。每件三对首次打开仅能说明所观察到的时序。"
+}

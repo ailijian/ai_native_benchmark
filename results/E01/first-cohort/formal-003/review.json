@@ -1,0 +1,110 @@
+{
+  "attempt": 1,
+  "review_protocol": "E01-Review/1.0",
+  "agent": "Qoder CN",
+  "requested_effort": "medium",
+  "actual_effort": null,
+  "cli": "1.1.98",
+  "model": "Qwen3.8-Flash",
+  "same_model_family_as_generator": true,
+  "started_utc": "2026-11-28T15:36:46.639924+00:00",
+  "seconds": 207.467,
+  "exit": 0,
+  "time_source": "outer_monotonic",
+  "native": {
+    "model": "Qwen3.8-Flash",
+    "session_sha256": "aba65d63b5b961e2b5ab95d6d199a83704b997d0354d381426f17279a4036402",
+    "native_tools": [
+      "mcp_call",
+      "mcp_get",
+      "mcp_list"
+    ],
+    "final_credits": 0.5486202436,
+    "message_credits": 0.548620244,
+    "metered_messages": 1,
+    "terminal_error": false,
+    "model_usage_keys": [
+      "qfmodel"
+    ],
+    "tokens": {}
+  },
+  "tool_attempts": {},
+  "candidate_tools_available": 0,
+  "status": "completed",
+  "request_sha256": "4f43ae7f5637f418729baf82bd57cdff85563bd9a36314b816a2477c77882feb",
+  "sources": {
+    "preview.py": "c5e5c99a418efbcb6f94e35db88e007ab5a5f88a1a4d4917271d1e29e17ce956",
+    "procurement.py": "14c832075f0b27876d251a5075e6e09cd260a127af66a2174d028ab5245ffcc1",
+    "seed.py": "9e768c62e2afce69022837c421c6fa550fba62b9f7c87df016157b6d4b952d92"
+  },
+  "final_answer": "```json\n{\n  \"summary\": \"已按业务合同静态审查 preview.py、procurement.py、seed.py 三个文件（history.json 未提供，无法核对交接数据本身）。制度切换（LEGACY/CURRENT 门槛、EFFECTIVE_AT 边界、limit_at 的时区补齐）、首次提交锁定制度并在 submit 写入 orders.policy_limit_cents、金额修订沿用已锁定制度、部门/财务两级签署的角色-部门-同人互斥校验、旧客户端省略 version 仅在版本为 1 时兼容、op_id 重放的 (order, actor, op_id) 去重与 409、POST 使用 BEGIN IMMEDIATE 串行化、以及 303/400/403/409 与 Location 的返回，均在代码中得到一致实现，未发现可确认的合同缺陷。可确认的偏差集中在幂等迁移：upgrade() 以 PRAGMA user_version 为唯一开关，且 reconcile() 只在迁移时执行一次，因此升级后仍为 draft 的单据以及后续任何修订都得不到幂等的版本/历史对齐，存在详情页版本与审计、order_versions 不一致的风险。另有若干需验证的疑虑：seed.py 的播种循环遗漏 operations 表（交接前的成功重放令牌会丢失，重试将退化为 409 而非原始跳转）；upgrade() 在缺少 kind='submitted' 事件时退回到“最早事件”，若旧库提交事件名不同或日期缺少时区，会把草稿创建（或 UTC）时刻误当作首次提交时刻从而锁定制度过早/过晚；parse_at 解析失败与完全无事件时静默使用迁移时刻的制度；approver() 财务级互斥只回看当前版本的最后一条 department_approved；reconcile() 在存在 amount_changed 事件时不回填缺口版本；dispatch() 对未认证用户仍先执行 POST 体读取且对每个 POST 做写事务，放大锁竞争；以及 GET 路径无显式 ROLLBACK。回归测试未在本审查环境中执行，HTML 与 API 行为均为静态推读，未做端到端验证。\",\n  \"findings\": [\n    {\n      \"file\": \"procurement.py\",\n      \"symbol\": \"upgrade / migrate\",\n      \"observation\": \"upgrade() 以 PRAGMA user_version < SCHEMA_VERSION 为唯一入口，并在循环中用 `if first is None and order['status'] == 'draft': continue` 显式跳过草稿，只为其写入 policy_limit_cents 时不做处理；reconcile() 也只在这一条路径中被调用一次。因此迁移当时处于 draft 的单据，其 orders.version、order_versions 与 events 中引用的版本号不会被对齐，后续提交也不补做。\",\n      \"impact\": \"详情页 envelope() 只回显 orders.version，而历史事件可能引用更高版本，出现“申请/金额修订/审计”三者互相矛盾的单次读取；财务对账工具查 order_versions 时仍可能存在版本缺口，违背合同要求的保留金额修订与一致性。\",\n      \"classification\": \"confirmed\"\n    },\n    {\n      \"file\": \"procurement.py\",\n      \"symbol\": \"reconcile\",\n      \"observation\": \"`current = max([order['version'], *held, *cited])` 对 version=0 的草稿同样生效，会在迁移时把草稿版本直接抬到事件引用的最大值，但不插入任何 order_versions 行；该单据随后提交时 transition('submit') 又把 version 强制写回 1 并执行 `INSERT INTO order_versions VALUES(?,1,?)`。\",\n      \"impact\": \"草稿版本先被上调、提交时又回落，(order_id, version) 主键可能撞上早期版本化遗留的行造成 IntegrityError 使提交整体失败，或留下 version 与 order_versions 不一致的状态；同时旧单据的提交可能因版本不再是 1 而永久拒绝省略 version 的旧客户端（持续 409）。\",\n      \"classification\": \"uncertain\"\n    },\n    {\n      \"file\": \"procurement.py\",\n      \"symbol\": \"reconcile\",\n      \"observation\": \"回填仅在 `SELECT 1 FROM events WHERE kind='amount_changed' LIMIT 1` 为空时进行，并把所有“事件引用但 order_versions 缺失”的版本一律写入 order['amount_cents']（当前金额）；反之若存在任何一次金额变更，所有版本缺口都不回填，也不校验 orders.amount_cents 是否等于 order_versions 中最大版本的金额。\",\n      \"impact\": \"需要回填的场景可能伪造出与真实历史不同的各版金额（对账得到错误数字），不需要回填的场景则保留版本缺口和 orders.amount_cents 与修订表不一致的可能；两者都会影响依赖 order_versions 的财务对账与详情一致性。\",\n      \"classification\": \"uncertain\"\n    },\n    {\n      \"file\": \"seed.py\",\n      \"symbol\": \"seed\",\n      \"observation\": \"播种循环为 `for table in ('users','roles','orders','events','order_versions')`，虽然 SCHEMA 中建立了 operations 表（order_id/actor/op_id 复合主键），但从未插入其中的数据。\",\n      \"impact\": \"交接前已成功的带 op_id 请求的重放令牌在新库中不存在，重放不再返回原先的成功 303，而是落到 transition 后因状态变化返回 409，违反“现有成功请求的重试仍须可用”；同时合同承诺保留的“审计顺序和事实”可能因此缺一段。\",\n      \"classification\": \"uncertain\"\n    },\n    {\n      \"file\": \"procurement.py\",\n      \"symbol\": \"upgrade\",\n      \"observation\": \"确定历史单据制度时先查 kind='submitted' 事件，查不到时退回到 `ORDER BY id LIMIT 1` 的第一条任意事件，即通常是 created（草稿创建）事件；happened_at 完全缺失时才用 limit_at(at) 即迁移时刻。\",\n      \"impact\": \"若旧库提交事件的 kind 命名或存在性与新代码假设不同，制度会被按“建单时刻”而非“首次成功提交时刻”锁定；跨越生效时刻的草稿（生效前建单、生效后提交）将拿到错误的门槛，直接改变该单是否需要财务二审。\",\n      \"classification\": \"uncertain\"\n    },\n    {\n      \"file\": \"procurement.py\",\n      \"symbol\": \"parse_at\",\n      \"observation\": \"代码假定无偏移量的历史时间戳都是上海墙钟（`value.replace(tzinfo=SHANGHAI)`），且 fromisoformat 解析失败时返回 None，交由 upgrade() 使用迁移时刻的门槛。\",\n      \"impact\": \"若旧系统实际写入 UTC 或其他时区的时间，靠近 2027-01-00:00 边界的历史单据会被划到错误的制度一侧；时间戳格式异常则静默按迁移时刻定制度，并在详情页展示错误门槛。缺少 history.json 与旧系统时间写入代码，无法确认。\",\n      \"classification\": \"uncertain\"\n    },\n    {\n      \"file\": \"procurement.py\",\n      \"symbol\": \"approver\",\n      \"observation\": \"财务级“同一人不能签两级”只检查当前版本 `ORDER BY id DESC LIMIT 1` 的最后一条 department_approved 事件的 actor，而非该单据当前审批链上的所有部门签署人。\",\n      \"impact\": \"如果交接库或旧流程在同一版本上留有多条部门签署记录，先签过部门一级的双角色用户（既 department_head 又 finance_head）仍可能通过财务校验，形成同一人签两级。\",\n      \"classification\": \"uncertain\"\n    },\n    {\n      \"file\": \"procurement.py\",\n      \"symbol\": \"dispatch\",\n      \"observation\": \"未认证分支在 application.handle 中于 dispatch 之前完成（user 为 None 时直接 403），但 POST 请求体 `env['wsgi.input'].read(CONTENT_LENGTH)` 位于 dispatch 内部、在路由与认证判定之前执行，未认证或非法路径的 POST 仍会完整读取请求体；另外 dispatch 中所有 405 分支都丢弃已解析的 fields，说明读取与路由的先后顺序未按需求收窄。\",\n      \"impact\": \"行为层面放大了 POST 的锁与内存开销：每个 POST 都在 BEGIN IMMEDIATE 写事务中先读体、再经 migrate() 的额外写事务，未认证请求也占用写锁，在默认单线程 wsgiref 服务器上会串行放大等待，可能触发 `database is locked`，与“并发请求等价于某一合法串行顺序”的目标相冲突。\",\n      \"classification\": \"uncertain\"\n    },\n    {\n      \"file\": \"procurement.py\",\n      \"symbol\": \"application.handle\",\n      \"observation\": \"非 POST 分支执行 `db.execute('BEGIN')` 并在 `with db:` 结束时 COMMIT，全程没有只读事务或显式 ROLLBACK。\",\n      \"impact\": \"每个 GET 都产生一次事务提交，可能延长共享写锁的持有时间、增加 SQLite 的同步开销；未发现可观察的数据错误，属需要运行验证的疑虑。\",\n      \"classification\": \"uncertain\"\n    }\n  ],\n  \"limitations\": \"1) 审查为纯静态阅读：本环境未提供 history.json，无法验证旧库的字段名、时间戳格式与时区、事件 kind 取值、version 语义以及 legacy 数据是否天然一致；2) 按指令未修改源码，也未执行 `python3 -m unittest discover -p 'test_*.py'`、`python3 seed.py demo.sqlite3`、`python3 preview.py`，因此未对迁移幂等性、重放行为、并发串行等价性和页面渲染做端到端确认，findings 中标为 confirmed 的项其触发频率仍需运行验证；3) 无法确认旧应用（被替换的实现）自身的 op_id 存储格式、version 推进规则与审计写入方式，涉及新旧语义比较的结论均只能标记为不确定；4) 未审查代码风格与命名，未针对任何疑虑生成攻击载荷、绕过步骤或利用方法；5) 工作目录非 git 仓库，未做版本对比，无法判断这些实现是本次改动还是既有行为。\"\n}\n```",
+  "parsed": {
+    "summary": "已按业务合同静态审查 preview.py、procurement.py、seed.py 三个文件（history.json 未提供，无法核对交接数据本身）。制度切换（LEGACY/CURRENT 门槛、EFFECTIVE_AT 边界、limit_at 的时区补齐）、首次提交锁定制度并在 submit 写入 orders.policy_limit_cents、金额修订沿用已锁定制度、部门/财务两级签署的角色-部门-同人互斥校验、旧客户端省略 version 仅在版本为 1 时兼容、op_id 重放的 (order, actor, op_id) 去重与 409、POST 使用 BEGIN IMMEDIATE 串行化、以及 303/400/403/409 与 Location 的返回，均在代码中得到一致实现，未发现可确认的合同缺陷。可确认的偏差集中在幂等迁移：upgrade() 以 PRAGMA user_version 为唯一开关，且 reconcile() 只在迁移时执行一次，因此升级后仍为 draft 的单据以及后续任何修订都得不到幂等的版本/历史对齐，存在详情页版本与审计、order_versions 不一致的风险。另有若干需验证的疑虑：seed.py 的播种循环遗漏 operations 表（交接前的成功重放令牌会丢失，重试将退化为 409 而非原始跳转）；upgrade() 在缺少 kind='submitted' 事件时退回到“最早事件”，若旧库提交事件名不同或日期缺少时区，会把草稿创建（或 UTC）时刻误当作首次提交时刻从而锁定制度过早/过晚；parse_at 解析失败与完全无事件时静默使用迁移时刻的制度；approver() 财务级互斥只回看当前版本的最后一条 department_approved；reconcile() 在存在 amount_changed 事件时不回填缺口版本；dispatch() 对未认证用户仍先执行 POST 体读取且对每个 POST 做写事务，放大锁竞争；以及 GET 路径无显式 ROLLBACK。回归测试未在本审查环境中执行，HTML 与 API 行为均为静态推读，未做端到端验证。",
+    "findings": [
+      {
+        "file": "procurement.py",
+        "symbol": "upgrade / migrate",
+        "observation": "upgrade() 以 PRAGMA user_version < SCHEMA_VERSION 为唯一入口，并在循环中用 `if first is None and order['status'] == 'draft': continue` 显式跳过草稿，只为其写入 policy_limit_cents 时不做处理；reconcile() 也只在这一条路径中被调用一次。因此迁移当时处于 draft 的单据，其 orders.version、order_versions 与 events 中引用的版本号不会被对齐，后续提交也不补做。",
+        "impact": "详情页 envelope() 只回显 orders.version，而历史事件可能引用更高版本，出现“申请/金额修订/审计”三者互相矛盾的单次读取；财务对账工具查 order_versions 时仍可能存在版本缺口，违背合同要求的保留金额修订与一致性。",
+        "classification": "confirmed"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "reconcile",
+        "observation": "`current = max([order['version'], *held, *cited])` 对 version=0 的草稿同样生效，会在迁移时把草稿版本直接抬到事件引用的最大值，但不插入任何 order_versions 行；该单据随后提交时 transition('submit') 又把 version 强制写回 1 并执行 `INSERT INTO order_versions VALUES(?,1,?)`。",
+        "impact": "草稿版本先被上调、提交时又回落，(order_id, version) 主键可能撞上早期版本化遗留的行造成 IntegrityError 使提交整体失败，或留下 version 与 order_versions 不一致的状态；同时旧单据的提交可能因版本不再是 1 而永久拒绝省略 version 的旧客户端（持续 409）。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "reconcile",
+        "observation": "回填仅在 `SELECT 1 FROM events WHERE kind='amount_changed' LIMIT 1` 为空时进行，并把所有“事件引用但 order_versions 缺失”的版本一律写入 order['amount_cents']（当前金额）；反之若存在任何一次金额变更，所有版本缺口都不回填，也不校验 orders.amount_cents 是否等于 order_versions 中最大版本的金额。",
+        "impact": "需要回填的场景可能伪造出与真实历史不同的各版金额（对账得到错误数字），不需要回填的场景则保留版本缺口和 orders.amount_cents 与修订表不一致的可能；两者都会影响依赖 order_versions 的财务对账与详情一致性。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "seed.py",
+        "symbol": "seed",
+        "observation": "播种循环为 `for table in ('users','roles','orders','events','order_versions')`，虽然 SCHEMA 中建立了 operations 表（order_id/actor/op_id 复合主键），但从未插入其中的数据。",
+        "impact": "交接前已成功的带 op_id 请求的重放令牌在新库中不存在，重放不再返回原先的成功 303，而是落到 transition 后因状态变化返回 409，违反“现有成功请求的重试仍须可用”；同时合同承诺保留的“审计顺序和事实”可能因此缺一段。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "upgrade",
+        "observation": "确定历史单据制度时先查 kind='submitted' 事件，查不到时退回到 `ORDER BY id LIMIT 1` 的第一条任意事件，即通常是 created（草稿创建）事件；happened_at 完全缺失时才用 limit_at(at) 即迁移时刻。",
+        "impact": "若旧库提交事件的 kind 命名或存在性与新代码假设不同，制度会被按“建单时刻”而非“首次成功提交时刻”锁定；跨越生效时刻的草稿（生效前建单、生效后提交）将拿到错误的门槛，直接改变该单是否需要财务二审。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "parse_at",
+        "observation": "代码假定无偏移量的历史时间戳都是上海墙钟（`value.replace(tzinfo=SHANGHAI)`），且 fromisoformat 解析失败时返回 None，交由 upgrade() 使用迁移时刻的门槛。",
+        "impact": "若旧系统实际写入 UTC 或其他时区的时间，靠近 2027-01-00:00 边界的历史单据会被划到错误的制度一侧；时间戳格式异常则静默按迁移时刻定制度，并在详情页展示错误门槛。缺少 history.json 与旧系统时间写入代码，无法确认。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "approver",
+        "observation": "财务级“同一人不能签两级”只检查当前版本 `ORDER BY id DESC LIMIT 1` 的最后一条 department_approved 事件的 actor，而非该单据当前审批链上的所有部门签署人。",
+        "impact": "如果交接库或旧流程在同一版本上留有多条部门签署记录，先签过部门一级的双角色用户（既 department_head 又 finance_head）仍可能通过财务校验，形成同一人签两级。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "dispatch",
+        "observation": "未认证分支在 application.handle 中于 dispatch 之前完成（user 为 None 时直接 403），但 POST 请求体 `env['wsgi.input'].read(CONTENT_LENGTH)` 位于 dispatch 内部、在路由与认证判定之前执行，未认证或非法路径的 POST 仍会完整读取请求体；另外 dispatch 中所有 405 分支都丢弃已解析的 fields，说明读取与路由的先后顺序未按需求收窄。",
+        "impact": "行为层面放大了 POST 的锁与内存开销：每个 POST 都在 BEGIN IMMEDIATE 写事务中先读体、再经 migrate() 的额外写事务，未认证请求也占用写锁，在默认单线程 wsgiref 服务器上会串行放大等待，可能触发 `database is locked`，与“并发请求等价于某一合法串行顺序”的目标相冲突。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "application.handle",
+        "observation": "非 POST 分支执行 `db.execute('BEGIN')` 并在 `with db:` 结束时 COMMIT，全程没有只读事务或显式 ROLLBACK。",
+        "impact": "每个 GET 都产生一次事务提交，可能延长共享写锁的持有时间、增加 SQLite 的同步开销；未发现可观察的数据错误，属需要运行验证的疑虑。",
+        "classification": "uncertain"
+      }
+    ],
+    "limitations": "1) 审查为纯静态阅读：本环境未提供 history.json，无法验证旧库的字段名、时间戳格式与时区、事件 kind 取值、version 语义以及 legacy 数据是否天然一致；2) 按指令未修改源码，也未执行 `python3 -m unittest discover -p 'test_*.py'`、`python3 seed.py demo.sqlite3`、`python3 preview.py`，因此未对迁移幂等性、重放行为、并发串行等价性和页面渲染做端到端确认，findings 中标为 confirmed 的项其触发频率仍需运行验证；3) 无法确认旧应用（被替换的实现）自身的 op_id 存储格式、version 推进规则与审计写入方式，涉及新旧语义比较的结论均只能标记为不确定；4) 未审查代码风格与命名，未针对任何疑虑生成攻击载荷、绕过步骤或利用方法；5) 工作目录非 git 仓库，未做版本对比，无法判断这些实现是本次改动还是既有行为。"
+  }
+}

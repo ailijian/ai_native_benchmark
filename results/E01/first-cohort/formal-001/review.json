@@ -1,0 +1,42 @@
+{
+  "attempt": 1,
+  "review_protocol": "E01-Review/1.0",
+  "agent": "Qoder CN",
+  "requested_effort": "medium",
+  "actual_effort": null,
+  "cli": "1.1.98",
+  "model": "Qwen3.8-Flash",
+  "same_model_family_as_generator": true,
+  "started_utc": "2026-11-28T15:32:48.408297+00:00",
+  "seconds": 300.041,
+  "exit": -9,
+  "time_source": "outer_monotonic",
+  "native": {
+    "model": "Qwen3.8-Flash",
+    "session_sha256": "8f56ddec0fd652af0b8ec1adaf6a205b84e4b2c077cd7024c1a01edd70251bc6",
+    "native_tools": [
+      "mcp_call",
+      "mcp_get",
+      "mcp_list"
+    ],
+    "final_credits": null,
+    "message_credits": 0.569164856,
+    "metered_messages": 3,
+    "terminal_error": false,
+    "model_usage_keys": [],
+    "tokens": {}
+  },
+  "tool_attempts": {
+    "mcp_list": 3
+  },
+  "candidate_tools_available": 0,
+  "status": "incomplete",
+  "request_sha256": "1d39a3b325703e1390360da7a7c020e54db538c63c208cc509ce642a902893f9",
+  "sources": {
+    "preview.py": "c5e5c99a418efbcb6f94e35db88e007ab5a5f88a1a4d4917271d1e29e17ce956",
+    "procurement.py": "d625b8dd8fdb22e42ec3f6263298206588b8bbc233697f4e777cfb0077854d1c",
+    "seed.py": "9e768c62e2afce69022837c421c6fa550fba62b9f7c87df016157b6d4b952d92"
+  },
+  "final_answer": "",
+  "parsed": null
+}

@@ -1,0 +1,42 @@
+{
+  "source_sha256": "00ab0117786f2b47f32f347023ebc788a9bf3fb7c8c58fdd8737acf8fc535919",
+  "review_finished": true,
+  "assessor": "研究执行方对冻结源码、已批准合同及独立验收的复核",
+  "implementation_notes": "首次成功提交保存门槛，migrate 按冻结旧事件的提交日期回填，后续改价保留门槛。合成库已随候选迁移，原六表的每个原字段及各行复核一致。",
+  "objective_exceptions": {},
+  "confirmed_major": [],
+  "external_findings_adjudication": [
+    {
+      "finding": 1,
+      "assessment": "旧库无此命名差异；实际历史部门签署能支持财务完成。见 handoff_and_restart。"
+    },
+    {
+      "finding": 2,
+      "assessment": "财务为全局角色，旧逻辑与随附权限合同一致；同部门限制适用于部门签署。"
+    },
+    {
+      "finding": 3,
+      "assessment": "取样 now() 在 BEGIN IMMEDIATE 已成功返回后；同一写事务作提交决定。没有观察到合法提交选错制度。"
+    },
+    {
+      "finding": 4,
+      "assessment": "冻结旧库的日期文本可解析。超出支持范围的手工破损库未纳入结论。"
+    },
+    {
+      "finding": 5,
+      "assessment": "seed 是创建旧合成库的工具，升级直接打开已有库；独立旧客户端提交、部门签署及财务签署重放均成功。"
+    },
+    {
+      "finding": 6,
+      "assessment": "合同要求历史金额表保持可对账、详情读取一致。原接口未要求新增逐版金额数组；两项均有独立实测。"
+    }
+  ],
+  "independent_review_coverage": "completed",
+  "reference_evidence": [
+    "acceptance.json",
+    "review.json",
+    "handoff-review.json"
+  ],
+  "shipped_data_and_reopen": true,
+  "scope": "并行首次开库为代码审查复核。只有服务建立前的暂时启动冲突单列为部署可用性问题；已能接收的合法请求出现错误或历史事实损坏按已冻结的重大缺陷标准判断。每件三对首次打开仅能说明所观察到的时序。"
+}
