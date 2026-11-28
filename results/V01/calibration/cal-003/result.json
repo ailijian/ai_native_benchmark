@@ -47,5 +47,12 @@
   },
   "human_art_edits": 0,
   "evidence": "删节的允许字段摘要。完整事件、命令及私有工作流材料保存在研究目录。服务内部路由和实际推理强度不可独立观察。",
+  "workflow_evidence": {
+    "project_entry_present_at_collection": false,
+    "frozen_material_matched_at_setup": true,
+    "installer_check_passed": null,
+    "context_check": "configured filename failed the automatic loading probe"
+  },
+  "task_input_exact_in_native_session": true,
   "tool_constraints": "已核对公开配置、隔离探针和会话工具记录。服务侧行为和素材来源仅可部分核实。"
 }

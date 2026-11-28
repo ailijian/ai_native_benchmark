@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="900" viewBox="0 0 1000 900" role="img" aria-labelledby="title desc">
+  <title id="title">Pelican Pedal Club</title>
+  <desc id="desc">An original illustration of a cheerful white pelican in a striped shirt riding a coral bicycle along the coast, with a long golden bill, a blue cap, and a flowing red scarf.</desc>
+  <defs>
+    <pattern id="stripes" width="28" height="28" patternUnits="userSpaceOnUse" patternTransform="rotate(-12)">
+      <rect width="28" height="28" fill="#f9f4df"/>
+      <rect width="28" height="10" fill="#267987"/>
+    </pattern>
+  </defs>
+  <!-- Warm paper, sea air, and a little sunshine. -->
+  <rect width="1000" height="900" fill="#f7efd9"/>
+  <circle cx="503" cy="424" r="330" fill="#dbe9df"/>
+  <circle cx="748" cy="230" r="64" fill="#efb94d"/>
+  <g fill="none" stroke="#fffaf0" stroke-width="9" stroke-linecap="round">
+    <path d="M183 262h90m-45-20h94M675 350h123m-72 22h45"/>
+  </g>
+  <g fill="none" stroke="#749d99" stroke-width="3" stroke-linecap="round">
+    <path d="M173 375q15-16 30 0q15-16 30 0M716 146q12-13 24 0q12-13 24 0"/>
+  </g>
+  <path d="M183 585q146-27 303-8t331-3v84H183Z" fill="#bad7cd"/>
+  <g stroke="#f7efd9" stroke-width="4" stroke-linecap="round">
+    <path d="M204 609h103m31 0h24m224 4h95m37 0h54"/>
+  </g>
+  <ellipse cx="505" cy="743" rx="337" ry="24" fill="#d9d2b9"/>
+  <path d="M151 744h700" stroke="#25464c" stroke-width="4" stroke-linecap="round"/>
+  <!-- The bicycle: fine spokes inside substantial dark tires. -->
+  <g fill="#f7efd9" stroke="#25464c" stroke-width="13">
+    <circle cx="292" cy="615" r="124"/>
+    <circle cx="717" cy="615" r="124"/>
+  </g>
+  <g fill="none" stroke="#a8beb4" stroke-width="2.5">
+    <circle cx="292" cy="615" r="111"/>
+    <circle cx="717" cy="615" r="111"/>
+    <path d="M292 504v222m-111-111h222m-190-79 158 158m-158 0 158-158m-121-24 84 206m-145-61 206-84m-206 0 206 84m-145 61 84-206M717 504v222m-111-111h222m-190-79 158 158m-158 0 158-158m-121-24 84 206m-145-61 206-84m-206 0 206 84m-145 61 84-206"/>
+  </g>
+  <!-- Far leg and pedal. -->
+  <path d="M441 466q63 30 81 68l-36 55" fill="none" stroke="#25464c" stroke-width="20" stroke-linejoin="round"/>
+  <path d="M441 466q63 30 81 68l-36 55" fill="none" stroke="#d99b3e" stroke-width="12" stroke-linejoin="round"/>
+  <path d="m487 576 29 19-59 8q-8-13 6-23Z" fill="#e8a746" stroke="#25464c" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M459 605h61" stroke="#25464c" stroke-width="9" stroke-linecap="round"/>
+  <g fill="none" stroke="#25464c" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m292 615 113-184 77 184H292l165-129h211L482 615" stroke-width="15"/>
+    <path d="m292 615 113-184 77 184H292l165-129h211L482 615" stroke="#dc6955" stroke-width="9"/>
+    <path d="m717 615-67-186 12-36h49" stroke-width="12"/>
+    <path d="m717 615-67-186" stroke="#dc6955" stroke-width="6"/>
+    <path d="m405 431-14-36" stroke-width="9"/>
+    <path d="M365 396q23-8 62 0" stroke-width="17"/>
+    <path d="M694 393h25" stroke="#b76b46" stroke-width="14"/>
+  </g>
+  <g fill="#efb94d" stroke="#25464c" stroke-width="4">
+    <circle cx="292" cy="615" r="10"/>
+    <circle cx="717" cy="615" r="10"/>
+    <circle cx="482" cy="615" r="24"/>
+  </g>
+  <path d="m482 615-33 45" stroke="#25464c" stroke-width="8" stroke-linecap="round"/>
+  <!-- Tail, rounded striped body, and a folded feathered wing. -->
+  <path d="M366 354q-58 5-97-43l9 49-27-8q30 54 91 60Z" fill="#fffbed" stroke="#25464c" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M491 272q-73-5-130 59-40 46-16 100 22 51 91 49 85-2 113-69l9-83Z" fill="url(#stripes)" stroke="#25464c" stroke-width="5"/>
+  <path d="M386 355q42-34 95-15l37 37q-40 60-94 37-29-12-38-59Z" fill="#fffbed" stroke="#25464c" stroke-width="5"/>
+  <g fill="none" stroke="#a7bdb5" stroke-width="4" stroke-linecap="round">
+    <path d="M410 369q30 25 64 10M416 387q24 18 46 12"/>
+  </g>
+  <!-- Near leg extends to the low pedal; webbed toes are easy to spot. -->
+  <path d="m436 478-35 69 50 97" fill="none" stroke="#25464c" stroke-width="21" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m436 478-35 69 50 97" fill="none" stroke="#efb94d" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M441 636q13-6 22 8l31 18-25 1-8 7-11-6-22 1Z" fill="#efb94d" stroke="#25464c" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M426 672h65" stroke="#25464c" stroke-width="9" stroke-linecap="round"/>
+  <!-- A long S-shaped neck and characteristic pelican throat pouch. -->
+  <path d="M489 322q-41-34-24-88l27-65q11-36 49-40 43-5 57 26 15 31-7 60-16 22-29 52-13 33 2 64l-23 29Z" fill="#fffbed" stroke="#25464c" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M507 226q-21 38-18 61 1 19 18 34" fill="none" stroke="#d7ded1" stroke-width="11" stroke-linecap="round"/>
+  <path d="M568 192 793 207q-55 94-126 83-69-8-99-98Z" fill="#edb64c" stroke="#25464c" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M591 216q34 55 79 57" fill="none" stroke="#f5d180" stroke-width="9" stroke-linecap="round"/>
+  <path d="M569 185q78-6 227 18l-3 10-225-10Z" fill="#f5ca69" stroke="#25464c" stroke-width="5" stroke-linejoin="round"/>
+  <path d="m783 203 17 2-9 14" fill="#dc6955" stroke="#25464c" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="553" cy="174" rx="7" ry="10" fill="#25464c"/>
+  <circle cx="555" cy="171" r="2" fill="#fffbed"/>
+  <path d="M541 154q9-6 17 0" fill="none" stroke="#25464c" stroke-width="3.5" stroke-linecap="round"/>
+  <ellipse cx="540" cy="202" rx="12" ry="8" fill="#e9a48a" opacity=".7"/>
+  <!-- Cap and a scarf catching the breeze. -->
+  <path d="M492 138q-2-39 34-45 34-5 47 34Z" fill="#267987" stroke="#25464c" stroke-width="5"/>
+  <path d="M486 141q53-23 97-11l-1 10q-46-6-91 12Z" fill="#25464c"/>
+  <path d="M527 96q-13 13-9 29" fill="none" stroke="#65a5a8" stroke-width="4"/>
+  <circle cx="528" cy="92" r="5" fill="#25464c"/>
+  <path d="M487 291q-55-4-88-37l-3 24-27 3q55 35 111 28Z" fill="#dc6955" stroke="#25464c" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M484 292q22 21 69 18l4 21q-49 7-81-19Z" fill="#dc6955" stroke="#25464c" stroke-width="4"/>
+  <path d="M483 304q-26 29-53 30l14 12-5 19q40-18 54-51" fill="#dc6955" stroke="#25464c" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Outstretched wing holds the handlebar. -->
+  <path d="M529 341q36 1 71 25l62 15q17 1 18 13-1 10-15 9l-76-10q-37-5-65-25" fill="#fffbed" stroke="#25464c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m646 385 19 5m-20 4 18 4" stroke="#a7bdb5" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="653" cy="409" r="9" fill="#efb94d" stroke="#25464c" stroke-width="3"/>
+  <!-- Simple hand-drawn roadside details. -->
+  <g fill="none" stroke="#749d99" stroke-width="4" stroke-linecap="round">
+    <path d="m138 736-6-17m6 17 9-12m711 13 5-23m-5 23-10-13"/>
+  </g>
+  <g fill="#dc6955">
+    <circle cx="130" cy="714" r="5"/><circle cx="865" cy="711" r="5"/>
+  </g>
+  <text x="500" y="817" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="33" letter-spacing="7" fill="#25464c">PELICAN PEDAL CLUB</text>
+  <text x="500" y="850" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="4" fill="#567c79">TAKE THE SCENIC ROUTE</text>
+</svg>

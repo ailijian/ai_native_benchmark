@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480">
+  <title>Pelican riding a bicycle</title>
+
+  <!-- sky -->
+  <rect width="640" height="480" fill="#eaf6fb"/>
+  <!-- sun -->
+  <circle cx="560" cy="80" r="38" fill="#ffd97a"/>
+  <!-- ground -->
+  <rect y="432" width="640" height="48" fill="#9ec98a"/>
+  <line x1="0" y1="432" x2="640" y2="432" stroke="#6f9a5e" stroke-width="4"/>
+
+  <!-- far leg, behind frame -->
+  <path d="M 288 205 Q 302 268 292 322" stroke="#d98f1f" stroke-width="11" fill="none" stroke-linecap="round"/>
+  <!-- ============ BICYCLE ============ -->
+  <g stroke="#2f3b52" stroke-width="7" fill="none" stroke-linecap="round">
+    <!-- rear wheel -->
+    <circle cx="170" cy="360" r="68" stroke-width="8"/>
+    <!-- front wheel -->
+    <circle cx="470" cy="360" r="68" stroke-width="8"/>
+    <!-- spokes rear -->
+    <g stroke-width="2.5" stroke="#8a97ad">
+      <line x1="170" y1="292" x2="170" y2="428"/>
+      <line x1="102" y1="360" x2="238" y2="360"/>
+      <line x1="122" y1="312" x2="218" y2="408"/>
+      <line x1="218" y1="312" x2="122" y2="408"/>
+      <line x1="470" y1="292" x2="470" y2="428"/>
+      <line x1="402" y1="360" x2="538" y2="360"/>
+      <line x1="422" y1="312" x2="518" y2="408"/>
+      <line x1="518" y1="312" x2="422" y2="408"/>
+    </g>
+    <!-- hubs -->
+    <circle cx="170" cy="360" r="6" fill="#2f3b52"/>
+    <circle cx="470" cy="360" r="6" fill="#2f3b52"/>
+
+    <!-- frame: rear hub -> seat cluster (270,250) -->
+    <line x1="170" y1="360" x2="270" y2="250"/>
+    <!-- seat stays: rear hub -> seat post top -->
+    <line x1="170" y1="360" x2="262" y2="238"/>
+    <!-- seat tube -->
+    <!-- down tube: bottom bracket (310,360) -> seat cluster -->
+    <line x1="310" y1="360" x2="270" y2="250"/>
+    <!-- top tube -> head tube -->
+    <line x1="270" y1="250" x2="418" y2="232"/>
+    <!-- head tube / fork -->
+    <line x1="418" y1="232" x2="432" y2="278"/>
+    <line x1="432" y1="278" x2="470" y2="360"/>
+    <!-- chain stay: rear hub -> bottom bracket -->
+    <line x1="170" y1="360" x2="310" y2="360"/>
+    <!-- seat post -->
+    <line x1="270" y1="252" x2="262" y2="238"/>
+  </g>
+
+  <!-- handlebars -->
+  <g stroke="#2f3b52" stroke-width="7" fill="none" stroke-linecap="round">
+    <line x1="418" y1="232" x2="414" y2="206"/>
+    <path d="M 396 204 Q 414 192 432 202"/>
+  </g>
+
+  <!-- saddle -->
+  <path d="M 234 236 Q 258 226 286 234 Q 262 244 234 236 Z" fill="#2f3b52"/>
+
+  <!-- crank + pedals -->
+  <circle cx="310" cy="360" r="14" fill="none" stroke="#2f3b52" stroke-width="6"/>
+  <line x1="310" y1="360" x2="336" y2="386" stroke="#2f3b52" stroke-width="7" stroke-linecap="round"/>
+  <line x1="336" y1="386" x2="356" y2="386" stroke="#1d2536" stroke-width="8" stroke-linecap="round"/>
+  <line x1="310" y1="360" x2="286" y2="332" stroke="#2f3b52" stroke-width="7" stroke-linecap="round"/>
+  <line x1="286" y1="332" x2="306" y2="332" stroke="#1d2536" stroke-width="8" stroke-linecap="round"/>
+  <path d="M 282 326 L 306 328 L 294 338 Z" fill="#d98f1f"/>
+
+  <!-- chain (simplified) -->
+  <path d="M 170 353 L 306 348 M 170 367 L 306 372" stroke="#66707f" stroke-width="2.5"/>
+
+  <!-- ============ PELICAN ============ -->
+  <!-- legs: thigh from body to pedal -->
+  <g stroke="#f0a832" stroke-width="12" fill="none" stroke-linecap="round">
+    <path d="M 300 200 Q 330 300 346 380"/>
+  </g>
+  <!-- webbed foot on pedal -->
+  <path d="M 338 380 L 362 382 L 350 392 Z" fill="#f0a832"/>
+
+  <!-- tail feathers -->
+  <path d="M 178 168 Q 150 150 138 168 Q 156 176 168 186 Q 150 188 142 202 Q 172 206 196 196 Z" fill="#d7dce4" stroke="#aab3c2" stroke-width="3"/>
+
+  <!-- body -->
+  <ellipse cx="248" cy="178" rx="78" ry="56" fill="#f4f6f9" stroke="#c9d1dd" stroke-width="3" transform="rotate(-8 248 178)"/>
+
+  <!-- wing gripping handlebar -->
+  <path d="M 250 150 Q 320 138 372 170 Q 400 186 404 200 Q 380 198 356 190 Q 330 210 286 206 Q 250 200 250 150 Z"
+        fill="#dfe4ec" stroke="#b6c0d0" stroke-width="3"/>
+  <!-- wing tip / hand on bar -->
+  <path d="M 396 192 Q 412 190 416 202 Q 404 210 394 204 Z" fill="#f0a832"/>
+  <!-- feather lines -->
+  <g stroke="#b6c0d0" stroke-width="2.5" fill="none">
+    <path d="M 286 160 Q 310 178 306 198"/>
+    <path d="M 316 158 Q 340 174 338 192"/>
+    <path d="M 346 162 Q 366 176 366 188"/>
+  </g>
+
+  <!-- neck -->
+  <path d="M 292 148 Q 330 120 338 78 Q 342 56 362 50 L 376 66 Q 358 78 356 100 Q 352 140 312 168 Z"
+        fill="#f4f6f9" stroke="#c9d1dd" stroke-width="3"/>
+
+  <!-- head -->
+  <circle cx="378" cy="56" r="26" fill="#f4f6f9" stroke="#c9d1dd" stroke-width="3"/>
+  <!-- eye -->
+  <circle cx="388" cy="48" r="4.5" fill="#1d2536"/>
+  <circle cx="389.5" cy="46.5" r="1.5" fill="#ffffff"/>
+
+  <!-- upper beak -->
+  <path d="M 400 52 L 498 64 Q 502 68 498 72 L 400 70 Z" fill="#f6b93b" stroke="#d99a1f" stroke-width="2"/>
+  <!-- pouch -->
+  <path d="M 400 70 L 496 72 Q 470 112 424 100 Q 404 92 400 70 Z" fill="#f8c95c" stroke="#d99a1f" stroke-width="2"/>
+  <!-- a fish in the pouch -->
+  <g transform="translate(440 88) rotate(8)">
+    <ellipse cx="0" cy="0" rx="14" ry="7" fill="#6fa8dc"/>
+    <path d="M 12 0 L 22 -7 L 22 7 Z" fill="#6fa8dc"/>
+    <circle cx="-7" cy="-2" r="1.8" fill="#1d2536"/>
+  </g>
+
+  <!-- little helmet -->
+  <path d="M 356 44 Q 378 18 402 42 Q 380 36 356 44 Z" fill="#e05c5c" stroke="#b84343" stroke-width="2"/>
+
+  <!-- motion lines -->
+  <g stroke="#9fb6c9" stroke-width="3" stroke-linecap="round">
+    <line x1="60" y1="330" x2="96" y2="330"/>
+    <line x1="44" y1="352" x2="88" y2="352"/>
+    <line x1="64" y1="374" x2="92" y2="374"/>
+  </g>
+</svg>

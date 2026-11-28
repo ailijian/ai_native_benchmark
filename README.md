@@ -2,9 +2,9 @@
 
 让 AI 编程助手画一只骑自行车的鹈鹕。你可以直接看画，再看同一个模型采用不同工作方法时，画得怎样、花了多久。
 
-**直接看作品**　[浏览全部正式作品](results/V01/summary.md) · [看校准作品](results/V01/calibration.md)
+**第一次来？** [先匿名看图并选出你喜欢的作品](results/V01/blind/README.md)，或直接[浏览全部正式作品](results/V01/summary.md) · [看校准作品](results/V01/calibration.md)
 
-本轮正式计划 60 次，已完成 20 次，预算内有效交付 19 件。校准另有 22 次启动，涵盖全部 12 种组合，并保留 10 次补跑及其原记录。
+本轮正式计划 60 次，已完成 60 次，预算内有效交付 55 件。校准另有 22 次启动，涵盖全部 12 种组合，并保留 10 次补跑及其原记录。
 
 [<img src="results/V01/run-002/render.png" width="184" alt="gpt-6-astra 鹈鹕作品 run-002">](results/V01/run-002/pelican.svg)
 [<img src="results/V01/run-003/render.png" width="184" alt="gpt-5.6-sol 鹈鹕作品 run-003">](results/V01/run-003/pelican.svg)

@@ -8,33 +8,105 @@
   "agent": "Qoder CN",
   "cli_version": "1.1.98",
   "requested_model": "Qwen3.8-Flash",
-  "client_reported_model": null,
-  "provider_model_keys": null,
+  "client_reported_model": "Qwen3.8-Flash",
+  "provider_model_keys": [
+    "qfmodel"
+  ],
   "requested_effort": "medium",
   "client_reported_effort": null,
   "workflow": "L0",
   "task_input": "../../../benchmarks/V01-pelican/prompt.txt",
   "task_input_sha256": "b7a1fb52d58e95f2fd9abd28ecf0b043181ab51e88ce22a99c73f6d89dbb716a",
   "budget_seconds": 600,
-  "started_utc": null,
-  "ended_utc": null,
-  "elapsed_seconds": null,
-  "exit_code": null,
-  "usage": {},
-  "activity": {},
-  "retry_of": null,
-  "reason": "截至本次快照未完成。",
-  "status": "not_started",
-  "technical": {
-    "status": "not_run"
+  "started_utc": "2026-11-28T03:57:53.849+00:00",
+  "ended_utc": "2026-11-28T03:58:39.312+00:00",
+  "elapsed_seconds": 45.462,
+  "exit_code": 0,
+  "usage": {
+    "credits": 1.300545488
   },
-  "assets": {},
+  "activity": {
+    "shell_calls": 7,
+    "image_view_requests": 1,
+    "preview_command_mentions": 4,
+    "patch_calls": 0,
+    "svg_versions_observed": 1
+  },
+  "retry_of": null,
+  "reason": null,
+  "status": "valid_delivery",
+  "technical": {
+    "status": "passed",
+    "svg_sha256": "268df3dc6832a6db32c678f31c977caf68af4896edc6c64dbcafb8f84a586221",
+    "png_sha256": "1f39d98499abc605863f4871a064a1e07c6511420f7378854ee19d619e7daf6d",
+    "font_sha256": "525979822591a3447cfc49d943d6f7683508e25543407871c0ed8fed05fd2bd9",
+    "canvas": [
+      960,
+      720
+    ]
+  },
+  "assets": {
+    "pelican.svg": "pelican.svg",
+    "render.png": "render.png"
+  },
   "visual": {
-    "reviews": [],
+    "reviews": [
+      {
+        "judge": "gpt-6-astra",
+        "agent": "Codex",
+        "cli_version": "0.171.0-alpha.13.2",
+        "requested_effort": "medium",
+        "client_reported_effort": "medium",
+        "anonymous_id": "462f8ae66f4f",
+        "attempt": 1,
+        "elapsed_seconds": 15.489,
+        "wall_limit_seconds": 360,
+        "tool_calls": 0,
+        "status": "scored",
+        "scores": [
+          20,
+          15,
+          15,
+          20,
+          15
+        ],
+        "total": 85,
+        "evidence": [
+          "长而扁的橙黄色鸟喙、明显下垂的喉囊、长颈及白色鸟身共同形成鲜明鹈鹕特征。",
+          "两轮、三角车架、前叉、把手及曲柄踏板位置清楚，但后轮与曲柄之间未见明确链条连接。",
+          "身体位于鞍座上方，翅膀伸向把手，双腿分别接近两侧踏板，骑行关系成立，但脚与踏板的接触略显简化。",
+          "主体完整居中，浅蓝天空与绿地衬托白色鸟身和红色车架，粗描边与平涂风格统一，留白舒适。",
+          "以翅膀操控车把、细长橙色腿踩踏板，并用车后速度线和地面阴影强化运动感。"
+        ],
+        "uncertainty": "仅凭渲染图无法确认SVG文件是否静态、自包含及符合制作限制，部分鞍座和操控连接也被鸟身遮挡。"
+      },
+      {
+        "judge": "Qwen3.8-Max",
+        "agent": "Qoder CN",
+        "cli_version": "1.1.98",
+        "requested_effort": "medium",
+        "client_reported_effort": null,
+        "anonymous_id": "462f8ae66f4f",
+        "attempt": 1,
+        "elapsed_seconds": 2.247,
+        "wall_limit_seconds": 360,
+        "tool_calls": 0,
+        "status": "service_denied",
+        "reason": "HTTP 403，服务返回定价页信息。"
+      }
+    ],
     "paired_dimensions": null,
     "paired_total": null,
     "disagreement": null
   },
   "human_art_edits": 0,
-  "evidence": "删节的允许字段摘要。完整事件、命令及私有工作流材料保存在研究目录。服务内部路由和实际推理强度不可独立观察。"
+  "evidence": "删节的允许字段摘要。完整事件、命令及私有工作流材料保存在研究目录。服务内部路由和实际推理强度不可独立观察。",
+  "workflow_evidence": {
+    "project_entry_present_at_collection": true,
+    "frozen_material_matched_at_setup": true,
+    "installer_check_passed": null,
+    "context_check": "project entry loading supported by separate blind marker probe; per-session injection not independently visible"
+  },
+  "task_input_exact_in_native_session": true,
+  "tool_constraints": "已核对公开配置、隔离探针和会话工具记录。服务侧行为和素材来源仅可部分核实。"
 }

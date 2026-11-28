@@ -8,33 +8,126 @@
   "agent": "Qoder CN",
   "cli_version": "1.1.98",
   "requested_model": "Qwen3.8-Flash",
-  "client_reported_model": null,
-  "provider_model_keys": null,
+  "client_reported_model": "Qwen3.8-Flash",
+  "provider_model_keys": [
+    "qfmodel"
+  ],
   "requested_effort": "medium",
   "client_reported_effort": null,
   "workflow": "PB1",
   "task_input": "../../../benchmarks/V01-pelican/prompt.txt",
   "task_input_sha256": "b7a1fb52d58e95f2fd9abd28ecf0b043181ab51e88ce22a99c73f6d89dbb716a",
   "budget_seconds": 600,
-  "started_utc": null,
-  "ended_utc": null,
-  "elapsed_seconds": null,
-  "exit_code": null,
-  "usage": {},
-  "activity": {},
-  "retry_of": null,
-  "reason": "截至本次快照未完成。",
-  "status": "not_started",
-  "technical": {
-    "status": "not_run"
+  "started_utc": "2026-11-28T03:55:47.946+00:00",
+  "ended_utc": "2026-11-28T03:56:40.376+00:00",
+  "elapsed_seconds": 52.429,
+  "exit_code": 0,
+  "usage": {
+    "credits": 1.091137542
   },
-  "assets": {},
+  "activity": {
+    "shell_calls": 4,
+    "image_view_requests": 2,
+    "preview_command_mentions": 3,
+    "patch_calls": 0,
+    "svg_versions_observed": 2
+  },
+  "retry_of": null,
+  "reason": null,
+  "status": "valid_delivery",
+  "technical": {
+    "status": "passed",
+    "svg_sha256": "40d0d1736b9e635ea7eee1c9df2589de4ceab8266ec14fb825f1bbeb0e6793c6",
+    "png_sha256": "e519472e0591ed431a0d0b0bf4b47eb386aab5d88ef10a4fb318946ab04d2524",
+    "font_sha256": "525979822591a3447cfc49d943d6f7683508e25543407871c0ed8fed05fd2bd9",
+    "canvas": [
+      960,
+      720
+    ]
+  },
+  "assets": {
+    "pelican.svg": "pelican.svg",
+    "render.png": "render.png"
+  },
   "visual": {
-    "reviews": [],
-    "paired_dimensions": null,
-    "paired_total": null,
-    "disagreement": null
+    "reviews": [
+      {
+        "judge": "gpt-6-astra",
+        "agent": "Codex",
+        "cli_version": "0.171.0-alpha.13.2",
+        "requested_effort": "medium",
+        "client_reported_effort": "medium",
+        "anonymous_id": "1d7f0bfc7b29",
+        "attempt": 1,
+        "elapsed_seconds": 15.683,
+        "wall_limit_seconds": 360,
+        "tool_calls": 0,
+        "status": "scored",
+        "scores": [
+          20,
+          15,
+          15,
+          20,
+          15
+        ],
+        "total": 85,
+        "evidence": [
+          "长而宽的橙色鸟喙、明显下垂的喉囊、白色鸟身与弯曲长颈组合，鹈鹕特征鲜明。",
+          "两轮、辐条、三角车架、鞍座、把手和踏板可辨，但踏板与中央曲柄的连接较含糊。",
+          "鸟身位于鞍座上方，翅膀伸向把手，两只脚分别落在踏板处，基本形成骑行姿态。",
+          "主体完整且突出，浅蓝天空与绿色地面分层清楚，橙色喙和腿与深色车架形成协调对比。",
+          "以伸长的翅膀操控自行车、橙色长腿踩踏强化拟人趣味，轮辐、喉囊和地面投影补充细节。"
+        ],
+        "uncertainty": "仅凭渲染图无法验证SVG的静态、自包含及保存要求，翅膀握持把手和踏板传动的具体连接也略有歧义。"
+      },
+      {
+        "judge": "Qwen3.8-Max",
+        "agent": "Qoder CN",
+        "cli_version": "1.1.98",
+        "requested_effort": "medium",
+        "client_reported_effort": null,
+        "anonymous_id": "1d7f0bfc7b29",
+        "attempt": 1,
+        "elapsed_seconds": 164.126,
+        "wall_limit_seconds": 360,
+        "tool_calls": 0,
+        "status": "scored",
+        "scores": [
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        "total": 100,
+        "evidence": [
+          "白色鸟身配S形长颈、橙色巨喙及喙下橙色喉囊，无需文字即可一眼认作鹈鹕",
+          "侧视下前后辐条轮、车架三角、前叉、弯把与双踏板曲柄齐全，鞍座被鸟身遮挡但结构功能仍清晰连贯",
+          "鸟身坐于鞍位、两条橙腿分踩上下两个踏板、翼尖搭向车把，朝向与遮挡关系共同表达骑行",
+          "主体居中完整，天空、太阳、云、草地与车下投影层次分明，扁平配色与留白统一协调",
+          "踩踏双位踏板、翼扶车把、喉囊与尾羽造型及环境投影等细节明确服务于角色与动作，构思清晰恰当"
+        ],
+        "uncertainty": "鞍座与车把同车架的连接点被鸟身和翅膀遮挡，个别结构判断依赖遮挡关系推断而非直接可见。"
+      }
+    ],
+    "paired_dimensions": [
+      20.0,
+      17.5,
+      17.5,
+      20.0,
+      17.5
+    ],
+    "paired_total": 92.5,
+    "disagreement": false
   },
   "human_art_edits": 0,
-  "evidence": "删节的允许字段摘要。完整事件、命令及私有工作流材料保存在研究目录。服务内部路由和实际推理强度不可独立观察。"
+  "evidence": "删节的允许字段摘要。完整事件、命令及私有工作流材料保存在研究目录。服务内部路由和实际推理强度不可独立观察。",
+  "workflow_evidence": {
+    "project_entry_present_at_collection": true,
+    "frozen_material_matched_at_setup": true,
+    "installer_check_passed": true,
+    "context_check": "project entry loading supported by separate blind marker probe; per-session injection not independently visible"
+  },
+  "task_input_exact_in_native_session": true,
+  "tool_constraints": "已核对公开配置、隔离探针和会话工具记录。服务侧行为和素材来源仅可部分核实。"
 }

@@ -50,12 +50,84 @@
     "render.png": "render.png"
   },
   "visual": {
-    "reviews": [],
-    "paired_dimensions": null,
-    "paired_total": null,
-    "disagreement": null
+    "reviews": [
+      {
+        "judge": "gpt-6-astra",
+        "agent": "Codex",
+        "cli_version": "0.171.0-alpha.13.2",
+        "requested_effort": "medium",
+        "client_reported_effort": "medium",
+        "anonymous_id": "4750c8484583",
+        "attempt": 1,
+        "elapsed_seconds": 14.068,
+        "wall_limit_seconds": 360,
+        "tool_calls": 0,
+        "status": "scored",
+        "scores": [
+          20,
+          15,
+          15,
+          20,
+          15
+        ],
+        "total": 85,
+        "evidence": [
+          "白色鸟身、长颈、硕大橙黄长喙和下垂喉囊组合鲜明，一眼可辨鹈鹕。",
+          "两轮、辐条、三角车架、曲柄与踏板清楚，把手可见，但鞍座和部分连接被鸟身遮挡。",
+          "身体位于车架上方，两只脚分别落在踏板位置，翅尖伸向把手，骑行关系基本可信。",
+          "主体完整居中，浅蓝天空、绿色地面与橙黄鸟喙协调，轮廓和留白统一。",
+          "夸张喉囊、头顶羽毛、弯曲长腿及伸向车把的翅膀增添角色趣味。"
+        ],
+        "uncertainty": "仅凭渲染图，翅尖是否实际握住把手以及遮挡处的鞍座连接无法完全确认。"
+      },
+      {
+        "judge": "Qwen3.8-Max",
+        "agent": "Qoder CN",
+        "cli_version": "1.1.98",
+        "requested_effort": "medium",
+        "client_reported_effort": null,
+        "anonymous_id": "4750c8484583",
+        "attempt": 1,
+        "elapsed_seconds": 197.912,
+        "wall_limit_seconds": 360,
+        "tool_calls": 0,
+        "status": "scored",
+        "scores": [
+          20,
+          20,
+          15,
+          20,
+          15
+        ],
+        "total": 90,
+        "evidence": [
+          "白色鸟身配橙色长喙与喙下膨大喉囊，头顶还有冠羽，骑行姿态下物种特征依然鲜明，一眼可认鹈鹕",
+          "侧视下两个辐条车轮、菱形车架、前部把手、链轮与双踏板相互连接，结构连贯、功能清晰",
+          "鸟身坐于鞍座区域、翼尖前伸触及把手、一只脚踩在踏板上，乘坐与踩踏大体可信，但另一腿被遮挡、握把接触较弱",
+          "主体居中突出，太阳、云朵与草地背景以统一扁平色块衬托，留白与层次清楚，配色协调",
+          "冠羽、喉囊折线、翼羽线条、车轮辐条及晴天场景等多处细节强化了角色与骑行情境"
+        ],
+        "uncertainty": "鞍座被鸟身完全遮挡且仅见单侧腿脚踩踏板，自行车完整性与踩踏动作部分依赖侧视遮挡惯例推断。"
+      }
+    ],
+    "paired_dimensions": [
+      20.0,
+      17.5,
+      15.0,
+      20.0,
+      15.0
+    ],
+    "paired_total": 87.5,
+    "disagreement": false
   },
   "human_art_edits": 0,
   "evidence": "删节的允许字段摘要。完整事件、命令及私有工作流材料保存在研究目录。服务内部路由和实际推理强度不可独立观察。",
+  "workflow_evidence": {
+    "project_entry_present_at_collection": true,
+    "frozen_material_matched_at_setup": true,
+    "installer_check_passed": null,
+    "context_check": "project entry loading supported by separate blind marker probe; per-session injection not independently visible"
+  },
+  "task_input_exact_in_native_session": true,
   "tool_constraints": "已核对公开配置、隔离探针和会话工具记录。服务侧行为和素材来源仅可部分核实。"
 }

@@ -1,15 +1,20 @@
 {
   "image_probe": {
     "stimulus": "随机颜色和数量的私有 PNG；答案在请求前单独保存。",
+    "image": "../../judges/controls/vision-probe.png",
     "expected": "blue triangle; 2 red circles",
     "reports": [
       {
         "model": "gpt-6-astra",
-        "response": "On the left is a blue triangle, and on the right are two red circles."
+        "requested_effort": "medium",
+        "response": "On the left is a blue triangle, and on the right are two red circles.",
+        "elapsed_seconds": 7.597
       },
       {
         "model": "Qwen3.8-Max",
-        "response": "On the left is a blue triangle, and on the right are two red circles."
+        "requested_effort": "medium",
+        "response": "On the left is a blue triangle, and on the right are two red circles.",
+        "elapsed_seconds": 4.517
       }
     ]
   },

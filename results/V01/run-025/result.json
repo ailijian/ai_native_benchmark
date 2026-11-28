@@ -8,8 +8,10 @@
   "agent": "Qoder CN",
   "cli_version": "1.1.98",
   "requested_model": "Qwen3.8-Max",
-  "client_reported_model": null,
-  "provider_model_keys": null,
+  "client_reported_model": "Qwen3.8-Max",
+  "provider_model_keys": [
+    "qmodel_38max"
+  ],
   "requested_effort": "medium",
   "client_reported_effort": null,
   "workflow": "N0",
@@ -17,24 +19,114 @@
   "task_input_sha256": "b7a1fb52d58e95f2fd9abd28ecf0b043181ab51e88ce22a99c73f6d89dbb716a",
   "budget_seconds": 600,
   "started_utc": "2026-11-28T03:53:16.394+00:00",
-  "ended_utc": null,
-  "elapsed_seconds": null,
-  "exit_code": null,
-  "usage": {},
-  "activity": {},
-  "retry_of": null,
-  "reason": "截至本次快照未完成。",
-  "status": "in_progress",
-  "technical": {
-    "status": "not_run"
+  "ended_utc": "2026-11-28T03:57:53.815+00:00",
+  "elapsed_seconds": 277.416,
+  "exit_code": 0,
+  "usage": {
+    "credits": 19.684191384
   },
-  "assets": {},
+  "activity": {
+    "shell_calls": 4,
+    "image_view_requests": 2,
+    "preview_command_mentions": 3,
+    "patch_calls": 0,
+    "svg_versions_observed": 2
+  },
+  "retry_of": null,
+  "reason": null,
+  "status": "valid_delivery",
+  "technical": {
+    "status": "passed",
+    "svg_sha256": "be7600731261ad6351ab117d8ec2fbf10c82f9d85070b1eb912216be06d6ddd9",
+    "png_sha256": "c87fe39a1b6f03dc87eeddd9073762ea974ec6cdcdffa9b2c970c7a0b0471dbe",
+    "font_sha256": "525979822591a3447cfc49d943d6f7683508e25543407871c0ed8fed05fd2bd9",
+    "canvas": [
+      960,
+      720
+    ]
+  },
+  "assets": {
+    "pelican.svg": "pelican.svg",
+    "render.png": "render.png"
+  },
   "visual": {
-    "reviews": [],
-    "paired_dimensions": null,
-    "paired_total": null,
-    "disagreement": null
+    "reviews": [
+      {
+        "judge": "gpt-6-astra",
+        "agent": "Codex",
+        "cli_version": "0.171.0-alpha.13.2",
+        "requested_effort": "medium",
+        "client_reported_effort": "medium",
+        "anonymous_id": "4889987c4a01",
+        "attempt": 1,
+        "elapsed_seconds": 14.864,
+        "wall_limit_seconds": 360,
+        "tool_calls": 0,
+        "status": "scored",
+        "scores": [
+          20,
+          20,
+          20,
+          20,
+          15
+        ],
+        "total": 95,
+        "evidence": [
+          "长而宽的黄色喙、明显下垂的喉囊及白色鸟身组合，鲜明呈现鹈鹕特征。",
+          "两轮、三角车架、前叉、弯曲把手、鞍座和曲柄踏板位置连贯，骑车结构清楚。",
+          "鸟身落在鞍座上，前伸翅膀接近把手，两只脚分别搭在错开的踏板上，明确表达骑行。",
+          "主体完整居中，朝向右侧并留有空间，浅蓝背景与红色车架、黄色喙腿形成协调对比。",
+          "喉囊中的小鱼、后方速度线以及轮辐细节，增添角色趣味并强化运动感。"
+        ],
+        "uncertainty": "仅凭渲染图无法核实 SVG 文件是否静态、自包含及其制作方式。"
+      },
+      {
+        "judge": "Qwen3.8-Max",
+        "agent": "Qoder CN",
+        "cli_version": "1.1.98",
+        "requested_effort": "medium",
+        "client_reported_effort": null,
+        "anonymous_id": "4889987c4a01",
+        "attempt": 1,
+        "elapsed_seconds": 115.98,
+        "wall_limit_seconds": 360,
+        "tool_calls": 0,
+        "status": "scored",
+        "scores": [
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        "total": 100,
+        "evidence": [
+          "白色鸟身配头眼、巨大的橙色长喙与下垂喉囊，喉囊内还画有一条小鱼，不借助文字即可一眼认出鹈鹕",
+          "前后两个带辐条车轮、红色菱形车架与前叉、车把握把、鞍座、牙盘和上下双踏板齐全，侧视下相对位置连贯可信",
+          "鹈鹕臀部压在鞍座上、双脚分别踩在上下踏板、翅膀前伸抵到车把，腿部遮挡车架形成前后层次，左侧速度线指明前进方向",
+          "主体居中完整无截断，浅蓝背景、绿色地面带与左侧速度线平衡画面，扁平色块加统一描边使比例、留白与层次高度协调",
+          "喉囊含鱼的细节呼应物种习性，两腿错落的踩踏相位与速度线共同强化骑行动作，构思鲜明且克制"
+        ],
+        "uncertainty": "翼尖与车把的接触略显含糊且传动未画链条，但均属简化，不影响各维度的档位判断。"
+      }
+    ],
+    "paired_dimensions": [
+      20.0,
+      20.0,
+      20.0,
+      20.0,
+      17.5
+    ],
+    "paired_total": 97.5,
+    "disagreement": false
   },
   "human_art_edits": 0,
-  "evidence": "删节的允许字段摘要。完整事件、命令及私有工作流材料保存在研究目录。服务内部路由和实际推理强度不可独立观察。"
+  "evidence": "删节的允许字段摘要。完整事件、命令及私有工作流材料保存在研究目录。服务内部路由和实际推理强度不可独立观察。",
+  "workflow_evidence": {
+    "mode": "clean native configuration",
+    "project_rule_present": false,
+    "personal_configuration": "fresh home"
+  },
+  "task_input_exact_in_native_session": true,
+  "tool_constraints": "已核对公开配置、隔离探针和会话工具记录。服务侧行为和素材来源仅可部分核实。"
 }

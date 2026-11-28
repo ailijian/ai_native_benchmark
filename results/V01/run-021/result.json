@@ -53,12 +53,84 @@
     "render.png": "render.png"
   },
   "visual": {
-    "reviews": [],
-    "paired_dimensions": null,
-    "paired_total": null,
-    "disagreement": null
+    "reviews": [
+      {
+        "judge": "gpt-6-astra",
+        "agent": "Codex",
+        "cli_version": "0.171.0-alpha.13.2",
+        "requested_effort": "medium",
+        "client_reported_effort": "medium",
+        "anonymous_id": "ad0004528a83",
+        "attempt": 1,
+        "elapsed_seconds": 16.471,
+        "wall_limit_seconds": 360,
+        "tool_calls": 0,
+        "status": "scored",
+        "scores": [
+          20,
+          10,
+          10,
+          20,
+          15
+        ],
+        "total": 75,
+        "evidence": [
+          "长而宽的橙黄色鸟喙、明显下垂的喉囊与白色鸟身组合，鲜明地表现鹈鹕。",
+          "两只带辐条的车轮、红色车架和深色车把清楚，但鞍座与踏板连接不明，传动结构难以辨读。",
+          "鸟身位于车架上方，翅膀伸向车把，但脚部未明确踩住踏板；鸟头朝左而车把位于右侧，骑行方向含糊。",
+          "主体完整居中，蓝色海天、浅黄沙滩与橙红主体配色协调，粗描边和简化形状风格统一。",
+          "海滨背景、双层太阳、远处飞鸟及车轮旁的速度线丰富情境，大喉囊与弯曲鸟腿增加角色趣味。"
+        ],
+        "uncertainty": "部分车架与接触点被鸟身遮挡，仅凭可见画面无法确认鞍座、踏板及操控连接是否完整。"
+      },
+      {
+        "judge": "Qwen3.8-Max",
+        "agent": "Qoder CN",
+        "cli_version": "1.1.98",
+        "requested_effort": "medium",
+        "client_reported_effort": null,
+        "anonymous_id": "ad0004528a83",
+        "attempt": 1,
+        "elapsed_seconds": 226.117,
+        "wall_limit_seconds": 360,
+        "tool_calls": 0,
+        "status": "scored",
+        "scores": [
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        "total": 100,
+        "evidence": [
+          "巨大的橙色长喙与下垂喉囊、白色鸟身及头顶羽冠组合鲜明，不借助文字即可一眼认出鹈鹕",
+          "侧视角下两个辐条车轮、红色后三角车架与前叉、车把、曲柄位置连贯，鞍座与链条被鸟身遮挡后功能仍清晰",
+          "鸟身坐于车架上方、翼尖扶握车把、双脚踩在曲柄处，配合车身朝向、前后遮挡与车后速度线共同表达骑行",
+          "天空、海面、沙滩三层背景加太阳与飞鸟衬托居中主体，扁平配色和谐、留白充分、无截断或拥挤",
+          "海滨场景、回望姿态、速度线、细密辐条与喉囊高光等多处细节强化了角色性格与骑行动作"
+        ],
+        "uncertainty": "鞍座、链条与踏板平台被鸟身和腿部遮挡只能间接推断，且头部回望姿态使行进方向的读取存在轻微歧义。"
+      }
+    ],
+    "paired_dimensions": [
+      20.0,
+      15.0,
+      15.0,
+      20.0,
+      17.5
+    ],
+    "paired_total": 87.5,
+    "disagreement": true
   },
   "human_art_edits": 0,
   "evidence": "删节的允许字段摘要。完整事件、命令及私有工作流材料保存在研究目录。服务内部路由和实际推理强度不可独立观察。",
+  "workflow_evidence": {
+    "project_entry_present_at_collection": true,
+    "frozen_material_matched_at_setup": true,
+    "installer_check_passed": null,
+    "context_check": "entry observed in this session"
+  },
+  "task_input_exact_in_native_session": true,
   "tool_constraints": "已核对公开配置、隔离探针和会话工具记录。服务侧行为和素材来源仅可部分核实。"
 }

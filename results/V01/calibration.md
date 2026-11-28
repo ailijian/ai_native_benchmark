@@ -1,6 +1,6 @@
 # 校准记录 · Calibration
 
-12 个预定组合共启动 22 次。19 次交出了可见 SVG；12 次在通过校准的条件下交付。下表保留早期设施问题下生成的作品。现有 18 件校准作品取得双评，其中 2 件触发分歧。
+12 个预定组合共启动 22 次。19 次交出了可见 SVG；12 次在通过校准的条件下交付。下表保留早期设施问题下生成的作品。现有 19 件校准作品取得双评，其中 2 件触发分歧。
 
 Qoder 早期 shell 在执行简单命令时异常退出，另一次配置未通过自动加载识别词探针。Codex 初版预览环境读取参考字体失败。研究者校正适配和字体可见性，重新验证隔离并为受影响的位置另开项目。原始作品全部保留。没有人工修改 SVG。
 
@@ -17,7 +17,7 @@ All 12 combinations were exercised. Infrastructure qualification required reruns
 | [cal-001](calibration/cal-001/result.json) | C-H | N0 | [<img src="calibration/cal-001/render.png" width="145" alt="cal-001">](calibration/cal-001/pelican.svg) | infrastructure_failure | 99.2 | 95.0 |
 | [cal-001-r1](calibration/cal-001-r1/result.json) | C-H | N0 | [<img src="calibration/cal-001-r1/render.png" width="145" alt="cal-001-r1">](calibration/cal-001-r1/pelican.svg) | valid_delivery | 80.8 | 95.0 |
 | [cal-002](calibration/cal-002/result.json) | Q-H | PB1 | 未交付 | infrastructure_failure | 276.6 | — |
-| [cal-002-r1](calibration/cal-002-r1/result.json) | Q-H | PB1 | [<img src="calibration/cal-002-r1/render.png" width="145" alt="cal-002-r1">](calibration/cal-002-r1/pelican.svg) | valid_delivery | 203.8 | — |
+| [cal-002-r1](calibration/cal-002-r1/result.json) | Q-H | PB1 | [<img src="calibration/cal-002-r1/render.png" width="145" alt="cal-002-r1">](calibration/cal-002-r1/pelican.svg) | valid_delivery | 203.8 | 92.5 |
 | [cal-003](calibration/cal-003/result.json) | Q-H | L0 | 未交付 | infrastructure_failure | 131.7 | — |
 | [cal-003-r1](calibration/cal-003-r1/result.json) | Q-H | L0 | [<img src="calibration/cal-003-r1/render.png" width="145" alt="cal-003-r1">](calibration/cal-003-r1/pelican.svg) | valid_delivery | 334.5 | 87.5 |
 | [cal-004](calibration/cal-004/result.json) | Q-L | N0 | 未交付 | infrastructure_failure | 44.1 | — |

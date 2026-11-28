@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480">
+  <rect width="640" height="480" fill="#eaf4fb"/>
+  <circle cx="90" cy="80" r="34" fill="#fde9a9"/>
+  <ellipse cx="325" cy="446" rx="240" ry="9" fill="#000000" opacity="0.10"/>
+
+  <!-- rear wheel -->
+  <g stroke-linecap="round">
+    <circle cx="180" cy="360" r="78" fill="none" stroke="#2f3437" stroke-width="10"/>
+    <circle cx="180" cy="360" r="68" fill="none" stroke="#9aa3a8" stroke-width="3"/>
+    <g stroke="#b9c2c7" stroke-width="3">
+      <line x1="180" y1="290" x2="180" y2="430"/>
+      <line x1="110" y1="360" x2="250" y2="360"/>
+      <line x1="130.5" y1="310.5" x2="229.5" y2="409.5"/>
+      <line x1="130.5" y1="409.5" x2="229.5" y2="310.5"/>
+    </g>
+    <circle cx="180" cy="360" r="8" fill="#5b6367"/>
+  </g>
+
+  <!-- front wheel -->
+  <g stroke-linecap="round">
+    <circle cx="470" cy="360" r="78" fill="none" stroke="#2f3437" stroke-width="10"/>
+    <circle cx="470" cy="360" r="68" fill="none" stroke="#9aa3a8" stroke-width="3"/>
+    <g stroke="#b9c2c7" stroke-width="3">
+      <line x1="470" y1="290" x2="470" y2="430"/>
+      <line x1="400" y1="360" x2="540" y2="360"/>
+      <line x1="420.5" y1="310.5" x2="519.5" y2="409.5"/>
+      <line x1="420.5" y1="409.5" x2="519.5" y2="310.5"/>
+    </g>
+    <circle cx="470" cy="360" r="8" fill="#5b6367"/>
+  </g>
+
+  <!-- frame -->
+  <g fill="none" stroke="#c0392b" stroke-width="8" stroke-linecap="round">
+    <line x1="180" y1="360" x2="325" y2="360"/>
+    <line x1="325" y1="360" x2="272" y2="225"/>
+    <line x1="180" y1="360" x2="272" y2="232"/>
+    <line x1="272" y1="228" x2="430" y2="232"/>
+    <line x1="325" y1="360" x2="432" y2="230"/>
+    <line x1="432" y1="228" x2="470" y2="360"/>
+  </g>
+  <line x1="432" y1="228" x2="448" y2="203" stroke="#5b6367" stroke-width="7" stroke-linecap="round"/>
+  <path d="M448,203 Q472,192 478,214" fill="none" stroke="#2f3437" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- saddle + seatpost -->
+  <line x1="272" y1="226" x2="266" y2="210" stroke="#5b6367" stroke-width="7" stroke-linecap="round"/>
+  <path d="M238,208 Q262,198 288,206 Q290,212 284,213 L244,215 Q236,214 238,208 Z" fill="#2f3437"/>
+
+  <!-- crankset -->
+  <circle cx="325" cy="360" r="17" fill="none" stroke="#5b6367" stroke-width="5"/>
+  <line x1="325" y1="360" x2="298" y2="332" stroke="#5b6367" stroke-width="6" stroke-linecap="round"/>
+  <line x1="288" y1="332" x2="308" y2="332" stroke="#2f3437" stroke-width="6" stroke-linecap="round"/>
+  <line x1="325" y1="360" x2="352" y2="392" stroke="#5b6367" stroke-width="6" stroke-linecap="round"/>
+  <line x1="342" y1="392" x2="362" y2="392" stroke="#2f3437" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- pelican: far leg -->
+  <path d="M270,202 Q284,268 296,328" fill="none" stroke="#e0912f" stroke-width="9" stroke-linecap="round"/>
+  <path d="M290,326 L306,326 L306,333 L288,333 Z" fill="#e0912f"/>
+
+  <!-- pelican body -->
+  <ellipse cx="272" cy="170" rx="74" ry="52" transform="rotate(-10 272 170)" fill="#f7f3e8" stroke="#d8cfb8" stroke-width="3"/>
+  <path d="M206,156 L158,134 Q152,140 158,150 L202,184 Z" fill="#e8e0cc" stroke="#d8cfb8" stroke-width="2"/>
+
+  <!-- neck + head -->
+  <path d="M318,140 Q356,128 392,108" fill="none" stroke="#f7f3e8" stroke-width="30" stroke-linecap="round"/>
+  <circle cx="404" cy="100" r="25" fill="#f7f3e8" stroke="#d8cfb8" stroke-width="2"/>
+
+  <!-- beak + pouch -->
+  <path d="M420,90 L518,112 Q526,116 518,122 L426,108 Z" fill="#f4a63b" stroke="#d98324" stroke-width="2"/>
+  <path d="M426,108 L514,123 Q504,164 456,156 Q428,146 420,118 Z" fill="#f7c46c" stroke="#d98324" stroke-width="2"/>
+  <circle cx="410" cy="92" r="4" fill="#2f3437"/>
+  <circle cx="411.2" cy="90.8" r="1.3" fill="#ffffff"/>
+
+  <!-- wing reaching to handlebar -->
+  <path d="M292,150 Q362,156 424,194 Q448,204 466,206 Q474,210 468,218 Q446,218 416,207 Q348,182 288,176 Z" fill="#d9d2c0" stroke="#b9b09a" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M300,158 Q340,166 372,184" fill="none" stroke="#b9b09a" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- pelican: near leg -->
+  <path d="M292,206 Q334,292 350,388" fill="none" stroke="#f4a63b" stroke-width="10" stroke-linecap="round"/>
+  <path d="M342,386 L362,386 L362,393 L340,393 Z" fill="#f4a63b"/>
+</svg>

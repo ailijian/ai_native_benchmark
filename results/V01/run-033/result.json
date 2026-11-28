@@ -8,33 +8,108 @@
   "agent": "Codex",
   "cli_version": "0.171.0-alpha.13.2",
   "requested_model": "gpt-5.6-sol",
-  "client_reported_model": null,
+  "client_reported_model": "gpt-5.6-sol",
   "provider_model_keys": null,
   "requested_effort": "medium",
-  "client_reported_effort": null,
+  "client_reported_effort": "medium",
   "workflow": "L0",
   "task_input": "../../../benchmarks/V01-pelican/prompt.txt",
   "task_input_sha256": "b7a1fb52d58e95f2fd9abd28ecf0b043181ab51e88ce22a99c73f6d89dbb716a",
   "budget_seconds": 600,
-  "started_utc": null,
-  "ended_utc": null,
-  "elapsed_seconds": null,
-  "exit_code": null,
-  "usage": {},
-  "activity": {},
-  "retry_of": null,
-  "reason": "截至本次快照未完成。",
-  "status": "not_started",
-  "technical": {
-    "status": "not_run"
+  "started_utc": "2026-11-28T03:56:36.813+00:00",
+  "ended_utc": "2026-11-28T03:58:17.075+00:00",
+  "elapsed_seconds": 100.261,
+  "exit_code": 0,
+  "usage": {
+    "input_tokens": 107806,
+    "cached_input_tokens": 93056,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 4732,
+    "reasoning_output_tokens": 398,
+    "total_tokens": 112538
   },
-  "assets": {},
+  "activity": {
+    "image_view_requests": 0,
+    "shell_calls": 5,
+    "patch_calls": 1,
+    "preview_command_mentions": 0,
+    "svg_versions_observed": 1
+  },
+  "retry_of": null,
+  "reason": null,
+  "status": "valid_delivery",
+  "technical": {
+    "status": "passed",
+    "svg_sha256": "81dd13c28224ee0ec87e5b76d9247a9063b7c1b928b66af68264b82bd9ab2148",
+    "png_sha256": "948910a7a3276c7641851bf9a45a7e60c541c69ab60ea4736258186f7ae51637",
+    "font_sha256": "525979822591a3447cfc49d943d6f7683508e25543407871c0ed8fed05fd2bd9",
+    "canvas": [
+      960,
+      720
+    ]
+  },
+  "assets": {
+    "pelican.svg": "pelican.svg",
+    "render.png": "render.png"
+  },
   "visual": {
-    "reviews": [],
+    "reviews": [
+      {
+        "judge": "gpt-6-astra",
+        "agent": "Codex",
+        "cli_version": "0.171.0-alpha.13.2",
+        "requested_effort": "medium",
+        "client_reported_effort": "medium",
+        "anonymous_id": "2444505ae68a",
+        "attempt": 1,
+        "elapsed_seconds": 13.803,
+        "wall_limit_seconds": 360,
+        "tool_calls": 0,
+        "status": "scored",
+        "scores": [
+          20,
+          15,
+          15,
+          20,
+          20
+        ],
+        "total": 90,
+        "evidence": [
+          "长而宽的橙色喙、明显下垂的喉囊与白色鸟身组合鲜明，一眼可辨鹈鹕。",
+          "双轮、辐条、车架、链条与曲柄清楚，但鞍座及把手连接被身体遮挡，局部结构较含糊。",
+          "鸟身位于车架上方，翅膀伸向把手，双脚接近踏板，骑行关系成立，但握持和部分踩踏接触不够明确。",
+          "主体完整居中，深色轮廓统一，橙黄与蓝绿色协调，海岸背景层次清晰且留白充足。",
+          "红色领巾、夸张长喙、弯曲鸟腿以及海浪、飞鸟和沙滩细节共同营造轻快的海边骑行情境。"
+        ],
+        "uncertainty": "仅凭渲染图无法确认SVG文件的静态、自包含与制作方式，且身体遮挡使部分自行车连接和接触点难以核实。"
+      },
+      {
+        "judge": "Qwen3.8-Max",
+        "agent": "Qoder CN",
+        "cli_version": "1.1.98",
+        "requested_effort": "medium",
+        "client_reported_effort": null,
+        "anonymous_id": "2444505ae68a",
+        "attempt": 1,
+        "elapsed_seconds": 2.388,
+        "wall_limit_seconds": 360,
+        "tool_calls": 0,
+        "status": "service_denied",
+        "reason": "HTTP 403，服务返回定价页信息。"
+      }
+    ],
     "paired_dimensions": null,
     "paired_total": null,
     "disagreement": null
   },
   "human_art_edits": 0,
-  "evidence": "删节的允许字段摘要。完整事件、命令及私有工作流材料保存在研究目录。服务内部路由和实际推理强度不可独立观察。"
+  "evidence": "删节的允许字段摘要。完整事件、命令及私有工作流材料保存在研究目录。服务内部路由和实际推理强度不可独立观察。",
+  "workflow_evidence": {
+    "project_entry_present_at_collection": true,
+    "frozen_material_matched_at_setup": true,
+    "installer_check_passed": null,
+    "context_check": "entry observed in this session"
+  },
+  "task_input_exact_in_native_session": true,
+  "tool_constraints": "已核对公开配置、隔离探针和会话工具记录。服务侧行为和素材来源仅可部分核实。"
 }

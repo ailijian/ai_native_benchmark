@@ -82,13 +82,54 @@
           "飘动红围巾、弯曲操控的翅膀、夸张喉囊及海岸场景共同塑造轻快的骑行角色。"
         ],
         "uncertainty": "仅凭渲染图无法确认 SVG 的静态、自包含属性或制作方式，且遮挡使鞍座和部分传动连接无法核实。"
+      },
+      {
+        "judge": "Qwen3.8-Max",
+        "agent": "Qoder CN",
+        "cli_version": "1.1.98",
+        "requested_effort": "medium",
+        "client_reported_effort": null,
+        "anonymous_id": "9db33fbd8cef",
+        "attempt": 1,
+        "elapsed_seconds": 221.753,
+        "wall_limit_seconds": 360,
+        "tool_calls": 0,
+        "status": "scored",
+        "scores": [
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        "total": 100,
+        "evidence": [
+          "白色鸟身配黑眼与橙色长喙，喙下缘有明显喉囊分界线，不借助文字即可认出鹈鹕物种特征",
+          "前后两个带辐条与橙色轮毂的车轮、青色车架、带握把的车把、身体后露出的棕色鞍座、底部曲柄与踏板在侧视角下位置齐全且连贯",
+          "身体压坐于鞍座区域并遮挡车架中部，橙色翼手握持车把，橙色腿伸向踏板曲柄，红巾向后飘动指示前进方向，接触点与前后遮挡共同成立",
+          "主体居中突出，天空—海面—沙滩三层背景加太阳、云、飞鸟点缀，扁平描边风格与配色统一，留白与层次协调",
+          "海滨场景契合鹈鹕习性，飘动红围巾强化动感与角色性格，辐条、草丛、波浪线及轮毂与喙部同色等细节丰富而恰当"
+        ],
+        "uncertainty": "鞍座、前叉与远侧踏板被身体和围巾部分遮挡，个别管件连接点难以逐像素确认，但不影响整体判读。"
       }
     ],
-    "paired_dimensions": null,
-    "paired_total": null,
-    "disagreement": null
+    "paired_dimensions": [
+      20.0,
+      17.5,
+      17.5,
+      20.0,
+      20.0
+    ],
+    "paired_total": 95.0,
+    "disagreement": false
   },
   "human_art_edits": 0,
   "evidence": "删节的允许字段摘要。完整事件、命令及私有工作流材料保存在研究目录。服务内部路由和实际推理强度不可独立观察。",
+  "workflow_evidence": {
+    "mode": "clean native configuration",
+    "project_rule_present": false,
+    "personal_configuration": "fresh home"
+  },
+  "task_input_exact_in_native_session": true,
   "tool_constraints": "已核对公开配置、隔离探针和会话工具记录。服务侧行为和素材来源仅可部分核实。"
 }

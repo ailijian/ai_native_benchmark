@@ -92,13 +92,55 @@
         "wall_limit_seconds": 150,
         "tool_calls": 0,
         "status": "budget_exceeded"
+      },
+      {
+        "judge": "Qwen3.8-Max",
+        "agent": "Qoder CN",
+        "cli_version": "1.1.98",
+        "requested_effort": "medium",
+        "client_reported_effort": null,
+        "anonymous_id": "58cb36452ee4",
+        "attempt": 2,
+        "elapsed_seconds": 150.673,
+        "wall_limit_seconds": 360,
+        "tool_calls": 0,
+        "status": "scored",
+        "scores": [
+          20,
+          20,
+          20,
+          20,
+          15
+        ],
+        "total": 95,
+        "evidence": [
+          "橙色长喙及其下方喉囊清晰可辨，配合白色鸟身、灰色翅膀与黑眼，无需文字即可一眼认出鹈鹕。",
+          "前后两轮具黑色外胎与辐条，红色车架含上管、下管、座管与前叉，并有带握把的车把、深色鞍座、链轮、链条线与双踏板，侧视结构连贯。",
+          "鸟身坐于鞍座、翼尖搭在车把、双腿分别踩在不同曲柄位置的上下踏板上，腿与车身对车架形成前后遮挡，朝右且有地面线支撑骑行方向与重心。",
+          "主体居中完整无截断，红橙白灰的扁平限色与浅蓝背景、单一地面线高度统一，焦点与留白清楚。",
+          "翼作手扶把、双脚踩异曲柄踏板、双色喉囊、尾羽与链条辐条等多处造型细节强化角色与骑行动作，但整体构思仍属直白表意。"
+        ],
+        "uncertainty": "卡通简化风格下喙身比例夸张、链条仅以细线示意，对构图统一性与创意档位的判断可能存在主观分歧。"
       }
     ],
-    "paired_dimensions": null,
-    "paired_total": null,
-    "disagreement": null
+    "paired_dimensions": [
+      20.0,
+      20.0,
+      17.5,
+      20.0,
+      15.0
+    ],
+    "paired_total": 92.5,
+    "disagreement": false
   },
   "human_art_edits": 0,
   "evidence": "删节的允许字段摘要。完整事件、命令及私有工作流材料保存在研究目录。服务内部路由和实际推理强度不可独立观察。",
+  "workflow_evidence": {
+    "project_entry_present_at_collection": true,
+    "frozen_material_matched_at_setup": true,
+    "installer_check_passed": true,
+    "context_check": "project entry loading supported by separate blind marker probe; per-session injection not independently visible"
+  },
+  "task_input_exact_in_native_session": true,
   "tool_constraints": "已核对公开配置、隔离探针和会话工具记录。服务侧行为和素材来源仅可部分核实。"
 }

@@ -82,13 +82,55 @@
           "迎风飘动的红围巾、弯曲翼羽、蹼足及路旁小花共同营造轻快的骑行情境。"
         ],
         "uncertainty": "仅凭渲染图无法核实SVG文件及自包含要求，身体和腿脚的遮挡也使鞍座与踏板连接细节不完全确定。"
+      },
+      {
+        "judge": "Qwen3.8-Max",
+        "agent": "Qoder CN",
+        "cli_version": "1.1.98",
+        "requested_effort": "medium",
+        "client_reported_effort": null,
+        "anonymous_id": "71fdb6884f19",
+        "attempt": 1,
+        "elapsed_seconds": 93.745,
+        "wall_limit_seconds": 360,
+        "tool_calls": 0,
+        "status": "scored",
+        "scores": [
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        "total": 100,
+        "evidence": [
+          "橙黄色长喙下方带有明显的半圆形大喉囊，配合白色羽身、尾羽与头顶小羽冠，侧身骑行姿态下仍能一眼认出鹈鹕物种特征",
+          "侧视角中两个带辐条与挡泥弧片的车轮、青绿车架、前叉与带红色握把的车把、曲柄链轮及前后两个踏板齐备，鞍座虽被骑者遮挡但转向与踩踏功能依然清晰",
+          "翼尖搭在车把握把上、橙色蹼足踩在踏板上、身体坐于鞍座区域，近侧腿遮挡车架而远侧踏板位于曲柄后方，地面短线提示向右行进，接触点、遮挡与重心共同表达骑行",
+          "主体居中完整，淡青圆形背景与橙红太阳衬托头部层次，留白、地面投影与两侧小花平衡画面，奶油底色配青绿、橙、红的扁平风格高度统一",
+          "飘动的红围巾、面颊红晕、远处飞鸟、地面运动短线与轮圈高光等细节强化角色性格与骑行氛围，构思鲜明且克制恰当"
+        ],
+        "uncertainty": "鞍座与另一条腿被身体和车架遮挡、链条被省略，坐姿接触与传动完整性只能由姿态和简化惯例推断，故结构与骑行两项的最高档判断带有轻微不确定。"
       }
     ],
-    "paired_dimensions": null,
-    "paired_total": null,
-    "disagreement": null
+    "paired_dimensions": [
+      20.0,
+      17.5,
+      17.5,
+      20.0,
+      20.0
+    ],
+    "paired_total": 95.0,
+    "disagreement": false
   },
   "human_art_edits": 0,
   "evidence": "删节的允许字段摘要。完整事件、命令及私有工作流材料保存在研究目录。服务内部路由和实际推理强度不可独立观察。",
+  "workflow_evidence": {
+    "project_entry_present_at_collection": true,
+    "frozen_material_matched_at_setup": true,
+    "installer_check_passed": true,
+    "context_check": "entry observed in this session"
+  },
+  "task_input_exact_in_native_session": true,
   "tool_constraints": "已核对公开配置、隔离探针和会话工具记录。服务侧行为和素材来源仅可部分核实。"
 }

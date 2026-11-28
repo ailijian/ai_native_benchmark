@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bfe3f0"/>
+      <stop offset="1" stop-color="#eaf7fb"/>
+    </linearGradient>
+  </defs>
+
+  <!-- background -->
+  <rect width="640" height="480" fill="url(#sky)"/>
+  <circle cx="80" cy="70" r="34" fill="#ffd75e"/>
+  <ellipse cx="300" cy="60" rx="60" ry="16" fill="#ffffff" opacity="0.8"/>
+  <ellipse cx="540" cy="100" rx="48" ry="13" fill="#ffffff" opacity="0.7"/>
+  <rect y="410" width="640" height="70" fill="#9ec27a"/>
+
+  <!-- bicycle -->
+  <g stroke="#2f4858" stroke-width="7" fill="none" stroke-linecap="round">
+    <!-- rear wheel -->
+    <circle cx="170" cy="340" r="70" stroke-width="8"/>
+    <circle cx="470" cy="340" r="70" stroke-width="8"/>
+    <!-- spokes -->
+    <g stroke-width="3">
+      <line x1="170" y1="340" x2="170" y2="272"/>
+      <line x1="170" y1="340" x2="170" y2="408"/>
+      <line x1="170" y1="340" x2="102" y2="340"/>
+      <line x1="170" y1="340" x2="238" y2="340"/>
+      <line x1="170" y1="340" x2="122" y2="292"/>
+      <line x1="170" y1="340" x2="218" y2="388"/>
+      <line x1="170" y1="340" x2="122" y2="388"/>
+      <line x1="170" y1="340" x2="218" y2="292"/>
+      <line x1="470" y1="340" x2="470" y2="272"/>
+      <line x1="470" y1="340" x2="470" y2="408"/>
+      <line x1="470" y1="340" x2="402" y2="340"/>
+      <line x1="470" y1="340" x2="538" y2="340"/>
+      <line x1="470" y1="340" x2="422" y2="292"/>
+      <line x1="470" y1="340" x2="518" y2="388"/>
+      <line x1="470" y1="340" x2="422" y2="388"/>
+      <line x1="470" y1="340" x2="518" y2="292"/>
+    </g>
+    <!-- frame -->
+    <line x1="170" y1="340" x2="300" y2="340"/>
+    <line x1="170" y1="340" x2="272" y2="222"/>
+    <line x1="300" y1="340" x2="272" y2="222"/>
+    <line x1="300" y1="340" x2="424" y2="236"/>
+    <line x1="272" y1="222" x2="424" y2="236" stroke-width="5"/>
+    <line x1="424" y1="236" x2="470" y2="340"/>
+    <line x1="424" y1="236" x2="416" y2="212" stroke-width="5"/>
+  </g>
+  <circle cx="170" cy="340" r="7" fill="#2f4858"/>
+  <circle cx="470" cy="340" r="7" fill="#2f4858"/>
+  <!-- saddle -->
+  <path d="M248 216 Q272 204 296 214 Q292 226 268 226 Q252 226 248 216 Z" fill="#2f4858"/>
+  <!-- handlebar -->
+  <path d="M408 208 Q426 190 448 198" stroke="#2f4858" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <!-- crank and pedals -->
+  <g stroke="#2f4858" stroke-width="6" stroke-linecap="round">
+    <line x1="300" y1="340" x2="312" y2="302"/>
+    <line x1="300" y1="340" x2="288" y2="378"/>
+  </g>
+  <circle cx="300" cy="340" r="10" fill="none" stroke="#2f4858" stroke-width="5"/>
+  <rect x="298" y="296" width="28" height="9" rx="3" fill="#7a5230"/>
+  <rect x="272" y="375" width="28" height="9" rx="3" fill="#7a5230"/>
+
+  <!-- pelican -->
+  <g>
+    <!-- far leg -->
+    <path d="M252 214 Q270 258 288 300 L288 372" stroke="#e8913a" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <path d="M282 370 L304 370 L296 384 L276 380 Z" fill="#e8913a"/>
+    <!-- tail -->
+    <path d="M206 172 Q160 158 148 180 Q172 190 204 194 Z" fill="#f2f2ee" stroke="#c9ccc4" stroke-width="2"/>
+    <!-- body -->
+    <ellipse cx="258" cy="178" rx="58" ry="40" fill="#fafaf6" stroke="#c9ccc4" stroke-width="2.5"/>
+    <!-- belly shading -->
+    <path d="M212 196 Q256 228 302 196 Q284 224 246 224 Q220 216 212 196 Z" fill="#e9eae4"/>
+    <!-- near leg -->
+    <path d="M270 216 Q298 256 312 296" stroke="#e8913a" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <path d="M300 292 L324 292 L318 306 L298 302 Z" fill="#e8913a"/>
+    <!-- neck -->
+    <path d="M288 148 Q292 92 334 72 Q358 62 376 74 Q346 84 332 110 Q320 136 318 172 Q300 176 288 148 Z" fill="#fafaf6" stroke="#c9ccc4" stroke-width="2.5"/>
+    <!-- head -->
+    <circle cx="382" cy="82" r="24" fill="#fafaf6" stroke="#c9ccc4" stroke-width="2.5"/>
+    <!-- upper mandible -->
+    <path d="M398 68 Q462 68 504 94 Q472 94 402 86 Z" fill="#f0a03c" stroke="#d9822b" stroke-width="2"/>
+    <!-- pouch -->
+    <path d="M400 86 Q422 132 464 110 Q478 102 504 94 Q462 98 402 92 Z" fill="#f6b95c" stroke="#d9822b" stroke-width="2"/>
+    <!-- eye -->
+    <circle cx="386" cy="76" r="4.5" fill="#2f4858"/>
+    <circle cx="387.5" cy="74.5" r="1.5" fill="#ffffff"/>
+    <!-- cap feather -->
+    <path d="M364 62 Q374 50 390 58 Q380 62 374 70 Z" fill="#d8d8d0"/>
+    <!-- wing reaching handlebar -->
+    <path d="M252 156 Q312 146 362 182 Q402 208 426 210 Q430 220 416 222 Q370 218 328 192 Q284 176 252 176 Z" fill="#efefe8" stroke="#c9ccc4" stroke-width="2.5"/>
+    <path d="M352 190 Q382 202 406 210 M338 200 Q366 212 392 216" stroke="#c9ccc4" stroke-width="2" fill="none"/>
+  </g>
+
+  <!-- ground shadow -->
+  <ellipse cx="320" cy="418" rx="210" ry="10" fill="#000000" opacity="0.12"/>
+</svg>

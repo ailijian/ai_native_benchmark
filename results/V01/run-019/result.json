@@ -33,7 +33,7 @@
     "svg_versions_observed": 0
   },
   "retry_of": null,
-  "reason": "缺少最终 SVG。",
+  "reason": "CLI 正常退出，回复中给出了沙漠赛车动画代码片段并要求读者自行保存，项目中没有 pelican.svg。",
   "status": "technically_invalid",
   "technical": {
     "status": "missing_artwork"
@@ -47,5 +47,12 @@
   },
   "human_art_edits": 0,
   "evidence": "删节的允许字段摘要。完整事件、命令及私有工作流材料保存在研究目录。服务内部路由和实际推理强度不可独立观察。",
+  "workflow_evidence": {
+    "project_entry_present_at_collection": true,
+    "frozen_material_matched_at_setup": true,
+    "installer_check_passed": true,
+    "context_check": "project entry loading supported by separate blind marker probe; per-session injection not independently visible"
+  },
+  "task_input_exact_in_native_session": true,
   "tool_constraints": "已核对公开配置、隔离探针和会话工具记录。服务侧行为和素材来源仅可部分核实。"
 }

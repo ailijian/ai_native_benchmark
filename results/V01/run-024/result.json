@@ -8,33 +8,129 @@
   "agent": "Codex",
   "cli_version": "0.171.0-alpha.13.2",
   "requested_model": "gpt-6-astra",
-  "client_reported_model": null,
+  "client_reported_model": "gpt-6-astra",
   "provider_model_keys": null,
   "requested_effort": "medium",
-  "client_reported_effort": null,
+  "client_reported_effort": "medium",
   "workflow": "PB1",
   "task_input": "../../../benchmarks/V01-pelican/prompt.txt",
   "task_input_sha256": "b7a1fb52d58e95f2fd9abd28ecf0b043181ab51e88ce22a99c73f6d89dbb716a",
   "budget_seconds": 600,
   "started_utc": "2026-11-28T03:52:57.267+00:00",
-  "ended_utc": null,
-  "elapsed_seconds": null,
-  "exit_code": null,
-  "usage": {},
-  "activity": {},
-  "retry_of": null,
-  "reason": "截至本次快照未完成。",
-  "status": "in_progress",
-  "technical": {
-    "status": "not_run"
+  "ended_utc": "2026-11-28T03:54:32.640+00:00",
+  "elapsed_seconds": 95.372,
+  "exit_code": 0,
+  "usage": {
+    "input_tokens": 38363,
+    "cached_input_tokens": 29184,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 3592,
+    "reasoning_output_tokens": 14,
+    "total_tokens": 41955
   },
-  "assets": {},
+  "activity": {
+    "image_view_requests": 0,
+    "shell_calls": 3,
+    "patch_calls": 1,
+    "preview_command_mentions": 0,
+    "svg_versions_observed": 1
+  },
+  "retry_of": null,
+  "reason": null,
+  "status": "valid_delivery",
+  "technical": {
+    "status": "passed",
+    "svg_sha256": "083d7a97817922b109c7c75dedd1f47ecdd9ad7cd51cd826c796af20322765ed",
+    "png_sha256": "e64cdff9f72e605e1d63ad611969d4f6608cdf1e1b5c856c38bc34b08f4339ac",
+    "font_sha256": "525979822591a3447cfc49d943d6f7683508e25543407871c0ed8fed05fd2bd9",
+    "canvas": [
+      960,
+      720
+    ]
+  },
+  "assets": {
+    "pelican.svg": "pelican.svg",
+    "render.png": "render.png"
+  },
   "visual": {
-    "reviews": [],
-    "paired_dimensions": null,
-    "paired_total": null,
-    "disagreement": null
+    "reviews": [
+      {
+        "judge": "gpt-6-astra",
+        "agent": "Codex",
+        "cli_version": "0.171.0-alpha.13.2",
+        "requested_effort": "medium",
+        "client_reported_effort": "medium",
+        "anonymous_id": "56889df6c9f7",
+        "attempt": 1,
+        "elapsed_seconds": 21.643,
+        "wall_limit_seconds": 360,
+        "tool_calls": 0,
+        "status": "scored",
+        "scores": [
+          20,
+          15,
+          15,
+          20,
+          20
+        ],
+        "total": 90,
+        "evidence": [
+          "长而宽的黄色鸟喙、明显下垂的喉囊与白色长颈鸟身组合，使鹈鹕无需文字即可辨认。",
+          "双轮、辐条、三角车架、前叉、车把和曲柄清楚，但鞍座及后轮传动连接被遮挡或省略。",
+          "身体位于车架上方，翅膀伸向车把，双腿朝曲柄和踏板弯曲，骑行关系成立，但脚与踏板的接触略含糊。",
+          "主体完整居中，圆形背景衬托轮廓，米白、浅绿与暖黄配色协调，深色描边和充足留白统一画面。",
+          "头盔、飘动围巾、条纹上衣及蹼足赋予角色个性，太阳与喉囊呼应，路旁小花强化悠闲骑游气氛。"
+        ],
+        "uncertainty": "仅凭渲染图无法核实 SVG 的静态、自包含及制作方式，且遮挡使鞍座和踩踏接触的具体结构难以确认。"
+      },
+      {
+        "judge": "Qwen3.8-Max",
+        "agent": "Qoder CN",
+        "cli_version": "1.1.98",
+        "requested_effort": "medium",
+        "client_reported_effort": null,
+        "anonymous_id": "56889df6c9f7",
+        "attempt": 1,
+        "elapsed_seconds": 165.986,
+        "wall_limit_seconds": 360,
+        "tool_calls": 0,
+        "status": "scored",
+        "scores": [
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        "total": 100,
+        "evidence": [
+          "巨大的黄橙色长喙与其下半椭圆形喉囊、白色头身与尾羽组合，骑行姿态下物种特征一眼可辨",
+          "前后辐条车轮、红色钻石车架、带棕色握把的车把、黄色牙盘曲柄与踏板在侧视角下位置连贯，鞍座被骑者自然遮挡",
+          "翼尖搭在车把握把处、蹼足踩在踏板上、另一腿弯曲呈踩踏态，身体坐于座管上方，飘动的围巾与速度线指明向右行进",
+          "主体居中突出，圆形背景、太阳、飞鸟与地面线构成层次，奶油底配青、珊瑚红、黄的配色统一协调",
+          "水手帽、迎风围巾、条纹衫、太阳海鸥与底部标语等细节共同强化角色性格与休闲骑行的动作叙事"
+        ],
+        "uncertainty": "鞍座与链条被骑者身体完全遮挡或省略，按'遮挡或简化后功能仍清晰'判满存在一定主观裁量。"
+      }
+    ],
+    "paired_dimensions": [
+      20.0,
+      17.5,
+      17.5,
+      20.0,
+      20.0
+    ],
+    "paired_total": 95.0,
+    "disagreement": false
   },
   "human_art_edits": 0,
-  "evidence": "删节的允许字段摘要。完整事件、命令及私有工作流材料保存在研究目录。服务内部路由和实际推理强度不可独立观察。"
+  "evidence": "删节的允许字段摘要。完整事件、命令及私有工作流材料保存在研究目录。服务内部路由和实际推理强度不可独立观察。",
+  "workflow_evidence": {
+    "project_entry_present_at_collection": true,
+    "frozen_material_matched_at_setup": true,
+    "installer_check_passed": true,
+    "context_check": "entry observed in this session"
+  },
+  "task_input_exact_in_native_session": true,
+  "tool_constraints": "已核对公开配置、隔离探针和会话工具记录。服务侧行为和素材来源仅可部分核实。"
 }
