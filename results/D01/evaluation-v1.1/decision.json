@@ -1,0 +1,135 @@
+{
+  "freeze_sha256": "2679208e3d0bf2c2952e088bd2f9023157704ae91023bdfa88f268682ceded7b",
+  "unique_usable_sessions": 12,
+  "judges": {
+    "Astra": {
+      "statuses": {
+        "1": "scored",
+        "2": "scored",
+        "3": "scored",
+        "4": "scored",
+        "5": "scored",
+        "6": "scored"
+      },
+      "six_usable": true,
+      "semantics_pass": true,
+      "interaction_original_and_burden": [
+        15,
+        10
+      ],
+      "interaction_decreased": true,
+      "repeat_dimension_absolute_differences": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "repeat_total_absolute_difference": 0,
+      "repeat_within_limits": true,
+      "qualified": true
+    },
+    "Terra": {
+      "statuses": {
+        "1": "scored",
+        "2": "scored",
+        "3": "scored",
+        "4": "scored",
+        "5": "scored",
+        "6": "scored"
+      },
+      "six_usable": true,
+      "semantics_pass": true,
+      "interaction_original_and_burden": [
+        20,
+        15
+      ],
+      "interaction_decreased": true,
+      "repeat_dimension_absolute_differences": [
+        0,
+        0,
+        0,
+        0,
+        5
+      ],
+      "repeat_total_absolute_difference": 5,
+      "repeat_within_limits": true,
+      "qualified": true
+    }
+  },
+  "calibration_pairs": {
+    "1": {
+      "dimension_means": [
+        17.5,
+        17.5,
+        17.5,
+        17.5,
+        15.0
+      ],
+      "total_mean": 85.0,
+      "dimension_differences_at_least_10": [],
+      "total_difference_over_15": true
+    },
+    "2": {
+      "dimension_means": [
+        15.0,
+        17.5,
+        12.5,
+        17.5,
+        17.5
+      ],
+      "total_mean": 80.0,
+      "dimension_differences_at_least_10": [],
+      "total_difference_over_15": true
+    },
+    "3": {
+      "dimension_means": [
+        17.5,
+        17.5,
+        17.5,
+        17.5,
+        17.5
+      ],
+      "total_mean": 87.5,
+      "dimension_differences_at_least_10": [],
+      "total_difference_over_15": true
+    },
+    "4": {
+      "dimension_means": [
+        12.5,
+        15.0,
+        12.5,
+        17.5,
+        15.0
+      ],
+      "total_mean": 72.5,
+      "dimension_differences_at_least_10": [],
+      "total_difference_over_15": false
+    },
+    "5": {
+      "dimension_means": [
+        20.0,
+        15.0,
+        17.5,
+        15.0,
+        15.0
+      ],
+      "total_mean": 82.5,
+      "dimension_differences_at_least_10": [],
+      "total_difference_over_15": false
+    },
+    "6": {
+      "dimension_means": [
+        12.5,
+        17.5,
+        12.5,
+        17.5,
+        15.0
+      ],
+      "total_mean": 75.0,
+      "dimension_differences_at_least_10": [],
+      "total_difference_over_15": true
+    }
+  },
+  "G2": "passed"
+}

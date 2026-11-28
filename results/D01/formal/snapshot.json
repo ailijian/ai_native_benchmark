@@ -1,5 +1,5 @@
 {
-  "observed_utc": "2026-11-28T06:57:40.089700+00:00",
+  "observed_utc": "2026-11-28T07:00:19.486540+00:00",
   "entries": {
     "formal-001": {
       "status": "running",
@@ -30,18 +30,17 @@
       "status": "generated",
       "not_started_reason": null,
       "generation_evidence": true,
-      "browser_evidence": false,
-      "anonymous_evidence_available": false,
+      "browser_evidence": true,
+      "anonymous_evidence_available": true,
       "judge_receipts": []
     },
     "formal-005": {
-      "status": "running",
+      "status": "generated",
       "not_started_reason": null,
-      "generation_evidence": false,
+      "generation_evidence": true,
       "browser_evidence": false,
       "anonymous_evidence_available": false,
-      "judge_receipts": [],
-      "started_utc": "2026-11-28T06:55:22.506+00:00"
+      "judge_receipts": []
     },
     "formal-006": {
       "status": "running",
@@ -70,12 +69,13 @@
       "judge_receipts": []
     },
     "formal-009": {
-      "status": "not_started",
-      "not_started_reason": "waiting_registered_order",
+      "status": "running",
+      "not_started_reason": null,
       "generation_evidence": false,
       "browser_evidence": false,
       "anonymous_evidence_available": false,
-      "judge_receipts": []
+      "judge_receipts": [],
+      "started_utc": "2026-11-28T07:00:12.637+00:00"
     },
     "formal-010": {
       "status": "not_started",

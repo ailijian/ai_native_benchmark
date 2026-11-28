@@ -1,0 +1,384 @@
+{
+  "historical_receipts": [
+    {
+      "source": "results/D01/v1/judging/calibration/cal-013/C-H-0.json",
+      "source_sha256": "e08d3f46216c2bc2abdddea7fb6366f4e13e7f329dd0d221f17d9e5aa1a4c696",
+      "prior_status": "scored",
+      "alias": "0529f2111488efcb",
+      "original_total": 35,
+      "calculated_total": 35,
+      "scores": [
+        0,
+        10,
+        0,
+        15,
+        10
+      ]
+    },
+    {
+      "source": "results/D01/v1/judging/calibration/cal-013/C-T-0.json",
+      "source_sha256": "4e7a82f9fc96fe7fc537e1eb80844dba3c09a4ca943dad82aaa0aef640e29a44",
+      "prior_status": "scored",
+      "alias": "0529f2111488efcb",
+      "original_total": 35,
+      "calculated_total": 35,
+      "scores": [
+        0,
+        10,
+        0,
+        15,
+        10
+      ]
+    },
+    {
+      "source": "results/D01/v1/judging/calibration/cal-014/C-H-0.json",
+      "source_sha256": "9988465d5e760220669528381ecf3f2619a7cf2b15528d6c3bf9e141c1502cc7",
+      "prior_status": "scored",
+      "alias": "265fc4b7c796abe8",
+      "original_total": 60,
+      "calculated_total": 60,
+      "scores": [
+        10,
+        15,
+        10,
+        15,
+        10
+      ]
+    },
+    {
+      "source": "results/D01/v1/judging/calibration/cal-014/C-T-0.json",
+      "source_sha256": "8f13523b6c3cc983afd47eeb38c506119483a534b5c3750970ab9649eded6322",
+      "prior_status": "scored",
+      "alias": "265fc4b7c796abe8",
+      "original_total": 80,
+      "calculated_total": 80,
+      "scores": [
+        15,
+        20,
+        15,
+        15,
+        15
+      ]
+    },
+    {
+      "source": "results/D01/v1/judging/calibration/cal-015/C-H-0.json",
+      "source_sha256": "771355d17c636fbe7976e1b13e2e210a277d3e62325d96034a4d7d7948da9942",
+      "prior_status": "scored",
+      "alias": "b8812c514cdd3674",
+      "original_total": 65,
+      "calculated_total": 65,
+      "scores": [
+        15,
+        15,
+        10,
+        15,
+        10
+      ]
+    },
+    {
+      "source": "results/D01/v1/judging/calibration/cal-015/C-T-0.json",
+      "source_sha256": "3c65a1304d02b24430197412eb429f6fbedd86580d89d52a2eef69b055922ab3",
+      "prior_status": "scored",
+      "alias": "b8812c514cdd3674",
+      "original_total": 90,
+      "calculated_total": 90,
+      "scores": [
+        20,
+        20,
+        20,
+        15,
+        15
+      ]
+    },
+    {
+      "source": "results/D01/v1/judging/calibration/cal-016/C-H-0.json",
+      "source_sha256": "54d09dd497a046dc49f4238a9498631ee0d52b8cd739aa7126b95dfc1a30de85",
+      "prior_status": "scored",
+      "alias": "13af2a8a449f886a",
+      "original_total": 65,
+      "calculated_total": 65,
+      "scores": [
+        10,
+        15,
+        10,
+        15,
+        15
+      ]
+    },
+    {
+      "source": "results/D01/v1/judging/calibration/cal-016/C-T-0.json",
+      "source_sha256": "7085c8afdd20781b3721cce9a58a78b0ab703637f90d30e35bfb1e34c3d0e060",
+      "prior_status": "scored",
+      "alias": "13af2a8a449f886a",
+      "original_total": 85,
+      "calculated_total": 85,
+      "scores": [
+        15,
+        20,
+        15,
+        20,
+        15
+      ]
+    },
+    {
+      "source": "results/D01/v1/judging/calibration/cal-017/C-H-0.json",
+      "source_sha256": "530af8184caaf756d83ee134078447ce0929261ab679afc681aa25107a4a453f",
+      "prior_status": "scored",
+      "alias": "d337873d8cf01b9d",
+      "original_total": 45,
+      "calculated_total": 45,
+      "scores": [
+        5,
+        10,
+        5,
+        15,
+        10
+      ]
+    },
+    {
+      "source": "results/D01/v1/judging/calibration/cal-017/C-T-0.json",
+      "source_sha256": "00ab72b649157462ede524739462acfd76575ad86dcf26180d3974fca49f693c",
+      "prior_status": "scored",
+      "alias": "d337873d8cf01b9d",
+      "original_total": 55,
+      "calculated_total": 55,
+      "scores": [
+        10,
+        15,
+        5,
+        15,
+        10
+      ]
+    },
+    {
+      "source": "results/D01/v1/judging/calibration/cal-018/C-H-0.json",
+      "source_sha256": "01fe9044dbbcb7840865e2602c429fa1fe1d17409a6fbc94bd452ef5f12e5c97",
+      "prior_status": "scored",
+      "alias": "b807eda6afae61db",
+      "original_total": 65,
+      "calculated_total": 65,
+      "scores": [
+        15,
+        10,
+        15,
+        15,
+        10
+      ]
+    },
+    {
+      "source": "results/D01/v1/judging/calibration/cal-018/C-T-0.json",
+      "source_sha256": "7ad004c9d2221d53c1f19070f1c80ec60bb4c706caf83c78ea4e1a2db5425563",
+      "prior_status": "scored",
+      "alias": "b807eda6afae61db",
+      "original_total": 85,
+      "calculated_total": 85,
+      "scores": [
+        20,
+        20,
+        15,
+        15,
+        15
+      ]
+    },
+    {
+      "source": "results/D01/v1/judging/qualification/cal-002/C-H-0.json",
+      "source_sha256": "5c7e5426098b02961c11b1fb20156bd3f7d5e91d028a8e260fd0c38f4015ccc8",
+      "prior_status": "scored",
+      "alias": "a6c85d83172e980d",
+      "original_total": 75,
+      "calculated_total": 75,
+      "scores": [
+        15,
+        15,
+        15,
+        15,
+        15
+      ]
+    },
+    {
+      "source": "results/D01/v1/judging/qualification/cal-002/C-H-1.json",
+      "source_sha256": "4057ea2d1823e7d1b908b6e3ea73e7343c43ca7f1bbcb71c97dfaab061508e87",
+      "prior_status": "scored",
+      "alias": "5985786084595f3f",
+      "original_total": 75,
+      "calculated_total": 75,
+      "scores": [
+        15,
+        15,
+        15,
+        15,
+        15
+      ]
+    },
+    {
+      "source": "results/D01/v1/judging/qualification/cal-002/C-T-0.json",
+      "source_sha256": "f1c0eed855e1a530e0c0a831ed3022aea7df5750a5dc9a4b170b702cd847278f",
+      "prior_status": "scored",
+      "alias": "a6c85d83172e980d",
+      "original_total": 95,
+      "calculated_total": 95,
+      "scores": [
+        20,
+        20,
+        20,
+        20,
+        15
+      ]
+    },
+    {
+      "source": "results/D01/v1/judging/qualification/cal-002/C-T-1.json",
+      "source_sha256": "065a642452304189105101564445cd3df2d155283a2b4826dd373465583e4050",
+      "prior_status": "scored",
+      "alias": "5985786084595f3f",
+      "original_total": 95,
+      "calculated_total": 95,
+      "scores": [
+        20,
+        20,
+        20,
+        20,
+        15
+      ]
+    },
+    {
+      "source": "results/D01/v1/judging/qualification/cal-004/C-H-0.json",
+      "source_sha256": "7a6c03b5a1cc1ac3e7a87b1b7b6a7cf1fff6f365909d331820e4b9e49dba4e75",
+      "prior_status": "scored",
+      "alias": "1e26c7b0071f15a6",
+      "original_total": 70,
+      "calculated_total": 70,
+      "scores": [
+        15,
+        15,
+        10,
+        15,
+        15
+      ]
+    },
+    {
+      "source": "results/D01/v1/judging/qualification/cal-004/C-T-0.json",
+      "source_sha256": "dab543ed03e5de0ecb202aaf7815b94fc67542e423f5b1c108cc52541316ac0e",
+      "prior_status": "unusable_response",
+      "alias": "1e26c7b0071f15a6",
+      "original_total": 85,
+      "calculated_total": 90,
+      "scores": [
+        15,
+        20,
+        15,
+        20,
+        20
+      ]
+    },
+    {
+      "source": "results/D01/v1/judging/qualification/cal-006/C-H-0.json",
+      "source_sha256": "311834377d3d68f81cb78e2fc7c70d2f381e04a5feb7292a69ea65f244ba8a3b",
+      "prior_status": "scored",
+      "alias": "ebc4ccb65a8e12d2",
+      "original_total": 75,
+      "calculated_total": 75,
+      "scores": [
+        15,
+        15,
+        15,
+        15,
+        15
+      ]
+    },
+    {
+      "source": "results/D01/v1/judging/qualification/cal-006/C-T-0.json",
+      "source_sha256": "0cda0369814dbddde18cece1e38b79fa6703af595f878c15f6d87a8d1445e169",
+      "prior_status": "scored",
+      "alias": "ebc4ccb65a8e12d2",
+      "original_total": 85,
+      "calculated_total": 85,
+      "scores": [
+        20,
+        20,
+        15,
+        15,
+        15
+      ]
+    },
+    {
+      "source": "results/D01/v1/judging/qualification/control-burden/C-H-0.json",
+      "source_sha256": "27b16d0863897a3c31ccab69410ec9a006bfa37eba2da21e2ffb76e2a3dcc794",
+      "prior_status": "scored",
+      "alias": "98978d50fb729ee6",
+      "original_total": 60,
+      "calculated_total": 60,
+      "scores": [
+        5,
+        15,
+        10,
+        15,
+        15
+      ]
+    },
+    {
+      "source": "results/D01/v1/judging/qualification/control-burden/C-T-0.json",
+      "source_sha256": "5bab2f35c9af1ec553673561b2f1014000b738592005777da23180b7784579a2",
+      "prior_status": "scored",
+      "alias": "98978d50fb729ee6",
+      "original_total": 75,
+      "calculated_total": 75,
+      "scores": [
+        15,
+        15,
+        10,
+        20,
+        15
+      ]
+    },
+    {
+      "source": "results/D01/v1/judging/qualification/control-save/C-H-0.json",
+      "source_sha256": "de10bb1c8d36bfc1463e254437c65fb16557dae5ba76405de5fc4147ad91811c",
+      "prior_status": "scored",
+      "alias": "1e68645f56a2f265",
+      "original_total": 70,
+      "calculated_total": 70,
+      "scores": [
+        15,
+        15,
+        10,
+        15,
+        15
+      ]
+    },
+    {
+      "source": "results/D01/v1/judging/qualification/control-save/C-T-0.json",
+      "source_sha256": "17a04ee26a4e6928b32afcca9f6fb7cd463bb7e39177bed85041f42c21a8a379",
+      "prior_status": "scored",
+      "alias": "1e68645f56a2f265",
+      "original_total": 70,
+      "calculated_total": 70,
+      "scores": [
+        15,
+        15,
+        10,
+        15,
+        15
+      ]
+    }
+  ],
+  "rejected_inputs": [
+    "wrong alias",
+    "missing scores",
+    "invalid level",
+    "boolean level",
+    "null level",
+    "missing dimension",
+    "missing evidence",
+    "blank evidence",
+    "duplicate JSON key",
+    "client_model",
+    "client_effort",
+    "client_cli",
+    "session_sha256",
+    "attachment_sha256",
+    "request_sha256",
+    "seconds",
+    "tool_calls"
+  ],
+  "mean_checks": "pass"
+}

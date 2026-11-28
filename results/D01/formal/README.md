@@ -1,6 +1,6 @@
 # D01 家庭记账本 · 正式实验
 
-**ANB_D01_FORMAL_PARTIAL** · 截至 2026-11-28 06:57:40 UTC。正式计划 60 次，启动 6 次，预算内生成 2 件，两屏取证 1 件。1 件在两屏通过全部十项功能，其中 1 件同时满足生成预算。可评界面 1 件，取得两份有效设计评价 0 件。
+**ANB_D01_FORMAL_PARTIAL** · 截至 2026-11-28 07:00:19 UTC。正式计划 60 次，启动 7 次，预算内生成 3 件，两屏取证 2 件。2 件在两屏通过全部十项功能，其中 2 件同时满足生成预算。可评界面 2 件，取得两份有效设计评价 0 件。
 
 [所有位置与逐次统计](statistics.json) · [固定题面、数据及验收](../../../benchmarks/D01-ledger/formal/README.md) · [账号资源依据](resources.md) · [历史校准与资格](../v1/README.md)
 
@@ -10,10 +10,10 @@
 
 | 组合 | 区组 1 | 区组 2 | 区组 3 | 区组 4 | 区组 5 |
 |---|---|---|---|---|---|
-| GPT-6 Astra · N0 | [formal-004](formal-004/README.md)<br>预算内生成 | formal-024<br>未启动 | formal-036<br>未启动 | formal-038<br>未启动 | formal-049<br>未启动 |
+| GPT-6 Astra · N0 | [<img src="formal-004/browser/desktop-overview.png" width="180" alt="formal-004 家庭账本">](formal-004/README.md)<br>Codex / GPT-6 Astra / 原生模式（N0）<br>[formal-004](formal-004/README.md)<br>预算内生成 | formal-024<br>未启动 | formal-036<br>未启动 | formal-038<br>未启动 | formal-049<br>未启动 |
 | GPT-6 Astra · L0 | formal-011<br>未启动 | formal-022<br>未启动 | formal-032<br>未启动 | formal-047<br>未启动 | formal-050<br>未启动 |
-| GPT-6 Astra · PB1 | formal-009<br>未启动 | formal-020<br>未启动 | formal-028<br>未启动 | formal-042<br>未启动 | formal-057<br>未启动 |
-| GPT-5.6 Sol · N0 | formal-005<br>生成中 | formal-016<br>未启动 | formal-034<br>未启动 | formal-045<br>未启动 | formal-052<br>未启动 |
+| GPT-6 Astra · PB1 | formal-009<br>生成中 | formal-020<br>未启动 | formal-028<br>未启动 | formal-042<br>未启动 | formal-057<br>未启动 |
+| GPT-5.6 Sol · N0 | [formal-005](formal-005/README.md)<br>预算内生成 | formal-016<br>未启动 | formal-034<br>未启动 | formal-045<br>未启动 | formal-052<br>未启动 |
 | GPT-5.6 Sol · L0 | [<img src="formal-003/browser/desktop-overview.png" width="180" alt="formal-003 家庭账本">](formal-003/README.md)<br>Codex / GPT-5.6 Sol / 极简治理（L0）<br>[formal-003](formal-003/README.md)<br>预算内生成 | formal-019<br>未启动 | formal-033<br>未启动 | formal-041<br>未启动 | formal-060<br>未启动 |
 | GPT-5.6 Sol · PB1 | formal-007<br>生成中 | formal-013<br>未启动 | formal-030<br>未启动 | formal-043<br>未启动 | formal-054<br>未启动 |
 | Qwen3.8-Max · N0 | formal-002<br>未启动 | formal-023<br>未启动 | formal-026<br>未启动 | formal-039<br>未启动 | formal-053<br>未启动 |
@@ -29,10 +29,10 @@
 
 | 模型 | 条件 | 启动 / 预算内生成 | 双屏全过 / 已验收 | 完整且预算内 | 设计均分（双评数） | 生成平均秒 | 生成用量合计 |
 |---|---|---:|---:|---:|---:|---:|---|
-| GPT-6 Astra | N0 | 1 / 1 | 0 / 0 | 0 | —（0） | 397.4 | 输入 210226 / 输出 17202 tokens |
+| GPT-6 Astra | N0 | 1 / 1 | 1 / 1 | 1 | —（0） | 397.4 | 输入 210226 / 输出 17202 tokens |
 | GPT-6 Astra | L0 | 0 / 0 | 0 / 0 | 0 | —（0） | — | — |
-| GPT-6 Astra | PB1 | 0 / 0 | 0 / 0 | 0 | —（0） | — | — |
-| GPT-5.6 Sol | N0 | 1 / 0 | 0 / 0 | 0 | —（0） | — | — |
+| GPT-6 Astra | PB1 | 1 / 0 | 0 / 0 | 0 | —（0） | — | — |
+| GPT-5.6 Sol | N0 | 1 / 1 | 0 / 0 | 0 | —（0） | 289.6 | 输入 245702 / 输出 14258 tokens |
 | GPT-5.6 Sol | L0 | 1 / 1 | 1 / 1 | 1 | —（0） | 299.1 | 输入 224210 / 输出 15289 tokens |
 | GPT-5.6 Sol | PB1 | 1 / 0 | 0 / 0 | 0 | —（0） | — | — |
 | Qwen3.8-Max | N0 | 0 / 0 | 0 / 0 | 0 | —（0） | — | — |
@@ -47,3 +47,7 @@
 正式预排中未启动的位置单独保留。一件已运行账本可能通过部分业务，也可能在超时后留下可浏览界面。只有预算、功能、设计三个分母各自明确时才可解释组间差异。
 
 运行 `python3 runners/d01/formal/summary.py --check` 核对公开统计。
+
+[正式匿名人类偏好材料](human/README.md)
+
+[新裁判资格与独立原判](../evaluation-v1.1/README.md)
