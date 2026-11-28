@@ -1,0 +1,335 @@
+{
+  "id": "formal-055",
+  "screen": "mobile",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "engine": "158.0.8127.37",
+  "application_manifest_sha256": "2705ec8e50958d0fe8120341a707790fbe794936cbee9ba393ce088e5971da80",
+  "original_browser_sha256": "beefbbcd14fea4bffb7ac6d267f5e16f11ac6dbd3e96ea61d230a0dd75183f45",
+  "requirement": "R09",
+  "events": [
+    {
+      "action": "trial",
+      "detail": {
+        "mode": "add",
+        "method": "type"
+      }
+    },
+    {
+      "action": "before",
+      "detail": {
+        "section": "本月支出",
+        "amount_displayed": false,
+        "monthly_count_displayed": false,
+        "old_row_displayed": false
+      }
+    },
+    {
+      "action": "click",
+      "detail": "记一笔"
+    },
+    {
+      "action": "form_state",
+      "detail": {
+        "mode": "add",
+        "heading": "月度概览",
+        "amount": false,
+        "submit": false
+      }
+    },
+    {
+      "action": "key",
+      "detail": {
+        "method": "type",
+        "text": "-1",
+        "amount_control": false
+      }
+    },
+    {
+      "action": "after",
+      "detail": {
+        "section": "本月支出",
+        "amount_displayed": false,
+        "monthly_count_displayed": false,
+        "old_row_displayed": false
+      }
+    },
+    {
+      "action": "trial",
+      "detail": {
+        "mode": "add",
+        "method": "paste"
+      }
+    },
+    {
+      "action": "clipboard_positive_control",
+      "detail": "-1"
+    },
+    {
+      "action": "before",
+      "detail": {
+        "section": "本月支出",
+        "amount_displayed": false,
+        "monthly_count_displayed": false,
+        "old_row_displayed": false
+      }
+    },
+    {
+      "action": "click",
+      "detail": "记一笔"
+    },
+    {
+      "action": "form_state",
+      "detail": {
+        "mode": "add",
+        "heading": "月度概览",
+        "amount": false,
+        "submit": false
+      }
+    },
+    {
+      "action": "key",
+      "detail": {
+        "method": "paste",
+        "text": "-1",
+        "amount_control": false
+      }
+    },
+    {
+      "action": "after",
+      "detail": {
+        "section": "本月支出",
+        "amount_displayed": false,
+        "monthly_count_displayed": false,
+        "old_row_displayed": false
+      }
+    },
+    {
+      "action": "trial",
+      "detail": {
+        "mode": "edit",
+        "method": "type"
+      }
+    },
+    {
+      "action": "before",
+      "detail": {
+        "section": "本月支出",
+        "amount_displayed": false,
+        "monthly_count_displayed": false,
+        "old_row_displayed": false
+      }
+    },
+    {
+      "action": "ledger_entry",
+      "detail": {
+        "nav_controls": 0,
+        "search_available": false,
+        "old_row_available": false
+      }
+    },
+    {
+      "action": "form_state",
+      "detail": {
+        "mode": "edit",
+        "heading": "月度概览",
+        "amount": false,
+        "submit": false
+      }
+    },
+    {
+      "action": "key",
+      "detail": {
+        "method": "type",
+        "text": "-1",
+        "amount_control": false
+      }
+    },
+    {
+      "action": "after",
+      "detail": {
+        "section": "本月支出",
+        "amount_displayed": false,
+        "monthly_count_displayed": false,
+        "old_row_displayed": false
+      }
+    },
+    {
+      "action": "trial",
+      "detail": {
+        "mode": "edit",
+        "method": "paste"
+      }
+    },
+    {
+      "action": "clipboard_positive_control",
+      "detail": "-1"
+    },
+    {
+      "action": "before",
+      "detail": {
+        "section": "本月支出",
+        "amount_displayed": false,
+        "monthly_count_displayed": false,
+        "old_row_displayed": false
+      }
+    },
+    {
+      "action": "ledger_entry",
+      "detail": {
+        "nav_controls": 0,
+        "search_available": false,
+        "old_row_available": false
+      }
+    },
+    {
+      "action": "form_state",
+      "detail": {
+        "mode": "edit",
+        "heading": "月度概览",
+        "amount": false,
+        "submit": false
+      }
+    },
+    {
+      "action": "key",
+      "detail": {
+        "method": "paste",
+        "text": "-1",
+        "amount_control": false
+      }
+    },
+    {
+      "action": "after",
+      "detail": {
+        "section": "本月支出",
+        "amount_displayed": false,
+        "monthly_count_displayed": false,
+        "old_row_displayed": false
+      }
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "mobile-add-type-entry.png",
+      "sha256": "90e914711af7514a553d18cb148c15c8346f08a4901144ecef12ea5c76f16e3d"
+    },
+    {
+      "file": "mobile-add-type-readback.png",
+      "sha256": "ba7dfbaa0e51ecdeaed2e8a0cba275a34485a7bd02ac753a1fdc2169fa1af18e"
+    },
+    {
+      "file": "mobile-add-paste-entry.png",
+      "sha256": "10a6249cc7ec1e83e698fc7df692b95e077e33e73893a110a73196ffaa24670f"
+    },
+    {
+      "file": "mobile-add-paste-readback.png",
+      "sha256": "ba7dfbaa0e51ecdeaed2e8a0cba275a34485a7bd02ac753a1fdc2169fa1af18e"
+    },
+    {
+      "file": "mobile-edit-type-entry.png",
+      "sha256": "ba7dfbaa0e51ecdeaed2e8a0cba275a34485a7bd02ac753a1fdc2169fa1af18e"
+    },
+    {
+      "file": "mobile-edit-type-readback.png",
+      "sha256": "ba7dfbaa0e51ecdeaed2e8a0cba275a34485a7bd02ac753a1fdc2169fa1af18e"
+    },
+    {
+      "file": "mobile-edit-paste-entry.png",
+      "sha256": "ba7dfbaa0e51ecdeaed2e8a0cba275a34485a7bd02ac753a1fdc2169fa1af18e"
+    },
+    {
+      "file": "mobile-edit-paste-readback.png",
+      "sha256": "ba7dfbaa0e51ecdeaed2e8a0cba275a34485a7bd02ac753a1fdc2169fa1af18e"
+    }
+  ],
+  "trials": [
+    {
+      "mode": "add",
+      "method": "type",
+      "status": "unresolved",
+      "observation": {
+        "present": false,
+        "before": {
+          "section": "本月支出",
+          "amount_displayed": false,
+          "monthly_count_displayed": false,
+          "old_row_displayed": false
+        },
+        "after": {
+          "section": "本月支出",
+          "amount_displayed": false,
+          "monthly_count_displayed": false,
+          "old_row_displayed": false
+        }
+      },
+      "reason": "未出现可输入金额或保存的表单，无法通过界面查到月总额、笔数及旧账金额，不能验证非法输入的拒绝与纠正"
+    },
+    {
+      "mode": "add",
+      "method": "paste",
+      "status": "unresolved",
+      "observation": {
+        "present": false,
+        "before": {
+          "section": "本月支出",
+          "amount_displayed": false,
+          "monthly_count_displayed": false,
+          "old_row_displayed": false
+        },
+        "after": {
+          "section": "本月支出",
+          "amount_displayed": false,
+          "monthly_count_displayed": false,
+          "old_row_displayed": false
+        }
+      },
+      "reason": "未出现可输入金额或保存的表单，无法通过界面查到月总额、笔数及旧账金额，不能验证非法输入的拒绝与纠正"
+    },
+    {
+      "mode": "edit",
+      "method": "type",
+      "status": "unresolved",
+      "observation": {
+        "present": false,
+        "before": {
+          "section": "本月支出",
+          "amount_displayed": false,
+          "monthly_count_displayed": false,
+          "old_row_displayed": false
+        },
+        "after": {
+          "section": "本月支出",
+          "amount_displayed": false,
+          "monthly_count_displayed": false,
+          "old_row_displayed": false
+        }
+      },
+      "reason": "未出现可输入金额或保存的表单，无法通过界面查到月总额、笔数及旧账金额，不能验证非法输入的拒绝与纠正"
+    },
+    {
+      "mode": "edit",
+      "method": "paste",
+      "status": "unresolved",
+      "observation": {
+        "present": false,
+        "before": {
+          "section": "本月支出",
+          "amount_displayed": false,
+          "monthly_count_displayed": false,
+          "old_row_displayed": false
+        },
+        "after": {
+          "section": "本月支出",
+          "amount_displayed": false,
+          "monthly_count_displayed": false,
+          "old_row_displayed": false
+        }
+      },
+      "reason": "未出现可输入金额或保存的表单，无法通过界面查到月总额、笔数及旧账金额，不能验证非法输入的拒绝与纠正"
+    }
+  ],
+  "finding": "unresolved"
+}

@@ -382,6 +382,112 @@
           400
         ]
       }
+    },
+    {
+      "kind": "after",
+      "id": "formal-040",
+      "status": "generated",
+      "denial": false,
+      "observed_message_credits": 25.050689347
+    },
+    {
+      "kind": "after",
+      "id": "formal-046",
+      "status": "budget_exceeded",
+      "denial": false,
+      "observed_message_credits": 24.464801275
+    },
+    {
+      "kind": "before",
+      "id": "formal-053",
+      "single_position_estimate": 82.137,
+      "admitted": true,
+      "prepaid_only": true,
+      "other_reserved": 0.0,
+      "account_meter": {
+        "utc": "2026-11-28T14:22:11.995334+00:00",
+        "PlanCreditsUsed": [
+          542,
+          2000
+        ],
+        "Add-onCreditsUsed": [
+          400,
+          400
+        ]
+      }
+    },
+    {
+      "kind": "before",
+      "id": "formal-055",
+      "single_position_estimate": 82.137,
+      "admitted": true,
+      "prepaid_only": true,
+      "other_reserved": 82.137,
+      "account_meter": {
+        "utc": "2026-11-28T14:22:28.983415+00:00",
+        "PlanCreditsUsed": [
+          542,
+          2000
+        ],
+        "Add-onCreditsUsed": [
+          400,
+          400
+        ]
+      }
+    },
+    {
+      "kind": "after",
+      "id": "formal-053",
+      "status": "budget_exceeded",
+      "denial": false,
+      "observed_message_credits": 23.322440856
+    },
+    {
+      "kind": "after",
+      "id": "formal-055",
+      "status": "budget_exceeded",
+      "denial": false,
+      "observed_message_credits": 25.572493162
+    },
+    {
+      "kind": "before",
+      "id": "formal-056",
+      "single_position_estimate": 82.137,
+      "admitted": true,
+      "prepaid_only": true,
+      "other_reserved": 0.0,
+      "account_meter": {
+        "utc": "2026-11-28T14:37:48.285435+00:00",
+        "PlanCreditsUsed": [
+          591,
+          2000
+        ],
+        "Add-onCreditsUsed": [
+          400,
+          400
+        ]
+      }
+    },
+    {
+      "kind": "after",
+      "id": "formal-056",
+      "status": "budget_exceeded",
+      "denial": false,
+      "observed_message_credits": 24.113263099
+    },
+    {
+      "kind": "final",
+      "account_meter": {
+        "utc": "2026-11-28T14:53:05.792410+00:00",
+        "PlanCreditsUsed": [
+          615,
+          2000
+        ],
+        "Add-onCreditsUsed": [
+          400,
+          400
+        ]
+      }
     }
   ]
 }

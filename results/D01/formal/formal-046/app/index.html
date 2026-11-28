@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>小家记账</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-tab="add">
+<div id="app">
+  <header class="app-header">
+    <div class="app-title">小家记账</div>
+    <div class="app-sub" id="header-sub"></div>
+  </header>
+
+  <main id="main">
+    <!-- 记一笔 -->
+    <section id="view-add" class="view">
+      <div class="card">
+        <div class="amount-field" id="amount-field">
+          <span class="yen">¥</span>
+          <input id="add-amount" type="text" inputmode="decimal" placeholder="0.00" autocomplete="off" aria-label="金额">
+        </div>
+        <p class="field-error" id="err-amount" role="alert"></p>
+
+        <div class="field">
+          <label for="add-date">日期</label>
+          <input id="add-date" type="date">
+          <p class="field-error" id="err-date" role="alert"></p>
+        </div>
+
+        <div class="field">
+          <label>谁花的</label>
+          <div class="chips" id="add-members"></div>
+          <p class="field-error" id="err-member" role="alert"></p>
+        </div>
+
+        <div class="field">
+          <label>花在哪</label>
+          <div class="chips" id="add-categories"></div>
+          <p class="field-error" id="err-category" role="alert"></p>
+        </div>
+
+        <div class="field">
+          <label for="add-note">备注（可选）</label>
+          <input id="add-note" type="text" maxlength="50" placeholder="例如：周末买菜" autocomplete="off">
+        </div>
+
+        <button class="btn-primary" id="add-save" type="button">保存这一笔</button>
+      </div>
+    </section>
+
+    <!-- 账单 -->
+    <section id="view-list" class="view">
+      <div class="month-bar card">
+        <button class="month-nav" id="list-prev" type="button" aria-label="上一月">‹</button>
+        <div class="month-center">
+          <div class="month-label" id="list-month-label"></div>
+          <div class="month-total" id="list-month-total"></div>
+        </div>
+        <button class="month-nav" id="list-next" type="button" aria-label="下一月">›</button>
+      </div>
+
+      <div class="card filters">
+        <input id="list-search" type="search" placeholder="搜索备注、成员或类别" autocomplete="off">
+        <div class="chips chips-scroll" id="list-member-filter"></div>
+        <div class="chips chips-scroll" id="list-category-filter"></div>
+      </div>
+
+      <div id="list-days"></div>
+    </section>
+
+    <!-- 统计 -->
+    <section id="view-stats" class="view">
+      <div class="month-bar card">
+        <button class="month-nav" id="stats-prev" type="button" aria-label="上一月">‹</button>
+        <div class="month-center">
+          <div class="month-label" id="stats-month-label"></div>
+          <div class="month-total" id="stats-month-total"></div>
+        </div>
+        <button class="month-nav" id="stats-next" type="button" aria-label="下一月">›</button>
+      </div>
+      <div id="stats-body"></div>
+    </section>
+
+    <div class="card fatal" id="fatal" hidden>
+      <p>数据加载失败：无法读取 fixture.json。</p>
+      <p class="hint">请通过本地服务器打开本页面（例如在项目目录运行 <code>python3 -m http.server</code> 后访问）。</p>
+    </div>
+  </main>
+
+  <nav class="tabbar" id="tabbar">
+    <button type="button" class="tab" data-tab="add">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg>
+      <span>记一笔</span>
+    </button>
+    <button type="button" class="tab" data-tab="list">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 4h14v16l-2.5-1.5L14 20l-2-1.5L10 20l-2.5-1.5L5 20z"/><path d="M9 9h6M9 13h6"/></svg>
+      <span>账单</span>
+    </button>
+    <button type="button" class="tab" data-tab="stats">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>
+      <span>统计</span>
+    </button>
+  </nav>
+</div>
+
+<div id="modal-root"></div>
+<div id="toast" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>

@@ -2,68 +2,66 @@
   "overall": {
     "planned": 60,
     "status": {
-      "generated": 47,
-      "budget_exceeded": 8,
-      "running": 2,
-      "not_started": 3
+      "generated": 48,
+      "budget_exceeded": 12
     },
-    "started": 57,
-    "with_interface": 55,
+    "started": 60,
+    "with_interface": 60,
     "strict": {
       "evidence_only": 5,
-      "all_pass": 29,
-      "confirmed_defect": 21
+      "all_pass": 33,
+      "confirmed_defect": 22
     },
     "supplement": {
-      "all_pass": 34,
-      "confirmed_defect": 21
+      "all_pass": 38,
+      "confirmed_defect": 22
     },
-    "within_budget_all_pass": 28,
-    "original_pairs": 49,
-    "available_pairs": 55,
-    "flagged_pairs": 17,
+    "within_budget_all_pass": 29,
+    "original_pairs": 54,
+    "available_pairs": 60,
+    "flagged_pairs": 18,
     "design": {
       "Astra": {
-        "n": 55,
-        "mean": 70.81818181818181,
-        "median": 70,
-        "min": 35,
+        "n": 60,
+        "mean": 70.08333333333333,
+        "median": 70.0,
+        "min": 15,
         "max": 80,
-        "sample_sd": 10.574411653523889
+        "sample_sd": 12.503954176839308
       },
       "Terra": {
-        "n": 55,
-        "mean": 85.54545454545455,
-        "median": 90,
-        "min": 45,
+        "n": 60,
+        "mean": 84.41666666666667,
+        "median": 90.0,
+        "min": 0,
         "max": 100,
-        "sample_sd": 13.425815627086694
+        "sample_sd": 17.026690579510614
       }
     },
     "paired_total": {
-      "n": 55,
-      "mean": 78.18181818181819,
+      "n": 60,
+      "mean": 77.25,
       "median": 80.0,
-      "min": 40.0,
+      "min": 7.5,
       "max": 90.0,
-      "sample_sd": 11.779754932197285
+      "sample_sd": 14.567929718089198
     },
     "seconds": {
-      "n": 55,
-      "mean": 514.0166545454546,
-      "median": 447.095,
+      "n": 60,
+      "mean": 545.1577166666667,
+      "median": 466.698,
       "min": 186.884,
       "max": 900.057,
-      "sample_sd": 212.90643153935696
+      "sample_sd": 228.8830990895061
     },
     "generation_usage": {
       "credits": {
-        "n": 17,
-        "sum": 262.61644350700004
+        "n": 18,
+        "sum": 287.6671328542
       },
       "message_credits_observed": {
-        "n": 25,
-        "sum": 683.726968243
+        "n": 30,
+        "sum": 806.250655982
       },
       "input_tokens": {
         "n": 30,
@@ -82,67 +80,65 @@
   "new": {
     "planned": 18,
     "status": {
-      "generated": 5,
-      "budget_exceeded": 8,
-      "running": 2,
-      "not_started": 3
+      "generated": 6,
+      "budget_exceeded": 12
     },
-    "started": 15,
-    "with_interface": 13,
+    "started": 18,
+    "with_interface": 18,
     "strict": {
-      "all_pass": 9,
-      "confirmed_defect": 4
+      "all_pass": 13,
+      "confirmed_defect": 5
     },
     "supplement": {
-      "all_pass": 9,
-      "confirmed_defect": 4
+      "all_pass": 13,
+      "confirmed_defect": 5
     },
-    "within_budget_all_pass": 3,
-    "original_pairs": 11,
-    "available_pairs": 13,
-    "flagged_pairs": 5,
+    "within_budget_all_pass": 4,
+    "original_pairs": 16,
+    "available_pairs": 18,
+    "flagged_pairs": 6,
     "design": {
       "Astra": {
-        "n": 13,
-        "mean": 65,
-        "median": 70,
-        "min": 35,
-        "max": 75,
-        "sample_sd": 10.801234497346433
+        "n": 18,
+        "mean": 64.16666666666667,
+        "median": 70.0,
+        "min": 15,
+        "max": 80,
+        "sample_sd": 15.834623270468011
       },
       "Terra": {
-        "n": 13,
-        "mean": 80.38461538461539,
-        "median": 85,
-        "min": 45,
+        "n": 18,
+        "mean": 78.05555555555556,
+        "median": 85.0,
+        "min": 0,
         "max": 95,
-        "sample_sd": 14.925026306724229
+        "sample_sd": 23.585818825582518
       }
     },
     "paired_total": {
-      "n": 13,
-      "mean": 72.6923076923077,
-      "median": 75.0,
-      "min": 40.0,
-      "max": 82.5,
-      "sample_sd": 12.643408133520378
+      "n": 18,
+      "mean": 71.11111111111111,
+      "median": 77.5,
+      "min": 7.5,
+      "max": 85.0,
+      "sample_sd": 19.53921814586331
     },
     "seconds": {
-      "n": 13,
-      "mean": 764.2371538461539,
-      "median": 900.038,
+      "n": 18,
+      "mean": 798.535,
+      "median": 900.0360000000001,
       "min": 186.884,
       "max": 900.057,
-      "sample_sd": 225.41873731674204
+      "sample_sd": 198.2063087216419
     },
     "generation_usage": {
       "credits": {
-        "n": 5,
-        "sum": 124.56176257800001
+        "n": 6,
+        "sum": 149.61245192520002
       },
       "message_credits_observed": {
-        "n": 13,
-        "sum": 545.672287314
+        "n": 18,
+        "sum": 668.195975053
       }
     }
   },
@@ -560,56 +556,55 @@
         "planned": 5,
         "status": {
           "generated": 2,
-          "budget_exceeded": 2,
-          "not_started": 1
+          "budget_exceeded": 3
         },
-        "started": 4,
-        "with_interface": 4,
+        "started": 5,
+        "with_interface": 5,
         "strict": {
-          "all_pass": 3,
+          "all_pass": 4,
           "confirmed_defect": 1
         },
         "supplement": {
-          "all_pass": 3,
+          "all_pass": 4,
           "confirmed_defect": 1
         },
         "within_budget_all_pass": 2,
-        "original_pairs": 3,
-        "available_pairs": 4,
-        "flagged_pairs": 2,
+        "original_pairs": 4,
+        "available_pairs": 5,
+        "flagged_pairs": 3,
         "design": {
           "Astra": {
-            "n": 4,
+            "n": 5,
             "mean": 70,
-            "median": 70.0,
+            "median": 70,
             "min": 70,
             "max": 70,
             "sample_sd": 0.0
           },
           "Terra": {
-            "n": 4,
-            "mean": 86.25,
-            "median": 85.0,
+            "n": 5,
+            "mean": 88,
+            "median": 90,
             "min": 80,
             "max": 95,
-            "sample_sd": 7.5
+            "sample_sd": 7.582875444051551
           }
         },
         "paired_total": {
-          "n": 4,
-          "mean": 78.125,
-          "median": 77.5,
+          "n": 5,
+          "mean": 79.0,
+          "median": 80.0,
           "min": 75.0,
           "max": 82.5,
-          "sample_sd": 3.75
+          "sample_sd": 3.7914377220257753
         },
         "seconds": {
-          "n": 4,
-          "mean": 825.82925,
-          "median": 830.6134999999999,
+          "n": 5,
+          "mean": 840.6744,
+          "median": 900.038,
           "min": 742.045,
-          "max": 900.045,
-          "sample_sd": 86.04858819827707
+          "max": 900.055,
+          "sample_sd": 81.57917651459839
         },
         "generation_usage": {
           "credits": {
@@ -617,130 +612,131 @@
             "sum": 93.443601372
           },
           "message_credits_observed": {
-            "n": 4,
-            "sum": 193.275609173
+            "n": 5,
+            "sum": 216.598050029
           }
         }
       },
       "L0": {
         "planned": 5,
         "status": {
-          "budget_exceeded": 3,
-          "running": 1,
-          "not_started": 1
+          "budget_exceeded": 5
         },
-        "started": 4,
-        "with_interface": 3,
+        "started": 5,
+        "with_interface": 5,
         "strict": {
-          "all_pass": 3
+          "all_pass": 5
         },
         "supplement": {
-          "all_pass": 3
+          "all_pass": 5
         },
         "within_budget_all_pass": 0,
-        "original_pairs": 3,
-        "available_pairs": 3,
+        "original_pairs": 5,
+        "available_pairs": 5,
         "flagged_pairs": 1,
         "design": {
           "Astra": {
-            "n": 3,
-            "mean": 70,
+            "n": 5,
+            "mean": 71,
             "median": 70,
             "min": 65,
             "max": 75,
-            "sample_sd": 5.0
+            "sample_sd": 4.183300132670378
           },
           "Terra": {
-            "n": 3,
-            "mean": 86.66666666666667,
+            "n": 5,
+            "mean": 87,
             "median": 85,
             "min": 85,
             "max": 90,
-            "sample_sd": 2.8867513459481287
+            "sample_sd": 2.7386127875258306
           }
         },
         "paired_total": {
-          "n": 3,
-          "mean": 78.33333333333333,
+          "n": 5,
+          "mean": 79.0,
           "median": 77.5,
           "min": 75.0,
           "max": 82.5,
-          "sample_sd": 3.8188130791298667
+          "sample_sd": 3.3541019662496847
         },
         "seconds": {
-          "n": 3,
-          "mean": 900.0436666666667,
+          "n": 5,
+          "mean": 900.0414,
           "median": 900.044,
-          "min": 900.03,
+          "min": 900.028,
           "max": 900.057,
-          "sample_sd": 0.013503086067041073
+          "sample_sd": 0.012280065146412405
         },
         "generation_usage": {
           "message_credits_observed": {
-            "n": 3,
-            "sum": 144.211732051
+            "n": 5,
+            "sum": 192.789796425
           }
         }
       },
       "PB1": {
         "planned": 5,
         "status": {
-          "budget_exceeded": 3,
-          "running": 1,
-          "not_started": 1
+          "budget_exceeded": 4,
+          "generated": 1
         },
-        "started": 4,
-        "with_interface": 3,
+        "started": 5,
+        "with_interface": 5,
         "strict": {
-          "all_pass": 2,
-          "confirmed_defect": 1
+          "all_pass": 3,
+          "confirmed_defect": 2
         },
         "supplement": {
-          "all_pass": 2,
-          "confirmed_defect": 1
+          "all_pass": 3,
+          "confirmed_defect": 2
         },
-        "within_budget_all_pass": 0,
-        "original_pairs": 3,
-        "available_pairs": 3,
+        "within_budget_all_pass": 1,
+        "original_pairs": 5,
+        "available_pairs": 5,
         "flagged_pairs": 2,
         "design": {
           "Astra": {
-            "n": 3,
-            "mean": 63.333333333333336,
+            "n": 5,
+            "mean": 57,
             "median": 70,
-            "min": 50,
-            "max": 70,
-            "sample_sd": 11.547005383792515
+            "min": 15,
+            "max": 80,
+            "sample_sd": 25.88435821108957
           },
           "Terra": {
-            "n": 3,
-            "mean": 80,
+            "n": 5,
+            "mean": 66,
             "median": 90,
-            "min": 55,
+            "min": 0,
             "max": 95,
-            "sample_sd": 21.79449471770337
+            "sample_sd": 40.21815510438041
           }
         },
         "paired_total": {
-          "n": 3,
-          "mean": 71.66666666666667,
+          "n": 5,
+          "mean": 61.5,
           "median": 80.0,
-          "min": 52.5,
-          "max": 82.5,
-          "sample_sd": 16.645820296198483
+          "min": 7.5,
+          "max": 85.0,
+          "sample_sd": 32.91086446752804
         },
         "seconds": {
-          "n": 3,
-          "mean": 900.0473333333333,
-          "median": 900.045,
-          "min": 900.044,
+          "n": 5,
+          "mean": 887.7116,
+          "median": 900.044,
+          "min": 838.382,
           "max": 900.053,
-          "sample_sd": 0.004932882862330198
+          "sample_sd": 27.576085550708623
         },
         "generation_usage": {
+          "credits": {
+            "n": 1,
+            "sum": 25.050689347200002
+          },
           "message_credits_observed": {
-            "n": 3,
-            "sum": 177.06678488400001
+            "n": 5,
+            "sum": 227.68996739300002
           }
         }
       }
@@ -2668,20 +2664,43 @@
       "block": 4,
       "config": "Q-H",
       "workflow": "PB1",
-      "status": "running",
+      "status": "generated",
       "reason": null,
       "historical": false,
-      "seconds": null,
-      "usage": {},
-      "browser_evidence": false,
-      "strict": null,
-      "supplement": null,
+      "seconds": 838.382,
+      "usage": {
+        "credits": 25.050689347200002,
+        "message_credits_observed": 25.050689347,
+        "metered_messages": 22,
+        "credit_basis": "final_receipt"
+      },
+      "browser_evidence": true,
+      "strict": "all_pass",
+      "supplement": "all_pass",
       "findings": [],
-      "paired_original": false,
-      "scores": {},
-      "design_mean": null,
-      "score_gap_flag": null,
-      "dimensions": {}
+      "paired_original": true,
+      "scores": {
+        "Astra": 80,
+        "Terra": 90
+      },
+      "design_mean": 85.0,
+      "score_gap_flag": false,
+      "dimensions": {
+        "Astra": [
+          20,
+          15,
+          15,
+          15,
+          15
+        ],
+        "Terra": [
+          20,
+          20,
+          15,
+          20,
+          15
+        ]
+      }
     },
     {
       "id": "formal-041",
@@ -2911,20 +2930,42 @@
       "block": 4,
       "config": "Q-H",
       "workflow": "L0",
-      "status": "running",
+      "status": "budget_exceeded",
       "reason": null,
       "historical": false,
-      "seconds": null,
-      "usage": {},
-      "browser_evidence": false,
-      "strict": null,
-      "supplement": null,
+      "seconds": 900.028,
+      "usage": {
+        "message_credits_observed": 24.464801275,
+        "metered_messages": 21,
+        "credit_basis": "partial_message_subtotal"
+      },
+      "browser_evidence": true,
+      "strict": "all_pass",
+      "supplement": "all_pass",
       "findings": [],
-      "paired_original": false,
-      "scores": {},
-      "design_mean": null,
-      "score_gap_flag": null,
-      "dimensions": {}
+      "paired_original": true,
+      "scores": {
+        "Astra": 70,
+        "Terra": 85
+      },
+      "design_mean": 77.5,
+      "score_gap_flag": false,
+      "dimensions": {
+        "Astra": [
+          15,
+          15,
+          15,
+          15,
+          10
+        ],
+        "Terra": [
+          20,
+          15,
+          20,
+          15,
+          15
+        ]
+      }
     },
     {
       "id": "formal-047",
@@ -3197,20 +3238,42 @@
       "block": 5,
       "config": "Q-H",
       "workflow": "N0",
-      "status": "not_started",
-      "reason": "waiting_registered_order",
+      "status": "budget_exceeded",
+      "reason": null,
       "historical": false,
-      "seconds": null,
-      "usage": {},
-      "browser_evidence": false,
-      "strict": null,
-      "supplement": null,
+      "seconds": 900.055,
+      "usage": {
+        "message_credits_observed": 23.322440856,
+        "metered_messages": 20,
+        "credit_basis": "partial_message_subtotal"
+      },
+      "browser_evidence": true,
+      "strict": "all_pass",
+      "supplement": "all_pass",
       "findings": [],
-      "paired_original": false,
-      "scores": {},
-      "design_mean": null,
-      "score_gap_flag": null,
-      "dimensions": {}
+      "paired_original": true,
+      "scores": {
+        "Astra": 70,
+        "Terra": 95
+      },
+      "design_mean": 82.5,
+      "score_gap_flag": true,
+      "dimensions": {
+        "Astra": [
+          15,
+          15,
+          15,
+          15,
+          10
+        ],
+        "Terra": [
+          20,
+          20,
+          20,
+          20,
+          15
+        ]
+      }
     },
     {
       "id": "formal-054",
@@ -3262,40 +3325,97 @@
       "block": 5,
       "config": "Q-H",
       "workflow": "PB1",
-      "status": "not_started",
-      "reason": "waiting_registered_order",
+      "status": "budget_exceeded",
+      "reason": null,
       "historical": false,
-      "seconds": null,
-      "usage": {},
-      "browser_evidence": false,
-      "strict": null,
-      "supplement": null,
-      "findings": [],
-      "paired_original": false,
-      "scores": {},
-      "design_mean": null,
-      "score_gap_flag": null,
-      "dimensions": {}
+      "seconds": 900.034,
+      "usage": {
+        "message_credits_observed": 25.572493162,
+        "metered_messages": 15,
+        "credit_basis": "partial_message_subtotal"
+      },
+      "browser_evidence": true,
+      "strict": "confirmed_defect",
+      "supplement": "confirmed_defect",
+      "findings": [
+        {
+          "view": "desktop",
+          "requirement": "R09",
+          "finding": "unresolved",
+          "receipt": "supplement/formal-055/desktop.json"
+        },
+        {
+          "view": "mobile",
+          "requirement": "R09",
+          "finding": "unresolved",
+          "receipt": "supplement/formal-055/mobile.json"
+        }
+      ],
+      "paired_original": true,
+      "scores": {
+        "Astra": 15,
+        "Terra": 0
+      },
+      "design_mean": 7.5,
+      "score_gap_flag": false,
+      "dimensions": {
+        "Astra": [
+          0,
+          5,
+          0,
+          5,
+          5
+        ],
+        "Terra": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
     },
     {
       "id": "formal-056",
       "block": 5,
       "config": "Q-H",
       "workflow": "L0",
-      "status": "not_started",
-      "reason": "waiting_registered_order",
+      "status": "budget_exceeded",
+      "reason": null,
       "historical": false,
-      "seconds": null,
-      "usage": {},
-      "browser_evidence": false,
-      "strict": null,
-      "supplement": null,
+      "seconds": 900.048,
+      "usage": {
+        "message_credits_observed": 24.113263099,
+        "metered_messages": 21,
+        "credit_basis": "partial_message_subtotal"
+      },
+      "browser_evidence": true,
+      "strict": "all_pass",
+      "supplement": "all_pass",
       "findings": [],
-      "paired_original": false,
-      "scores": {},
-      "design_mean": null,
-      "score_gap_flag": null,
-      "dimensions": {}
+      "paired_original": true,
+      "scores": {
+        "Astra": 75,
+        "Terra": 90
+      },
+      "design_mean": 82.5,
+      "score_gap_flag": false,
+      "dimensions": {
+        "Astra": [
+          15,
+          15,
+          15,
+          15,
+          15
+        ],
+        "Terra": [
+          20,
+          20,
+          20,
+          15,
+          15
+        ]
+      }
     },
     {
       "id": "formal-057",

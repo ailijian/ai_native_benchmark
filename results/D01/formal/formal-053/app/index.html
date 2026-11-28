@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>家庭记账本</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='7' width='26' height='19' rx='4' fill='%232e7d5b'/%3E%3Crect x='3' y='7' width='26' height='6' rx='3' fill='%231f5c45'/%3E%3Ccircle cx='22' cy='19' r='2.6' fill='%23f4f2ec'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="7" width="26" height="19" rx="4" fill="#2e7d5b"/><rect x="3" y="7" width="26" height="6" rx="3" fill="#1f5c45"/><circle cx="22" cy="19" r="2.6" fill="#f4f2ec"/></svg>
+      <span>家庭记账本</span>
+    </div>
+    <button id="add-top" class="btn primary compact" type="button">＋ 记一笔</button>
+  </div>
+</header>
+
+<main class="layout">
+  <section class="col-left">
+    <div class="card summary-card">
+      <div class="month-nav">
+        <button id="prev-month" class="nav-arrow" type="button" aria-label="上个月">‹</button>
+        <div id="month-label" class="month-label">—</div>
+        <button id="next-month" class="nav-arrow" type="button" aria-label="下个月">›</button>
+      </div>
+      <div class="total-label">本月总支出</div>
+      <div id="total-amount" class="total-amount">¥0.00</div>
+      <div id="month-meta" class="month-meta"></div>
+    </div>
+
+    <div class="card">
+      <h2 class="card-title">支出构成 <span id="category-stats-hint" class="hint"></span></h2>
+      <div id="category-stats"></div>
+    </div>
+
+    <div class="card">
+      <h2 class="card-title">成员支出</h2>
+      <div id="member-stats" class="member-stats"></div>
+    </div>
+  </section>
+
+  <section class="col-right">
+    <div class="card list-card">
+      <div class="list-head">
+        <h2 class="card-title">账单明细</h2>
+        <span id="list-count" class="list-count"></span>
+      </div>
+      <div class="filters">
+        <input id="search" type="search" placeholder="搜索备注、类别、成员…" autocomplete="off">
+        <div id="member-filter" class="chips small"></div>
+        <div id="category-filter" class="chips small"></div>
+        <div class="filter-row">
+          <label class="month-select-label">月份
+            <select id="month-filter"></select>
+          </label>
+          <button id="reset-filters" class="btn-link" type="button">重置筛选</button>
+        </div>
+      </div>
+      <div id="expense-list"></div>
+    </div>
+  </section>
+</main>
+
+<button id="fab" class="fab" type="button" aria-label="记一笔">＋</button>
+
+<div id="modal-overlay" class="overlay hidden">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-head">
+      <h2 id="modal-title">记一笔</h2>
+      <button id="modal-close" class="icon-btn" type="button" aria-label="关闭">×</button>
+    </div>
+    <form id="expense-form" novalidate>
+      <div class="field">
+        <label for="f-amount">金额（元）</label>
+        <input id="f-amount" type="text" inputmode="decimal" placeholder="0.00" autocomplete="off">
+        <p class="error hidden" id="err-amount"></p>
+      </div>
+      <div class="field">
+        <label>类别</label>
+        <div id="f-category" class="chips choice-chips"></div>
+        <p class="error hidden" id="err-category"></p>
+      </div>
+      <div class="field">
+        <label>谁花的</label>
+        <div id="f-member" class="chips choice-chips"></div>
+        <p class="error hidden" id="err-member"></p>
+      </div>
+      <div class="two-col">
+        <div class="field">
+          <label for="f-date">日期</label>
+          <input id="f-date" type="date">
+          <p class="error hidden" id="err-date"></p>
+        </div>
+        <div class="field">
+          <label for="f-note">备注 <span class="optional">（选填）</span></label>
+          <input id="f-note" type="text" maxlength="40" placeholder="如：周末买菜" autocomplete="off">
+        </div>
+      </div>
+      <div class="modal-actions">
+        <button type="button" id="delete-btn" class="btn danger-ghost hidden">删除</button>
+        <span class="spacer"></span>
+        <button type="button" id="cancel-btn" class="btn ghost">取消</button>
+        <button type="submit" id="save-btn" class="btn primary">保存</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div id="toast" class="toast hidden" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>

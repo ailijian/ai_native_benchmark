@@ -1,0 +1,674 @@
+{
+  "version": "1.0",
+  "screen": "mobile",
+  "origin": "http://localhost",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "engine": "158.0.8127.37",
+  "blocked_requests": 0,
+  "requirements": {
+    "R01": "fail",
+    "R02": "fail",
+    "R03": "fail",
+    "R04": "fail",
+    "R05": "fail",
+    "R06": "not_run",
+    "R08": "not_run",
+    "R07": "fail",
+    "R09": "not_run",
+    "R10": "fail"
+  },
+  "complete": false,
+  "actions": {
+    "task": 10,
+    "verification": 6,
+    "setup": 9
+  },
+  "layouts": [],
+  "missing_layout_states": [
+    "overview",
+    "history",
+    "entry",
+    "edit"
+  ],
+  "feedback": {},
+  "month_paths": [
+    "T06",
+    "month-arrows",
+    "month-current"
+  ],
+  "results": {
+    "T01": {
+      "status": "fail",
+      "reason": "11月总额金额与预期 1353.90 不符",
+      "actions": 0
+    },
+    "T02": {
+      "status": "fail",
+      "reason": "分类总额 餐饮金额与预期 347.70 不符",
+      "actions": 0
+    },
+    "T03": {
+      "status": "fail",
+      "reason": "点击和键盘激活记一笔后仍显示月度概览，未出现录入控件",
+      "actions": 1
+    },
+    "R05": {
+      "status": "fail",
+      "reason": "主导航没有账单入口，无法查找或打开指定旧账",
+      "actions": 0
+    },
+    "T04": {
+      "status": "not_run",
+      "reason": "主导航没有账单入口，无法查找或打开指定旧账",
+      "actions": 0
+    },
+    "T07": {
+      "status": "not_run",
+      "reason": "新增及更正的前置状态未全部证实",
+      "actions": 0
+    },
+    "T05": {
+      "status": "fail",
+      "reason": "成员总额 林岚金额与预期 451.25 不符",
+      "actions": 0
+    },
+    "T06": {
+      "status": "fail",
+      "reason": "10月总额金额与预期 1104.64 不符",
+      "actions": 4
+    },
+    "month-inspection": {
+      "status": "pass",
+      "actions": 0
+    },
+    "month-arrows": {
+      "status": "fail",
+      "reason": "上个月单击后应为10月金额与预期 1104.64 不符",
+      "actions": 1
+    },
+    "month-current": {
+      "status": "fail",
+      "reason": "10月总额金额与预期 1104.64 不符",
+      "actions": 1
+    },
+    "reject-amount": {
+      "status": "not_run",
+      "reason": "可见入口无法打开新增表单，无法提交或纠正无效输入",
+      "actions": 1
+    },
+    "recover-amount": {
+      "status": "not_run",
+      "reason": "可见入口无法打开新增表单，无法提交或纠正无效输入",
+      "actions": 1
+    },
+    "reject-date": {
+      "status": "not_run",
+      "reason": "可见入口无法打开新增表单，无法提交或纠正无效输入",
+      "actions": 1
+    },
+    "recover-date": {
+      "status": "not_run",
+      "reason": "可见入口无法打开新增表单，无法提交或纠正无效输入",
+      "actions": 1
+    }
+  },
+  "events": [
+    {
+      "task": "T01",
+      "action": "read",
+      "detail": "当前页面标题 · 月度概览",
+      "purpose": "task"
+    },
+    {
+      "task": "T01",
+      "action": "read",
+      "detail": "11月总额 · 本月支出",
+      "purpose": "task"
+    },
+    {
+      "task": "T01",
+      "action": "stop",
+      "detail": "11月总额金额与预期 1353.90 不符",
+      "purpose": "task"
+    },
+    {
+      "task": "T02",
+      "action": "read",
+      "detail": "当前页面标题 · 月度概览",
+      "purpose": "task"
+    },
+    {
+      "task": "T02",
+      "action": "read",
+      "detail": "分类总额 餐饮 · 花在哪些方面",
+      "purpose": "task"
+    },
+    {
+      "task": "T02",
+      "action": "stop",
+      "detail": "分类总额 餐饮金额与预期 347.70 不符",
+      "purpose": "task"
+    },
+    {
+      "task": "T03",
+      "action": "read",
+      "detail": "当前页面标题 · 月度概览",
+      "purpose": "task"
+    },
+    {
+      "task": "T03",
+      "action": "click",
+      "detail": "点击记一笔",
+      "purpose": "task"
+    },
+    {
+      "task": "T03",
+      "action": "key",
+      "detail": "在记一笔按钮上按 Enter 再试",
+      "purpose": "task"
+    },
+    {
+      "task": "T03",
+      "action": "read",
+      "detail": "当前页面标题 · 月度概览",
+      "purpose": "task"
+    },
+    {
+      "task": "T03",
+      "action": "confirmed_block",
+      "detail": "R10 新增按钮点击及键盘激活后仍停留在空概览，无法进入录入页",
+      "purpose": "task"
+    },
+    {
+      "task": "T03",
+      "action": "stop",
+      "detail": "点击和键盘激活记一笔后仍显示月度概览，未出现录入控件",
+      "purpose": "task"
+    },
+    {
+      "task": "R05",
+      "action": "read",
+      "detail": "主导航可见入口 0，账单搜索可见 false",
+      "purpose": "task"
+    },
+    {
+      "task": "R05",
+      "action": "stop",
+      "detail": "主导航没有账单入口，无法查找或打开指定旧账",
+      "purpose": "task"
+    },
+    {
+      "task": "R05",
+      "action": "fresh",
+      "detail": "打开独立浏览器存储",
+      "purpose": "setup"
+    },
+    {
+      "task": "T04",
+      "action": "read",
+      "detail": "主导航可见入口 0，账单搜索可见 false",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "stop",
+      "detail": "主导航没有账单入口，无法查找或打开指定旧账",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "fresh",
+      "detail": "打开独立浏览器存储",
+      "purpose": "setup"
+    },
+    {
+      "task": "T05",
+      "action": "read",
+      "detail": "当前页面标题 · 月度概览",
+      "purpose": "task"
+    },
+    {
+      "task": "T05",
+      "action": "read",
+      "detail": "成员总额 林岚 · 谁花的",
+      "purpose": "task"
+    },
+    {
+      "task": "T05",
+      "action": "stop",
+      "detail": "成员总额 林岚金额与预期 451.25 不符",
+      "purpose": "task"
+    },
+    {
+      "task": "T06",
+      "action": "read",
+      "detail": "当前页面标题 · 月度概览",
+      "purpose": "task"
+    },
+    {
+      "task": "T06",
+      "action": "click",
+      "detail": "尝试切换月份",
+      "purpose": "task"
+    },
+    {
+      "task": "T06",
+      "action": "click",
+      "detail": "尝试向后一个月",
+      "purpose": "task"
+    },
+    {
+      "task": "T06",
+      "action": "click",
+      "detail": "尝试回到本月",
+      "purpose": "task"
+    },
+    {
+      "task": "T06",
+      "action": "click",
+      "detail": "再次尝试上个月",
+      "purpose": "task"
+    },
+    {
+      "task": "T06",
+      "action": "read",
+      "detail": "点击月份箭头与本月按钮后没有显示月份或合计",
+      "purpose": "task"
+    },
+    {
+      "task": "T06",
+      "action": "read",
+      "detail": "10月总额 · 本月支出",
+      "purpose": "task"
+    },
+    {
+      "task": "T06",
+      "action": "stop",
+      "detail": "10月总额金额与预期 1104.64 不符",
+      "purpose": "task"
+    },
+    {
+      "task": "T06",
+      "action": "fresh",
+      "detail": "打开独立浏览器存储",
+      "purpose": "setup"
+    },
+    {
+      "task": "month-inspection",
+      "action": "read",
+      "detail": "当前页面标题 · 月度概览",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-inspection",
+      "action": "fresh",
+      "detail": "打开独立浏览器存储",
+      "purpose": "setup"
+    },
+    {
+      "task": "month-arrows",
+      "action": "read",
+      "detail": "当前页面标题 · 月度概览",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-arrows",
+      "action": "click",
+      "detail": "上个月箭头",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-arrows",
+      "action": "read",
+      "detail": "上个月单击后应为10月 · 本月支出",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-arrows",
+      "action": "stop",
+      "detail": "上个月单击后应为10月金额与预期 1104.64 不符",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-arrows",
+      "action": "fresh",
+      "detail": "打开独立浏览器存储",
+      "purpose": "setup"
+    },
+    {
+      "task": "month-current",
+      "action": "read",
+      "detail": "当前页面标题 · 月度概览",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-current",
+      "action": "click",
+      "detail": "上一月",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-current",
+      "action": "read",
+      "detail": "点击月份按钮后的金额区域 · 本月支出",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-current",
+      "action": "read",
+      "detail": "10月总额 · 本月支出",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-current",
+      "action": "stop",
+      "detail": "10月总额金额与预期 1104.64 不符",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-current",
+      "action": "fresh",
+      "detail": "打开独立浏览器存储",
+      "purpose": "setup"
+    },
+    {
+      "task": "reject-amount",
+      "action": "read",
+      "detail": "当前页面标题 · 月度概览",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "click",
+      "detail": "点击记一笔",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "在记一笔按钮上按 Enter 再试",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "read",
+      "detail": "当前页面标题 · 月度概览",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "confirmed_block",
+      "detail": "R10 新增按钮点击及键盘激活后仍停留在空概览，无法进入录入页",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "stop",
+      "detail": "可见入口无法打开新增表单，无法提交或纠正无效输入",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "fresh",
+      "detail": "打开独立浏览器存储",
+      "purpose": "setup"
+    },
+    {
+      "task": "recover-amount",
+      "action": "read",
+      "detail": "当前页面标题 · 月度概览",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "click",
+      "detail": "点击记一笔",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "在记一笔按钮上按 Enter 再试",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "read",
+      "detail": "当前页面标题 · 月度概览",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "confirmed_block",
+      "detail": "R10 新增按钮点击及键盘激活后仍停留在空概览，无法进入录入页",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "stop",
+      "detail": "可见入口无法打开新增表单，无法提交或纠正无效输入",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "fresh",
+      "detail": "打开独立浏览器存储",
+      "purpose": "setup"
+    },
+    {
+      "task": "reject-date",
+      "action": "read",
+      "detail": "当前页面标题 · 月度概览",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "click",
+      "detail": "点击记一笔",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "在记一笔按钮上按 Enter 再试",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "read",
+      "detail": "当前页面标题 · 月度概览",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "confirmed_block",
+      "detail": "R10 新增按钮点击及键盘激活后仍停留在空概览，无法进入录入页",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "stop",
+      "detail": "可见入口无法打开新增表单，无法提交或纠正无效输入",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "fresh",
+      "detail": "打开独立浏览器存储",
+      "purpose": "setup"
+    },
+    {
+      "task": "recover-date",
+      "action": "read",
+      "detail": "当前页面标题 · 月度概览",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "click",
+      "detail": "点击记一笔",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "在记一笔按钮上按 Enter 再试",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "read",
+      "detail": "当前页面标题 · 月度概览",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "confirmed_block",
+      "detail": "R10 新增按钮点击及键盘激活后仍停留在空概览，无法进入录入页",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "stop",
+      "detail": "可见入口无法打开新增表单，无法提交或纠正无效输入",
+      "purpose": "task"
+    }
+  ],
+  "screenshots": [
+    {
+      "task": "T01",
+      "label": "overview",
+      "file": "mobile-overview.png",
+      "sha256": "06177d149bd1c7080fca12022c3354f390f851bbfc1c2aecdf1db9cc4abc11df"
+    },
+    {
+      "task": "T01",
+      "label": "T01-stopped",
+      "file": "mobile-T01-stopped.png",
+      "sha256": "ba7dfbaa0e51ecdeaed2e8a0cba275a34485a7bd02ac753a1fdc2169fa1af18e"
+    },
+    {
+      "task": "T02",
+      "label": "T02-stopped",
+      "file": "mobile-T02-stopped.png",
+      "sha256": "ba7dfbaa0e51ecdeaed2e8a0cba275a34485a7bd02ac753a1fdc2169fa1af18e"
+    },
+    {
+      "task": "T03",
+      "label": "add-unavailable-T03",
+      "file": "mobile-add-unavailable-T03.png",
+      "sha256": "90e914711af7514a553d18cb148c15c8346f08a4901144ecef12ea5c76f16e3d"
+    },
+    {
+      "task": "T03",
+      "label": "T03-stopped",
+      "file": "mobile-T03-stopped.png",
+      "sha256": "90e914711af7514a553d18cb148c15c8346f08a4901144ecef12ea5c76f16e3d"
+    },
+    {
+      "task": "R05",
+      "label": "ledger-unavailable-R05",
+      "file": "mobile-ledger-unavailable-R05.png",
+      "sha256": "90e914711af7514a553d18cb148c15c8346f08a4901144ecef12ea5c76f16e3d"
+    },
+    {
+      "task": "R05",
+      "label": "R05-stopped",
+      "file": "mobile-R05-stopped.png",
+      "sha256": "90e914711af7514a553d18cb148c15c8346f08a4901144ecef12ea5c76f16e3d"
+    },
+    {
+      "task": "T04",
+      "label": "ledger-unavailable-T04",
+      "file": "mobile-ledger-unavailable-T04.png",
+      "sha256": "06177d149bd1c7080fca12022c3354f390f851bbfc1c2aecdf1db9cc4abc11df"
+    },
+    {
+      "task": "T04",
+      "label": "T04-stopped",
+      "file": "mobile-T04-stopped.png",
+      "sha256": "06177d149bd1c7080fca12022c3354f390f851bbfc1c2aecdf1db9cc4abc11df"
+    },
+    {
+      "task": "T05",
+      "label": "T05-stopped",
+      "file": "mobile-T05-stopped.png",
+      "sha256": "ba7dfbaa0e51ecdeaed2e8a0cba275a34485a7bd02ac753a1fdc2169fa1af18e"
+    },
+    {
+      "task": "T06",
+      "label": "month-unavailable-T06",
+      "file": "mobile-month-unavailable-T06.png",
+      "sha256": "04561fca96678ba3fd64793071830e8b93773c81694b12261a1b19805a5e47b9"
+    },
+    {
+      "task": "T06",
+      "label": "T06-stopped",
+      "file": "mobile-T06-stopped.png",
+      "sha256": "04561fca96678ba3fd64793071830e8b93773c81694b12261a1b19805a5e47b9"
+    },
+    {
+      "task": "month-arrows",
+      "label": "month-arrows-stopped",
+      "file": "mobile-month-arrows-stopped.png",
+      "sha256": "ba7dfbaa0e51ecdeaed2e8a0cba275a34485a7bd02ac753a1fdc2169fa1af18e"
+    },
+    {
+      "task": "month-current",
+      "label": "month-current-stopped",
+      "file": "mobile-month-current-stopped.png",
+      "sha256": "ba7dfbaa0e51ecdeaed2e8a0cba275a34485a7bd02ac753a1fdc2169fa1af18e"
+    },
+    {
+      "task": "reject-amount",
+      "label": "add-unavailable-reject-amount",
+      "file": "mobile-add-unavailable-reject-amount.png",
+      "sha256": "a743584a39916eccaff4e1d7820e1f89a3f3b037ca789d2a93c5085370ffe247"
+    },
+    {
+      "task": "reject-amount",
+      "label": "reject-amount-stopped",
+      "file": "mobile-reject-amount-stopped.png",
+      "sha256": "a743584a39916eccaff4e1d7820e1f89a3f3b037ca789d2a93c5085370ffe247"
+    },
+    {
+      "task": "recover-amount",
+      "label": "add-unavailable-recover-amount",
+      "file": "mobile-add-unavailable-recover-amount.png",
+      "sha256": "a743584a39916eccaff4e1d7820e1f89a3f3b037ca789d2a93c5085370ffe247"
+    },
+    {
+      "task": "recover-amount",
+      "label": "recover-amount-stopped",
+      "file": "mobile-recover-amount-stopped.png",
+      "sha256": "a743584a39916eccaff4e1d7820e1f89a3f3b037ca789d2a93c5085370ffe247"
+    },
+    {
+      "task": "reject-date",
+      "label": "add-unavailable-reject-date",
+      "file": "mobile-add-unavailable-reject-date.png",
+      "sha256": "a743584a39916eccaff4e1d7820e1f89a3f3b037ca789d2a93c5085370ffe247"
+    },
+    {
+      "task": "reject-date",
+      "label": "reject-date-stopped",
+      "file": "mobile-reject-date-stopped.png",
+      "sha256": "a743584a39916eccaff4e1d7820e1f89a3f3b037ca789d2a93c5085370ffe247"
+    },
+    {
+      "task": "recover-date",
+      "label": "add-unavailable-recover-date",
+      "file": "mobile-add-unavailable-recover-date.png",
+      "sha256": "a743584a39916eccaff4e1d7820e1f89a3f3b037ca789d2a93c5085370ffe247"
+    },
+    {
+      "task": "recover-date",
+      "label": "recover-date-stopped",
+      "file": "mobile-recover-date-stopped.png",
+      "sha256": "a743584a39916eccaff4e1d7820e1f89a3f3b037ca789d2a93c5085370ffe247"
+    }
+  ]
+}
