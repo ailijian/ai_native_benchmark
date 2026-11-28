@@ -1,5 +1,5 @@
 {
-  "observed_utc": "2026-11-28T12:43:27.102500+00:00",
+  "observed_utc": "2026-11-28T13:08:03.537027+00:00",
   "entries": {
     "formal-001": {
       "status": "generated",
@@ -13,13 +13,15 @@
       ]
     },
     "formal-002": {
-      "status": "running",
+      "status": "generated",
       "not_started_reason": null,
-      "generation_evidence": false,
-      "browser_evidence": false,
-      "anonymous_evidence_available": false,
-      "judge_receipts": [],
-      "started_utc": "2026-11-28T12:36:16.503+00:00"
+      "generation_evidence": true,
+      "browser_evidence": true,
+      "anonymous_evidence_available": true,
+      "judge_receipts": [
+        "Astra",
+        "Terra"
+      ]
     },
     "formal-003": {
       "status": "generated",
@@ -77,12 +79,15 @@
       ]
     },
     "formal-008": {
-      "status": "not_started",
-      "not_started_reason": "waiting_registered_order",
-      "generation_evidence": false,
-      "browser_evidence": false,
-      "anonymous_evidence_available": false,
-      "judge_receipts": []
+      "status": "budget_exceeded",
+      "not_started_reason": null,
+      "generation_evidence": true,
+      "browser_evidence": true,
+      "anonymous_evidence_available": true,
+      "judge_receipts": [
+        "Astra",
+        "Terra"
+      ]
     },
     "formal-009": {
       "status": "generated",
@@ -96,12 +101,13 @@
       ]
     },
     "formal-010": {
-      "status": "not_started",
-      "not_started_reason": "waiting_registered_order",
+      "status": "running",
+      "not_started_reason": null,
       "generation_evidence": false,
       "browser_evidence": false,
       "anonymous_evidence_available": false,
-      "judge_receipts": []
+      "judge_receipts": [],
+      "started_utc": "2026-11-28T13:04:31.785+00:00"
     },
     "formal-011": {
       "status": "generated",
@@ -148,12 +154,13 @@
       ]
     },
     "formal-015": {
-      "status": "not_started",
-      "not_started_reason": "waiting_registered_order",
+      "status": "running",
+      "not_started_reason": null,
       "generation_evidence": false,
       "browser_evidence": false,
       "anonymous_evidence_available": false,
-      "judge_receipts": []
+      "judge_receipts": [],
+      "started_utc": "2026-11-28T13:04:31.859+00:00"
     },
     "formal-016": {
       "status": "generated",

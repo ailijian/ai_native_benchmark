@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>家庭记账本</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <h1>家庭记账本</h1>
+    <div class="month-nav" id="monthNav">
+      <button class="month-arrow" id="prevMonth" aria-label="上一月">‹</button>
+      <span class="month-label" id="monthLabel"></span>
+      <button class="month-arrow" id="nextMonth" aria-label="下一月">›</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 概览 -->
+    <section class="page" id="page-overview">
+      <div class="summary-card">
+        <div class="summary-main">
+          <span class="summary-title" id="summaryTitle">本月支出</span>
+          <span class="summary-amount" id="summaryAmount"></span>
+        </div>
+        <div class="summary-sub">
+          <div class="sub-item"><span id="subCount"></span><small>笔数</small></div>
+          <div class="sub-item"><span id="subDaily"></span><small>日均</small></div>
+          <div class="sub-item"><span id="subAvg"></span><small>笔均</small></div>
+        </div>
+        <div class="mom" id="momCompare"></div>
+      </div>
+
+      <div class="card">
+        <h2 class="card-title">分类支出</h2>
+        <div class="cat-wrap" id="catWrap"></div>
+      </div>
+
+      <div class="card">
+        <h2 class="card-title">成员支出</h2>
+        <div id="memberWrap"></div>
+      </div>
+
+      <div class="card">
+        <h2 class="card-title">本月大额支出</h2>
+        <div class="top-list" id="topList"></div>
+      </div>
+    </section>
+
+    <!-- 账单 -->
+    <section class="page hidden" id="page-bills">
+      <div class="search-bar">
+        <svg viewBox="0 0 24 24" class="search-icon"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg>
+        <input type="search" id="searchInput" placeholder="搜索备注、类别、成员或金额…">
+      </div>
+      <div class="filter-row" id="memberFilter"></div>
+      <div id="billList"></div>
+    </section>
+  </main>
+
+  <nav class="tabbar">
+    <button class="tab active" data-tab="overview">
+      <svg viewBox="0 0 24 24"><path d="M4 13h7V4H4v9zm0 7h7v-5H4v5zm9 0h7v-9h-7v9zm0-16v5h7V4h-7z"/></svg>
+      <span>概览</span>
+    </button>
+    <button class="tab-add" id="addBtn" aria-label="记一笔">
+      <svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+    </button>
+    <button class="tab" data-tab="bills">
+      <svg viewBox="0 0 24 24"><path d="M6 3h12a1 1 0 0 1 1 1v17l-3-2-2 2-2-2-2 2-2-2-3 2V4a1 1 0 0 1 1-1zm2 5h8v1.5H8V8zm0 4h8v1.5H8V12z"/></svg>
+      <span>账单</span>
+    </button>
+  </nav>
+</div>
+
+<!-- 记账 / 编辑弹层 -->
+<div class="sheet-mask hidden" id="sheetMask"></div>
+<div class="sheet hidden" id="sheet" role="dialog" aria-modal="true">
+  <div class="sheet-handle"></div>
+  <h2 class="sheet-title" id="sheetTitle">记一笔</h2>
+  <form id="expenseForm" novalidate>
+    <div class="amount-field">
+      <span class="amount-symbol">¥</span>
+      <input type="text" inputmode="decimal" id="fAmount" placeholder="0.00" autocomplete="off">
+    </div>
+    <p class="field-error hidden" id="amountError"></p>
+    <div class="field">
+      <label>成员</label>
+      <div class="chip-row" id="fMember"></div>
+    </div>
+    <div class="field">
+      <label>类别</label>
+      <div class="chip-grid" id="fCategory"></div>
+    </div>
+    <div class="field two-col">
+      <div>
+        <label for="fDate">日期</label>
+        <input type="date" id="fDate">
+      </div>
+      <div>
+        <label for="fNote">备注</label>
+        <input type="text" id="fNote" placeholder="可选，如：买菜" maxlength="30" autocomplete="off">
+      </div>
+    </div>
+    <p class="field-error hidden" id="dateError"></p>
+    <div class="sheet-actions">
+      <button type="button" class="btn btn-danger hidden" id="deleteBtn">删除</button>
+      <button type="submit" class="btn btn-primary" id="saveBtn">保存</button>
+    </div>
+  </form>
+</div>
+
+<div class="toast hidden" id="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>

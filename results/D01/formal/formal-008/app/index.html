@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>家庭记账本</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="brand-icon">🏡</span><h1>家庭记账本</h1></div>
+  <div class="month-nav">
+    <button id="prevMonth" class="nav-btn" aria-label="上个月">‹</button>
+    <span id="monthLabel" class="month-label"></span>
+    <button id="nextMonth" class="nav-btn" aria-label="下个月">›</button>
+  </div>
+</header>
+
+<main class="layout">
+  <section class="col-stats">
+    <div class="card hero" id="hero"></div>
+    <div class="card">
+      <h2 class="card-title">类别分布</h2>
+      <div id="catStats"></div>
+    </div>
+    <div class="card">
+      <h2 class="card-title">成员支出</h2>
+      <div id="memberStats"></div>
+    </div>
+  </section>
+
+  <section class="card col-list">
+    <div class="list-head">
+      <h2 class="card-title">账单明细</h2>
+      <input id="search" type="search" placeholder="搜索备注、类别或成员" aria-label="搜索账单">
+      <div class="chips" id="memberFilter"></div>
+    </div>
+    <div id="txList"></div>
+  </section>
+</main>
+
+<footer class="footer">数据仅保存在本机浏览器中，关闭重开不会丢失</footer>
+
+<button id="fab" class="fab" aria-label="记一笔">＋</button>
+
+<div id="overlay" class="overlay hidden"></div>
+
+<div id="sheet" class="sheet hidden" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+  <h3 id="sheetTitle">记一笔</h3>
+  <div class="field">
+    <label for="fAmount">金额</label>
+    <div class="amount-box"><span class="yen">¥</span><input id="fAmount" inputmode="decimal" autocomplete="off" placeholder="0.00"></div>
+    <div class="err hidden" id="eAmount"></div>
+  </div>
+  <div class="field">
+    <label>类别</label>
+    <div class="chips" id="fCats"></div>
+    <div class="err hidden" id="eCat"></div>
+  </div>
+  <div class="field">
+    <label>成员</label>
+    <div class="chips" id="fMembers"></div>
+    <div class="err hidden" id="eMember"></div>
+  </div>
+  <div class="field field-row">
+    <div class="half">
+      <label for="fDate">日期</label>
+      <input type="date" id="fDate">
+      <div class="err hidden" id="eDate"></div>
+    </div>
+    <div class="half">
+      <label for="fNote">备注（可选）</label>
+      <input id="fNote" maxlength="50" autocomplete="off" placeholder="如：超市买菜">
+      <div class="err hidden" id="eNote"></div>
+    </div>
+  </div>
+  <div class="sheet-actions">
+    <button id="btnDelete" class="btn danger hidden" type="button">删除</button>
+    <span class="spacer"></span>
+    <button id="btnCancel" class="btn ghost" type="button">取消</button>
+    <button id="btnSave" class="btn primary" type="button">保存</button>
+  </div>
+</div>
+
+<div id="confirmDlg" class="dialog hidden" role="alertdialog" aria-modal="true">
+  <h3>删除账单</h3>
+  <p id="confirmText"></p>
+  <div class="sheet-actions">
+    <span class="spacer"></span>
+    <button id="btnConfirmCancel" class="btn ghost" type="button">取消</button>
+    <button id="btnConfirmOk" class="btn danger" type="button">删除</button>
+  </div>
+</div>
+
+<div id="toast" class="toast hidden"></div>
+
+<script src="logic.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,6 +1,14 @@
 {
   "account_boundary": "Founder 确认两个具名模型的使用权限。CLI 显示个人 Pro。逐位置核对预付资源；订阅可扣减程度须以实际读数和服务结果说明。",
-  "generation_concurrency": 1,
+  "generation_concurrency": {
+    "Flash": 1,
+    "Max_first_positions": [
+      "formal-002",
+      "formal-008"
+    ],
+    "Max_before_confirmed_plan_debit": 1,
+    "Max_after_native_handoff": 2
+  },
   "position_order": "Flash 第五区组后按 Max 登记顺序。每次 900 秒、medium。",
   "purchase_or_top_up": false,
   "meters": "字段为已用量和栏位总量；消息小计与取整的账户栏位独立记录。",
@@ -94,6 +102,75 @@
         ],
         "Add-onCreditsUsed": [
           386,
+          400
+        ]
+      }
+    },
+    {
+      "kind": "after",
+      "id": "formal-002",
+      "status": "generated",
+      "denial": false,
+      "observed_message_credits": 46.903989132
+    },
+    {
+      "kind": "before",
+      "id": "formal-008",
+      "single_position_estimate": 82.137,
+      "admitted": true,
+      "prepaid_only": true,
+      "account_meter": {
+        "utc": "2026-11-28T12:48:53.001744+00:00",
+        "PlanCreditsUsed": [
+          25,
+          2000
+        ],
+        "Add-onCreditsUsed": [
+          400,
+          400
+        ]
+      }
+    },
+    {
+      "kind": "after",
+      "id": "formal-008",
+      "status": "budget_exceeded",
+      "denial": false,
+      "observed_message_credits": 54.682277892
+    },
+    {
+      "kind": "before",
+      "id": "formal-010",
+      "single_position_estimate": 82.137,
+      "admitted": true,
+      "prepaid_only": true,
+      "account_meter": {
+        "utc": "2026-11-28T13:04:10.267978+00:00",
+        "PlanCreditsUsed": [
+          80,
+          2000
+        ],
+        "Add-onCreditsUsed": [
+          400,
+          400
+        ]
+      }
+    },
+    {
+      "kind": "before",
+      "id": "formal-015",
+      "single_position_estimate": 82.137,
+      "admitted": true,
+      "prepaid_only": true,
+      "other_reserved": 82.137,
+      "account_meter": {
+        "utc": "2026-11-28T13:04:28.528602+00:00",
+        "PlanCreditsUsed": [
+          80,
+          2000
+        ],
+        "Add-onCreditsUsed": [
+          400,
           400
         ]
       }
