@@ -2,68 +2,68 @@
   "overall": {
     "planned": 60,
     "status": {
-      "generated": 46,
-      "budget_exceeded": 1,
+      "generated": 47,
+      "budget_exceeded": 4,
       "running": 2,
-      "not_started": 11
+      "not_started": 7
     },
-    "started": 49,
-    "with_interface": 47,
+    "started": 53,
+    "with_interface": 51,
     "strict": {
       "evidence_only": 5,
-      "all_pass": 23,
+      "all_pass": 27,
       "confirmed_defect": 19
     },
     "supplement": {
-      "all_pass": 28,
+      "all_pass": 32,
       "confirmed_defect": 19
     },
-    "within_budget_all_pass": 27,
-    "original_pairs": 42,
-    "available_pairs": 47,
-    "flagged_pairs": 12,
+    "within_budget_all_pass": 28,
+    "original_pairs": 46,
+    "available_pairs": 51,
+    "flagged_pairs": 15,
     "design": {
       "Astra": {
-        "n": 47,
-        "mean": 71.48936170212765,
-        "median": 75,
+        "n": 51,
+        "mean": 71.37254901960785,
+        "median": 70,
         "min": 35,
         "max": 80,
-        "sample_sd": 10.979966619941207
+        "sample_sd": 10.539375283789312
       },
       "Terra": {
-        "n": 47,
-        "mean": 85.74468085106383,
+        "n": 51,
+        "mean": 86.17647058823529,
         "median": 90,
         "min": 45,
         "max": 100,
-        "sample_sd": 13.632550696142165
+        "sample_sd": 13.213184146681588
       }
     },
     "paired_total": {
-      "n": 47,
-      "mean": 78.61702127659575,
+      "n": 51,
+      "mean": 78.77450980392157,
       "median": 82.5,
       "min": 40.0,
       "max": 90.0,
-      "sample_sd": 12.122657893901854
+      "sample_sd": 11.655176414576571
     },
     "seconds": {
-      "n": 47,
-      "mean": 451.26442553191487,
-      "median": 421.428,
+      "n": 51,
+      "mean": 483.73992156862744,
+      "median": 441.076,
       "min": 186.884,
       "max": 900.057,
-      "sample_sd": 158.69634924182898
+      "sample_sd": 189.9974621549291
     },
     "generation_usage": {
       "credits": {
-        "n": 16,
-        "sum": 216.07683126700002
+        "n": 17,
+        "sum": 262.61644350700004
       },
       "message_credits_observed": {
-        "n": 17,
-        "sum": 270.759109159
+        "n": 21,
+        "sum": 486.192323683
       },
       "input_tokens": {
         "n": 30,
@@ -82,67 +82,67 @@
   "new": {
     "planned": 18,
     "status": {
-      "generated": 4,
-      "budget_exceeded": 1,
+      "generated": 5,
+      "budget_exceeded": 4,
       "running": 2,
-      "not_started": 11
+      "not_started": 7
     },
-    "started": 7,
-    "with_interface": 5,
+    "started": 11,
+    "with_interface": 9,
     "strict": {
-      "all_pass": 3,
+      "all_pass": 7,
       "confirmed_defect": 2
     },
     "supplement": {
-      "all_pass": 3,
+      "all_pass": 7,
       "confirmed_defect": 2
     },
-    "within_budget_all_pass": 2,
-    "original_pairs": 4,
-    "available_pairs": 5,
-    "flagged_pairs": 0,
+    "within_budget_all_pass": 3,
+    "original_pairs": 8,
+    "available_pairs": 9,
+    "flagged_pairs": 3,
     "design": {
       "Astra": {
-        "n": 5,
-        "mean": 62,
-        "median": 65,
+        "n": 9,
+        "mean": 65.55555555555556,
+        "median": 70,
         "min": 35,
         "max": 75,
-        "sample_sd": 15.652475842498529
+        "sample_sd": 11.843892002959914
       },
       "Terra": {
-        "n": 5,
-        "mean": 74,
-        "median": 80,
+        "n": 9,
+        "mean": 81.66666666666667,
+        "median": 85,
         "min": 45,
-        "max": 90,
-        "sample_sd": 17.10263137648707
+        "max": 95,
+        "sample_sd": 15.411035007422441
       }
     },
     "paired_total": {
-      "n": 5,
-      "mean": 68.0,
-      "median": 72.5,
+      "n": 9,
+      "mean": 73.61111111111111,
+      "median": 77.5,
       "min": 40.0,
       "max": 82.5,
-      "sample_sd": 16.33630925270454
+      "sample_sd": 13.411230782859235
     },
     "seconds": {
-      "n": 5,
-      "mean": 574.719,
-      "median": 597.514,
+      "n": 9,
+      "mean": 703.8781111111111,
+      "median": 761.189,
       "min": 186.884,
       "max": 900.057,
-      "sample_sd": 274.34753923900973
+      "sample_sd": 250.79854336221953
     },
     "generation_usage": {
       "credits": {
-        "n": 4,
-        "sum": 78.02215033800002
+        "n": 5,
+        "sum": 124.56176257800001
       },
       "message_credits_observed": {
-        "n": 5,
-        "sum": 132.70442823
+        "n": 9,
+        "sum": 348.137642754
       }
     }
   },
@@ -559,155 +559,185 @@
       "N0": {
         "planned": 5,
         "status": {
-          "generated": 1,
-          "not_started": 4
+          "generated": 2,
+          "running": 1,
+          "not_started": 2
         },
-        "started": 1,
-        "with_interface": 1,
+        "started": 3,
+        "with_interface": 2,
         "strict": {
-          "all_pass": 1
+          "all_pass": 2
         },
         "supplement": {
-          "all_pass": 1
+          "all_pass": 2
         },
-        "within_budget_all_pass": 1,
-        "original_pairs": 1,
-        "available_pairs": 1,
-        "flagged_pairs": 0,
+        "within_budget_all_pass": 2,
+        "original_pairs": 2,
+        "available_pairs": 2,
+        "flagged_pairs": 1,
         "design": {
           "Astra": {
-            "n": 1,
+            "n": 2,
             "mean": 70,
-            "median": 70,
+            "median": 70.0,
             "min": 70,
             "max": 70,
-            "sample_sd": null
+            "sample_sd": 0.0
           },
           "Terra": {
-            "n": 1,
-            "mean": 80,
-            "median": 80,
+            "n": 2,
+            "mean": 87.5,
+            "median": 87.5,
             "min": 80,
-            "max": 80,
-            "sample_sd": null
+            "max": 95,
+            "sample_sd": 10.606601717798213
           }
         },
         "paired_total": {
-          "n": 1,
-          "mean": 75.0,
-          "median": 75.0,
+          "n": 2,
+          "mean": 78.75,
+          "median": 78.75,
           "min": 75.0,
-          "max": 75.0,
-          "sample_sd": null
+          "max": 82.5,
+          "sample_sd": 5.303300858899107
         },
         "seconds": {
-          "n": 1,
-          "mean": 742.045,
-          "median": 742.045,
+          "n": 2,
+          "mean": 751.617,
+          "median": 751.617,
           "min": 742.045,
-          "max": 742.045,
-          "sample_sd": null
+          "max": 761.189,
+          "sample_sd": 13.53685221903527
         },
         "generation_usage": {
           "credits": {
-            "n": 1,
-            "sum": 46.90398913200001
+            "n": 2,
+            "sum": 93.443601372
           },
           "message_credits_observed": {
-            "n": 1,
-            "sum": 46.903989132
+            "n": 2,
+            "sum": 93.44360137199999
           }
         }
       },
       "L0": {
         "planned": 5,
         "status": {
-          "budget_exceeded": 1,
-          "running": 1,
+          "budget_exceeded": 2,
           "not_started": 3
         },
         "started": 2,
-        "with_interface": 1,
+        "with_interface": 2,
         "strict": {
-          "all_pass": 1
+          "all_pass": 2
         },
         "supplement": {
-          "all_pass": 1
+          "all_pass": 2
         },
         "within_budget_all_pass": 0,
-        "original_pairs": 1,
-        "available_pairs": 1,
+        "original_pairs": 2,
+        "available_pairs": 2,
         "flagged_pairs": 0,
         "design": {
           "Astra": {
-            "n": 1,
-            "mean": 75,
-            "median": 75,
-            "min": 75,
+            "n": 2,
+            "mean": 72.5,
+            "median": 72.5,
+            "min": 70,
             "max": 75,
-            "sample_sd": null
+            "sample_sd": 3.5355339059327378
           },
           "Terra": {
-            "n": 1,
-            "mean": 90,
-            "median": 90,
-            "min": 90,
+            "n": 2,
+            "mean": 87.5,
+            "median": 87.5,
+            "min": 85,
             "max": 90,
-            "sample_sd": null
+            "sample_sd": 3.5355339059327378
           }
         },
         "paired_total": {
-          "n": 1,
-          "mean": 82.5,
-          "median": 82.5,
-          "min": 82.5,
+          "n": 2,
+          "mean": 80.0,
+          "median": 80.0,
+          "min": 77.5,
           "max": 82.5,
-          "sample_sd": null
+          "sample_sd": 3.5355339059327378
         },
         "seconds": {
-          "n": 1,
-          "mean": 900.057,
-          "median": 900.057,
-          "min": 900.057,
+          "n": 2,
+          "mean": 900.0435,
+          "median": 900.0435,
+          "min": 900.03,
           "max": 900.057,
-          "sample_sd": null
+          "sample_sd": 0.019091883092067653
         },
         "generation_usage": {
           "message_credits_observed": {
-            "n": 1,
-            "sum": 54.682277892
+            "n": 2,
+            "sum": 105.379580988
           }
         }
       },
       "PB1": {
         "planned": 5,
         "status": {
+          "budget_exceeded": 2,
           "running": 1,
-          "not_started": 4
+          "not_started": 2
         },
-        "started": 1,
-        "with_interface": 0,
-        "strict": {},
-        "supplement": {},
+        "started": 3,
+        "with_interface": 2,
+        "strict": {
+          "all_pass": 2
+        },
+        "supplement": {
+          "all_pass": 2
+        },
         "within_budget_all_pass": 0,
-        "original_pairs": 0,
-        "available_pairs": 0,
-        "flagged_pairs": 0,
+        "original_pairs": 2,
+        "available_pairs": 2,
+        "flagged_pairs": 2,
         "design": {
           "Astra": {
-            "n": 0
+            "n": 2,
+            "mean": 70,
+            "median": 70.0,
+            "min": 70,
+            "max": 70,
+            "sample_sd": 0.0
           },
           "Terra": {
-            "n": 0
+            "n": 2,
+            "mean": 92.5,
+            "median": 92.5,
+            "min": 90,
+            "max": 95,
+            "sample_sd": 3.5355339059327378
           }
         },
         "paired_total": {
-          "n": 0
+          "n": 2,
+          "mean": 81.25,
+          "median": 81.25,
+          "min": 80.0,
+          "max": 82.5,
+          "sample_sd": 1.7677669529663689
         },
         "seconds": {
-          "n": 0
+          "n": 2,
+          "mean": 900.0445,
+          "median": 900.0445,
+          "min": 900.044,
+          "max": 900.045,
+          "sample_sd": 0.0007071067811698266
         },
-        "generation_usage": {}
+        "generation_usage": {
+          "message_credits_observed": {
+            "n": 2,
+            "sum": 118.19629918800001
+          }
+        }
       }
     },
     "Q-L": {
@@ -933,7 +963,23 @@
         "Terra": 85
       },
       "design_mean": 77.5,
-      "score_gap_flag": false
+      "score_gap_flag": false,
+      "dimensions": {
+        "Astra": [
+          15,
+          15,
+          15,
+          15,
+          10
+        ],
+        "Terra": [
+          15,
+          20,
+          15,
+          20,
+          15
+        ]
+      }
     },
     {
       "id": "formal-002",
@@ -960,7 +1006,23 @@
         "Terra": 80
       },
       "design_mean": 75.0,
-      "score_gap_flag": false
+      "score_gap_flag": false,
+      "dimensions": {
+        "Astra": [
+          15,
+          15,
+          15,
+          15,
+          10
+        ],
+        "Terra": [
+          20,
+          15,
+          15,
+          15,
+          15
+        ]
+      }
     },
     {
       "id": "formal-003",
@@ -989,7 +1051,23 @@
         "Terra": 100
       },
       "design_mean": 90.0,
-      "score_gap_flag": true
+      "score_gap_flag": true,
+      "dimensions": {
+        "Astra": [
+          20,
+          15,
+          15,
+          15,
+          15
+        ],
+        "Terra": [
+          20,
+          20,
+          20,
+          20,
+          20
+        ]
+      }
     },
     {
       "id": "formal-004",
@@ -1018,7 +1096,23 @@
         "Terra": 95
       },
       "design_mean": 87.5,
-      "score_gap_flag": false
+      "score_gap_flag": false,
+      "dimensions": {
+        "Astra": [
+          20,
+          15,
+          15,
+          15,
+          15
+        ],
+        "Terra": [
+          20,
+          20,
+          20,
+          20,
+          15
+        ]
+      }
     },
     {
       "id": "formal-005",
@@ -1047,7 +1141,23 @@
         "Terra": 90
       },
       "design_mean": 82.5,
-      "score_gap_flag": false
+      "score_gap_flag": false,
+      "dimensions": {
+        "Astra": [
+          15,
+          15,
+          15,
+          15,
+          15
+        ],
+        "Terra": [
+          20,
+          20,
+          15,
+          20,
+          15
+        ]
+      }
     },
     {
       "id": "formal-006",
@@ -1074,7 +1184,23 @@
         "Terra": 75
       },
       "design_mean": 72.5,
-      "score_gap_flag": false
+      "score_gap_flag": false,
+      "dimensions": {
+        "Astra": [
+          15,
+          15,
+          15,
+          15,
+          10
+        ],
+        "Terra": [
+          15,
+          15,
+          15,
+          15,
+          15
+        ]
+      }
     },
     {
       "id": "formal-007",
@@ -1103,7 +1229,23 @@
         "Terra": 80
       },
       "design_mean": 75.0,
-      "score_gap_flag": false
+      "score_gap_flag": false,
+      "dimensions": {
+        "Astra": [
+          15,
+          15,
+          10,
+          15,
+          15
+        ],
+        "Terra": [
+          15,
+          20,
+          10,
+          20,
+          15
+        ]
+      }
     },
     {
       "id": "formal-008",
@@ -1129,7 +1271,23 @@
         "Terra": 90
       },
       "design_mean": 82.5,
-      "score_gap_flag": false
+      "score_gap_flag": false,
+      "dimensions": {
+        "Astra": [
+          15,
+          15,
+          15,
+          15,
+          15
+        ],
+        "Terra": [
+          20,
+          20,
+          20,
+          15,
+          15
+        ]
+      }
     },
     {
       "id": "formal-009",
@@ -1158,26 +1316,65 @@
         "Terra": 100
       },
       "design_mean": 90.0,
-      "score_gap_flag": true
+      "score_gap_flag": true,
+      "dimensions": {
+        "Astra": [
+          20,
+          15,
+          15,
+          15,
+          15
+        ],
+        "Terra": [
+          20,
+          20,
+          20,
+          20,
+          20
+        ]
+      }
     },
     {
       "id": "formal-010",
       "block": 1,
       "config": "Q-H",
       "workflow": "PB1",
-      "status": "running",
+      "status": "budget_exceeded",
       "reason": null,
       "historical": false,
-      "seconds": null,
-      "usage": {},
-      "browser_evidence": false,
-      "strict": null,
-      "supplement": null,
+      "seconds": 900.044,
+      "usage": {
+        "message_credits_observed": 67.630529604,
+        "metered_messages": 20,
+        "credit_basis": "partial_message_subtotal"
+      },
+      "browser_evidence": true,
+      "strict": "all_pass",
+      "supplement": "all_pass",
       "findings": [],
-      "paired_original": false,
-      "scores": {},
-      "design_mean": null,
-      "score_gap_flag": null
+      "paired_original": true,
+      "scores": {
+        "Astra": 70,
+        "Terra": 95
+      },
+      "design_mean": 82.5,
+      "score_gap_flag": true,
+      "dimensions": {
+        "Astra": [
+          15,
+          15,
+          15,
+          15,
+          10
+        ],
+        "Terra": [
+          20,
+          20,
+          20,
+          20,
+          15
+        ]
+      }
     },
     {
       "id": "formal-011",
@@ -1206,7 +1403,23 @@
         "Terra": 100
       },
       "design_mean": 90.0,
-      "score_gap_flag": true
+      "score_gap_flag": true,
+      "dimensions": {
+        "Astra": [
+          20,
+          15,
+          15,
+          15,
+          15
+        ],
+        "Terra": [
+          20,
+          20,
+          20,
+          20,
+          20
+        ]
+      }
     },
     {
       "id": "formal-012",
@@ -1233,7 +1446,23 @@
         "Terra": 55
       },
       "design_mean": 47.5,
-      "score_gap_flag": false
+      "score_gap_flag": false,
+      "dimensions": {
+        "Astra": [
+          5,
+          10,
+          5,
+          10,
+          10
+        ],
+        "Terra": [
+          10,
+          15,
+          5,
+          10,
+          15
+        ]
+      }
     },
     {
       "id": "formal-013",
@@ -1262,7 +1491,23 @@
         "Terra": 75
       },
       "design_mean": 72.5,
-      "score_gap_flag": false
+      "score_gap_flag": false,
+      "dimensions": {
+        "Astra": [
+          15,
+          10,
+          15,
+          15,
+          15
+        ],
+        "Terra": [
+          15,
+          15,
+          15,
+          15,
+          15
+        ]
+      }
     },
     {
       "id": "formal-014",
@@ -1289,26 +1534,65 @@
         "Terra": 50
       },
       "design_mean": 45.0,
-      "score_gap_flag": false
+      "score_gap_flag": false,
+      "dimensions": {
+        "Astra": [
+          5,
+          10,
+          5,
+          10,
+          10
+        ],
+        "Terra": [
+          10,
+          15,
+          5,
+          10,
+          10
+        ]
+      }
     },
     {
       "id": "formal-015",
       "block": 2,
       "config": "Q-H",
       "workflow": "L0",
-      "status": "running",
+      "status": "budget_exceeded",
       "reason": null,
       "historical": false,
-      "seconds": null,
-      "usage": {},
-      "browser_evidence": false,
-      "strict": null,
-      "supplement": null,
+      "seconds": 900.03,
+      "usage": {
+        "message_credits_observed": 50.697303096,
+        "metered_messages": 12,
+        "credit_basis": "partial_message_subtotal"
+      },
+      "browser_evidence": true,
+      "strict": "all_pass",
+      "supplement": "all_pass",
       "findings": [],
-      "paired_original": false,
-      "scores": {},
-      "design_mean": null,
-      "score_gap_flag": null
+      "paired_original": true,
+      "scores": {
+        "Astra": 70,
+        "Terra": 85
+      },
+      "design_mean": 77.5,
+      "score_gap_flag": false,
+      "dimensions": {
+        "Astra": [
+          15,
+          15,
+          15,
+          15,
+          10
+        ],
+        "Terra": [
+          20,
+          15,
+          20,
+          15,
+          15
+        ]
+      }
     },
     {
       "id": "formal-016",
@@ -1337,26 +1621,65 @@
         "Terra": 95
       },
       "design_mean": 85.0,
-      "score_gap_flag": true
+      "score_gap_flag": true,
+      "dimensions": {
+        "Astra": [
+          15,
+          15,
+          15,
+          15,
+          15
+        ],
+        "Terra": [
+          20,
+          20,
+          15,
+          20,
+          20
+        ]
+      }
     },
     {
       "id": "formal-017",
       "block": 2,
       "config": "Q-H",
       "workflow": "PB1",
-      "status": "not_started",
-      "reason": "waiting_registered_order",
+      "status": "budget_exceeded",
+      "reason": null,
       "historical": false,
-      "seconds": null,
-      "usage": {},
-      "browser_evidence": false,
-      "strict": null,
-      "supplement": null,
+      "seconds": 900.045,
+      "usage": {
+        "message_credits_observed": 50.565769584,
+        "metered_messages": 9,
+        "credit_basis": "partial_message_subtotal"
+      },
+      "browser_evidence": true,
+      "strict": "all_pass",
+      "supplement": "all_pass",
       "findings": [],
-      "paired_original": false,
-      "scores": {},
-      "design_mean": null,
-      "score_gap_flag": null
+      "paired_original": true,
+      "scores": {
+        "Astra": 70,
+        "Terra": 90
+      },
+      "design_mean": 80.0,
+      "score_gap_flag": true,
+      "dimensions": {
+        "Astra": [
+          15,
+          15,
+          15,
+          15,
+          10
+        ],
+        "Terra": [
+          20,
+          20,
+          20,
+          15,
+          15
+        ]
+      }
     },
     {
       "id": "formal-018",
@@ -1383,7 +1706,23 @@
         "Terra": 80
       },
       "design_mean": 72.5,
-      "score_gap_flag": false
+      "score_gap_flag": false,
+      "dimensions": {
+        "Astra": [
+          10,
+          15,
+          10,
+          15,
+          15
+        ],
+        "Terra": [
+          15,
+          20,
+          10,
+          20,
+          15
+        ]
+      }
     },
     {
       "id": "formal-019",
@@ -1412,7 +1751,23 @@
         "Terra": 85
       },
       "design_mean": 77.5,
-      "score_gap_flag": false
+      "score_gap_flag": false,
+      "dimensions": {
+        "Astra": [
+          15,
+          15,
+          10,
+          15,
+          15
+        ],
+        "Terra": [
+          15,
+          20,
+          15,
+          20,
+          15
+        ]
+      }
     },
     {
       "id": "formal-020",
@@ -1441,7 +1796,23 @@
         "Terra": 100
       },
       "design_mean": 90.0,
-      "score_gap_flag": true
+      "score_gap_flag": true,
+      "dimensions": {
+        "Astra": [
+          20,
+          15,
+          15,
+          15,
+          15
+        ],
+        "Terra": [
+          20,
+          20,
+          20,
+          20,
+          20
+        ]
+      }
     },
     {
       "id": "formal-021",
@@ -1468,7 +1839,23 @@
         "Terra": 95
       },
       "design_mean": 87.5,
-      "score_gap_flag": false
+      "score_gap_flag": false,
+      "dimensions": {
+        "Astra": [
+          15,
+          15,
+          15,
+          20,
+          15
+        ],
+        "Terra": [
+          20,
+          20,
+          20,
+          20,
+          15
+        ]
+      }
     },
     {
       "id": "formal-022",
@@ -1497,26 +1884,66 @@
         "Terra": 100
       },
       "design_mean": 87.5,
-      "score_gap_flag": true
+      "score_gap_flag": true,
+      "dimensions": {
+        "Astra": [
+          15,
+          15,
+          15,
+          15,
+          15
+        ],
+        "Terra": [
+          20,
+          20,
+          20,
+          20,
+          20
+        ]
+      }
     },
     {
       "id": "formal-023",
       "block": 2,
       "config": "Q-H",
       "workflow": "N0",
-      "status": "not_started",
-      "reason": "waiting_registered_order",
+      "status": "generated",
+      "reason": null,
       "historical": false,
-      "seconds": null,
-      "usage": {},
-      "browser_evidence": false,
-      "strict": null,
-      "supplement": null,
+      "seconds": 761.189,
+      "usage": {
+        "credits": 46.53961224,
+        "message_credits_observed": 46.53961224,
+        "metered_messages": 17,
+        "credit_basis": "final_receipt"
+      },
+      "browser_evidence": true,
+      "strict": "all_pass",
+      "supplement": "all_pass",
       "findings": [],
-      "paired_original": false,
-      "scores": {},
-      "design_mean": null,
-      "score_gap_flag": null
+      "paired_original": true,
+      "scores": {
+        "Astra": 70,
+        "Terra": 95
+      },
+      "design_mean": 82.5,
+      "score_gap_flag": true,
+      "dimensions": {
+        "Astra": [
+          15,
+          15,
+          15,
+          15,
+          10
+        ],
+        "Terra": [
+          20,
+          20,
+          20,
+          20,
+          15
+        ]
+      }
     },
     {
       "id": "formal-024",
@@ -1545,15 +1972,31 @@
         "Terra": 95
       },
       "design_mean": 87.5,
-      "score_gap_flag": false
+      "score_gap_flag": false,
+      "dimensions": {
+        "Astra": [
+          20,
+          15,
+          15,
+          15,
+          15
+        ],
+        "Terra": [
+          20,
+          20,
+          20,
+          20,
+          15
+        ]
+      }
     },
     {
       "id": "formal-025",
       "block": 3,
       "config": "Q-H",
       "workflow": "PB1",
-      "status": "not_started",
-      "reason": "waiting_registered_order",
+      "status": "running",
+      "reason": null,
       "historical": false,
       "seconds": null,
       "usage": {},
@@ -1564,15 +2007,16 @@
       "paired_original": false,
       "scores": {},
       "design_mean": null,
-      "score_gap_flag": null
+      "score_gap_flag": null,
+      "dimensions": {}
     },
     {
       "id": "formal-026",
       "block": 3,
       "config": "Q-H",
       "workflow": "N0",
-      "status": "not_started",
-      "reason": "waiting_registered_order",
+      "status": "running",
+      "reason": null,
       "historical": false,
       "seconds": null,
       "usage": {},
@@ -1583,7 +2027,8 @@
       "paired_original": false,
       "scores": {},
       "design_mean": null,
-      "score_gap_flag": null
+      "score_gap_flag": null,
+      "dimensions": {}
     },
     {
       "id": "formal-027",
@@ -1610,7 +2055,23 @@
         "Terra": 85
       },
       "design_mean": 80.0,
-      "score_gap_flag": false
+      "score_gap_flag": false,
+      "dimensions": {
+        "Astra": [
+          15,
+          15,
+          15,
+          15,
+          15
+        ],
+        "Terra": [
+          20,
+          15,
+          15,
+          20,
+          15
+        ]
+      }
     },
     {
       "id": "formal-028",
@@ -1639,7 +2100,23 @@
         "Terra": 100
       },
       "design_mean": 90.0,
-      "score_gap_flag": true
+      "score_gap_flag": true,
+      "dimensions": {
+        "Astra": [
+          20,
+          15,
+          15,
+          15,
+          15
+        ],
+        "Terra": [
+          20,
+          20,
+          20,
+          20,
+          20
+        ]
+      }
     },
     {
       "id": "formal-029",
@@ -1666,7 +2143,23 @@
         "Terra": 60
       },
       "design_mean": 52.5,
-      "score_gap_flag": false
+      "score_gap_flag": false,
+      "dimensions": {
+        "Astra": [
+          5,
+          15,
+          5,
+          10,
+          10
+        ],
+        "Terra": [
+          10,
+          15,
+          5,
+          15,
+          15
+        ]
+      }
     },
     {
       "id": "formal-030",
@@ -1695,7 +2188,23 @@
         "Terra": 95
       },
       "design_mean": 85.0,
-      "score_gap_flag": true
+      "score_gap_flag": true,
+      "dimensions": {
+        "Astra": [
+          15,
+          15,
+          15,
+          15,
+          15
+        ],
+        "Terra": [
+          20,
+          20,
+          15,
+          20,
+          20
+        ]
+      }
     },
     {
       "id": "formal-031",
@@ -1714,7 +2223,8 @@
       "paired_original": false,
       "scores": {},
       "design_mean": null,
-      "score_gap_flag": null
+      "score_gap_flag": null,
+      "dimensions": {}
     },
     {
       "id": "formal-032",
@@ -1743,7 +2253,23 @@
         "Terra": 100
       },
       "design_mean": 90.0,
-      "score_gap_flag": true
+      "score_gap_flag": true,
+      "dimensions": {
+        "Astra": [
+          20,
+          15,
+          15,
+          15,
+          15
+        ],
+        "Terra": [
+          20,
+          20,
+          20,
+          20,
+          20
+        ]
+      }
     },
     {
       "id": "formal-033",
@@ -1772,7 +2298,23 @@
         "Terra": 80
       },
       "design_mean": 75.0,
-      "score_gap_flag": false
+      "score_gap_flag": false,
+      "dimensions": {
+        "Astra": [
+          15,
+          15,
+          10,
+          15,
+          15
+        ],
+        "Terra": [
+          15,
+          20,
+          10,
+          20,
+          15
+        ]
+      }
     },
     {
       "id": "formal-034",
@@ -1801,7 +2343,23 @@
         "Terra": 80
       },
       "design_mean": 75.0,
-      "score_gap_flag": false
+      "score_gap_flag": false,
+      "dimensions": {
+        "Astra": [
+          15,
+          15,
+          10,
+          15,
+          15
+        ],
+        "Terra": [
+          15,
+          20,
+          10,
+          20,
+          15
+        ]
+      }
     },
     {
       "id": "formal-035",
@@ -1828,7 +2386,23 @@
         "Terra": 70
       },
       "design_mean": 67.5,
-      "score_gap_flag": false
+      "score_gap_flag": false,
+      "dimensions": {
+        "Astra": [
+          15,
+          15,
+          10,
+          15,
+          10
+        ],
+        "Terra": [
+          15,
+          15,
+          10,
+          15,
+          15
+        ]
+      }
     },
     {
       "id": "formal-036",
@@ -1857,7 +2431,23 @@
         "Terra": 100
       },
       "design_mean": 90.0,
-      "score_gap_flag": true
+      "score_gap_flag": true,
+      "dimensions": {
+        "Astra": [
+          20,
+          15,
+          15,
+          15,
+          15
+        ],
+        "Terra": [
+          20,
+          20,
+          20,
+          20,
+          20
+        ]
+      }
     },
     {
       "id": "formal-037",
@@ -1884,7 +2474,23 @@
         "Terra": 90
       },
       "design_mean": 80.0,
-      "score_gap_flag": true
+      "score_gap_flag": true,
+      "dimensions": {
+        "Astra": [
+          15,
+          15,
+          15,
+          15,
+          10
+        ],
+        "Terra": [
+          20,
+          20,
+          15,
+          20,
+          15
+        ]
+      }
     },
     {
       "id": "formal-038",
@@ -1913,7 +2519,23 @@
         "Terra": 90
       },
       "design_mean": 82.5,
-      "score_gap_flag": false
+      "score_gap_flag": false,
+      "dimensions": {
+        "Astra": [
+          15,
+          15,
+          15,
+          15,
+          15
+        ],
+        "Terra": [
+          20,
+          20,
+          15,
+          20,
+          15
+        ]
+      }
     },
     {
       "id": "formal-039",
@@ -1932,7 +2554,8 @@
       "paired_original": false,
       "scores": {},
       "design_mean": null,
-      "score_gap_flag": null
+      "score_gap_flag": null,
+      "dimensions": {}
     },
     {
       "id": "formal-040",
@@ -1951,7 +2574,8 @@
       "paired_original": false,
       "scores": {},
       "design_mean": null,
-      "score_gap_flag": null
+      "score_gap_flag": null,
+      "dimensions": {}
     },
     {
       "id": "formal-041",
@@ -1980,7 +2604,23 @@
         "Terra": 75
       },
       "design_mean": 72.5,
-      "score_gap_flag": false
+      "score_gap_flag": false,
+      "dimensions": {
+        "Astra": [
+          15,
+          10,
+          15,
+          15,
+          15
+        ],
+        "Terra": [
+          15,
+          15,
+          15,
+          15,
+          15
+        ]
+      }
     },
     {
       "id": "formal-042",
@@ -2009,7 +2649,23 @@
         "Terra": 95
       },
       "design_mean": 87.5,
-      "score_gap_flag": false
+      "score_gap_flag": false,
+      "dimensions": {
+        "Astra": [
+          20,
+          15,
+          15,
+          15,
+          15
+        ],
+        "Terra": [
+          20,
+          20,
+          20,
+          15,
+          20
+        ]
+      }
     },
     {
       "id": "formal-043",
@@ -2038,7 +2694,23 @@
         "Terra": 85
       },
       "design_mean": 77.5,
-      "score_gap_flag": false
+      "score_gap_flag": false,
+      "dimensions": {
+        "Astra": [
+          15,
+          15,
+          10,
+          15,
+          15
+        ],
+        "Terra": [
+          15,
+          20,
+          15,
+          20,
+          15
+        ]
+      }
     },
     {
       "id": "formal-044",
@@ -2065,7 +2737,23 @@
         "Terra": 85
       },
       "design_mean": 77.5,
-      "score_gap_flag": false
+      "score_gap_flag": false,
+      "dimensions": {
+        "Astra": [
+          15,
+          15,
+          15,
+          15,
+          10
+        ],
+        "Terra": [
+          20,
+          15,
+          20,
+          15,
+          15
+        ]
+      }
     },
     {
       "id": "formal-045",
@@ -2094,7 +2782,23 @@
         "Terra": 90
       },
       "design_mean": 82.5,
-      "score_gap_flag": false
+      "score_gap_flag": false,
+      "dimensions": {
+        "Astra": [
+          15,
+          15,
+          15,
+          15,
+          15
+        ],
+        "Terra": [
+          20,
+          15,
+          20,
+          20,
+          15
+        ]
+      }
     },
     {
       "id": "formal-046",
@@ -2113,7 +2817,8 @@
       "paired_original": false,
       "scores": {},
       "design_mean": null,
-      "score_gap_flag": null
+      "score_gap_flag": null,
+      "dimensions": {}
     },
     {
       "id": "formal-047",
@@ -2142,7 +2847,23 @@
         "Terra": 95
       },
       "design_mean": 87.5,
-      "score_gap_flag": false
+      "score_gap_flag": false,
+      "dimensions": {
+        "Astra": [
+          20,
+          15,
+          15,
+          15,
+          15
+        ],
+        "Terra": [
+          20,
+          15,
+          20,
+          20,
+          20
+        ]
+      }
     },
     {
       "id": "formal-048",
@@ -2169,7 +2890,23 @@
         "Terra": 75
       },
       "design_mean": 72.5,
-      "score_gap_flag": false
+      "score_gap_flag": false,
+      "dimensions": {
+        "Astra": [
+          15,
+          10,
+          15,
+          15,
+          15
+        ],
+        "Terra": [
+          15,
+          15,
+          15,
+          15,
+          15
+        ]
+      }
     },
     {
       "id": "formal-049",
@@ -2198,7 +2935,23 @@
         "Terra": 75
       },
       "design_mean": 72.5,
-      "score_gap_flag": false
+      "score_gap_flag": false,
+      "dimensions": {
+        "Astra": [
+          15,
+          10,
+          15,
+          15,
+          15
+        ],
+        "Terra": [
+          15,
+          15,
+          15,
+          15,
+          15
+        ]
+      }
     },
     {
       "id": "formal-050",
@@ -2227,7 +2980,23 @@
         "Terra": 100
       },
       "design_mean": 90.0,
-      "score_gap_flag": true
+      "score_gap_flag": true,
+      "dimensions": {
+        "Astra": [
+          20,
+          15,
+          15,
+          15,
+          15
+        ],
+        "Terra": [
+          20,
+          20,
+          20,
+          20,
+          20
+        ]
+      }
     },
     {
       "id": "formal-051",
@@ -2254,7 +3023,23 @@
         "Terra": 75
       },
       "design_mean": 70.0,
-      "score_gap_flag": false
+      "score_gap_flag": false,
+      "dimensions": {
+        "Astra": [
+          15,
+          15,
+          10,
+          10,
+          15
+        ],
+        "Terra": [
+          15,
+          15,
+          15,
+          15,
+          15
+        ]
+      }
     },
     {
       "id": "formal-052",
@@ -2283,7 +3068,23 @@
         "Terra": 95
       },
       "design_mean": 87.5,
-      "score_gap_flag": false
+      "score_gap_flag": false,
+      "dimensions": {
+        "Astra": [
+          20,
+          15,
+          15,
+          15,
+          15
+        ],
+        "Terra": [
+          20,
+          20,
+          15,
+          20,
+          20
+        ]
+      }
     },
     {
       "id": "formal-053",
@@ -2302,7 +3103,8 @@
       "paired_original": false,
       "scores": {},
       "design_mean": null,
-      "score_gap_flag": null
+      "score_gap_flag": null,
+      "dimensions": {}
     },
     {
       "id": "formal-054",
@@ -2331,7 +3133,23 @@
         "Terra": 95
       },
       "design_mean": 87.5,
-      "score_gap_flag": false
+      "score_gap_flag": false,
+      "dimensions": {
+        "Astra": [
+          20,
+          15,
+          15,
+          15,
+          15
+        ],
+        "Terra": [
+          20,
+          20,
+          15,
+          20,
+          20
+        ]
+      }
     },
     {
       "id": "formal-055",
@@ -2350,7 +3168,8 @@
       "paired_original": false,
       "scores": {},
       "design_mean": null,
-      "score_gap_flag": null
+      "score_gap_flag": null,
+      "dimensions": {}
     },
     {
       "id": "formal-056",
@@ -2369,7 +3188,8 @@
       "paired_original": false,
       "scores": {},
       "design_mean": null,
-      "score_gap_flag": null
+      "score_gap_flag": null,
+      "dimensions": {}
     },
     {
       "id": "formal-057",
@@ -2398,7 +3218,23 @@
         "Terra": 95
       },
       "design_mean": 87.5,
-      "score_gap_flag": false
+      "score_gap_flag": false,
+      "dimensions": {
+        "Astra": [
+          20,
+          15,
+          15,
+          15,
+          15
+        ],
+        "Terra": [
+          20,
+          20,
+          20,
+          20,
+          15
+        ]
+      }
     },
     {
       "id": "formal-058",
@@ -2425,7 +3261,23 @@
         "Terra": 80
       },
       "design_mean": 72.5,
-      "score_gap_flag": false
+      "score_gap_flag": false,
+      "dimensions": {
+        "Astra": [
+          15,
+          15,
+          10,
+          15,
+          10
+        ],
+        "Terra": [
+          15,
+          20,
+          10,
+          20,
+          15
+        ]
+      }
     },
     {
       "id": "formal-059",
@@ -2452,7 +3304,23 @@
         "Terra": 45
       },
       "design_mean": 40.0,
-      "score_gap_flag": false
+      "score_gap_flag": false,
+      "dimensions": {
+        "Astra": [
+          5,
+          10,
+          5,
+          5,
+          10
+        ],
+        "Terra": [
+          10,
+          10,
+          5,
+          10,
+          10
+        ]
+      }
     },
     {
       "id": "formal-060",
@@ -2481,7 +3349,23 @@
         "Terra": 95
       },
       "design_mean": 87.5,
-      "score_gap_flag": false
+      "score_gap_flag": false,
+      "dimensions": {
+        "Astra": [
+          20,
+          15,
+          15,
+          15,
+          15
+        ],
+        "Terra": [
+          20,
+          20,
+          20,
+          20,
+          15
+        ]
+      }
     }
   ]
 }

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>家账本 · 家庭记账</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <span class="brand-mark">家</span>
+      <span><span class="brand-name">家账本</span><span class="brand-sub">家庭支出随手记</span></span>
+    </div>
+    <nav class="side-nav">
+      <a class="nav-link" href="#/stats"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M21 20H3"/></svg>统计</a>
+      <a class="nav-link" href="#/ledger"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01"/></svg>账单</a>
+      <a class="nav-link" href="#/add"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>记一笔</a>
+    </nav>
+  </aside>
+  <main>
+    <header class="topbar"><span class="brand-mark small">家</span>家账本</header>
+
+    <section id="view-stats" class="view">
+      <header class="view-header"><h1>统计</h1></header>
+      <div id="stats-content"></div>
+    </section>
+
+    <section id="view-ledger" class="view">
+      <header class="view-header"><h1>账单</h1></header>
+      <div id="ledger-filters"></div>
+      <div id="ledger-list"></div>
+    </section>
+
+    <section id="view-form" class="view">
+      <header class="view-header"><h1 id="form-title">记一笔</h1></header>
+      <form id="expense-form" class="card form-card" novalidate>
+        <div class="field" id="field-amount">
+          <label class="field-label" for="f-amount">金额（元）</label>
+          <input id="f-amount" class="amount-input" type="text" inputmode="decimal" placeholder="0.00" autocomplete="off">
+          <div class="field-error" id="err-amount"></div>
+        </div>
+        <div class="field" id="field-member">
+          <span class="field-label">家庭成员</span>
+          <div class="chip-row" id="f-member"></div>
+          <div class="field-error" id="err-member"></div>
+        </div>
+        <div class="field" id="field-category">
+          <span class="field-label">类别</span>
+          <div class="chip-row" id="f-category"></div>
+          <div class="field-error" id="err-category"></div>
+        </div>
+        <div class="field-row">
+          <div class="field" id="field-date">
+            <label class="field-label" for="f-date">日期</label>
+            <input id="f-date" class="input" type="date">
+            <div class="field-error" id="err-date"></div>
+          </div>
+          <div class="field">
+            <label class="field-label" for="f-note">备注</label>
+            <input id="f-note" class="input" type="text" maxlength="50" placeholder="选填，例如：买菜">
+          </div>
+        </div>
+        <button id="f-save" class="btn-primary" type="submit">记一笔</button>
+        <button id="f-delete" class="btn-danger" type="button">删除这笔账单</button>
+      </form>
+    </section>
+  </main>
+  <nav class="tabbar">
+    <a class="nav-link" href="#/stats"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M21 20H3"/></svg><span>统计</span></a>
+    <a class="nav-link" href="#/ledger"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01"/></svg><span>账单</span></a>
+    <a class="nav-link" href="#/add"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg><span>记一笔</span></a>
+  </nav>
+</div>
+<div id="toast" role="status"></div>
+<script src="js/seed-data.js"></script>
+<script src="js/logic.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

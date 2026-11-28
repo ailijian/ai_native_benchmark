@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>家庭记账本</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="boot" class="boot"><div id="boot-msg">正在打开记账本…</div></div>
+
+<div id="app" class="app hidden">
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-mark">¥</span>
+        <h1>家庭记账本</h1>
+      </div>
+      <nav class="tabs-desktop" aria-label="主导航">
+        <button type="button" data-tab="record">✏️ 记一笔</button>
+        <button type="button" data-tab="list">🗒️ 账单</button>
+        <button type="button" data-tab="stats">📊 统计</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main">
+
+    <section id="tab-record" class="tab-page hidden">
+      <div class="card">
+        <div id="edit-banner" class="edit-banner hidden">
+          <span>正在编辑一笔账单</span>
+          <button type="button" id="edit-cancel">取消编辑</button>
+        </div>
+        <form id="record-form" novalidate>
+          <div class="field">
+            <label for="amount">金额</label>
+            <div class="amount-input">
+              <span class="amount-symbol">¥</span>
+              <input id="amount" inputmode="decimal" placeholder="0.00" autocomplete="off">
+            </div>
+            <p class="error" id="amount-error"></p>
+          </div>
+          <div class="field">
+            <label for="date">日期</label>
+            <input type="date" id="date">
+            <p class="error" id="date-error"></p>
+          </div>
+          <div class="field">
+            <label>谁花的</label>
+            <div class="chip-row" id="member-chips"></div>
+            <p class="error" id="member-error"></p>
+          </div>
+          <div class="field">
+            <label>花在哪</label>
+            <div class="chip-grid" id="category-chips"></div>
+            <p class="error" id="category-error"></p>
+          </div>
+          <div class="field">
+            <label for="note">备注 <span class="optional">（可选）</span></label>
+            <input id="note" type="text" placeholder="例如：超市买菜" maxlength="50" autocomplete="off">
+          </div>
+          <button type="submit" class="btn-primary" id="save-btn">保存这笔支出</button>
+          <button type="button" class="btn-danger hidden" id="delete-btn">删除这笔账单</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="tab-list" class="tab-page hidden">
+      <div class="card month-card">
+        <div class="month-nav">
+          <button type="button" class="nav-btn" id="list-prev" aria-label="上个月">‹</button>
+          <div class="month-label" id="list-month-label"></div>
+          <button type="button" class="nav-btn" id="list-next" aria-label="下个月">›</button>
+        </div>
+        <div class="month-total" id="list-month-total"></div>
+      </div>
+      <div class="card list-tools">
+        <input id="search" type="search" placeholder="搜索备注、分类或成员…" autocomplete="off">
+        <div class="filter-row" id="filter-member"></div>
+        <div class="filter-row" id="filter-category"></div>
+      </div>
+      <div id="list-container"></div>
+    </section>
+
+    <section id="tab-stats" class="tab-page hidden">
+      <div class="card month-card">
+        <div class="month-nav">
+          <button type="button" class="nav-btn" id="stats-prev" aria-label="上个月">‹</button>
+          <div class="month-label" id="stats-month-label"></div>
+          <button type="button" class="nav-btn" id="stats-next" aria-label="下个月">›</button>
+        </div>
+      </div>
+      <div class="stat-cards">
+        <div class="card stat-card big">
+          <span class="stat-name">本月总支出</span>
+          <strong id="stat-total">¥0.00</strong>
+        </div>
+        <div class="card stat-card">
+          <span class="stat-name">账单笔数</span>
+          <strong id="stat-count">0 笔</strong>
+        </div>
+        <div class="card stat-card">
+          <span class="stat-name">日均支出</span>
+          <strong id="stat-daily-avg">¥0.00</strong>
+        </div>
+      </div>
+      <div class="card">
+        <h2 class="section-title">分类支出</h2>
+        <div id="stat-category"></div>
+      </div>
+      <div class="card">
+        <h2 class="section-title">成员支出</h2>
+        <div id="stat-member"></div>
+      </div>
+      <div class="card">
+        <h2 class="section-title">每日趋势</h2>
+        <div id="stat-trend"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <nav class="tabbar" aria-label="底部导航">
+    <button type="button" data-tab="record">
+      <svg viewBox="0 0 24 24"><path d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04a1 1 0 0 0 0-1.41l-2.34-2.34a1 1 0 0 0-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z"/></svg>
+      <span>记一笔</span>
+    </button>
+    <button type="button" data-tab="list">
+      <svg viewBox="0 0 24 24"><path d="M4 6h16v2.5H4V6zm0 5h16v2.5H4V11zm0 5h16v2.5H4V16z"/></svg>
+      <span>账单</span>
+    </button>
+    <button type="button" data-tab="stats">
+      <svg viewBox="0 0 24 24"><path d="M5 21V9h4v12H5zm5 0V3h4v18h-4zm5 0v-8h4v8h-4z"/></svg>
+      <span>统计</span>
+    </button>
+  </nav>
+</div>
+
+<div id="toast" class="toast hidden"></div>
+
+<div id="confirm-overlay" class="overlay hidden">
+  <div class="confirm-box">
+    <p id="confirm-text"></p>
+    <div class="confirm-actions">
+      <button type="button" id="confirm-cancel" class="btn-ghost">取消</button>
+      <button type="button" id="confirm-ok" class="btn-danger">删除</button>
+    </div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

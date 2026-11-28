@@ -5,7 +5,7 @@ import json
 from pathlib import Path
 import sys
 
-from summary import DATA, PLAN, FLOW, MODELS, REQUIREMENTS, SCREENS, cell, describe, read, sha
+from summary import DATA, PLAN, FLOW, MODELS, SCREENS, DIMS, cell, group, describe, read, sha
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'observed'))
 from recompute import classify, FAILURES, UNRESOLVED, recover_terra, check_supported
 from packet11 import prepare
@@ -65,6 +65,27 @@ def summarize(rows):
                                 if (vals:=[r['usage'][k] for r in rows if r['usage'].get(k) is not None])}}
 
 
+def assessment(rows, raw):
+    observations=group(raw)
+    paired=[r['dimensions'] for r in rows if r['design_mean'] is not None]
+    dimension_summary={}
+    for i,name in enumerate(DIMS):
+        a=[p['Astra'][i] for p in paired]
+        b=[p['Terra'][i] for p in paired]
+        dimension_summary[name]={'Astra':describe(a),'Terra':describe(b),
+                                 'paired':describe([(x+y)/2 for x,y in zip(a,b)])}
+    judges={}
+    for name in ('Astra','Terra'):
+        receipts=[r['judges'][name] for r in raw if name in r['judges']]
+        judges[name]={'native_calls':len(receipts),
+                      'observed_seconds':sum(r['seconds'] for r in receipts if r['seconds'] is not None),
+                      'usage_observed':{key:sum(r['usage'].get(key) or 0 for r in receipts)
+                                        for key in ('input_tokens','cached_input_tokens','output_tokens')}}
+    return {**{key:observations[key] for key in ('requirements','task_results','actions')},
+            'screenshots':sum(v['screenshots'] for record in raw for v in record['viewports'].values()),
+            'paired_design_dimensions':dimension_summary,'evaluation_cost':judges}
+
+
 def recompute():
     historical={r['id']:r for r in read(DATA.parent/'observed-cohort/statistics.json')['works']}
     snapshot=read(OUT/'snapshot.json')['entries']
@@ -72,11 +93,15 @@ def recompute():
     slots=read(PLAN)['formal']
     assert set(snapshot)=={s['id'] for s in slots} and len(slots)==60 and len(historical)==42
     rows=[]
+    raw_rows=[]
+    prior_recovery={r['id']:r['recovered']['scores'] for r in read(DATA.parent/'observed-cohort/terra-recovery.json')}
     recoveries=[]
     for slot in slots:
         n=slot['id']
         d=DATA/n
         src=cell(slot,snapshot[n])
+        raw_rows.append(src)
+        vectors={}
         row={**slot,'status':src['status'],'reason':src['not_started_reason'],'historical':n in historical,
              'seconds':src.get('seconds'),'usage':src.get('usage',{}),'browser_evidence':src['browser_evidence'],
              'strict':None,'supplement':None,'findings':[],'paired_original':bool(src['paired']),
@@ -84,6 +109,9 @@ def recompute():
         if n in historical:
             assert snapshot[n]==old_snapshot[n]
             h=historical[n]
+            for j in ('Astra','Terra'):
+                vectors[j]=src['judges'][j]['score'] or prior_recovery[n]
+                assert sum(vectors[j])==h['available_scores'][j]
             row.update(strict=h['strict'],supplement=h['supplement'],scores=h['available_scores'],
                        score_gap_flag=h['paired_difference']['flag'])
         elif src['generation_evidence']:
@@ -97,7 +125,6 @@ def recompute():
                 for side in SCREENS:
                     for shot in read(d/'browser'/(side+'.json'))['screenshots']:
                         assert sha(d/'browser'/shot['file'])==shot['sha256']
-            vectors={}
             for judge in src['judges']:
                 native=read(d/'design'/(judge+'.json'))
                 if native['status']=='scored':
@@ -125,17 +152,21 @@ def recompute():
                 row['score_gap_flag']=gap>15 or any(abs(x-y)>=10 for x,y in zip(vectors['Astra'],vectors['Terra']))
         if len(row['scores'])==2 and all(x is not None for x in row['scores'].values()):
             row['design_mean']=sum(row['scores'].values())/2
+        row['dimensions']=vectors
         rows.append(row)
     groups={m:{w:summarize([r for r in rows if (r['config'],r['workflow'])==(m,w)]) for w in FLOW} for m in MODELS}
+    details={'overall':assessment(rows,raw_rows),'groups':{m:{w:assessment(
+        [r for r in rows if (r['config'],r['workflow'])==(m,w)],
+        [r for r in raw_rows if (r['config'],r['workflow'])==(m,w)]) for w in FLOW} for m in MODELS}}
     return {'overall':summarize(rows),'new':summarize([r for r in rows if not r['historical']]),
-            'groups':groups,'rows':rows}, recoveries
+            'groups':groups,'rows':rows}, recoveries, details
 
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser()
     parser.add_argument('--check',action='store_true')
     args=parser.parse_args()
-    for name,data in zip(('statistics.json','parsed-supplements.json'),recompute()):
+    for name,data in zip(('statistics.json','parsed-supplements.json','details.json'),recompute()):
         if args.check:
             assert data==read(OUT/name),name
         else:

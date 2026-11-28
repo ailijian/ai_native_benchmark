@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>小家记账本</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+  <header class="header">
+    <h1 id="pageTitle">记一笔</h1>
+    <p id="pageSubtitle">今天花了多少钱？随手记下来</p>
+  </header>
+
+  <main>
+    <!-- 记一笔 / 修改账单 -->
+    <section id="view-form" class="view">
+      <div class="card">
+        <label class="field-label" for="amountInput">金额（元）</label>
+        <div class="amount-row">
+          <span class="amount-symbol">¥</span>
+          <input id="amountInput" type="text" inputmode="decimal" autocomplete="off" placeholder="0.00">
+        </div>
+        <p class="field-error" id="amountError"></p>
+
+        <label class="field-label">分类</label>
+        <div class="chips" id="categoryChips"></div>
+        <p class="field-error" id="categoryError"></p>
+
+        <label class="field-label">谁花的</label>
+        <div class="chips" id="memberChips"></div>
+
+        <div class="form-grid">
+          <div>
+            <label class="field-label" for="dateInput">日期</label>
+            <input id="dateInput" type="date">
+            <p class="field-error" id="dateError"></p>
+          </div>
+          <div>
+            <label class="field-label" for="noteInput">备注（可选）</label>
+            <input id="noteInput" type="text" maxlength="50" autocomplete="off" placeholder="例如：周末买菜">
+            <p class="field-error" id="noteError"></p>
+          </div>
+        </div>
+
+        <button id="saveBtn" class="btn-primary">保存这笔支出</button>
+        <div class="edit-actions hidden" id="editActions">
+          <button id="cancelEditBtn" class="btn-ghost">取消修改</button>
+          <button id="deleteBtn" class="btn-danger">删除这笔</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 账单列表 -->
+    <section id="view-list" class="view hidden">
+      <div class="card list-toolbar">
+        <select id="listMonthSelect" aria-label="选择月份"></select>
+        <input id="searchInput" type="search" placeholder="搜索备注 / 成员 / 分类" autocomplete="off">
+      </div>
+      <p class="list-summary" id="listSummary"></p>
+      <div id="listContainer"></div>
+      <div class="empty-state hidden" id="listEmpty">
+        <div class="empty-icon">🗒️</div>
+        <p>没有找到符合条件的账单</p>
+        <p class="empty-hint">换个关键词，或去「记一笔」添加新支出</p>
+      </div>
+    </section>
+
+    <!-- 统计 -->
+    <section id="view-stats" class="view hidden">
+      <div class="card month-nav">
+        <button id="prevMonthBtn" class="nav-arrow" aria-label="上个月">‹</button>
+        <strong id="statsMonthLabel"></strong>
+        <button id="nextMonthBtn" class="nav-arrow" aria-label="下个月">›</button>
+      </div>
+      <div class="card total-card" id="totalCard"></div>
+      <div class="card">
+        <h2 class="card-title">钱花在哪些方面</h2>
+        <div id="categoryStats"></div>
+      </div>
+      <div class="card">
+        <h2 class="card-title">家人各自花了多少</h2>
+        <div id="memberStats"></div>
+      </div>
+      <div class="card">
+        <h2 class="card-title">近 6 个月支出趋势</h2>
+        <div id="trendChart" class="trend"></div>
+      </div>
+    </section>
+  </main>
+
+  <nav class="tabbar">
+    <button class="tab active" data-view="form"><span class="tab-icon">✏️</span>记一笔</button>
+    <button class="tab" data-view="list"><span class="tab-icon">📒</span>账单</button>
+    <button class="tab" data-view="stats"><span class="tab-icon">📊</span>统计</button>
+  </nav>
+</div>
+<div id="toast" class="toast hidden"></div>
+<script src="seed.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
