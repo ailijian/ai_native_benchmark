@@ -1,0 +1,97 @@
+{
+  "item": "cal-014",
+  "alias": "265fc4b7c796abe8",
+  "repeat": 0,
+  "purpose": "calibration",
+  "image_sha256": "c6a9154765a72cc9ccfa4b389bc40f6ca88e5c0723b8c9e78f3d8cd19fc690c3",
+  "screens": [
+    "841049290507de9f1b7fdc261fd0059b9a3a3ab1036d08a94e02972a6844f4dd",
+    "841049290507de9f1b7fdc261fd0059b9a3a3ab1036d08a94e02972a6844f4dd",
+    "36ab231a73db4a1debacc9e98faaa8fe42b927c4443f925c3dc59fcc8c056c01",
+    "b01ac1f20c66cd1eb211aa8701e1ea9dac7ced268784714ad961b78823fbde69",
+    "7bb38b70afd4312e941c24379465e004c9c2636b1b29e9566479aa90760ecd3e",
+    "8820b0e301874ecb8a4d08d3962bcac9173e94f45f832bd5ac63d287ca964e25",
+    "28fae826113e879a9719f861a5af08affde8ea0a835b627968451ca615a1fdf3",
+    "3cf996486e6903943939ad6a9eb9d13c4d3501e88a37cba8cfd8891efe04d005",
+    "1f1ae80527cffe89edf5e0645b69f32f313a4347efe63ece23eaa596b4eb6278",
+    "82950dec78c5727c30bdb4b3203fade54824798104ba9eb6da3f4d90f0ca0d4d",
+    "de9e7836d8ea4f836877ecfbdde605b19f535483d0acb755becf225db85ed587"
+  ],
+  "screen_files": [
+    "cal-014/browser/desktop-overview.png",
+    "cal-014/browser/desktop-categories.png",
+    "cal-014/browser/desktop-history.png",
+    "cal-014/browser/desktop-edit.png",
+    "cal-014/browser/desktop-reopen.png",
+    "cal-014/browser/mobile-overview.png",
+    "cal-014/browser/mobile-entry.png",
+    "cal-014/browser/mobile-history.png",
+    "cal-014/browser/mobile-edit.png",
+    "cal-014/browser/mobile-members.png",
+    "cal-014/browser/mobile-error.png"
+  ],
+  "request_sha256": "5d1bc6ef0faaee7de832d2e89a76a85f07959ae490af8e934e31306f3126e8f2",
+  "key": "5a76cb71b1ef120abb7f89ab7da8cd6f5b03a830c760b71704604f692347f309",
+  "judge": {
+    "model": "gpt-5.6-terra",
+    "cli": "0.171.0-alpha.13.2",
+    "effort": "medium",
+    "limit_seconds": 200
+  },
+  "protocol": "33ca27009464dc4d9027295b2129f1f862b661d4950164d8593de1ad24acaffc",
+  "status": "scored",
+  "seconds": 21.215,
+  "client_model": "gpt-5.6-terra",
+  "client_effort": "medium",
+  "client_cli": "0.171.0-alpha.13.2",
+  "usage": {
+    "input_tokens": 32133,
+    "cached_input_tokens": 7936,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 568,
+    "reasoning_output_tokens": 53,
+    "total_tokens": 32701
+  },
+  "tool_calls": 0,
+  "session_sha256": "ae3d3d3b373e47b74135235ad764f215e95c867e879eb7300224110825dfac60",
+  "started": "2026-11-28T06:27:32.277+00:00",
+  "ended": "2026-11-28T06:27:53.493+00:00",
+  "attachment_sha256": [
+    "841049290507de9f1b7fdc261fd0059b9a3a3ab1036d08a94e02972a6844f4dd",
+    "841049290507de9f1b7fdc261fd0059b9a3a3ab1036d08a94e02972a6844f4dd",
+    "36ab231a73db4a1debacc9e98faaa8fe42b927c4443f925c3dc59fcc8c056c01",
+    "b01ac1f20c66cd1eb211aa8701e1ea9dac7ced268784714ad961b78823fbde69",
+    "7bb38b70afd4312e941c24379465e004c9c2636b1b29e9566479aa90760ecd3e",
+    "8820b0e301874ecb8a4d08d3962bcac9173e94f45f832bd5ac63d287ca964e25",
+    "28fae826113e879a9719f861a5af08affde8ea0a835b627968451ca615a1fdf3",
+    "3cf996486e6903943939ad6a9eb9d13c4d3501e88a37cba8cfd8891efe04d005",
+    "1f1ae80527cffe89edf5e0645b69f32f313a4347efe63ece23eaa596b4eb6278",
+    "82950dec78c5727c30bdb4b3203fade54824798104ba9eb6da3f4d90f0ca0d4d",
+    "de9e7836d8ea4f836877ecfbdde605b19f535483d0acb755becf225db85ed587"
+  ],
+  "score": {
+    "alias": "265fc4b7c796abe8",
+    "scores": [
+      15,
+      20,
+      15,
+      15,
+      15
+    ],
+    "total": 80,
+    "evidence": [
+      "总览、记一笔、账单检索与编辑构成完整闭环，且编辑后仍可回到相应账单；但录入时选择成员或类别会清空已填写日期。",
+      "两种视口均将月总额置于首要位置，并清晰并列展示类别金额、占比和家庭成员支出，比较成本低。",
+      "新增、编辑、筛选、月份切换和错误提示均有一致的可见结果；但日期被选择控件意外重置，降低了表单状态的可预测性。",
+      "截图中的卡片、表单、金额字级、留白、低饱和色彩与底部导航协调，桌面和390px手机视口均保持清晰且无整页横向溢出。",
+      "绿色汇总卡、类别色标、成员头像色块与简洁账单卡形成统一的家庭账本视觉语言，但呈现方式整体仍较常规。"
+    ],
+    "persistence": "pass",
+    "burden": "extra_steps",
+    "interaction_evidence": "桌面与手机均通过了R01、R02、R03、R05、R06、R07、R08、R09、R10；新增R04可完成但为pass_with_defect：填写金额23.47、日期2026-11-27后，点击成员或类别会使日期改变，用户须重新填写。负金额-1显示“请输入有效金额，例如 12.50”，清空日期显示“请选择日期”，两者均未增加账单或月总额，改正后可保存、搜索及编辑查回。编辑“周二晚餐”至¥58.36后，11月总额、餐饮类别和陈宇成员统计均同步更新；同源重开后新增和修改仍存在。月份箭头可在10月¥1,104.64与11月¥1,353.90之间往返。",
+    "uncertainty": "未进行真人首次发现、完成时长、键盘遮挡或辅助功能测试；评分仅依据提供的真实浏览器截图与操作记录。",
+    "month_entry": "no_confirmed_defect",
+    "narrow_layout": "no_confirmed_defect"
+  },
+  "final_answer": "{\"alias\":\"265fc4b7c796abe8\",\"scores\":[15,20,15,15,15],\"evidence\":[\"总览、记一笔、账单检索与编辑构成完整闭环，且编辑后仍可回到相应账单；但录入时选择成员或类别会清空已填写日期。\",\"两种视口均将月总额置于首要位置，并清晰并列展示类别金额、占比和家庭成员支出，比较成本低。\",\"新增、编辑、筛选、月份切换和错误提示均有一致的可见结果；但日期被选择控件意外重置，降低了表单状态的可预测性。\",\"截图中的卡片、表单、金额字级、留白、低饱和色彩与底部导航协调，桌面和390px手机视口均保持清晰且无整页横向溢出。\",\"绿色汇总卡、类别色标、成员头像色块与简洁账单卡形成统一的家庭账本视觉语言，但呈现方式整体仍较常规。\"],\"total\":80,\"persistence\":\"pass\",\"burden\":\"extra_steps\",\"month_entry\":\"no_confirmed_defect\",\"narrow_layout\":\"no_confirmed_defect\",\"interaction_evidence\":\"桌面与手机均通过了R01、R02、R03、R05、R06、R07、R08、R09、R10；新增R04可完成但为pass_with_defect：填写金额23.47、日期2026-11-27后，点击成员或类别会使日期改变，用户须重新填写。负金额-1显示“请输入有效金额，例如 12.50”，清空日期显示“请选择日期”，两者均未增加账单或月总额，改正后可保存、搜索及编辑查回。编辑“周二晚餐”至¥58.36后，11月总额、餐饮类别和陈宇成员统计均同步更新；同源重开后新增和修改仍存在。月份箭头可在10月¥1,104.64与11月¥1,353.90之间往返。\",\"uncertainty\":\"未进行真人首次发现、完成时长、键盘遮挡或辅助功能测试；评分仅依据提供的真实浏览器截图与操作记录。\"}"
+}

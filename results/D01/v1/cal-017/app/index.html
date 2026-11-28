@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>家庭记账本</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+
+  <header class="header">
+    <div class="header-top">
+      <div>
+        <h1>家庭记账本</h1>
+        <p class="subtitle" id="todayLabel"></p>
+      </div>
+      <div class="month-nav">
+        <button id="prevMonth" class="month-btn" aria-label="上一月">‹</button>
+        <span id="monthLabel" class="month-label"></span>
+        <button id="nextMonth" class="month-btn" aria-label="下一月">›</button>
+      </div>
+    </div>
+
+    <div class="total-card">
+      <div class="total-label">本月总支出</div>
+      <div class="total-amount" id="monthTotal">¥0.00</div>
+      <div class="total-meta" id="monthMeta"></div>
+    </div>
+  </header>
+
+  <main class="content">
+    <section class="stats-grid">
+      <div class="card">
+        <h2 class="card-title">支出类别</h2>
+        <div class="cat-wrap">
+          <div class="donut-box">
+            <svg id="donut" viewBox="0 0 180 180" role="img" aria-label="类别支出占比图"></svg>
+            <div class="donut-center">
+              <span class="donut-center-label">共支出</span>
+              <span class="donut-center-amount" id="donutCenter"></span>
+            </div>
+          </div>
+          <ul class="cat-legend" id="catLegend"></ul>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2 class="card-title">家庭成员</h2>
+        <ul class="member-list" id="memberList"></ul>
+      </div>
+    </section>
+
+    <section class="card records-card">
+      <div class="records-head">
+        <h2 class="card-title" id="recordsTitle">账单明细</h2>
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 1 0-.7.7l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0A4.5 4.5 0 1 1 14 9.5 4.5 4.5 0 0 1 9.5 14z"/></svg>
+          <input id="searchInput" type="search" inputmode="search" placeholder="搜索备注 / 类别 / 成员 / 金额" autocomplete="off">
+          <button id="clearSearch" class="clear-btn" hidden aria-label="清空搜索">×</button>
+        </div>
+      </div>
+      <div id="recordList" class="record-list"></div>
+    </section>
+  </main>
+
+  <div class="fab-spacer"></div>
+  <button id="addBtn" class="fab" aria-label="记一笔">
+    <span class="fab-plus">+</span> 记一笔
+  </button>
+
+  <!-- 记一笔 / 编辑弹层 -->
+  <div id="sheetMask" class="sheet-mask" hidden>
+    <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+      <div class="sheet-head">
+        <h3 id="sheetTitle">记一笔</h3>
+        <button id="sheetClose" class="icon-btn" aria-label="关闭">×</button>
+      </div>
+      <div class="sheet-body">
+        <label class="field-label" for="amountInput">金额（元）</label>
+        <div class="amount-row">
+          <span class="amount-prefix">¥</span>
+          <input id="amountInput" type="text" inputmode="decimal" placeholder="0.00" autocomplete="off">
+        </div>
+        <p class="field-error" id="amountError" hidden></p>
+
+        <label class="field-label">类别</label>
+        <div class="chip-grid" id="catChips"></div>
+
+        <label class="field-label">成员</label>
+        <div class="chip-grid" id="memberChips"></div>
+
+        <label class="field-label" for="dateInput">日期</label>
+        <input id="dateInput" type="date" class="text-input">
+
+        <label class="field-label" for="noteInput">备注（选填）</label>
+        <input id="noteInput" type="text" class="text-input" maxlength="30" placeholder="例如：买菜、加油…">
+
+        <div class="sheet-actions">
+          <button id="deleteBtn" class="btn btn-danger" hidden>删除</button>
+          <button id="saveBtn" class="btn btn-primary">保存</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" hidden></div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

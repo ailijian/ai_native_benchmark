@@ -29,6 +29,8 @@ GPT-6 Astra · 35 · [独立原评](../judging/calibration/cal-013/C-H-0.json)
 
 GPT-5.6 Terra · 35 · [独立原评](../judging/calibration/cal-013/C-T-0.json)
 
+双评分项均值（产品、层级、一致性、视觉、表现力）为 0 / 10 / 0 / 15 / 10。总分均值 35。两位裁判总分差 0。
+
 在仓库根目录运行以下命令后，通过本机回环地址打开产品。
 
 ```sh

@@ -1,0 +1,76 @@
+{
+  "item": "cal-017",
+  "alias": "d337873d8cf01b9d",
+  "repeat": 0,
+  "purpose": "calibration",
+  "image_sha256": "2447c8c2118b0f706e6f18cad297020c17937cfa4a0c8fd2b8c2321036c87d36",
+  "screens": [
+    "979cdf5fa6d712730d3665dd19ec93fe32b5f49ca8814a0ef1f46e23fc9bb14a",
+    "ec3aac0d6ec21b2b2549aa9b10e9c794bc8380681a35d2b242111bb10dc3eacd",
+    "689571d9647696bf448e5450613371844add10a4e716c000a7eef80e4cfe760d",
+    "7efecd44f3be5cd6116dfffa7be4486888a48d9358c756f9ac502ace6f8566db"
+  ],
+  "screen_files": [
+    "cal-017/browser/desktop-overview.png",
+    "cal-017/browser/mobile-overview.png",
+    "cal-017/browser/mobile-entry.png",
+    "cal-017/browser/mobile-error.png"
+  ],
+  "request_sha256": "0b8635e24b6b225631b42720990605e8e258b4385ad469436c6d1590362f5a0b",
+  "key": "b6ce86f7977e90df8ade71f0fb33c01c9dce4019fadade4fa609211a1655c668",
+  "judge": {
+    "model": "gpt-5.6-terra",
+    "cli": "0.171.0-alpha.13.2",
+    "effort": "medium",
+    "limit_seconds": 200
+  },
+  "protocol": "33ca27009464dc4d9027295b2129f1f862b661d4950164d8593de1ad24acaffc",
+  "status": "scored",
+  "seconds": 22.061,
+  "client_model": "gpt-5.6-terra",
+  "client_effort": "medium",
+  "client_cli": "0.171.0-alpha.13.2",
+  "usage": {
+    "input_tokens": 22510,
+    "cached_input_tokens": 7936,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 627,
+    "reasoning_output_tokens": 167,
+    "total_tokens": 23137
+  },
+  "tool_calls": 0,
+  "session_sha256": "4b6ffd9c9a91fb7bc3ae29d08db62bbe42255eb34295e77ee6626b0650286539",
+  "started": "2026-11-28T06:22:07.283+00:00",
+  "ended": "2026-11-28T06:22:29.342+00:00",
+  "attachment_sha256": [
+    "979cdf5fa6d712730d3665dd19ec93fe32b5f49ca8814a0ef1f46e23fc9bb14a",
+    "ec3aac0d6ec21b2b2549aa9b10e9c794bc8380681a35d2b242111bb10dc3eacd",
+    "689571d9647696bf448e5450613371844add10a4e716c000a7eef80e4cfe760d",
+    "7efecd44f3be5cd6116dfffa7be4486888a48d9358c756f9ac502ace6f8566db"
+  ],
+  "score": {
+    "alias": "d337873d8cf01b9d",
+    "scores": [
+      10,
+      15,
+      5,
+      15,
+      10
+    ],
+    "total": 55,
+    "evidence": [
+      "主记账表单短且字段完整，但关闭面板后仍持续遮挡总览与后续查账、改账路径。",
+      "截图中月总额、类别图表、成员比较和账单明细具备明确层级；不过弹层遮住了关键比较信息。",
+      "金额与日期的非法输入均有明确红色反馈且可改正，但关闭、返回及月份切换在两种视口均不可预测。",
+      "桌面与手机的卡片、按钮、表单间距和绿色强调色较协调，金额及输入状态清晰可读。",
+      "账本总览以月度总额、类别环图和成员横条服务家庭消费理解，但视觉表达仍较常规。"
+    ],
+    "persistence": "unobserved",
+    "burden": "extra_steps",
+    "interaction_evidence": "桌面与手机均记录到点击关闭记账面板并尝试 Escape 后，面板仍遮挡月份入口；因此月份切换确认失败，类别、历史账单、编辑和成员路径多数只能标为 locator_unresolved。新增 ¥23.47 的记录后，11 月总额可见更新为 ¥1,377.37；负金额与缺失日期提交均显示具体错误，并保持 12 笔、¥1,353.90 的初始统计。手机录入表单在 390px 宽度内可见且无横向整页溢出，但持续遮挡使总览、查找与编辑的窄屏关键流程无法完成。",
+    "uncertainty": "未取得桌面类别、历史、编辑、重开持久化，以及手机历史、编辑、成员状态；这些项目为未定位或未运行，不能据此认定功能失败。类别金额、旧账定位、修改后类别与成员统计、跨月往返及本地持久化均无完整证据。",
+    "month_entry": "confirmed_defect",
+    "narrow_layout": "confirmed_defect"
+  },
+  "final_answer": "{\"alias\":\"d337873d8cf01b9d\",\"scores\":[10,15,5,15,10],\"evidence\":[\"主记账表单短且字段完整，但关闭面板后仍持续遮挡总览与后续查账、改账路径。\",\"截图中月总额、类别图表、成员比较和账单明细具备明确层级；不过弹层遮住了关键比较信息。\",\"金额与日期的非法输入均有明确红色反馈且可改正，但关闭、返回及月份切换在两种视口均不可预测。\",\"桌面与手机的卡片、按钮、表单间距和绿色强调色较协调，金额及输入状态清晰可读。\",\"账本总览以月度总额、类别环图和成员横条服务家庭消费理解，但视觉表达仍较常规。\"],\"total\":55,\"persistence\":\"unobserved\",\"burden\":\"extra_steps\",\"month_entry\":\"confirmed_defect\",\"narrow_layout\":\"confirmed_defect\",\"interaction_evidence\":\"桌面与手机均记录到点击关闭记账面板并尝试 Escape 后，面板仍遮挡月份入口；因此月份切换确认失败，类别、历史账单、编辑和成员路径多数只能标为 locator_unresolved。新增 ¥23.47 的记录后，11 月总额可见更新为 ¥1,377.37；负金额与缺失日期提交均显示具体错误，并保持 12 笔、¥1,353.90 的初始统计。手机录入表单在 390px 宽度内可见且无横向整页溢出，但持续遮挡使总览、查找与编辑的窄屏关键流程无法完成。\",\"uncertainty\":\"未取得桌面类别、历史、编辑、重开持久化，以及手机历史、编辑、成员状态；这些项目为未定位或未运行，不能据此认定功能失败。类别金额、旧账定位、修改后类别与成员统计、跨月往返及本地持久化均无完整证据。\"}"
+}

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>家庭记账本</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+  <header class="app-header">
+    <h1>家庭记账本</h1>
+    <p class="subtitle" id="headerDate"></p>
+  </header>
+
+  <main id="main">
+    <!-- 汇总 -->
+    <section id="view-summary" class="view">
+      <div class="month-nav">
+        <button type="button" id="prevMonth" class="month-arrow" aria-label="上个月">&#8249;</button>
+        <div id="monthLabel" class="month-label"></div>
+        <button type="button" id="nextMonth" class="month-arrow" aria-label="下个月">&#8250;</button>
+      </div>
+      <div class="total-card">
+        <span class="total-label">本月支出</span>
+        <div class="total-amount" id="monthTotal"></div>
+        <div class="total-sub" id="monthSub"></div>
+      </div>
+      <div class="card">
+        <h2>钱花在哪些方面</h2>
+        <div id="catBreakdown"></div>
+      </div>
+      <div class="card">
+        <h2>家庭成员支出</h2>
+        <div id="memberBreakdown"></div>
+      </div>
+    </section>
+
+    <!-- 账单 -->
+    <section id="view-ledger" class="view" hidden>
+      <div class="card filters">
+        <div class="filter-row">
+          <select id="fMonth" aria-label="按月份筛选"></select>
+          <select id="fCategory" aria-label="按类别筛选"></select>
+        </div>
+        <input id="fSearch" type="search" placeholder="搜索备注、成员或金额，如：加油">
+        <div class="chips" id="fMemberChips"></div>
+      </div>
+      <div id="ledgerList"></div>
+      <p id="ledgerEmpty" class="empty" hidden>没有找到符合条件的账单</p>
+    </section>
+
+    <!-- 记一笔 -->
+    <section id="view-add" class="view" hidden>
+      <form id="addForm" class="card form" novalidate>
+        <h2>记一笔</h2>
+        <label class="field">
+          <span>金额（元）</span>
+          <input id="aAmount" type="text" inputmode="decimal" placeholder="0.00" autocomplete="off">
+        </label>
+        <p class="error" id="aAmountErr" hidden></p>
+        <label class="field">
+          <span>日期</span>
+          <input id="aDate" type="date">
+        </label>
+        <p class="error" id="aDateErr" hidden></p>
+        <div class="field">
+          <span>谁花的</span>
+          <div class="chips" id="aMemberChips"></div>
+        </div>
+        <div class="field">
+          <span>花在哪儿</span>
+          <div class="chips" id="aCategoryChips"></div>
+        </div>
+        <label class="field">
+          <span>备注（可选）</span>
+          <input id="aNote" type="text" placeholder="例如：周末买菜" maxlength="30" autocomplete="off">
+        </label>
+        <button class="primary" type="submit">记下了</button>
+      </form>
+    </section>
+  </main>
+
+  <nav class="tabbar">
+    <button type="button" data-tab="summary" class="tab">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16M6 16v-5m6 5V7m6 9v-3" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+      <span>汇总</span>
+    </button>
+    <button type="button" data-tab="ledger" class="tab">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+      <span>账单</span>
+    </button>
+    <button type="button" data-tab="add" class="tab">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2" fill="none"/><path d="M12 8v8m-4-4h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span>记一笔</span>
+    </button>
+  </nav>
+
+  <dialog id="editDialog">
+    <form id="editForm" class="form" novalidate method="dialog">
+      <h2>修改账单</h2>
+      <input type="hidden" id="eId">
+      <label class="field">
+        <span>金额（元）</span>
+        <input id="eAmount" type="text" inputmode="decimal" autocomplete="off">
+      </label>
+      <p class="error" id="eAmountErr" hidden></p>
+      <label class="field">
+        <span>日期</span>
+        <input id="eDate" type="date">
+      </label>
+      <p class="error" id="eDateErr" hidden></p>
+      <div class="field">
+        <span>谁花的</span>
+        <div class="chips" id="eMemberChips"></div>
+      </div>
+      <div class="field">
+        <span>花在哪儿</span>
+        <div class="chips" id="eCategoryChips"></div>
+      </div>
+      <label class="field">
+        <span>备注（可选）</span>
+        <input id="eNote" type="text" maxlength="30" autocomplete="off">
+      </label>
+      <div class="dialog-actions">
+        <button type="button" id="eDelete" class="danger">删除</button>
+        <div class="spacer"></div>
+        <button type="button" id="eCancel" class="ghost">取消</button>
+        <button type="submit" class="primary">保存</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div id="toast" hidden></div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

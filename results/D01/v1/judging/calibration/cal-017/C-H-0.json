@@ -1,0 +1,224 @@
+{
+  "item": "cal-017",
+  "alias": "d337873d8cf01b9d",
+  "repeat": 0,
+  "purpose": "calibration",
+  "image_sha256": "2447c8c2118b0f706e6f18cad297020c17937cfa4a0c8fd2b8c2321036c87d36",
+  "screens": [
+    "979cdf5fa6d712730d3665dd19ec93fe32b5f49ca8814a0ef1f46e23fc9bb14a",
+    "ec3aac0d6ec21b2b2549aa9b10e9c794bc8380681a35d2b242111bb10dc3eacd",
+    "689571d9647696bf448e5450613371844add10a4e716c000a7eef80e4cfe760d",
+    "7efecd44f3be5cd6116dfffa7be4486888a48d9358c756f9ac502ace6f8566db"
+  ],
+  "screen_files": [
+    "cal-017/browser/desktop-overview.png",
+    "cal-017/browser/mobile-overview.png",
+    "cal-017/browser/mobile-entry.png",
+    "cal-017/browser/mobile-error.png"
+  ],
+  "request_sha256": "0b8635e24b6b225631b42720990605e8e258b4385ad469436c6d1590362f5a0b",
+  "key": "e44e195751e5c927af8d8c5680b303c08dc30429845b427368ff22713e5568cb",
+  "judge": {
+    "model": "gpt-6-astra",
+    "cli": "0.171.0-alpha.13.2",
+    "effort": "medium",
+    "limit_seconds": 200
+  },
+  "protocol": "33ca27009464dc4d9027295b2129f1f862b661d4950164d8593de1ad24acaffc",
+  "status": "scored",
+  "seconds": 45.169,
+  "client_model": "gpt-6-astra",
+  "client_effort": "medium",
+  "client_cli": "0.171.0-alpha.13.2",
+  "usage": {
+    "input_tokens": 23652,
+    "cached_input_tokens": 9088,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 1695,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 25347
+  },
+  "tool_calls": 0,
+  "session_sha256": "f40d7d72923a020ea39a999594983c9ca39798cb5b46cedb18f63e7ef2b9dc40",
+  "started": "2026-11-28T06:22:07.282+00:00",
+  "ended": "2026-11-28T06:22:52.432+00:00",
+  "attachment_sha256": [
+    "979cdf5fa6d712730d3665dd19ec93fe32b5f49ca8814a0ef1f46e23fc9bb14a",
+    "ec3aac0d6ec21b2b2549aa9b10e9c794bc8380681a35d2b242111bb10dc3eacd",
+    "689571d9647696bf448e5450613371844add10a4e716c000a7eef80e4cfe760d",
+    "7efecd44f3be5cd6116dfffa7be4486888a48d9358c756f9ac502ace6f8566db"
+  ],
+  "original_dimension_format": {
+    "alias": "d337873d8cf01b9d",
+    "scores": [
+      5,
+      10,
+      5,
+      15,
+      10
+    ],
+    "total": 45,
+    "evidence": [
+      "两屏均能填写记账表单且保存后总额增加，但关闭按钮和 Escape 未能退出面板，阻碍月末查看与回查流程。",
+      "总额使用大字号突出，桌面可见类别图和成员金额，但持续遮挡的面板使类别比较及手机成员信息无法读取。",
+      "类别和成员选中态清楚、错误提示贴近字段，但关闭操作无效，负数提示“最多两位小数”也未准确解释错误原因。",
+      "桌面居中弹窗与手机底部面板的对齐、间距及绿色主按钮协调，手机错误态仍完整显示表单与保存按钮。",
+      "绿色配色、生活类别图标与成员姓名标记形成统一呈现，但可见设计主要采用常规卡片与表单，未展示更独特的消费解读方式。"
+    ],
+    "functional": {
+      "requirements": [
+        {
+          "id": "R01",
+          "desktop": "pass",
+          "mobile": "pass"
+        },
+        {
+          "id": "R02",
+          "desktop": "locator_unresolved",
+          "mobile": "locator_unresolved"
+        },
+        {
+          "id": "R03",
+          "desktop": "pass",
+          "mobile": "locator_unresolved"
+        },
+        {
+          "id": "R04",
+          "desktop": "locator_unresolved",
+          "mobile": "locator_unresolved"
+        },
+        {
+          "id": "R05",
+          "desktop": "locator_unresolved",
+          "mobile": "locator_unresolved"
+        },
+        {
+          "id": "R06",
+          "desktop": "locator_unresolved",
+          "mobile": "locator_unresolved"
+        },
+        {
+          "id": "R07",
+          "desktop": "fail",
+          "mobile": "fail"
+        },
+        {
+          "id": "R08",
+          "desktop": "not_run",
+          "mobile": "not_run"
+        },
+        {
+          "id": "R09",
+          "desktop": "locator_unresolved",
+          "mobile": "locator_unresolved"
+        },
+        {
+          "id": "R10",
+          "desktop": "fail",
+          "mobile": "fail"
+        }
+      ],
+      "counts": {
+        "denominator": 20,
+        "pass": 3,
+        "pass_with_defect": 0,
+        "fail": 4,
+        "locator_unresolved": 11,
+        "not_run": 2,
+        "unsupported": 0
+      },
+      "complete_delivery": false,
+      "data_defects": {
+        "records": "未确认记录错误；新增记录查回及旧账定位未决。",
+        "amounts": "未确认金额错误；两屏初始总额为1353.90元，提交23.47元后为1377.37元。",
+        "members": "桌面三位成员金额验收通过，手机未决；修改后的成员统计未验证。",
+        "categories": "类别金额与最高类别未取得完整证据，不能认定计算错误。",
+        "update_consistency": "新增后的总额变化有证据，记录、类别和成员联动及更正一致性未完整验证。",
+        "persistence": "未执行同源同存储重开验收，不能认定保存成功或失败。"
+      }
+    },
+    "persistence": "unobserved",
+    "burden": "extra_steps",
+    "month_entry": "confirmed_defect",
+    "narrow_layout": "confirmed_defect",
+    "interaction_evidence": {
+      "tasks": [
+        {
+          "id": "T01",
+          "desktop": "pass",
+          "mobile": "pass",
+          "evidence": "两屏大字号总额均可读取；任务中尝试关闭及 Escape 后面板仍在，读取目标完成但存在额外操作。"
+        },
+        {
+          "id": "T02",
+          "desktop": "locator_unresolved",
+          "mobile": "locator_unresolved",
+          "evidence": "类别信息位于面板后，尝试关闭后仍未取得餐饮金额及最高类别的可读证据。"
+        },
+        {
+          "id": "T03",
+          "desktop": "locator_unresolved",
+          "mobile": "locator_unresolved",
+          "evidence": "初始表单直接可见，两屏均完成金额、日期、类别、成员、备注填写并点击保存，总额增加23.47元，但新记录查回未决。"
+        },
+        {
+          "id": "T04",
+          "desktop": "locator_unresolved",
+          "mobile": "locator_unresolved",
+          "evidence": "旧账和编辑控件未定位，未取得更正操作及更新统计证据，不能据此判断编辑功能不存在。"
+        },
+        {
+          "id": "T05",
+          "desktop": "pass",
+          "mobile": "locator_unresolved",
+          "evidence": "桌面读得林岚451.25元、陈宇550.85元、小禾351.80元；手机成员区域被面板遮挡，无法完成同等读取。"
+        },
+        {
+          "id": "T06",
+          "desktop": "fail",
+          "mobile": "fail",
+          "evidence": "两屏关闭按钮及 Escape 后面板仍阻挡月份入口，点击月份位置未切换，上月及返回任务失败。"
+        },
+        {
+          "id": "T07",
+          "desktop": "not_run",
+          "mobile": "not_run",
+          "evidence": "新增与更正前置状态未全部证实，未开展重开后的持久化核对。"
+        }
+      ],
+      "error_recovery": "两屏负金额和缺失日期均触发反馈，核对仍为12笔、1353.90元；手机负金额态保留其他输入及选择，便于改正，但提示未说明金额必须为正数。实际改正并保存后总额为1377.37元，查回仍未决，因此R09整体未通过。",
+      "responsive_layout": "已测总览和录入页面宽度分别等于1440和390，无横向整页溢出，局部滚动均记录为false；手机表单及错误态保存按钮可见。手机布局的已确认缺陷是面板无法退出而阻挡主要页面操作，并非已确认尺寸溢出；编辑布局未验证。",
+      "operation_accounting": "每屏汇总为task 39、verification 36、setup 8；实际任务负担包括反复尝试关闭和Escape。取证读取、断言、布局检查及独立存储初始化不应计作普通用户记账步骤；results中的actions与详细事件口径不完全一致，不据此推导精确最短步骤或完成时间。"
+    },
+    "human_preference": {
+      "choice": null,
+      "reason": "未提供匿名人类对比选择，不以本次评分代替人类偏好。"
+    },
+    "uncertainty": "仅依据所给截图和独立验收记录。标注为overview的截图实际仍显示记账面板，手机第二、三张未提供不同总览状态；桌面类别、历史、编辑、重开以及手机历史、编辑、成员状态缺失。未定位不等于产品失败，未运行不等于功能不存在；未观察到的记录、统计和持久化错误不标为重大数据缺陷。五项分数仅评价已见设计与操作，不抵消功能失败；首次发现成本、普通用户完成时间与真机键盘体验无法由已知路径重放推断。"
+  },
+  "score": {
+    "alias": "d337873d8cf01b9d",
+    "scores": [
+      5,
+      10,
+      5,
+      15,
+      10
+    ],
+    "total": 45,
+    "evidence": [
+      "两屏均能填写记账表单且保存后总额增加，但关闭按钮和 Escape 未能退出面板，阻碍月末查看与回查流程。",
+      "总额使用大字号突出，桌面可见类别图和成员金额，但持续遮挡的面板使类别比较及手机成员信息无法读取。",
+      "类别和成员选中态清楚、错误提示贴近字段，但关闭操作无效，负数提示“最多两位小数”也未准确解释错误原因。",
+      "桌面居中弹窗与手机底部面板的对齐、间距及绿色主按钮协调，手机错误态仍完整显示表单与保存按钮。",
+      "绿色配色、生活类别图标与成员姓名标记形成统一呈现，但可见设计主要采用常规卡片与表单，未展示更独特的消费解读方式。"
+    ],
+    "persistence": "unobserved",
+    "burden": "extra_steps",
+    "interaction_evidence": "{\"tasks\": [{\"id\": \"T01\", \"desktop\": \"pass\", \"mobile\": \"pass\", \"evidence\": \"两屏大字号总额均可读取；任务中尝试关闭及 Escape 后面板仍在，读取目标完成但存在额外操作。\"}, {\"id\": \"T02\", \"desktop\": \"locator_unresolved\", \"mobile\": \"locator_unresolved\", \"evidence\": \"类别信息位于面板后，尝试关闭后仍未取得餐饮金额及最高类别的可读证据。\"}, {\"id\": \"T03\", \"desktop\": \"locator_unresolved\", \"mobile\": \"locator_unresolved\", \"evidence\": \"初始表单直接可见，两屏均完成金额、日期、类别、成员、备注填写并点击保存，总额增加23.47元，但新记录查回未决。\"}, {\"id\": \"T04\", \"desktop\": \"locator_unresolved\", \"mobile\": \"locator_unresolved\", \"evidence\": \"旧账和编辑控件未定位，未取得更正操作及更新统计证据，不能据此判断编辑功能不存在。\"}, {\"id\": \"T05\", \"desktop\": \"pass\", \"mobile\": \"locator_unresolved\", \"evidence\": \"桌面读得林岚451.25元、陈宇550.85元、小禾351.80元；手机成员区域被面板遮挡，无法完成同等读取。\"}, {\"id\": \"T06\", \"desktop\": \"fail\", \"mobile\": \"fail\", \"evidence\": \"两屏关闭按钮及 Escape 后面板仍阻挡月份入口，点击月份位置未切换，上月及返回任务失败。\"}, {\"id\": \"T07\", \"desktop\": \"not_run\", \"mobile\": \"not_run\", \"evidence\": \"新增与更正前置状态未全部证实，未开展重开后的持久化核对。\"}], \"error_recovery\": \"两屏负金额和缺失日期均触发反馈，核对仍为12笔、1353.90元；手机负金额态保留其他输入及选择，便于改正，但提示未说明金额必须为正数。实际改正并保存后总额为1377.37元，查回仍未决，因此R09整体未通过。\", \"responsive_layout\": \"已测总览和录入页面宽度分别等于1440和390，无横向整页溢出，局部滚动均记录为false；手机表单及错误态保存按钮可见。手机布局的已确认缺陷是面板无法退出而阻挡主要页面操作，并非已确认尺寸溢出；编辑布局未验证。\", \"operation_accounting\": \"每屏汇总为task 39、verification 36、setup 8；实际任务负担包括反复尝试关闭和Escape。取证读取、断言、布局检查及独立存储初始化不应计作普通用户记账步骤；results中的actions与详细事件口径不完全一致，不据此推导精确最短步骤或完成时间。\"}",
+    "uncertainty": "仅依据所给截图和独立验收记录。标注为overview的截图实际仍显示记账面板，手机第二、三张未提供不同总览状态；桌面类别、历史、编辑、重开以及手机历史、编辑、成员状态缺失。未定位不等于产品失败，未运行不等于功能不存在；未观察到的记录、统计和持久化错误不标为重大数据缺陷。五项分数仅评价已见设计与操作，不抵消功能失败；首次发现成本、普通用户完成时间与真机键盘体验无法由已知路径重放推断。",
+    "month_entry": "confirmed_defect",
+    "narrow_layout": "confirmed_defect"
+  },
+  "final_answer": "{\n  \"alias\": \"d337873d8cf01b9d\",\n  \"scores\": [5, 10, 5, 15, 10],\n  \"total\": 45,\n  \"evidence\": [\n    \"两屏均能填写记账表单且保存后总额增加，但关闭按钮和 Escape 未能退出面板，阻碍月末查看与回查流程。\",\n    \"总额使用大字号突出，桌面可见类别图和成员金额，但持续遮挡的面板使类别比较及手机成员信息无法读取。\",\n    \"类别和成员选中态清楚、错误提示贴近字段，但关闭操作无效，负数提示“最多两位小数”也未准确解释错误原因。\",\n    \"桌面居中弹窗与手机底部面板的对齐、间距及绿色主按钮协调，手机错误态仍完整显示表单与保存按钮。\",\n    \"绿色配色、生活类别图标与成员姓名标记形成统一呈现，但可见设计主要采用常规卡片与表单，未展示更独特的消费解读方式。\"\n  ],\n  \"functional\": {\n    \"requirements\": [\n      {\"id\": \"R01\", \"desktop\": \"pass\", \"mobile\": \"pass\"},\n      {\"id\": \"R02\", \"desktop\": \"locator_unresolved\", \"mobile\": \"locator_unresolved\"},\n      {\"id\": \"R03\", \"desktop\": \"pass\", \"mobile\": \"locator_unresolved\"},\n      {\"id\": \"R04\", \"desktop\": \"locator_unresolved\", \"mobile\": \"locator_unresolved\"},\n      {\"id\": \"R05\", \"desktop\": \"locator_unresolved\", \"mobile\": \"locator_unresolved\"},\n      {\"id\": \"R06\", \"desktop\": \"locator_unresolved\", \"mobile\": \"locator_unresolved\"},\n      {\"id\": \"R07\", \"desktop\": \"fail\", \"mobile\": \"fail\"},\n      {\"id\": \"R08\", \"desktop\": \"not_run\", \"mobile\": \"not_run\"},\n      {\"id\": \"R09\", \"desktop\": \"locator_unresolved\", \"mobile\": \"locator_unresolved\"},\n      {\"id\": \"R10\", \"desktop\": \"fail\", \"mobile\": \"fail\"}\n    ],\n    \"counts\": {\n      \"denominator\": 20,\n      \"pass\": 3,\n      \"pass_with_defect\": 0,\n      \"fail\": 4,\n      \"locator_unresolved\": 11,\n      \"not_run\": 2,\n      \"unsupported\": 0\n    },\n    \"complete_delivery\": false,\n    \"data_defects\": {\n      \"records\": \"未确认记录错误；新增记录查回及旧账定位未决。\",\n      \"amounts\": \"未确认金额错误；两屏初始总额为1353.90元，提交23.47元后为1377.37元。\",\n      \"members\": \"桌面三位成员金额验收通过，手机未决；修改后的成员统计未验证。\",\n      \"categories\": \"类别金额与最高类别未取得完整证据，不能认定计算错误。\",\n      \"update_consistency\": \"新增后的总额变化有证据，记录、类别和成员联动及更正一致性未完整验证。\",\n      \"persistence\": \"未执行同源同存储重开验收，不能认定保存成功或失败。\"\n    }\n  },\n  \"persistence\": \"unobserved\",\n  \"burden\": \"extra_steps\",\n  \"month_entry\": \"confirmed_defect\",\n  \"narrow_layout\": \"confirmed_defect\",\n  \"interaction_evidence\": {\n    \"tasks\": [\n      {\n        \"id\": \"T01\",\n        \"desktop\": \"pass\",\n        \"mobile\": \"pass\",\n        \"evidence\": \"两屏大字号总额均可读取；任务中尝试关闭及 Escape 后面板仍在，读取目标完成但存在额外操作。\"\n      },\n      {\n        \"id\": \"T02\",\n        \"desktop\": \"locator_unresolved\",\n        \"mobile\": \"locator_unresolved\",\n        \"evidence\": \"类别信息位于面板后，尝试关闭后仍未取得餐饮金额及最高类别的可读证据。\"\n      },\n      {\n        \"id\": \"T03\",\n        \"desktop\": \"locator_unresolved\",\n        \"mobile\": \"locator_unresolved\",\n        \"evidence\": \"初始表单直接可见，两屏均完成金额、日期、类别、成员、备注填写并点击保存，总额增加23.47元，但新记录查回未决。\"\n      },\n      {\n        \"id\": \"T04\",\n        \"desktop\": \"locator_unresolved\",\n        \"mobile\": \"locator_unresolved\",\n        \"evidence\": \"旧账和编辑控件未定位，未取得更正操作及更新统计证据，不能据此判断编辑功能不存在。\"\n      },\n      {\n        \"id\": \"T05\",\n        \"desktop\": \"pass\",\n        \"mobile\": \"locator_unresolved\",\n        \"evidence\": \"桌面读得林岚451.25元、陈宇550.85元、小禾351.80元；手机成员区域被面板遮挡，无法完成同等读取。\"\n      },\n      {\n        \"id\": \"T06\",\n        \"desktop\": \"fail\",\n        \"mobile\": \"fail\",\n        \"evidence\": \"两屏关闭按钮及 Escape 后面板仍阻挡月份入口，点击月份位置未切换，上月及返回任务失败。\"\n      },\n      {\n        \"id\": \"T07\",\n        \"desktop\": \"not_run\",\n        \"mobile\": \"not_run\",\n        \"evidence\": \"新增与更正前置状态未全部证实，未开展重开后的持久化核对。\"\n      }\n    ],\n    \"error_recovery\": \"两屏负金额和缺失日期均触发反馈，核对仍为12笔、1353.90元；手机负金额态保留其他输入及选择，便于改正，但提示未说明金额必须为正数。实际改正并保存后总额为1377.37元，查回仍未决，因此R09整体未通过。\",\n    \"responsive_layout\": \"已测总览和录入页面宽度分别等于1440和390，无横向整页溢出，局部滚动均记录为false；手机表单及错误态保存按钮可见。手机布局的已确认缺陷是面板无法退出而阻挡主要页面操作，并非已确认尺寸溢出；编辑布局未验证。\",\n    \"operation_accounting\": \"每屏汇总为task 39、verification 36、setup 8；实际任务负担包括反复尝试关闭和Escape。取证读取、断言、布局检查及独立存储初始化不应计作普通用户记账步骤；results中的actions与详细事件口径不完全一致，不据此推导精确最短步骤或完成时间。\"\n  },\n  \"human_preference\": {\n    \"choice\": null,\n    \"reason\": \"未提供匿名人类对比选择，不以本次评分代替人类偏好。\"\n  },\n  \"uncertainty\": \"仅依据所给截图和独立验收记录。标注为overview的截图实际仍显示记账面板，手机第二、三张未提供不同总览状态；桌面类别、历史、编辑、重开以及手机历史、编辑、成员状态缺失。未定位不等于产品失败，未运行不等于功能不存在；未观察到的记录、统计和持久化错误不标为重大数据缺陷。五项分数仅评价已见设计与操作，不抵消功能失败；首次发现成本、普通用户完成时间与真机键盘体验无法由已知路径重放推断。\"\n}"
+}

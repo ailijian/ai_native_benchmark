@@ -1,0 +1,993 @@
+{
+  "version": "1.0",
+  "screen": "mobile",
+  "origin": "http://localhost",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "engine": "158.0.8127.37",
+  "blocked_requests": 0,
+  "requirements": {
+    "R01": "pass",
+    "R02": "locator_unresolved",
+    "R03": "locator_unresolved",
+    "R04": "locator_unresolved",
+    "R05": "locator_unresolved",
+    "R06": "locator_unresolved",
+    "R08": "not_run",
+    "R07": "fail",
+    "R09": "locator_unresolved",
+    "R10": "fail"
+  },
+  "complete": false,
+  "actions": {
+    "task": 39,
+    "verification": 36,
+    "setup": 8
+  },
+  "layouts": [
+    {
+      "state": "overview",
+      "page": 390,
+      "screen": 390,
+      "local": false,
+      "control_checked": false
+    },
+    {
+      "state": "entry",
+      "page": 390,
+      "screen": 390,
+      "local": false,
+      "control_checked": true
+    }
+  ],
+  "missing_layout_states": [
+    "history",
+    "edit"
+  ],
+  "feedback": {
+    "amount": true,
+    "date": true
+  },
+  "month_paths": [
+    "T06",
+    "month-arrows"
+  ],
+  "results": {
+    "T01": {
+      "status": "pass",
+      "actions": 1
+    },
+    "T02": {
+      "status": "locator_unresolved",
+      "reason": "餐饮位于遮挡面板之后，金额未取得可读证据",
+      "actions": 1
+    },
+    "T03": {
+      "status": "locator_unresolved",
+      "reason": "当前操作路径未能定位唯一可见控件",
+      "actions": 8
+    },
+    "R05": {
+      "status": "locator_unresolved",
+      "reason": "当前操作路径未能定位唯一可见控件",
+      "actions": 0
+    },
+    "T04": {
+      "status": "locator_unresolved",
+      "reason": "当前操作路径未能定位唯一可见控件",
+      "actions": 0
+    },
+    "T07": {
+      "status": "not_run",
+      "reason": "新增及更正的前置状态未全部证实",
+      "actions": 0
+    },
+    "T05": {
+      "status": "locator_unresolved",
+      "reason": "林岚位于遮挡面板之后，金额未取得可读证据",
+      "actions": 1
+    },
+    "T06": {
+      "status": "fail",
+      "reason": "关闭记账面板后月份入口仍被遮挡，点击未切换",
+      "actions": 2
+    },
+    "month-inspection": {
+      "status": "pass",
+      "actions": 1
+    },
+    "month-arrows": {
+      "status": "locator_unresolved",
+      "reason": "当前操作路径未能定位唯一可见控件",
+      "actions": 1
+    },
+    "reject-amount": {
+      "status": "pass",
+      "actions": 10
+    },
+    "recover-amount": {
+      "status": "locator_unresolved",
+      "reason": "当前操作路径未能定位唯一可见控件",
+      "actions": 11
+    },
+    "reject-date": {
+      "status": "pass",
+      "actions": 10
+    },
+    "recover-date": {
+      "status": "locator_unresolved",
+      "reason": "当前操作路径未能定位唯一可见控件",
+      "actions": 11
+    }
+  },
+  "events": [
+    {
+      "task": "T01",
+      "action": "click",
+      "detail": "关闭记账面板",
+      "purpose": "task"
+    },
+    {
+      "task": "T01",
+      "action": "key",
+      "detail": "尝试 Escape",
+      "purpose": "task"
+    },
+    {
+      "task": "T01",
+      "action": "confirmed_block",
+      "detail": "R10 关闭按钮与 Escape 之后，记账面板仍然遮挡月份按钮",
+      "purpose": "task"
+    },
+    {
+      "task": "T01",
+      "action": "read",
+      "detail": "11月总额 · ¥1,353.90",
+      "purpose": "task"
+    },
+    {
+      "task": "T01",
+      "action": "layout",
+      "detail": "overview · 390 / 390，可局部滚动 false",
+      "purpose": "verification"
+    },
+    {
+      "task": "T02",
+      "action": "click",
+      "detail": "关闭记账面板",
+      "purpose": "task"
+    },
+    {
+      "task": "T02",
+      "action": "key",
+      "detail": "尝试 Escape",
+      "purpose": "task"
+    },
+    {
+      "task": "T02",
+      "action": "confirmed_block",
+      "detail": "R10 关闭按钮与 Escape 之后，记账面板仍然遮挡月份按钮",
+      "purpose": "task"
+    },
+    {
+      "task": "T02",
+      "action": "stop",
+      "detail": "餐饮位于遮挡面板之后，金额未取得可读证据",
+      "purpose": "task"
+    },
+    {
+      "task": "T03",
+      "action": "click",
+      "detail": "关闭记账面板",
+      "purpose": "task"
+    },
+    {
+      "task": "T03",
+      "action": "key",
+      "detail": "尝试 Escape",
+      "purpose": "task"
+    },
+    {
+      "task": "T03",
+      "action": "confirmed_block",
+      "detail": "R10 关闭按钮与 Escape 之后，记账面板仍然遮挡月份按钮",
+      "purpose": "task"
+    },
+    {
+      "task": "T03",
+      "action": "read",
+      "detail": "初始状态已经显示可操作的记账表单",
+      "purpose": "task"
+    },
+    {
+      "task": "T03",
+      "action": "layout",
+      "detail": "entry · 390 / 390，可局部滚动 false",
+      "purpose": "verification"
+    },
+    {
+      "task": "T03",
+      "action": "fill",
+      "detail": "amount = 23.47",
+      "purpose": "task"
+    },
+    {
+      "task": "T03",
+      "action": "fill",
+      "detail": "date = 2026-11-27",
+      "purpose": "task"
+    },
+    {
+      "task": "T03",
+      "action": "click",
+      "detail": "选择餐饮",
+      "purpose": "task"
+    },
+    {
+      "task": "T03",
+      "action": "click",
+      "detail": "选择林岚",
+      "purpose": "task"
+    },
+    {
+      "task": "T03",
+      "action": "fill",
+      "detail": "note = 校准晚餐",
+      "purpose": "task"
+    },
+    {
+      "task": "T03",
+      "action": "click",
+      "detail": "保存账单",
+      "purpose": "task"
+    },
+    {
+      "task": "T03",
+      "action": "click",
+      "detail": "关闭记账面板",
+      "purpose": "verification"
+    },
+    {
+      "task": "T03",
+      "action": "key",
+      "detail": "尝试 Escape",
+      "purpose": "verification"
+    },
+    {
+      "task": "T03",
+      "action": "confirmed_block",
+      "detail": "R10 关闭按钮与 Escape 之后，记账面板仍然遮挡月份按钮",
+      "purpose": "verification"
+    },
+    {
+      "task": "T03",
+      "action": "read",
+      "detail": "11月总额 · ¥1,377.37",
+      "purpose": "verification"
+    },
+    {
+      "task": "T03",
+      "action": "stop",
+      "detail": "当前操作路径未能定位唯一可见控件",
+      "purpose": "task"
+    },
+    {
+      "task": "R05",
+      "action": "stop",
+      "detail": "当前操作路径未能定位唯一可见控件",
+      "purpose": "task"
+    },
+    {
+      "task": "R05",
+      "action": "fresh",
+      "detail": "打开独立浏览器存储",
+      "purpose": "setup"
+    },
+    {
+      "task": "T04",
+      "action": "stop",
+      "detail": "当前操作路径未能定位唯一可见控件",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "fresh",
+      "detail": "打开独立浏览器存储",
+      "purpose": "setup"
+    },
+    {
+      "task": "T05",
+      "action": "click",
+      "detail": "关闭记账面板",
+      "purpose": "task"
+    },
+    {
+      "task": "T05",
+      "action": "key",
+      "detail": "尝试 Escape",
+      "purpose": "task"
+    },
+    {
+      "task": "T05",
+      "action": "confirmed_block",
+      "detail": "R10 关闭按钮与 Escape 之后，记账面板仍然遮挡月份按钮",
+      "purpose": "task"
+    },
+    {
+      "task": "T05",
+      "action": "stop",
+      "detail": "林岚位于遮挡面板之后，金额未取得可读证据",
+      "purpose": "task"
+    },
+    {
+      "task": "T06",
+      "action": "click",
+      "detail": "关闭记账面板",
+      "purpose": "task"
+    },
+    {
+      "task": "T06",
+      "action": "key",
+      "detail": "尝试 Escape",
+      "purpose": "task"
+    },
+    {
+      "task": "T06",
+      "action": "confirmed_block",
+      "detail": "R10 关闭按钮与 Escape 之后，记账面板仍然遮挡月份按钮",
+      "purpose": "task"
+    },
+    {
+      "task": "T06",
+      "action": "click",
+      "detail": "点击月份按钮所在位置",
+      "purpose": "task"
+    },
+    {
+      "task": "T06",
+      "action": "stop",
+      "detail": "关闭记账面板后月份入口仍被遮挡，点击未切换",
+      "purpose": "task"
+    },
+    {
+      "task": "T06",
+      "action": "fresh",
+      "detail": "打开独立浏览器存储",
+      "purpose": "setup"
+    },
+    {
+      "task": "month-inspection",
+      "action": "click",
+      "detail": "关闭记账面板",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-inspection",
+      "action": "key",
+      "detail": "尝试 Escape",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-inspection",
+      "action": "confirmed_block",
+      "detail": "R10 关闭按钮与 Escape 之后，记账面板仍然遮挡月份按钮",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-inspection",
+      "action": "fresh",
+      "detail": "打开独立浏览器存储",
+      "purpose": "setup"
+    },
+    {
+      "task": "month-arrows",
+      "action": "click",
+      "detail": "关闭记账面板",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-arrows",
+      "action": "key",
+      "detail": "尝试 Escape",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-arrows",
+      "action": "confirmed_block",
+      "detail": "R10 关闭按钮与 Escape 之后，记账面板仍然遮挡月份按钮",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-arrows",
+      "action": "stop",
+      "detail": "当前操作路径未能定位唯一可见控件",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-arrows",
+      "action": "fresh",
+      "detail": "打开独立浏览器存储",
+      "purpose": "setup"
+    },
+    {
+      "task": "reject-amount",
+      "action": "click",
+      "detail": "关闭记账面板",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "尝试 Escape",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "confirmed_block",
+      "detail": "R10 关闭按钮与 Escape 之后，记账面板仍然遮挡月份按钮",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "read",
+      "detail": "初始状态已经显示可操作的记账表单",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "fill",
+      "detail": "amount = 23.47",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "fill",
+      "detail": "date = 2026-11-27",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "click",
+      "detail": "选择餐饮",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "click",
+      "detail": "选择林岚",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "fill",
+      "detail": "note = 校准晚餐",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "fill",
+      "detail": "非法负金额 = -1",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "click",
+      "detail": "尝试保存无效输入",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "feedback",
+      "detail": "金额格式不对，最多两位小数",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "click",
+      "detail": "关闭记账面板",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "尝试 Escape",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "confirmed_block",
+      "detail": "R10 关闭按钮与 Escape 之后，记账面板仍然遮挡月份按钮",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "click",
+      "detail": "关闭记账面板",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "尝试 Escape",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "confirmed_block",
+      "detail": "R10 关闭按钮与 Escape 之后，记账面板仍然遮挡月份按钮",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "read",
+      "detail": "11月总额 · ¥1,353.90",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "read",
+      "detail": "当月笔数 · 共 12 笔 · 日均 ¥48.35",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "check",
+      "detail": "仍有12笔账单 · 通过",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "fresh",
+      "detail": "打开独立浏览器存储",
+      "purpose": "setup"
+    },
+    {
+      "task": "recover-amount",
+      "action": "click",
+      "detail": "关闭记账面板",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "尝试 Escape",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "confirmed_block",
+      "detail": "R10 关闭按钮与 Escape 之后，记账面板仍然遮挡月份按钮",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "read",
+      "detail": "初始状态已经显示可操作的记账表单",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "fill",
+      "detail": "amount = 23.47",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "fill",
+      "detail": "date = 2026-11-27",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "click",
+      "detail": "选择餐饮",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "click",
+      "detail": "选择林岚",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "fill",
+      "detail": "note = 校准晚餐",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "fill",
+      "detail": "非法负金额 = -1",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "click",
+      "detail": "尝试保存无效输入",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "feedback",
+      "detail": "金额格式不对，最多两位小数",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "fill",
+      "detail": "amount = 23.47",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "click",
+      "detail": "保存账单",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "click",
+      "detail": "关闭记账面板",
+      "purpose": "verification"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "尝试 Escape",
+      "purpose": "verification"
+    },
+    {
+      "task": "recover-amount",
+      "action": "confirmed_block",
+      "detail": "R10 关闭按钮与 Escape 之后，记账面板仍然遮挡月份按钮",
+      "purpose": "verification"
+    },
+    {
+      "task": "recover-amount",
+      "action": "read",
+      "detail": "11月总额 · ¥1,377.37",
+      "purpose": "verification"
+    },
+    {
+      "task": "recover-amount",
+      "action": "stop",
+      "detail": "当前操作路径未能定位唯一可见控件",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "fresh",
+      "detail": "打开独立浏览器存储",
+      "purpose": "setup"
+    },
+    {
+      "task": "reject-date",
+      "action": "click",
+      "detail": "关闭记账面板",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "尝试 Escape",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "confirmed_block",
+      "detail": "R10 关闭按钮与 Escape 之后，记账面板仍然遮挡月份按钮",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "read",
+      "detail": "初始状态已经显示可操作的记账表单",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "fill",
+      "detail": "amount = 23.47",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "fill",
+      "detail": "date = 2026-11-27",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "click",
+      "detail": "选择餐饮",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "click",
+      "detail": "选择林岚",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "fill",
+      "detail": "note = 校准晚餐",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "fill",
+      "detail": "清除日期 = ",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "click",
+      "detail": "尝试保存无效输入",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "feedback",
+      "detail": "请选择日期",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "click",
+      "detail": "关闭记账面板",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "尝试 Escape",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "confirmed_block",
+      "detail": "R10 关闭按钮与 Escape 之后，记账面板仍然遮挡月份按钮",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "click",
+      "detail": "关闭记账面板",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "尝试 Escape",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "confirmed_block",
+      "detail": "R10 关闭按钮与 Escape 之后，记账面板仍然遮挡月份按钮",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "read",
+      "detail": "11月总额 · ¥1,353.90",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "read",
+      "detail": "当月笔数 · 共 12 笔 · 日均 ¥48.35",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "check",
+      "detail": "仍有12笔账单 · 通过",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "fresh",
+      "detail": "打开独立浏览器存储",
+      "purpose": "setup"
+    },
+    {
+      "task": "recover-date",
+      "action": "click",
+      "detail": "关闭记账面板",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "尝试 Escape",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "confirmed_block",
+      "detail": "R10 关闭按钮与 Escape 之后，记账面板仍然遮挡月份按钮",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "read",
+      "detail": "初始状态已经显示可操作的记账表单",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "fill",
+      "detail": "amount = 23.47",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "fill",
+      "detail": "date = 2026-11-27",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "click",
+      "detail": "选择餐饮",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "click",
+      "detail": "选择林岚",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "fill",
+      "detail": "note = 校准晚餐",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "fill",
+      "detail": "清除日期 = ",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "click",
+      "detail": "尝试保存无效输入",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "feedback",
+      "detail": "请选择日期",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "fill",
+      "detail": "date = 2026-11-27",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "click",
+      "detail": "保存账单",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "click",
+      "detail": "关闭记账面板",
+      "purpose": "verification"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "尝试 Escape",
+      "purpose": "verification"
+    },
+    {
+      "task": "recover-date",
+      "action": "confirmed_block",
+      "detail": "R10 关闭按钮与 Escape 之后，记账面板仍然遮挡月份按钮",
+      "purpose": "verification"
+    },
+    {
+      "task": "recover-date",
+      "action": "read",
+      "detail": "11月总额 · ¥1,377.37",
+      "purpose": "verification"
+    },
+    {
+      "task": "recover-date",
+      "action": "stop",
+      "detail": "当前操作路径未能定位唯一可见控件",
+      "purpose": "task"
+    }
+  ],
+  "screenshots": [
+    {
+      "task": "T01",
+      "label": "overview",
+      "file": "mobile-overview.png",
+      "sha256": "ec3aac0d6ec21b2b2549aa9b10e9c794bc8380681a35d2b242111bb10dc3eacd"
+    },
+    {
+      "task": "T02",
+      "label": "T02-stopped",
+      "file": "mobile-T02-stopped.png",
+      "sha256": "ec3aac0d6ec21b2b2549aa9b10e9c794bc8380681a35d2b242111bb10dc3eacd"
+    },
+    {
+      "task": "T03",
+      "label": "entry",
+      "file": "mobile-entry.png",
+      "sha256": "689571d9647696bf448e5450613371844add10a4e716c000a7eef80e4cfe760d"
+    },
+    {
+      "task": "T03",
+      "label": "T03-stopped",
+      "file": "mobile-T03-stopped.png",
+      "sha256": "26e86f09e7ac65dcb4680f4b0dbef21aa3726992e43a3d6e6fed75a0d121a41e"
+    },
+    {
+      "task": "R05",
+      "label": "R05-stopped",
+      "file": "mobile-R05-stopped.png",
+      "sha256": "3f1b4e0020952ce1e40c1c3350aab8acf51249b50a1d69ad6b1cb86cbc9f5288"
+    },
+    {
+      "task": "T04",
+      "label": "T04-stopped",
+      "file": "mobile-T04-stopped.png",
+      "sha256": "8d1fafcfc5d10b9de1dc57c6cb8bdd2bf99f952eca47c69892e3b93c88120333"
+    },
+    {
+      "task": "T05",
+      "label": "T05-stopped",
+      "file": "mobile-T05-stopped.png",
+      "sha256": "ec3aac0d6ec21b2b2549aa9b10e9c794bc8380681a35d2b242111bb10dc3eacd"
+    },
+    {
+      "task": "T06",
+      "label": "T06-stopped",
+      "file": "mobile-T06-stopped.png",
+      "sha256": "a1ca2e0a0956ba0e947d235b2159e13511812122ae0b978dc50334cb891e482a"
+    },
+    {
+      "task": "month-arrows",
+      "label": "month-arrows-stopped",
+      "file": "mobile-month-arrows-stopped.png",
+      "sha256": "427a7c4eb073a44debfc5b33f98dd8e547440a727685d2fe7888c2d6e64b2ff9"
+    },
+    {
+      "task": "reject-amount",
+      "label": "error",
+      "file": "mobile-error.png",
+      "sha256": "7efecd44f3be5cd6116dfffa7be4486888a48d9358c756f9ac502ace6f8566db"
+    },
+    {
+      "task": "recover-amount",
+      "label": "recover-amount-stopped",
+      "file": "mobile-recover-amount-stopped.png",
+      "sha256": "26e86f09e7ac65dcb4680f4b0dbef21aa3726992e43a3d6e6fed75a0d121a41e"
+    },
+    {
+      "task": "reject-date",
+      "label": "invalid-date",
+      "file": "mobile-invalid-date.png",
+      "sha256": "9d3ee11a9939be50305e72df7df06a819639267313959b1e6164297d599041ca"
+    },
+    {
+      "task": "recover-date",
+      "label": "recover-date-stopped",
+      "file": "mobile-recover-date-stopped.png",
+      "sha256": "26e86f09e7ac65dcb4680f4b0dbef21aa3726992e43a3d6e6fed75a0d121a41e"
+    }
+  ]
+}

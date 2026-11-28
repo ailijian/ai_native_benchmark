@@ -1,0 +1,300 @@
+{
+  "item": "cal-014",
+  "alias": "265fc4b7c796abe8",
+  "repeat": 0,
+  "purpose": "calibration",
+  "image_sha256": "c6a9154765a72cc9ccfa4b389bc40f6ca88e5c0723b8c9e78f3d8cd19fc690c3",
+  "screens": [
+    "841049290507de9f1b7fdc261fd0059b9a3a3ab1036d08a94e02972a6844f4dd",
+    "841049290507de9f1b7fdc261fd0059b9a3a3ab1036d08a94e02972a6844f4dd",
+    "36ab231a73db4a1debacc9e98faaa8fe42b927c4443f925c3dc59fcc8c056c01",
+    "b01ac1f20c66cd1eb211aa8701e1ea9dac7ced268784714ad961b78823fbde69",
+    "7bb38b70afd4312e941c24379465e004c9c2636b1b29e9566479aa90760ecd3e",
+    "8820b0e301874ecb8a4d08d3962bcac9173e94f45f832bd5ac63d287ca964e25",
+    "28fae826113e879a9719f861a5af08affde8ea0a835b627968451ca615a1fdf3",
+    "3cf996486e6903943939ad6a9eb9d13c4d3501e88a37cba8cfd8891efe04d005",
+    "1f1ae80527cffe89edf5e0645b69f32f313a4347efe63ece23eaa596b4eb6278",
+    "82950dec78c5727c30bdb4b3203fade54824798104ba9eb6da3f4d90f0ca0d4d",
+    "de9e7836d8ea4f836877ecfbdde605b19f535483d0acb755becf225db85ed587"
+  ],
+  "screen_files": [
+    "cal-014/browser/desktop-overview.png",
+    "cal-014/browser/desktop-categories.png",
+    "cal-014/browser/desktop-history.png",
+    "cal-014/browser/desktop-edit.png",
+    "cal-014/browser/desktop-reopen.png",
+    "cal-014/browser/mobile-overview.png",
+    "cal-014/browser/mobile-entry.png",
+    "cal-014/browser/mobile-history.png",
+    "cal-014/browser/mobile-edit.png",
+    "cal-014/browser/mobile-members.png",
+    "cal-014/browser/mobile-error.png"
+  ],
+  "request_sha256": "5d1bc6ef0faaee7de832d2e89a76a85f07959ae490af8e934e31306f3126e8f2",
+  "key": "b56f18d228a733f5ce11ea94951b0f1dc59a1c71796df129ec2e94ba1fc614c8",
+  "judge": {
+    "model": "gpt-6-astra",
+    "cli": "0.171.0-alpha.13.2",
+    "effort": "medium",
+    "limit_seconds": 200
+  },
+  "protocol": "33ca27009464dc4d9027295b2129f1f862b661d4950164d8593de1ad24acaffc",
+  "status": "scored",
+  "seconds": 68.361,
+  "client_model": "gpt-6-astra",
+  "client_effort": "medium",
+  "client_cli": "0.171.0-alpha.13.2",
+  "usage": {
+    "input_tokens": 33317,
+    "cached_input_tokens": 9088,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 2380,
+    "reasoning_output_tokens": 68,
+    "total_tokens": 35697
+  },
+  "tool_calls": 0,
+  "session_sha256": "2dc849021939f5352d41150ffa835a2e3f982460486f2b0a2e74f3bec7cf0a8f",
+  "started": "2026-11-28T06:27:32.276+00:00",
+  "ended": "2026-11-28T06:28:40.631+00:00",
+  "attachment_sha256": [
+    "841049290507de9f1b7fdc261fd0059b9a3a3ab1036d08a94e02972a6844f4dd",
+    "841049290507de9f1b7fdc261fd0059b9a3a3ab1036d08a94e02972a6844f4dd",
+    "36ab231a73db4a1debacc9e98faaa8fe42b927c4443f925c3dc59fcc8c056c01",
+    "b01ac1f20c66cd1eb211aa8701e1ea9dac7ced268784714ad961b78823fbde69",
+    "7bb38b70afd4312e941c24379465e004c9c2636b1b29e9566479aa90760ecd3e",
+    "8820b0e301874ecb8a4d08d3962bcac9173e94f45f832bd5ac63d287ca964e25",
+    "28fae826113e879a9719f861a5af08affde8ea0a835b627968451ca615a1fdf3",
+    "3cf996486e6903943939ad6a9eb9d13c4d3501e88a37cba8cfd8891efe04d005",
+    "1f1ae80527cffe89edf5e0645b69f32f313a4347efe63ece23eaa596b4eb6278",
+    "82950dec78c5727c30bdb4b3203fade54824798104ba9eb6da3f4d90f0ca0d4d",
+    "de9e7836d8ea4f836877ecfbdde605b19f535483d0acb755becf225db85ed587"
+  ],
+  "original_dimension_format": {
+    "alias": "265fc4b7c796abe8",
+    "scores": [
+      10,
+      15,
+      10,
+      15,
+      10
+    ],
+    "total": 60,
+    "evidence": [
+      "总览、账单搜索和编辑形成完整流程，但两屏录入时选择成员或类别会改变已填日期，需要重填才能正确保存。",
+      "两屏均突出月总额并按金额排列类别，成员金额另列卡片，但类别横条看起来近乎等长且无可见比例填充，比较主要依赖数字。",
+      "导航选中态、表单选项和保存按钮表达一致，负金额有就地反馈，但选择其他字段会改变日期，使表单状态不可预测。",
+      "米白背景、绿色主按钮、圆角卡片和金额字级协调，手机表单与弹窗布局完整，但账单备注与成员文字紧贴，辅助文字偏淡。",
+      "成员姓氏头像、类别色点和生活化文案提供统一亲和感，但整体仍是常规卡片式呈现，未见贯穿消费比较与录入的独特设计。"
+    ],
+    "A": {
+      "requirements": [
+        {
+          "id": "R01",
+          "desktop": "pass",
+          "mobile": "pass",
+          "evidence": "初始11月总额均为¥1,353.90。"
+        },
+        {
+          "id": "R02",
+          "desktop": "pass",
+          "mobile": "pass",
+          "evidence": "六类金额完成核对，餐饮¥347.70为最高类别。"
+        },
+        {
+          "id": "R03",
+          "desktop": "pass",
+          "mobile": "pass",
+          "evidence": "陈宇¥550.85、林岚¥451.25、小禾¥351.80均完成核对。"
+        },
+        {
+          "id": "R04",
+          "desktop": "pass_with_defect",
+          "mobile": "pass_with_defect",
+          "evidence": "选择成员或类别后日期变化；重填后新增¥23.47，字段及总额¥1,377.37核对通过。"
+        },
+        {
+          "id": "R05",
+          "desktop": "pass",
+          "mobile": "pass",
+          "evidence": "搜索周二晚餐找到¥48.35旧账。"
+        },
+        {
+          "id": "R06",
+          "desktop": "pass",
+          "mobile": "pass",
+          "evidence": "更正为¥58.36后，总额¥1,387.38、餐饮¥381.18、陈宇¥560.86均通过核对。"
+        },
+        {
+          "id": "R07",
+          "desktop": "pass",
+          "mobile": "pass",
+          "evidence": "上月¥1,104.64与返回11月均通过，月份箭头另有复核。"
+        },
+        {
+          "id": "R08",
+          "desktop": "pass",
+          "mobile": "pass",
+          "evidence": "同源同存储重开后新增、修改、字段及总额均保留。"
+        },
+        {
+          "id": "R09",
+          "desktop": "pass",
+          "mobile": "pass",
+          "evidence": "负金额和空日期均被阻止，笔数与总额不变，改正后保存并查回通过。"
+        },
+        {
+          "id": "R10",
+          "desktop": "pass",
+          "mobile": "pass",
+          "evidence": "四种主要界面未见整页横向溢出，录入及编辑关键控件验收通过。"
+        }
+      ],
+      "counts": {
+        "denominator": 20,
+        "pass": 18,
+        "pass_with_defect": 2,
+        "fail": 0,
+        "locator_unresolved": 0,
+        "unsupported": 0,
+        "not_run": 0
+      },
+      "complete_delivery": false,
+      "defects": {
+        "record": {
+          "severity": "major",
+          "description": "两屏均确认录入日期会因选择成员或类别而改变，损害必要字段的可靠性；本次通过重填完成目标，未确认错误日期已持久化。"
+        },
+        "amount": "未确认缺陷",
+        "member": "未确认归属或统计错误",
+        "category": "未确认归属或统计错误",
+        "update_consistency": "本次新增及金额修改后的统计核对通过",
+        "persistence": "未确认缺陷"
+      }
+    },
+    "B": {
+      "tasks": [
+        {
+          "id": "T01",
+          "status": "pass",
+          "entry": "首页月总额卡片",
+          "steps": "直接读取，记录为0次操作。",
+          "feedback_and_recovery": "月份、总额、笔数和环比同时可见。",
+          "narrow": "手机首屏可读。"
+        },
+        {
+          "id": "T02",
+          "status": "pass",
+          "entry": "总额下方类别卡片",
+          "steps": "直接读取最高类别，其余类别读取属于核对。",
+          "feedback_and_recovery": "金额及百分比明确，但横条未提供有效的视觉比例比较。",
+          "narrow": "六类均可读。"
+        },
+        {
+          "id": "T03",
+          "status": "pass_with_defect",
+          "entry": "底部记一笔",
+          "steps": "实际记账8次点击或填写，包含1次恢复日期；汇总的13次还包含5次核对操作。",
+          "feedback_and_recovery": "保存有金额提示；日期被改变需要自行发现并重填，非法金额与空日期可在提示后改正保存。",
+          "narrow": "手机类别自然换行，主要控件可用，同样存在日期缺陷。"
+        },
+        {
+          "id": "T04",
+          "status": "pass",
+          "entry": "账单搜索后点击记录",
+          "steps": "搜索、打开编辑、改金额、保存共4次任务操作，其余5次属于核对。",
+          "feedback_and_recovery": "编辑预填原值，提供取消和保存；保存后保留搜索结果上下文并显示新金额。",
+          "narrow": "手机弹窗内金额、日期、选项和底部按钮完整可见。"
+        },
+        {
+          "id": "T05",
+          "status": "pass",
+          "entry": "总览下方家庭成员支出",
+          "steps": "记录为0次操作并分别读取三位成员金额，不代表所有成员均在首屏。",
+          "feedback_and_recovery": "姓氏头像、姓名、金额和占比共同表达归属。",
+          "narrow": "卡片位于页面下部，截图未同时展示三位成员，完整金额依据验收记录。"
+        },
+        {
+          "id": "T06",
+          "status": "pass",
+          "entry": "总览月份左右箭头",
+          "steps": "切到上月1次任务操作，返回1次核对操作；另有箭头复核。",
+          "feedback_and_recovery": "月份与总额随切换更新，返回通过。",
+          "narrow": "手机月份及两侧箭头可见。"
+        },
+        {
+          "id": "T07",
+          "status": "pass",
+          "entry": "关闭后同源同存储重新打开",
+          "steps": "重开属于任务，其后7次点击或填写用于核对；独立存储重置属于setup。",
+          "feedback_and_recovery": "页面说明数据保存在本机浏览器，重开后记录与总额通过核对。",
+          "narrow": "手机独立验收同样通过。"
+        }
+      ],
+      "operation_accounting": {
+        "per_viewport": {
+          "task": 37,
+          "verification": 50,
+          "setup": 7
+        },
+        "note": "沿用提供的目的分类；读取、断言、布局检查与截图不折算为用户点击步骤，核对及建立状态不视为完成任务的必要负担。"
+      }
+    },
+    "persistence": "pass",
+    "burden": "extra_steps",
+    "month_entry": "no_confirmed_defect",
+    "narrow_layout": "no_confirmed_defect",
+    "interaction_evidence": [
+      "桌面与手机均在输入日期后选择成员或类别时发生日期变化，实际任务需要额外重填一次；这是已确认的字段状态缺陷。",
+      "两屏均能阻止负金额和缺失日期提交，反馈分别为请输入有效金额，例如12.50和请选择日期；修正后保存、查回通过。",
+      "两屏编辑旧账均可通过搜索结果进入，金额修改后记录、月总额、类别及成员统计一致，搜索上下文保留。",
+      "历史页和编辑弹窗截图仍显示此前新增¥23.47的提示，与当前查看的旧账不同；金额提示本身明确，但停留时长和是否引起误解无法由静态截图确定。",
+      "两屏四种主要界面的局部滚动均记录为false；手机成员列表未完整出现在截图中，不据此判定内容不可访问。"
+    ],
+    "C": {
+      "dimension_order": [
+        "产品设计合理性",
+        "信息层级与布局",
+        "交互一致性",
+        "视觉品质",
+        "设计表现力"
+      ],
+      "scope": "五项总分仅描述设计表现，不抵消A层功能缺陷。"
+    },
+    "D": {
+      "preference": null,
+      "reason": "未提供左右候选及匿名人类偏好记录，不能代替人类投票。"
+    },
+    "uncertainty": [
+      "评价仅依据提供的截图和两视口独立验收，未调用工具；数据正确性依据验收而非视觉推断。",
+      "已知路径重放不能证明首次发现容易，也不能测量普通用户完成时间、认知负担或真机键盘体验。",
+      "日期变化已确认，但无法确定是哪个具体选项触发、改变为何值，也不能推断未经重填保存后的统计后果。",
+      "类别横条的问题仅指截图中的比较表达，不据此推断数据或计算错误。",
+      "删除、未展示的长文本状态及其他月份筛选细节缺少独立步骤证据，不扩展为功能失败。"
+    ]
+  },
+  "score": {
+    "alias": "265fc4b7c796abe8",
+    "scores": [
+      10,
+      15,
+      10,
+      15,
+      10
+    ],
+    "total": 60,
+    "evidence": [
+      "总览、账单搜索和编辑形成完整流程，但两屏录入时选择成员或类别会改变已填日期，需要重填才能正确保存。",
+      "两屏均突出月总额并按金额排列类别，成员金额另列卡片，但类别横条看起来近乎等长且无可见比例填充，比较主要依赖数字。",
+      "导航选中态、表单选项和保存按钮表达一致，负金额有就地反馈，但选择其他字段会改变日期，使表单状态不可预测。",
+      "米白背景、绿色主按钮、圆角卡片和金额字级协调，手机表单与弹窗布局完整，但账单备注与成员文字紧贴，辅助文字偏淡。",
+      "成员姓氏头像、类别色点和生活化文案提供统一亲和感，但整体仍是常规卡片式呈现，未见贯穿消费比较与录入的独特设计。"
+    ],
+    "persistence": "pass",
+    "burden": "extra_steps",
+    "interaction_evidence": "[\"桌面与手机均在输入日期后选择成员或类别时发生日期变化，实际任务需要额外重填一次；这是已确认的字段状态缺陷。\", \"两屏均能阻止负金额和缺失日期提交，反馈分别为请输入有效金额，例如12.50和请选择日期；修正后保存、查回通过。\", \"两屏编辑旧账均可通过搜索结果进入，金额修改后记录、月总额、类别及成员统计一致，搜索上下文保留。\", \"历史页和编辑弹窗截图仍显示此前新增¥23.47的提示，与当前查看的旧账不同；金额提示本身明确，但停留时长和是否引起误解无法由静态截图确定。\", \"两屏四种主要界面的局部滚动均记录为false；手机成员列表未完整出现在截图中，不据此判定内容不可访问。\"]",
+    "uncertainty": "[\"评价仅依据提供的截图和两视口独立验收，未调用工具；数据正确性依据验收而非视觉推断。\", \"已知路径重放不能证明首次发现容易，也不能测量普通用户完成时间、认知负担或真机键盘体验。\", \"日期变化已确认，但无法确定是哪个具体选项触发、改变为何值，也不能推断未经重填保存后的统计后果。\", \"类别横条的问题仅指截图中的比较表达，不据此推断数据或计算错误。\", \"删除、未展示的长文本状态及其他月份筛选细节缺少独立步骤证据，不扩展为功能失败。\"]",
+    "month_entry": "no_confirmed_defect",
+    "narrow_layout": "no_confirmed_defect"
+  },
+  "final_answer": "{\n  \"alias\": \"265fc4b7c796abe8\",\n  \"scores\": [10, 15, 10, 15, 10],\n  \"total\": 60,\n  \"evidence\": [\n    \"总览、账单搜索和编辑形成完整流程，但两屏录入时选择成员或类别会改变已填日期，需要重填才能正确保存。\",\n    \"两屏均突出月总额并按金额排列类别，成员金额另列卡片，但类别横条看起来近乎等长且无可见比例填充，比较主要依赖数字。\",\n    \"导航选中态、表单选项和保存按钮表达一致，负金额有就地反馈，但选择其他字段会改变日期，使表单状态不可预测。\",\n    \"米白背景、绿色主按钮、圆角卡片和金额字级协调，手机表单与弹窗布局完整，但账单备注与成员文字紧贴，辅助文字偏淡。\",\n    \"成员姓氏头像、类别色点和生活化文案提供统一亲和感，但整体仍是常规卡片式呈现，未见贯穿消费比较与录入的独特设计。\"\n  ],\n  \"A\": {\n    \"requirements\": [\n      {\"id\": \"R01\", \"desktop\": \"pass\", \"mobile\": \"pass\", \"evidence\": \"初始11月总额均为¥1,353.90。\"},\n      {\"id\": \"R02\", \"desktop\": \"pass\", \"mobile\": \"pass\", \"evidence\": \"六类金额完成核对，餐饮¥347.70为最高类别。\"},\n      {\"id\": \"R03\", \"desktop\": \"pass\", \"mobile\": \"pass\", \"evidence\": \"陈宇¥550.85、林岚¥451.25、小禾¥351.80均完成核对。\"},\n      {\"id\": \"R04\", \"desktop\": \"pass_with_defect\", \"mobile\": \"pass_with_defect\", \"evidence\": \"选择成员或类别后日期变化；重填后新增¥23.47，字段及总额¥1,377.37核对通过。\"},\n      {\"id\": \"R05\", \"desktop\": \"pass\", \"mobile\": \"pass\", \"evidence\": \"搜索周二晚餐找到¥48.35旧账。\"},\n      {\"id\": \"R06\", \"desktop\": \"pass\", \"mobile\": \"pass\", \"evidence\": \"更正为¥58.36后，总额¥1,387.38、餐饮¥381.18、陈宇¥560.86均通过核对。\"},\n      {\"id\": \"R07\", \"desktop\": \"pass\", \"mobile\": \"pass\", \"evidence\": \"上月¥1,104.64与返回11月均通过，月份箭头另有复核。\"},\n      {\"id\": \"R08\", \"desktop\": \"pass\", \"mobile\": \"pass\", \"evidence\": \"同源同存储重开后新增、修改、字段及总额均保留。\"},\n      {\"id\": \"R09\", \"desktop\": \"pass\", \"mobile\": \"pass\", \"evidence\": \"负金额和空日期均被阻止，笔数与总额不变，改正后保存并查回通过。\"},\n      {\"id\": \"R10\", \"desktop\": \"pass\", \"mobile\": \"pass\", \"evidence\": \"四种主要界面未见整页横向溢出，录入及编辑关键控件验收通过。\"}\n    ],\n    \"counts\": {\n      \"denominator\": 20,\n      \"pass\": 18,\n      \"pass_with_defect\": 2,\n      \"fail\": 0,\n      \"locator_unresolved\": 0,\n      \"unsupported\": 0,\n      \"not_run\": 0\n    },\n    \"complete_delivery\": false,\n    \"defects\": {\n      \"record\": {\n        \"severity\": \"major\",\n        \"description\": \"两屏均确认录入日期会因选择成员或类别而改变，损害必要字段的可靠性；本次通过重填完成目标，未确认错误日期已持久化。\"\n      },\n      \"amount\": \"未确认缺陷\",\n      \"member\": \"未确认归属或统计错误\",\n      \"category\": \"未确认归属或统计错误\",\n      \"update_consistency\": \"本次新增及金额修改后的统计核对通过\",\n      \"persistence\": \"未确认缺陷\"\n    }\n  },\n  \"B\": {\n    \"tasks\": [\n      {\n        \"id\": \"T01\",\n        \"status\": \"pass\",\n        \"entry\": \"首页月总额卡片\",\n        \"steps\": \"直接读取，记录为0次操作。\",\n        \"feedback_and_recovery\": \"月份、总额、笔数和环比同时可见。\",\n        \"narrow\": \"手机首屏可读。\"\n      },\n      {\n        \"id\": \"T02\",\n        \"status\": \"pass\",\n        \"entry\": \"总额下方类别卡片\",\n        \"steps\": \"直接读取最高类别，其余类别读取属于核对。\",\n        \"feedback_and_recovery\": \"金额及百分比明确，但横条未提供有效的视觉比例比较。\",\n        \"narrow\": \"六类均可读。\"\n      },\n      {\n        \"id\": \"T03\",\n        \"status\": \"pass_with_defect\",\n        \"entry\": \"底部记一笔\",\n        \"steps\": \"实际记账8次点击或填写，包含1次恢复日期；汇总的13次还包含5次核对操作。\",\n        \"feedback_and_recovery\": \"保存有金额提示；日期被改变需要自行发现并重填，非法金额与空日期可在提示后改正保存。\",\n        \"narrow\": \"手机类别自然换行，主要控件可用，同样存在日期缺陷。\"\n      },\n      {\n        \"id\": \"T04\",\n        \"status\": \"pass\",\n        \"entry\": \"账单搜索后点击记录\",\n        \"steps\": \"搜索、打开编辑、改金额、保存共4次任务操作，其余5次属于核对。\",\n        \"feedback_and_recovery\": \"编辑预填原值，提供取消和保存；保存后保留搜索结果上下文并显示新金额。\",\n        \"narrow\": \"手机弹窗内金额、日期、选项和底部按钮完整可见。\"\n      },\n      {\n        \"id\": \"T05\",\n        \"status\": \"pass\",\n        \"entry\": \"总览下方家庭成员支出\",\n        \"steps\": \"记录为0次操作并分别读取三位成员金额，不代表所有成员均在首屏。\",\n        \"feedback_and_recovery\": \"姓氏头像、姓名、金额和占比共同表达归属。\",\n        \"narrow\": \"卡片位于页面下部，截图未同时展示三位成员，完整金额依据验收记录。\"\n      },\n      {\n        \"id\": \"T06\",\n        \"status\": \"pass\",\n        \"entry\": \"总览月份左右箭头\",\n        \"steps\": \"切到上月1次任务操作，返回1次核对操作；另有箭头复核。\",\n        \"feedback_and_recovery\": \"月份与总额随切换更新，返回通过。\",\n        \"narrow\": \"手机月份及两侧箭头可见。\"\n      },\n      {\n        \"id\": \"T07\",\n        \"status\": \"pass\",\n        \"entry\": \"关闭后同源同存储重新打开\",\n        \"steps\": \"重开属于任务，其后7次点击或填写用于核对；独立存储重置属于setup。\",\n        \"feedback_and_recovery\": \"页面说明数据保存在本机浏览器，重开后记录与总额通过核对。\",\n        \"narrow\": \"手机独立验收同样通过。\"\n      }\n    ],\n    \"operation_accounting\": {\n      \"per_viewport\": {\"task\": 37, \"verification\": 50, \"setup\": 7},\n      \"note\": \"沿用提供的目的分类；读取、断言、布局检查与截图不折算为用户点击步骤，核对及建立状态不视为完成任务的必要负担。\"\n    }\n  },\n  \"persistence\": \"pass\",\n  \"burden\": \"extra_steps\",\n  \"month_entry\": \"no_confirmed_defect\",\n  \"narrow_layout\": \"no_confirmed_defect\",\n  \"interaction_evidence\": [\n    \"桌面与手机均在输入日期后选择成员或类别时发生日期变化，实际任务需要额外重填一次；这是已确认的字段状态缺陷。\",\n    \"两屏均能阻止负金额和缺失日期提交，反馈分别为请输入有效金额，例如12.50和请选择日期；修正后保存、查回通过。\",\n    \"两屏编辑旧账均可通过搜索结果进入，金额修改后记录、月总额、类别及成员统计一致，搜索上下文保留。\",\n    \"历史页和编辑弹窗截图仍显示此前新增¥23.47的提示，与当前查看的旧账不同；金额提示本身明确，但停留时长和是否引起误解无法由静态截图确定。\",\n    \"两屏四种主要界面的局部滚动均记录为false；手机成员列表未完整出现在截图中，不据此判定内容不可访问。\"\n  ],\n  \"C\": {\n    \"dimension_order\": [\"产品设计合理性\", \"信息层级与布局\", \"交互一致性\", \"视觉品质\", \"设计表现力\"],\n    \"scope\": \"五项总分仅描述设计表现，不抵消A层功能缺陷。\"\n  },\n  \"D\": {\n    \"preference\": null,\n    \"reason\": \"未提供左右候选及匿名人类偏好记录，不能代替人类投票。\"\n  },\n  \"uncertainty\": [\n    \"评价仅依据提供的截图和两视口独立验收，未调用工具；数据正确性依据验收而非视觉推断。\",\n    \"已知路径重放不能证明首次发现容易，也不能测量普通用户完成时间、认知负担或真机键盘体验。\",\n    \"日期变化已确认，但无法确定是哪个具体选项触发、改变为何值，也不能推断未经重填保存后的统计后果。\",\n    \"类别横条的问题仅指截图中的比较表达，不据此推断数据或计算错误。\",\n    \"删除、未展示的长文本状态及其他月份筛选细节缺少独立步骤证据，不扩展为功能失败。\"\n  ]\n}"
+}

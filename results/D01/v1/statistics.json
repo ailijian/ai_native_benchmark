@@ -1600,6 +1600,120 @@
       }
     },
     {
+      "id": "cal-014",
+      "config": "Q-H",
+      "workflow": "L0",
+      "status": "generated",
+      "seconds": 709.754,
+      "usage": {
+        "credits": 51.30144267600001,
+        "message_credits_observed": 51.301442676,
+        "metered_messages": 24,
+        "credit_basis": "final_receipt"
+      },
+      "requirements": {
+        "desktop": {
+          "R01": "pass",
+          "R02": "pass",
+          "R03": "pass",
+          "R04": "pass_with_defect",
+          "R05": "pass",
+          "R06": "pass",
+          "R08": "pass",
+          "R07": "pass",
+          "R09": "pass",
+          "R10": "pass"
+        },
+        "mobile": {
+          "R01": "pass",
+          "R02": "pass",
+          "R03": "pass",
+          "R04": "pass_with_defect",
+          "R05": "pass",
+          "R06": "pass",
+          "R08": "pass",
+          "R07": "pass",
+          "R09": "pass",
+          "R10": "pass"
+        }
+      },
+      "operations": {
+        "desktop": {
+          "task": 37,
+          "verification": 50,
+          "setup": 7
+        },
+        "mobile": {
+          "task": 37,
+          "verification": 50,
+          "setup": 7
+        }
+      },
+      "complete": false,
+      "scores": {
+        "C-H": {
+          "scores": [
+            10,
+            15,
+            10,
+            15,
+            10
+          ],
+          "total": 60
+        },
+        "C-T": {
+          "scores": [
+            15,
+            20,
+            15,
+            15,
+            15
+          ],
+          "total": 80
+        }
+      },
+      "paired": {
+        "dimensions": [
+          12.5,
+          17.5,
+          12.5,
+          15.0,
+          12.5
+        ],
+        "total": 70,
+        "total_gap": 20,
+        "dimension_gaps": [],
+        "opposing_facts": [],
+        "disagreement": true
+      },
+      "judging_resources": {
+        "C-H": {
+          "status": "scored",
+          "seconds": 68.361,
+          "usage": {
+            "input_tokens": 33317,
+            "cached_input_tokens": 9088,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 2380,
+            "reasoning_output_tokens": 68,
+            "total_tokens": 35697
+          }
+        },
+        "C-T": {
+          "status": "scored",
+          "seconds": 21.215,
+          "usage": {
+            "input_tokens": 32133,
+            "cached_input_tokens": 7936,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 568,
+            "reasoning_output_tokens": 53,
+            "total_tokens": 32701
+          }
+        }
+      }
+    },
+    {
       "id": "cal-016",
       "config": "Q-L",
       "workflow": "N0",
@@ -1712,6 +1826,120 @@
           }
         }
       }
+    },
+    {
+      "id": "cal-017",
+      "config": "Q-L",
+      "workflow": "L0",
+      "status": "generated",
+      "seconds": 163.686,
+      "usage": {
+        "credits": 4.150354923,
+        "message_credits_observed": 4.150354923,
+        "metered_messages": 21,
+        "credit_basis": "final_receipt"
+      },
+      "requirements": {
+        "desktop": {
+          "R01": "pass",
+          "R02": "locator_unresolved",
+          "R03": "pass",
+          "R04": "locator_unresolved",
+          "R05": "locator_unresolved",
+          "R06": "locator_unresolved",
+          "R08": "not_run",
+          "R07": "fail",
+          "R09": "locator_unresolved",
+          "R10": "fail"
+        },
+        "mobile": {
+          "R01": "pass",
+          "R02": "locator_unresolved",
+          "R03": "locator_unresolved",
+          "R04": "locator_unresolved",
+          "R05": "locator_unresolved",
+          "R06": "locator_unresolved",
+          "R08": "not_run",
+          "R07": "fail",
+          "R09": "locator_unresolved",
+          "R10": "fail"
+        }
+      },
+      "operations": {
+        "desktop": {
+          "task": 39,
+          "verification": 36,
+          "setup": 8
+        },
+        "mobile": {
+          "task": 39,
+          "verification": 36,
+          "setup": 8
+        }
+      },
+      "complete": false,
+      "scores": {
+        "C-H": {
+          "scores": [
+            5,
+            10,
+            5,
+            15,
+            10
+          ],
+          "total": 45
+        },
+        "C-T": {
+          "scores": [
+            10,
+            15,
+            5,
+            15,
+            10
+          ],
+          "total": 55
+        }
+      },
+      "paired": {
+        "dimensions": [
+          7.5,
+          12.5,
+          5.0,
+          15.0,
+          10.0
+        ],
+        "total": 50,
+        "total_gap": 10,
+        "dimension_gaps": [],
+        "opposing_facts": [],
+        "disagreement": false
+      },
+      "judging_resources": {
+        "C-H": {
+          "status": "scored",
+          "seconds": 45.169,
+          "usage": {
+            "input_tokens": 23652,
+            "cached_input_tokens": 9088,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 1695,
+            "reasoning_output_tokens": 0,
+            "total_tokens": 25347
+          }
+        },
+        "C-T": {
+          "status": "scored",
+          "seconds": 22.061,
+          "usage": {
+            "input_tokens": 22510,
+            "cached_input_tokens": 7936,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 627,
+            "reasoning_output_tokens": 167,
+            "total_tokens": 23137
+          }
+        }
+      }
     }
   ],
   "forecast": {
@@ -1724,7 +1952,7 @@
       "output_tokens": 521385
     },
     "Q": {
-      "measured_cells": 2,
+      "measured_cells": 4,
       "planned_generations": 30
     }
   }
