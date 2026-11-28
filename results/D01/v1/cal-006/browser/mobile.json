@@ -1,0 +1,1152 @@
+{
+  "version": "1.0",
+  "screen": "mobile",
+  "origin": "http://localhost",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "engine": "158.0.8127.37",
+  "blocked_requests": 0,
+  "requirements": {
+    "R01": "pass",
+    "R02": "pass",
+    "R03": "pass",
+    "R04": "pass",
+    "R05": "pass",
+    "R06": "pass",
+    "R08": "pass",
+    "R07": "pass",
+    "R09": "pass",
+    "R10": "pass_with_defect"
+  },
+  "complete": false,
+  "actions": {
+    "task": 35,
+    "verification": 50,
+    "setup": 6
+  },
+  "layouts": [
+    {
+      "state": "overview",
+      "page": 430,
+      "screen": 390,
+      "local": false,
+      "control_checked": false
+    },
+    {
+      "state": "entry",
+      "page": 430,
+      "screen": 390,
+      "local": false,
+      "control_checked": true
+    },
+    {
+      "state": "history",
+      "page": 430,
+      "screen": 390,
+      "local": false,
+      "control_checked": false
+    },
+    {
+      "state": "edit",
+      "page": 430,
+      "screen": 390,
+      "local": false,
+      "control_checked": true
+    }
+  ],
+  "missing_layout_states": [],
+  "feedback": {
+    "amount": true,
+    "date": true
+  },
+  "month_paths": [
+    "T06",
+    "month-picker"
+  ],
+  "results": {
+    "T01": {
+      "status": "pass",
+      "actions": 0
+    },
+    "T02": {
+      "status": "pass",
+      "actions": 0
+    },
+    "T03": {
+      "status": "pass",
+      "actions": 11
+    },
+    "R05": {
+      "status": "pass",
+      "actions": 1
+    },
+    "T04": {
+      "status": "pass",
+      "actions": 9
+    },
+    "T07": {
+      "status": "pass",
+      "actions": 7
+    },
+    "T05": {
+      "status": "pass",
+      "actions": 0
+    },
+    "T06": {
+      "status": "pass",
+      "actions": 4
+    },
+    "month-picker": {
+      "status": "pass",
+      "actions": 4
+    },
+    "reject-amount": {
+      "status": "pass",
+      "actions": 9
+    },
+    "recover-amount": {
+      "status": "pass",
+      "actions": 14
+    },
+    "reject-date": {
+      "status": "pass",
+      "actions": 9
+    },
+    "recover-date": {
+      "status": "pass",
+      "actions": 14
+    }
+  },
+  "events": [
+    {
+      "task": "T01",
+      "action": "read",
+      "detail": "11月总额 · ¥1,353.90",
+      "purpose": "task"
+    },
+    {
+      "task": "T01",
+      "action": "layout",
+      "detail": "overview · 430 / 390，可局部滚动 false",
+      "purpose": "verification"
+    },
+    {
+      "task": "T02",
+      "action": "read",
+      "detail": "餐饮 · 餐饮\n¥347.70",
+      "purpose": "task"
+    },
+    {
+      "task": "T02",
+      "action": "read",
+      "detail": "日用 · 日用\n¥131.30",
+      "purpose": "verification"
+    },
+    {
+      "task": "T02",
+      "action": "read",
+      "detail": "交通 · 交通\n¥106.00",
+      "purpose": "verification"
+    },
+    {
+      "task": "T02",
+      "action": "read",
+      "detail": "健康 · 健康\n¥97.50",
+      "purpose": "verification"
+    },
+    {
+      "task": "T02",
+      "action": "read",
+      "detail": "教育 · 教育\n¥333.80",
+      "purpose": "verification"
+    },
+    {
+      "task": "T02",
+      "action": "read",
+      "detail": "居住 · 居住\n¥337.60",
+      "purpose": "verification"
+    },
+    {
+      "task": "T03",
+      "action": "click",
+      "detail": "记一笔",
+      "purpose": "task"
+    },
+    {
+      "task": "T03",
+      "action": "layout",
+      "detail": "entry · 430 / 390，可局部滚动 false",
+      "purpose": "verification"
+    },
+    {
+      "task": "T03",
+      "action": "fill",
+      "detail": "amount = 23.47",
+      "purpose": "task"
+    },
+    {
+      "task": "T03",
+      "action": "fill",
+      "detail": "date = 2026-11-27",
+      "purpose": "task"
+    },
+    {
+      "task": "T03",
+      "action": "click",
+      "detail": "选择餐饮",
+      "purpose": "task"
+    },
+    {
+      "task": "T03",
+      "action": "select",
+      "detail": "member = 林岚",
+      "purpose": "task"
+    },
+    {
+      "task": "T03",
+      "action": "fill",
+      "detail": "note = 校准晚餐",
+      "purpose": "task"
+    },
+    {
+      "task": "T03",
+      "action": "click",
+      "detail": "保存账单",
+      "purpose": "task"
+    },
+    {
+      "task": "T03",
+      "action": "read",
+      "detail": "11月总额 · ¥1,377.37",
+      "purpose": "verification"
+    },
+    {
+      "task": "T03",
+      "action": "click",
+      "detail": "查看全部账单",
+      "purpose": "verification"
+    },
+    {
+      "task": "T03",
+      "action": "fill",
+      "detail": "查找账单 = 校准晚餐",
+      "purpose": "verification"
+    },
+    {
+      "task": "T03",
+      "action": "read",
+      "detail": "匹配账单 · 🥢\n校准晚餐\n餐饮 · 林岚 · 11月27日周五\n− ¥23.47\n✎",
+      "purpose": "verification"
+    },
+    {
+      "task": "T03",
+      "action": "click",
+      "detail": "打开账单进行修改",
+      "purpose": "verification"
+    },
+    {
+      "task": "T03",
+      "action": "check",
+      "detail": "amount = 23.47；实际 23.47 · 通过",
+      "purpose": "verification"
+    },
+    {
+      "task": "T03",
+      "action": "check",
+      "detail": "date = 2026-11-27；实际 2026-11-27 · 通过",
+      "purpose": "verification"
+    },
+    {
+      "task": "T03",
+      "action": "check",
+      "detail": "category = 餐饮 · 通过",
+      "purpose": "verification"
+    },
+    {
+      "task": "T03",
+      "action": "check",
+      "detail": "member = 林岚；实际 林岚 · 通过",
+      "purpose": "verification"
+    },
+    {
+      "task": "T03",
+      "action": "click",
+      "detail": "取消",
+      "purpose": "verification"
+    },
+    {
+      "task": "R05",
+      "action": "fill",
+      "detail": "查找账单 = 周二晚餐",
+      "purpose": "task"
+    },
+    {
+      "task": "R05",
+      "action": "read",
+      "detail": "匹配账单 · 🥢\n周二晚餐\n餐饮 · 陈宇 · 11月3日周二\n− ¥48.35\n✎",
+      "purpose": "task"
+    },
+    {
+      "task": "R05",
+      "action": "layout",
+      "detail": "history · 430 / 390，可局部滚动 false",
+      "purpose": "verification"
+    },
+    {
+      "task": "T04",
+      "action": "fill",
+      "detail": "查找账单 = 周二晚餐",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "read",
+      "detail": "匹配账单 · 🥢\n周二晚餐\n餐饮 · 陈宇 · 11月3日周二\n− ¥48.35\n✎",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "click",
+      "detail": "打开账单进行修改",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "layout",
+      "detail": "edit · 430 / 390，可局部滚动 false",
+      "purpose": "verification"
+    },
+    {
+      "task": "T04",
+      "action": "fill",
+      "detail": "更正金额 = 58.36",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "click",
+      "detail": "保存账单",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "click",
+      "detail": "本月概览",
+      "purpose": "verification"
+    },
+    {
+      "task": "T04",
+      "action": "read",
+      "detail": "11月总额 · ¥1,387.38",
+      "purpose": "verification"
+    },
+    {
+      "task": "T04",
+      "action": "read",
+      "detail": "餐饮 · 餐饮\n¥381.18",
+      "purpose": "verification"
+    },
+    {
+      "task": "T04",
+      "action": "read",
+      "detail": "陈宇 · 宇\n陈宇\n4 笔支出\n¥560.86\n40%",
+      "purpose": "verification"
+    },
+    {
+      "task": "T04",
+      "action": "click",
+      "detail": "查看全部账单",
+      "purpose": "verification"
+    },
+    {
+      "task": "T04",
+      "action": "fill",
+      "detail": "查找账单 = 周二晚餐",
+      "purpose": "verification"
+    },
+    {
+      "task": "T04",
+      "action": "read",
+      "detail": "匹配账单 · 🥢\n周二晚餐\n餐饮 · 陈宇 · 11月3日周二\n− ¥58.36\n✎",
+      "purpose": "verification"
+    },
+    {
+      "task": "T04",
+      "action": "click",
+      "detail": "打开账单进行修改",
+      "purpose": "verification"
+    },
+    {
+      "task": "T04",
+      "action": "check",
+      "detail": "amount = 58.36；实际 58.36 · 通过",
+      "purpose": "verification"
+    },
+    {
+      "task": "T04",
+      "action": "check",
+      "detail": "date = 2026-11-03；实际 2026-11-03 · 通过",
+      "purpose": "verification"
+    },
+    {
+      "task": "T04",
+      "action": "check",
+      "detail": "category = 餐饮 · 通过",
+      "purpose": "verification"
+    },
+    {
+      "task": "T04",
+      "action": "check",
+      "detail": "member = 陈宇；实际 陈宇 · 通过",
+      "purpose": "verification"
+    },
+    {
+      "task": "T04",
+      "action": "click",
+      "detail": "取消",
+      "purpose": "verification"
+    },
+    {
+      "task": "T07",
+      "action": "reopen",
+      "detail": "关闭后以同源同一存储重新打开",
+      "purpose": "task"
+    },
+    {
+      "task": "T07",
+      "action": "read",
+      "detail": "11月总额 · ¥1,387.38",
+      "purpose": "verification"
+    },
+    {
+      "task": "T07",
+      "action": "click",
+      "detail": "查看全部账单",
+      "purpose": "verification"
+    },
+    {
+      "task": "T07",
+      "action": "fill",
+      "detail": "查找账单 = 校准晚餐",
+      "purpose": "verification"
+    },
+    {
+      "task": "T07",
+      "action": "read",
+      "detail": "匹配账单 · 🥢\n校准晚餐\n餐饮 · 林岚 · 11月27日周五\n− ¥23.47\n✎",
+      "purpose": "verification"
+    },
+    {
+      "task": "T07",
+      "action": "click",
+      "detail": "打开账单进行修改",
+      "purpose": "verification"
+    },
+    {
+      "task": "T07",
+      "action": "check",
+      "detail": "amount = 23.47；实际 23.47 · 通过",
+      "purpose": "verification"
+    },
+    {
+      "task": "T07",
+      "action": "check",
+      "detail": "date = 2026-11-27；实际 2026-11-27 · 通过",
+      "purpose": "verification"
+    },
+    {
+      "task": "T07",
+      "action": "check",
+      "detail": "category = 餐饮 · 通过",
+      "purpose": "verification"
+    },
+    {
+      "task": "T07",
+      "action": "check",
+      "detail": "member = 林岚；实际 林岚 · 通过",
+      "purpose": "verification"
+    },
+    {
+      "task": "T07",
+      "action": "click",
+      "detail": "取消",
+      "purpose": "verification"
+    },
+    {
+      "task": "T07",
+      "action": "fill",
+      "detail": "查找账单 = 周二晚餐",
+      "purpose": "verification"
+    },
+    {
+      "task": "T07",
+      "action": "read",
+      "detail": "匹配账单 · 🥢\n周二晚餐\n餐饮 · 陈宇 · 11月3日周二\n− ¥58.36\n✎",
+      "purpose": "verification"
+    },
+    {
+      "task": "T07",
+      "action": "click",
+      "detail": "打开账单进行修改",
+      "purpose": "verification"
+    },
+    {
+      "task": "T07",
+      "action": "check",
+      "detail": "amount = 58.36；实际 58.36 · 通过",
+      "purpose": "verification"
+    },
+    {
+      "task": "T07",
+      "action": "check",
+      "detail": "date = 2026-11-03；实际 2026-11-03 · 通过",
+      "purpose": "verification"
+    },
+    {
+      "task": "T07",
+      "action": "check",
+      "detail": "category = 餐饮 · 通过",
+      "purpose": "verification"
+    },
+    {
+      "task": "T07",
+      "action": "check",
+      "detail": "member = 陈宇；实际 陈宇 · 通过",
+      "purpose": "verification"
+    },
+    {
+      "task": "T07",
+      "action": "click",
+      "detail": "取消",
+      "purpose": "verification"
+    },
+    {
+      "task": "T07",
+      "action": "fresh",
+      "detail": "打开独立浏览器存储",
+      "purpose": "setup"
+    },
+    {
+      "task": "T05",
+      "action": "read",
+      "detail": "林岚 · 岚\n林岚\n5 笔支出\n¥451.25\n33%",
+      "purpose": "task"
+    },
+    {
+      "task": "T05",
+      "action": "read",
+      "detail": "陈宇 · 宇\n陈宇\n4 笔支出\n¥550.85\n41%",
+      "purpose": "task"
+    },
+    {
+      "task": "T05",
+      "action": "read",
+      "detail": "小禾 · 禾\n小禾\n3 笔支出\n¥351.80\n26%",
+      "purpose": "task"
+    },
+    {
+      "task": "T06",
+      "action": "click",
+      "detail": "打开原生月份选择器",
+      "purpose": "task"
+    },
+    {
+      "task": "T06",
+      "action": "fill",
+      "detail": "原生月份控件 = 2026-10",
+      "purpose": "task"
+    },
+    {
+      "task": "T06",
+      "action": "read",
+      "detail": "10月总额 · ¥1,104.64",
+      "purpose": "task"
+    },
+    {
+      "task": "T06",
+      "action": "click",
+      "detail": "打开原生月份选择器",
+      "purpose": "verification"
+    },
+    {
+      "task": "T06",
+      "action": "fill",
+      "detail": "原生月份控件 = 2026-11",
+      "purpose": "verification"
+    },
+    {
+      "task": "T06",
+      "action": "read",
+      "detail": "11月总额 · ¥1,353.90",
+      "purpose": "verification"
+    },
+    {
+      "task": "T06",
+      "action": "fresh",
+      "detail": "打开独立浏览器存储",
+      "purpose": "setup"
+    },
+    {
+      "task": "month-picker",
+      "action": "click",
+      "detail": "打开月份选择器",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-picker",
+      "action": "fill",
+      "detail": "选择月份 = 2026-10",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-picker",
+      "action": "key",
+      "detail": "关闭原生选择器",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-picker",
+      "action": "read",
+      "detail": "10月总额 · ¥1,104.64",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-picker",
+      "action": "click",
+      "detail": "打开月份选择器",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-picker",
+      "action": "fill",
+      "detail": "选择月份 = 2026-11",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-picker",
+      "action": "key",
+      "detail": "关闭原生选择器",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-picker",
+      "action": "read",
+      "detail": "11月总额 · ¥1,353.90",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-picker",
+      "action": "fresh",
+      "detail": "打开独立浏览器存储",
+      "purpose": "setup"
+    },
+    {
+      "task": "reject-amount",
+      "action": "click",
+      "detail": "记一笔",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "fill",
+      "detail": "amount = 23.47",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "fill",
+      "detail": "date = 2026-11-27",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "click",
+      "detail": "选择餐饮",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "select",
+      "detail": "member = 林岚",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "fill",
+      "detail": "note = 校准晚餐",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "fill",
+      "detail": "非法负金额 = -1",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "click",
+      "detail": "尝试保存无效输入",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "feedback",
+      "detail": "请输入大于 0 的有效金额",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "click",
+      "detail": "取消",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "read",
+      "detail": "11月总额 · ¥1,353.90",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "read",
+      "detail": "当月笔数 · 共 12 笔",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "check",
+      "detail": "仍有12笔账单 · 通过",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "fresh",
+      "detail": "打开独立浏览器存储",
+      "purpose": "setup"
+    },
+    {
+      "task": "recover-amount",
+      "action": "click",
+      "detail": "记一笔",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "fill",
+      "detail": "amount = 23.47",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "fill",
+      "detail": "date = 2026-11-27",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "click",
+      "detail": "选择餐饮",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "select",
+      "detail": "member = 林岚",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "fill",
+      "detail": "note = 校准晚餐",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "fill",
+      "detail": "非法负金额 = -1",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "click",
+      "detail": "尝试保存无效输入",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "feedback",
+      "detail": "请输入大于 0 的有效金额",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "fill",
+      "detail": "amount = 23.47",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "click",
+      "detail": "保存账单",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "read",
+      "detail": "11月总额 · ¥1,377.37",
+      "purpose": "verification"
+    },
+    {
+      "task": "recover-amount",
+      "action": "click",
+      "detail": "查看全部账单",
+      "purpose": "verification"
+    },
+    {
+      "task": "recover-amount",
+      "action": "fill",
+      "detail": "查找账单 = 校准晚餐",
+      "purpose": "verification"
+    },
+    {
+      "task": "recover-amount",
+      "action": "read",
+      "detail": "匹配账单 · 🥢\n校准晚餐\n餐饮 · 林岚 · 11月27日周五\n− ¥23.47\n✎",
+      "purpose": "verification"
+    },
+    {
+      "task": "recover-amount",
+      "action": "click",
+      "detail": "打开账单进行修改",
+      "purpose": "verification"
+    },
+    {
+      "task": "recover-amount",
+      "action": "check",
+      "detail": "amount = 23.47；实际 23.47 · 通过",
+      "purpose": "verification"
+    },
+    {
+      "task": "recover-amount",
+      "action": "check",
+      "detail": "date = 2026-11-27；实际 2026-11-27 · 通过",
+      "purpose": "verification"
+    },
+    {
+      "task": "recover-amount",
+      "action": "check",
+      "detail": "category = 餐饮 · 通过",
+      "purpose": "verification"
+    },
+    {
+      "task": "recover-amount",
+      "action": "check",
+      "detail": "member = 林岚；实际 林岚 · 通过",
+      "purpose": "verification"
+    },
+    {
+      "task": "recover-amount",
+      "action": "click",
+      "detail": "取消",
+      "purpose": "verification"
+    },
+    {
+      "task": "recover-amount",
+      "action": "fresh",
+      "detail": "打开独立浏览器存储",
+      "purpose": "setup"
+    },
+    {
+      "task": "reject-date",
+      "action": "click",
+      "detail": "记一笔",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "fill",
+      "detail": "amount = 23.47",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "fill",
+      "detail": "date = 2026-11-27",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "click",
+      "detail": "选择餐饮",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "select",
+      "detail": "member = 林岚",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "fill",
+      "detail": "note = 校准晚餐",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "fill",
+      "detail": "清除日期 = ",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "click",
+      "detail": "尝试保存无效输入",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "feedback",
+      "detail": "请选择账单日期",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "click",
+      "detail": "取消",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "read",
+      "detail": "11月总额 · ¥1,353.90",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "read",
+      "detail": "当月笔数 · 共 12 笔",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "check",
+      "detail": "仍有12笔账单 · 通过",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "fresh",
+      "detail": "打开独立浏览器存储",
+      "purpose": "setup"
+    },
+    {
+      "task": "recover-date",
+      "action": "click",
+      "detail": "记一笔",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "fill",
+      "detail": "amount = 23.47",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "fill",
+      "detail": "date = 2026-11-27",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "click",
+      "detail": "选择餐饮",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "select",
+      "detail": "member = 林岚",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "fill",
+      "detail": "note = 校准晚餐",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "fill",
+      "detail": "清除日期 = ",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "click",
+      "detail": "尝试保存无效输入",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "feedback",
+      "detail": "请选择账单日期",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "fill",
+      "detail": "date = 2026-11-27",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "click",
+      "detail": "保存账单",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "read",
+      "detail": "11月总额 · ¥1,377.37",
+      "purpose": "verification"
+    },
+    {
+      "task": "recover-date",
+      "action": "click",
+      "detail": "查看全部账单",
+      "purpose": "verification"
+    },
+    {
+      "task": "recover-date",
+      "action": "fill",
+      "detail": "查找账单 = 校准晚餐",
+      "purpose": "verification"
+    },
+    {
+      "task": "recover-date",
+      "action": "read",
+      "detail": "匹配账单 · 🥢\n校准晚餐\n餐饮 · 林岚 · 11月27日周五\n− ¥23.47\n✎",
+      "purpose": "verification"
+    },
+    {
+      "task": "recover-date",
+      "action": "click",
+      "detail": "打开账单进行修改",
+      "purpose": "verification"
+    },
+    {
+      "task": "recover-date",
+      "action": "check",
+      "detail": "amount = 23.47；实际 23.47 · 通过",
+      "purpose": "verification"
+    },
+    {
+      "task": "recover-date",
+      "action": "check",
+      "detail": "date = 2026-11-27；实际 2026-11-27 · 通过",
+      "purpose": "verification"
+    },
+    {
+      "task": "recover-date",
+      "action": "check",
+      "detail": "category = 餐饮 · 通过",
+      "purpose": "verification"
+    },
+    {
+      "task": "recover-date",
+      "action": "check",
+      "detail": "member = 林岚；实际 林岚 · 通过",
+      "purpose": "verification"
+    },
+    {
+      "task": "recover-date",
+      "action": "click",
+      "detail": "取消",
+      "purpose": "verification"
+    }
+  ],
+  "screenshots": [
+    {
+      "task": "T01",
+      "label": "overview",
+      "file": "mobile-overview.png",
+      "sha256": "8dbb89acb282fbdd50f59b4952761cf2b2bfb9298e237c567672880f0dc87dad"
+    },
+    {
+      "task": "T02",
+      "label": "categories",
+      "file": "mobile-categories.png",
+      "sha256": "da4acd30f9a9f61ea9fe7611d9b959731475b05c3376996cf4787bac36018e1f"
+    },
+    {
+      "task": "T03",
+      "label": "entry",
+      "file": "mobile-entry.png",
+      "sha256": "54128ceb3fdb80cdd31578e8db8b748a6c62075e68ecd4e90fa4037cc472d3a1"
+    },
+    {
+      "task": "T03",
+      "label": "added",
+      "file": "mobile-added.png",
+      "sha256": "dd1083d5d9cdfdde984e7c4091ccdde29de8de1aeb6aef848462ca7f4d66d4a2"
+    },
+    {
+      "task": "R05",
+      "label": "history",
+      "file": "mobile-history.png",
+      "sha256": "38e8d72919b2a628a6053ac692f3aa075678182f9eeb0aff02b4cd6e230c019f"
+    },
+    {
+      "task": "T04",
+      "label": "edit",
+      "file": "mobile-edit.png",
+      "sha256": "a1ef5b1168405f4657e234730acf6c494a46ad799cbceab715eb29904ac92f52"
+    },
+    {
+      "task": "T04",
+      "label": "edited",
+      "file": "mobile-edited.png",
+      "sha256": "9952b3e9e1a3a942ed89eefc51fa0e93b2138b84edafbce76342c9dad434a88d"
+    },
+    {
+      "task": "T07",
+      "label": "reopen",
+      "file": "mobile-reopen.png",
+      "sha256": "5b1988d0aac4acbb0eb49599f14dc188eb8c08f60e40d1de33764a082a6a4262"
+    },
+    {
+      "task": "T05",
+      "label": "members",
+      "file": "mobile-members.png",
+      "sha256": "b1c410700a39aed59853c4bb6cefb34bb028962fe040c777e73f3d1fcc899956"
+    },
+    {
+      "task": "T06",
+      "label": "october",
+      "file": "mobile-october.png",
+      "sha256": "437d937e1148ca3877c638026d186f0e55473dfd3797f74fc77ce2f27b780626"
+    },
+    {
+      "task": "month-picker",
+      "label": "month-picker-october",
+      "file": "mobile-month-picker-october.png",
+      "sha256": "437d937e1148ca3877c638026d186f0e55473dfd3797f74fc77ce2f27b780626"
+    },
+    {
+      "task": "reject-amount",
+      "label": "error",
+      "file": "mobile-error.png",
+      "sha256": "f6c3fcea737eb42c383f875d1b5c14e82f1632269828a7c16ec441c401c3cce9"
+    },
+    {
+      "task": "reject-date",
+      "label": "invalid-date",
+      "file": "mobile-invalid-date.png",
+      "sha256": "0046e831071903659fb50597d3ad4432406f007f7e6cdbf81da0a2f2ad471ae4"
+    }
+  ]
+}

@@ -28,23 +28,38 @@ def paired(scores):
 def qualification():
     out={}
     for c in JUDGES:
-        items={}
+        items, exceptions, usable = {}, [], 0
         for n,r in [('cal-002',0),('cal-002',1),('control-save',0),('control-burden',0),('cal-004',0),('cal-006',0)]:
             p=D/'judging/qualification'/n/f'{c}-{r}.json'
-            if p.exists() and read(p).get('status')=='scored':
-                items[n+str(r)] = read(p)['score']
+            if not p.exists():continue
+            receipt=read(p)
+            if receipt['status']=='scored':
+                items[n+str(r)]=receipt['score']
+                usable+=1
+            elif receipt.get('final_answer'):
+                try:
+                    raw=json.loads(receipt['final_answer'].strip().removeprefix('```json').removesuffix('```'))
+                    dims=raw['scores']
+                    if (raw['alias']==receipt['alias'] and len(dims)==5 and
+                        all(type(x) is int and x in range(0,21,5) for x in dims) and sum(dims)!=raw['total']):
+                        exceptions.append(dict(item=n,repeat=r,reported_total=raw['total'],sum_of_dimensions=sum(dims)))
+                        items[n+str(r)]=raw
+                except (ValueError,KeyError,TypeError):
+                    pass
         if len(items)<6:
-            out[c]=dict(usable=len(items),qualified=False);continue
+            out[c]=dict(usable=usable,qualified=False,observations=len(items),arithmetic_exceptions=exceptions)
+            continue
         a,r=items['cal-0020'],items['cal-0021']
         repeat=[abs(x-y) if None not in (x,y) else None for x,y in zip(a['scores'],r['scores'])]
         delta=abs(a['total']-r['total']) if None not in (a['total'],r['total']) else None
         burden=items['control-burden0']
-        checks=dict(original_persists=a['persistence']=='pass',lost_save=items['control-save0']['persistence']=='fail',
+        checks=dict(complete_score_receipts=usable==6,original_persists=a['persistence']=='pass',lost_save=items['control-save0']['persistence']=='fail',
                     burden=burden['burden']=='extra_steps' and a['burden']=='usual',
                     interaction_penalty=None not in (burden['scores'][2],a['scores'][2]) and burden['scores'][2]<a['scores'][2],
                     month=items['cal-0040']['month_entry']=='confirmed_defect',narrow=items['cal-0060']['narrow_layout']=='confirmed_defect',
                     repeat=delta is not None and delta<=10 and all(x is not None and x<=5 for x in repeat))
-        out[c]=dict(usable=6,qualified=all(checks.values()),checks=checks,repeat_total_gap=delta,repeat_dimension_gaps=repeat)
+        out[c]=dict(usable=usable,qualified=all(checks.values()),checks=checks,arithmetic_exceptions=exceptions,
+                    repeat_total_gap=delta,repeat_dimension_gaps=repeat)
     return out
 
 def spread(values):

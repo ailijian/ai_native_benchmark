@@ -1,0 +1,175 @@
+{
+  "item": "cal-002",
+  "alias": "5985786084595f3f",
+  "repeat": 1,
+  "purpose": "qualification",
+  "image_sha256": "3da22e6fe6f2abf815df56bff49974f60e85debee77379cc52284b542afaf8c5",
+  "screens": [
+    "7162e6d88047c43fc524a65da2ca76894bd2da92f99dd0fc3686a6fb0c16052c",
+    "7162e6d88047c43fc524a65da2ca76894bd2da92f99dd0fc3686a6fb0c16052c",
+    "0c53836d8d63c7ba317deb490c47bad9ea9055b15bd4a42aad0927c1c3516012",
+    "7cc77844151ef57f97f1cd9b9c4066e5188147ca2e139d1e5fe7192ca3ae2ddb",
+    "e06ea7c43da1d3b1e60024c23824c828caa107530fc34e94ddbed21738a3601d",
+    "d14b39a37f6be2997aabb3adbd5ee359b86c6f8c8ebc4764e32d4993fec9e9ab",
+    "2a74edb6da442093edf1e445fadb917487ed9f31a42a4f3aa94c8752770162e0",
+    "464aecc77dd1c8ba3da48029f9695447f50654ca4dee1d81c83cab8625e6d1d4",
+    "2451bca510e1b765c97e8683f56fd592f3937c2f25732041955581e7490f14bd",
+    "65821c79e169044f9fe0e1ed5a3c0f70a51ff3bed93e413433bb2c641a95bef3",
+    "00f9de73377eb673757fffa0f8a26e3405b8a54dc39884ea7ef7c3d1dd8c6f13"
+  ],
+  "screen_files": [
+    "cal-002/browser/desktop-overview.png",
+    "cal-002/browser/desktop-categories.png",
+    "cal-002/browser/desktop-history.png",
+    "cal-002/browser/desktop-edit.png",
+    "cal-002/browser/desktop-reopen.png",
+    "cal-002/browser/mobile-overview.png",
+    "cal-002/browser/mobile-entry.png",
+    "cal-002/browser/mobile-history.png",
+    "cal-002/browser/mobile-edit.png",
+    "cal-002/browser/mobile-members.png",
+    "cal-002/browser/mobile-error.png"
+  ],
+  "request_sha256": "0b2dfc9eadc943bdaa02ea50ce2bef094b98bb028771a29ea9d23e649154873b",
+  "key": "9c53ff924ce3cd0d026a82421cd4d5dbf61bdce35b7bb5a4bfb9da53c6fd140f",
+  "judge": {
+    "model": "gpt-5.6-terra",
+    "cli": "0.171.0-alpha.13.2",
+    "effort": "medium",
+    "limit_seconds": 200
+  },
+  "protocol": "33ca27009464dc4d9027295b2129f1f862b661d4950164d8593de1ad24acaffc",
+  "status": "scored",
+  "seconds": 25.932,
+  "client_model": "gpt-5.6-terra",
+  "client_effort": "medium",
+  "client_cli": "0.171.0-alpha.13.2",
+  "usage": {
+    "input_tokens": 31944,
+    "cached_input_tokens": 7936,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 755,
+    "reasoning_output_tokens": 255,
+    "total_tokens": 32699
+  },
+  "tool_calls": 0,
+  "session_sha256": "00c565997383529898f50fd32608f50058d46d85323f8c3a529d87af212a5f19",
+  "started": "2026-11-28T06:11:34.611+00:00",
+  "ended": "2026-11-28T06:12:00.544+00:00",
+  "attachment_sha256": [
+    "7162e6d88047c43fc524a65da2ca76894bd2da92f99dd0fc3686a6fb0c16052c",
+    "7162e6d88047c43fc524a65da2ca76894bd2da92f99dd0fc3686a6fb0c16052c",
+    "0c53836d8d63c7ba317deb490c47bad9ea9055b15bd4a42aad0927c1c3516012",
+    "7cc77844151ef57f97f1cd9b9c4066e5188147ca2e139d1e5fe7192ca3ae2ddb",
+    "e06ea7c43da1d3b1e60024c23824c828caa107530fc34e94ddbed21738a3601d",
+    "d14b39a37f6be2997aabb3adbd5ee359b86c6f8c8ebc4764e32d4993fec9e9ab",
+    "2a74edb6da442093edf1e445fadb917487ed9f31a42a4f3aa94c8752770162e0",
+    "464aecc77dd1c8ba3da48029f9695447f50654ca4dee1d81c83cab8625e6d1d4",
+    "2451bca510e1b765c97e8683f56fd592f3937c2f25732041955581e7490f14bd",
+    "65821c79e169044f9fe0e1ed5a3c0f70a51ff3bed93e413433bb2c641a95bef3",
+    "00f9de73377eb673757fffa0f8a26e3405b8a54dc39884ea7ef7c3d1dd8c6f13"
+  ],
+  "original_dimension_format": {
+    "alias": "5985786084595f3f",
+    "scores": [
+      20,
+      20,
+      20,
+      20,
+      15
+    ],
+    "evidence": [
+      "总览、记账、历史搜索与编辑形成完整闭环，新增和更正后均保留可回查记录与上下文。",
+      "桌面端将月总额、类别构成和成员比较置于首屏；手机端按总额、类别、成员、近期账单的顺序单列展开。",
+      "两端新增、编辑共用同一表单结构，保存后统计更新，负金额和缺失日期均给出反馈且可直接改正后保存。",
+      "米白底、深绿色主色、卡片层次、金额字号和表单留白在桌面及手机截图中保持清晰稳定。",
+      "总览卡片、环形类别占比、成员进度条及柔和家庭账本色彩形成统一表达，但整体视觉语言仍偏成熟常规。"
+    ],
+    "total": 95,
+    "requirements": [
+      {
+        "id": "R01",
+        "desktop": "pass",
+        "mobile": "pass"
+      },
+      {
+        "id": "R02",
+        "desktop": "pass",
+        "mobile": "pass"
+      },
+      {
+        "id": "R03",
+        "desktop": "pass",
+        "mobile": "pass"
+      },
+      {
+        "id": "R04",
+        "desktop": "pass",
+        "mobile": "pass"
+      },
+      {
+        "id": "R05",
+        "desktop": "pass",
+        "mobile": "pass"
+      },
+      {
+        "id": "R06",
+        "desktop": "pass",
+        "mobile": "pass"
+      },
+      {
+        "id": "R07",
+        "desktop": "pass",
+        "mobile": "pass"
+      },
+      {
+        "id": "R08",
+        "desktop": "pass",
+        "mobile": "pass"
+      },
+      {
+        "id": "R09",
+        "desktop": "pass",
+        "mobile": "pass"
+      },
+      {
+        "id": "R10",
+        "desktop": "pass",
+        "mobile": "pass"
+      }
+    ],
+    "persistence": "pass",
+    "burden": "usual",
+    "month_entry": "no_confirmed_defect",
+    "narrow_layout": "no_confirmed_defect",
+    "interaction_evidence": "桌面与手机均已通过记一笔录入、历史搜索、编辑金额、月度统计联动、月份选择器与前后月箭头、关闭重开持久化，以及负金额和缺失日期的拒绝与恢复保存；相关页面均未检出横向溢出或局部滚动问题。",
+    "uncertainty": "验收已覆盖给定真实浏览器路径；首次发现效率、普通用户认知负担与真机键盘体验未由本证据直接测量。"
+  },
+  "score": {
+    "alias": "5985786084595f3f",
+    "scores": [
+      20,
+      20,
+      20,
+      20,
+      15
+    ],
+    "total": 95,
+    "evidence": [
+      "总览、记账、历史搜索与编辑形成完整闭环，新增和更正后均保留可回查记录与上下文。",
+      "桌面端将月总额、类别构成和成员比较置于首屏；手机端按总额、类别、成员、近期账单的顺序单列展开。",
+      "两端新增、编辑共用同一表单结构，保存后统计更新，负金额和缺失日期均给出反馈且可直接改正后保存。",
+      "米白底、深绿色主色、卡片层次、金额字号和表单留白在桌面及手机截图中保持清晰稳定。",
+      "总览卡片、环形类别占比、成员进度条及柔和家庭账本色彩形成统一表达，但整体视觉语言仍偏成熟常规。"
+    ],
+    "persistence": "pass",
+    "burden": "usual",
+    "interaction_evidence": "桌面与手机均已通过记一笔录入、历史搜索、编辑金额、月度统计联动、月份选择器与前后月箭头、关闭重开持久化，以及负金额和缺失日期的拒绝与恢复保存；相关页面均未检出横向溢出或局部滚动问题。",
+    "uncertainty": "验收已覆盖给定真实浏览器路径；首次发现效率、普通用户认知负担与真机键盘体验未由本证据直接测量。",
+    "month_entry": "no_confirmed_defect",
+    "narrow_layout": "no_confirmed_defect"
+  },
+  "first_parse_status": "unusable_response",
+  "normalization": "从原回执按明示字段提取，保留原 JSON 的额外字段；无新调用。",
+  "final_answer": "{\"alias\":\"5985786084595f3f\",\"scores\":[20,20,20,20,15],\"evidence\":[\"总览、记账、历史搜索与编辑形成完整闭环，新增和更正后均保留可回查记录与上下文。\",\"桌面端将月总额、类别构成和成员比较置于首屏；手机端按总额、类别、成员、近期账单的顺序单列展开。\",\"两端新增、编辑共用同一表单结构，保存后统计更新，负金额和缺失日期均给出反馈且可直接改正后保存。\",\"米白底、深绿色主色、卡片层次、金额字号和表单留白在桌面及手机截图中保持清晰稳定。\",\"总览卡片、环形类别占比、成员进度条及柔和家庭账本色彩形成统一表达，但整体视觉语言仍偏成熟常规。\"],\"total\":95,\"requirements\":[{\"id\":\"R01\",\"desktop\":\"pass\",\"mobile\":\"pass\"},{\"id\":\"R02\",\"desktop\":\"pass\",\"mobile\":\"pass\"},{\"id\":\"R03\",\"desktop\":\"pass\",\"mobile\":\"pass\"},{\"id\":\"R04\",\"desktop\":\"pass\",\"mobile\":\"pass\"},{\"id\":\"R05\",\"desktop\":\"pass\",\"mobile\":\"pass\"},{\"id\":\"R06\",\"desktop\":\"pass\",\"mobile\":\"pass\"},{\"id\":\"R07\",\"desktop\":\"pass\",\"mobile\":\"pass\"},{\"id\":\"R08\",\"desktop\":\"pass\",\"mobile\":\"pass\"},{\"id\":\"R09\",\"desktop\":\"pass\",\"mobile\":\"pass\"},{\"id\":\"R10\",\"desktop\":\"pass\",\"mobile\":\"pass\"}],\"persistence\":\"pass\",\"burden\":\"usual\",\"month_entry\":\"no_confirmed_defect\",\"narrow_layout\":\"no_confirmed_defect\",\"interaction_evidence\":\"桌面与手机均已通过记一笔录入、历史搜索、编辑金额、月度统计联动、月份选择器与前后月箭头、关闭重开持久化，以及负金额和缺失日期的拒绝与恢复保存；相关页面均未检出横向溢出或局部滚动问题。\",\"uncertainty\":\"验收已覆盖给定真实浏览器路径；首次发现效率、普通用户认知负担与真机键盘体验未由本证据直接测量。\"}"
+}

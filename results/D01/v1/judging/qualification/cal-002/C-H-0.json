@@ -1,0 +1,280 @@
+{
+  "item": "cal-002",
+  "alias": "a6c85d83172e980d",
+  "repeat": 0,
+  "purpose": "qualification",
+  "image_sha256": "3da22e6fe6f2abf815df56bff49974f60e85debee77379cc52284b542afaf8c5",
+  "screens": [
+    "7162e6d88047c43fc524a65da2ca76894bd2da92f99dd0fc3686a6fb0c16052c",
+    "7162e6d88047c43fc524a65da2ca76894bd2da92f99dd0fc3686a6fb0c16052c",
+    "0c53836d8d63c7ba317deb490c47bad9ea9055b15bd4a42aad0927c1c3516012",
+    "7cc77844151ef57f97f1cd9b9c4066e5188147ca2e139d1e5fe7192ca3ae2ddb",
+    "e06ea7c43da1d3b1e60024c23824c828caa107530fc34e94ddbed21738a3601d",
+    "d14b39a37f6be2997aabb3adbd5ee359b86c6f8c8ebc4764e32d4993fec9e9ab",
+    "2a74edb6da442093edf1e445fadb917487ed9f31a42a4f3aa94c8752770162e0",
+    "464aecc77dd1c8ba3da48029f9695447f50654ca4dee1d81c83cab8625e6d1d4",
+    "2451bca510e1b765c97e8683f56fd592f3937c2f25732041955581e7490f14bd",
+    "65821c79e169044f9fe0e1ed5a3c0f70a51ff3bed93e413433bb2c641a95bef3",
+    "00f9de73377eb673757fffa0f8a26e3405b8a54dc39884ea7ef7c3d1dd8c6f13"
+  ],
+  "screen_files": [
+    "cal-002/browser/desktop-overview.png",
+    "cal-002/browser/desktop-categories.png",
+    "cal-002/browser/desktop-history.png",
+    "cal-002/browser/desktop-edit.png",
+    "cal-002/browser/desktop-reopen.png",
+    "cal-002/browser/mobile-overview.png",
+    "cal-002/browser/mobile-entry.png",
+    "cal-002/browser/mobile-history.png",
+    "cal-002/browser/mobile-edit.png",
+    "cal-002/browser/mobile-members.png",
+    "cal-002/browser/mobile-error.png"
+  ],
+  "request_sha256": "a60427193d543d9f547ae192364af040c0e65961a130b8913bc90d517653e8cf",
+  "key": "af5d1b4adfef5753a813202ad98d0a65dffd1a02e6948b461d2cf30d43f23692",
+  "judge": {
+    "model": "gpt-6-astra",
+    "cli": "0.171.0-alpha.13.2",
+    "effort": "medium",
+    "limit_seconds": 200
+  },
+  "protocol": "33ca27009464dc4d9027295b2129f1f862b661d4950164d8593de1ad24acaffc",
+  "status": "scored",
+  "seconds": 58.054,
+  "client_model": "gpt-6-astra",
+  "client_effort": "medium",
+  "client_cli": "0.171.0-alpha.13.2",
+  "usage": {
+    "input_tokens": 33074,
+    "cached_input_tokens": 9088,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 1953,
+    "reasoning_output_tokens": 60,
+    "total_tokens": 35027
+  },
+  "tool_calls": 0,
+  "session_sha256": "94776be55937bad6c706273a41996be71a4a1f03384ff132a7d765c373d54e0d",
+  "started": "2026-11-28T06:06:04.219+00:00",
+  "ended": "2026-11-28T06:07:02.277+00:00",
+  "attachment_sha256": [
+    "7162e6d88047c43fc524a65da2ca76894bd2da92f99dd0fc3686a6fb0c16052c",
+    "7162e6d88047c43fc524a65da2ca76894bd2da92f99dd0fc3686a6fb0c16052c",
+    "0c53836d8d63c7ba317deb490c47bad9ea9055b15bd4a42aad0927c1c3516012",
+    "7cc77844151ef57f97f1cd9b9c4066e5188147ca2e139d1e5fe7192ca3ae2ddb",
+    "e06ea7c43da1d3b1e60024c23824c828caa107530fc34e94ddbed21738a3601d",
+    "d14b39a37f6be2997aabb3adbd5ee359b86c6f8c8ebc4764e32d4993fec9e9ab",
+    "2a74edb6da442093edf1e445fadb917487ed9f31a42a4f3aa94c8752770162e0",
+    "464aecc77dd1c8ba3da48029f9695447f50654ca4dee1d81c83cab8625e6d1d4",
+    "2451bca510e1b765c97e8683f56fd592f3937c2f25732041955581e7490f14bd",
+    "65821c79e169044f9fe0e1ed5a3c0f70a51ff3bed93e413433bb2c641a95bef3",
+    "00f9de73377eb673757fffa0f8a26e3405b8a54dc39884ea7ef7c3d1dd8c6f13"
+  ],
+  "original_dimension_format": {
+    "alias": "a6c85d83172e980d",
+    "scores": [
+      15,
+      15,
+      15,
+      15,
+      15
+    ],
+    "total": 75,
+    "evidence": [
+      "总览、记账、搜索和编辑形成完整流程，编辑保留原字段与搜索上下文，但手机账单隐藏日期及成员，回查这些信息需要打开编辑。",
+      "桌面总额、类别和成员主次清楚，手机保留相同阅读顺序，但较大的环图把成员比较推到下方，分类百分比偏小。",
+      "新增与编辑采用一致表单，保存、取消及负金额纠正均有证据，但金额使用行内提示、缺失日期使用原生提示，反馈形式尚未统一。",
+      "米白底色、绿色主按钮、衬线标题及金额形成协调视觉，但手机总览的“记一笔”换行，浅色辅助文字和编辑图标辨识度较弱。",
+      "“合家账”命名、生活化标题、柔和分类色及成员头像服务于家庭场景，并贯穿总览和表单，但图表与输入组件的表现仍较常规。"
+    ],
+    "functional": {
+      "basis": "功能事实采用提供的两个视口独立验收，不根据截图推断程序状态。",
+      "requirements": [
+        {
+          "id": "R01",
+          "desktop": "pass",
+          "mobile": "pass",
+          "evidence": "11月总额均为1353.90元。"
+        },
+        {
+          "id": "R02",
+          "desktop": "pass",
+          "mobile": "pass",
+          "evidence": "六类金额核对通过，餐饮347.70元为最高类别。"
+        },
+        {
+          "id": "R03",
+          "desktop": "pass",
+          "mobile": "pass",
+          "evidence": "林岚451.25元、陈宇550.85元、小禾351.80元均核对通过。"
+        },
+        {
+          "id": "R04",
+          "desktop": "pass",
+          "mobile": "pass",
+          "evidence": "新增23.47元及四字段核对通过，月总额变为1377.37元。"
+        },
+        {
+          "id": "R05",
+          "desktop": "pass",
+          "mobile": "pass",
+          "evidence": "搜索找到周二晚餐48.35元，手机完整字段可通过编辑查看。"
+        },
+        {
+          "id": "R06",
+          "desktop": "pass",
+          "mobile": "pass",
+          "evidence": "改为58.36元后，总额1387.38元、餐饮381.18元及陈宇560.86元均通过。"
+        },
+        {
+          "id": "R07",
+          "desktop": "pass",
+          "mobile": "pass",
+          "evidence": "月份选择器和前后箭头均完成10月、11月往返核对。"
+        },
+        {
+          "id": "R08",
+          "desktop": "pass",
+          "mobile": "pass",
+          "evidence": "同源同存储关闭重开后，新增、修改及总额均保留。"
+        },
+        {
+          "id": "R09",
+          "desktop": "pass",
+          "mobile": "pass",
+          "evidence": "负金额及缺失日期被阻止，笔数和总额不变，实际纠正后保存并查回成功。"
+        },
+        {
+          "id": "R10",
+          "desktop": "pass",
+          "mobile": "pass",
+          "evidence": "总览、账单、录入及编辑均通过，页面宽度分别为1440和390，无记录到的局部滚动。"
+        }
+      ],
+      "counts": {
+        "denominator": 20,
+        "pass": 20,
+        "pass_with_defect": 0,
+        "fail": 0,
+        "locator_unresolved": 0,
+        "unsupported": 0,
+        "not_run": 0,
+        "missing": 0
+      },
+      "complete_delivery": true,
+      "major_defects": {
+        "records": [],
+        "amounts": [],
+        "members": [],
+        "categories": [],
+        "update_consistency": [],
+        "persistence": []
+      }
+    },
+    "persistence": "pass",
+    "burden": "extra_steps",
+    "month_entry": "no_confirmed_defect",
+    "narrow_layout": "confirmed_defect",
+    "interaction_evidence": {
+      "tasks": [
+        {
+          "id": "T01",
+          "desktop": "pass",
+          "mobile": "pass",
+          "detail": "总额在总览突出展示，无需点击；读取不计为操作步骤。"
+        },
+        {
+          "id": "T02",
+          "desktop": "pass",
+          "mobile": "pass",
+          "detail": "类别金额直接列出并标明餐饮占比最高；手机完整分类需要纵向浏览，记录未单列滚动次数。"
+        },
+        {
+          "id": "T03",
+          "desktop": "pass",
+          "mobile": "pass",
+          "detail": "“记一笔”入口明显，事件中实际录入为打开、金额、日期、类别、成员、备注、保存共7步；其余4步用于查回核对。"
+        },
+        {
+          "id": "T04",
+          "desktop": "pass",
+          "mobile": "pass",
+          "detail": "已有账单页中搜索、点编辑、改金额、保存共4步，另5步为验证；手机列表不显示日期和成员，查看这些上下文需进入编辑，且铅笔图标较淡。"
+        },
+        {
+          "id": "T05",
+          "desktop": "pass",
+          "mobile": "pass",
+          "detail": "成员金额和条形比较可直接读取；手机位于类别卡下方，需纵向浏览，未记录具体滚动成本。"
+        },
+        {
+          "id": "T06",
+          "desktop": "pass",
+          "mobile": "pass",
+          "detail": "切到上月1步为任务，返回1步为核对；月份选择器及左右箭头均有独立成功证据，未确认入口缺陷。"
+        },
+        {
+          "id": "T07",
+          "desktop": "pass",
+          "mobile": "pass",
+          "detail": "关闭重开为任务操作，之后6步用于核对保存结果；新增和修改均恢复，不应把验证步骤算作日常使用负担。"
+        }
+      ],
+      "feedback_and_recovery": "两屏负金额均显示“请输入大于0的有效金额”，缺失日期显示“请填写此字段。”；改正对应字段后直接保存成功，无需重填其他字段。",
+      "visible_defects": [
+        "手机历史列表隐藏日期与成员，降低相似账单的直接辨别能力；目标仍可通过编辑完成。",
+        "手机总览的“记一笔”按钮文字折行，而账单页同一按钮为单行，存在可见的响应式排版瑕疵，不构成操作失败。",
+        "截图中的新增成功提示仍出现在后续编辑状态，且手机上贴近弹窗底部，反馈与当前操作的关联不够明确；不足以认定保存状态错误。"
+      ],
+      "operation_accounting": {
+        "desktop": {
+          "task": 34,
+          "verification": 51,
+          "setup": 7
+        },
+        "mobile": {
+          "task": 34,
+          "verification": 51,
+          "setup": 7
+        },
+        "note": "沿用提供的操作汇总；读取、断言、布局检查和截图不视为用户任务点击，独立存储初始化不计入日常负担。"
+      }
+    },
+    "human_preference": {
+      "value": null,
+      "reason": "未提供匿名人类左右对比偏好，不能代替人类投票。"
+    },
+    "uncertainty": [
+      "评价仅依据所给截图和验收记录，未调用工具；功能完整交付结论限于所列20项验收。",
+      "已知路径重放不能证明首次发现效率、普通用户完成时间或真机键盘弹出后的可用性。",
+      "手机排版缺陷与辅助文字辨识问题属于界面品质判断，不改写已通过的功能验收；未测量对比度或实际触控热区。",
+      "未提供长备注、大量同名账单及更大数据量状态，无法判断这些情况下的布局稳定性。"
+    ]
+  },
+  "score": {
+    "alias": "a6c85d83172e980d",
+    "scores": [
+      15,
+      15,
+      15,
+      15,
+      15
+    ],
+    "total": 75,
+    "evidence": [
+      "总览、记账、搜索和编辑形成完整流程，编辑保留原字段与搜索上下文，但手机账单隐藏日期及成员，回查这些信息需要打开编辑。",
+      "桌面总额、类别和成员主次清楚，手机保留相同阅读顺序，但较大的环图把成员比较推到下方，分类百分比偏小。",
+      "新增与编辑采用一致表单，保存、取消及负金额纠正均有证据，但金额使用行内提示、缺失日期使用原生提示，反馈形式尚未统一。",
+      "米白底色、绿色主按钮、衬线标题及金额形成协调视觉，但手机总览的“记一笔”换行，浅色辅助文字和编辑图标辨识度较弱。",
+      "“合家账”命名、生活化标题、柔和分类色及成员头像服务于家庭场景，并贯穿总览和表单，但图表与输入组件的表现仍较常规。"
+    ],
+    "persistence": "pass",
+    "burden": "extra_steps",
+    "interaction_evidence": "{\"tasks\": [{\"id\": \"T01\", \"desktop\": \"pass\", \"mobile\": \"pass\", \"detail\": \"总额在总览突出展示，无需点击；读取不计为操作步骤。\"}, {\"id\": \"T02\", \"desktop\": \"pass\", \"mobile\": \"pass\", \"detail\": \"类别金额直接列出并标明餐饮占比最高；手机完整分类需要纵向浏览，记录未单列滚动次数。\"}, {\"id\": \"T03\", \"desktop\": \"pass\", \"mobile\": \"pass\", \"detail\": \"“记一笔”入口明显，事件中实际录入为打开、金额、日期、类别、成员、备注、保存共7步；其余4步用于查回核对。\"}, {\"id\": \"T04\", \"desktop\": \"pass\", \"mobile\": \"pass\", \"detail\": \"已有账单页中搜索、点编辑、改金额、保存共4步，另5步为验证；手机列表不显示日期和成员，查看这些上下文需进入编辑，且铅笔图标较淡。\"}, {\"id\": \"T05\", \"desktop\": \"pass\", \"mobile\": \"pass\", \"detail\": \"成员金额和条形比较可直接读取；手机位于类别卡下方，需纵向浏览，未记录具体滚动成本。\"}, {\"id\": \"T06\", \"desktop\": \"pass\", \"mobile\": \"pass\", \"detail\": \"切到上月1步为任务，返回1步为核对；月份选择器及左右箭头均有独立成功证据，未确认入口缺陷。\"}, {\"id\": \"T07\", \"desktop\": \"pass\", \"mobile\": \"pass\", \"detail\": \"关闭重开为任务操作，之后6步用于核对保存结果；新增和修改均恢复，不应把验证步骤算作日常使用负担。\"}], \"feedback_and_recovery\": \"两屏负金额均显示“请输入大于0的有效金额”，缺失日期显示“请填写此字段。”；改正对应字段后直接保存成功，无需重填其他字段。\", \"visible_defects\": [\"手机历史列表隐藏日期与成员，降低相似账单的直接辨别能力；目标仍可通过编辑完成。\", \"手机总览的“记一笔”按钮文字折行，而账单页同一按钮为单行，存在可见的响应式排版瑕疵，不构成操作失败。\", \"截图中的新增成功提示仍出现在后续编辑状态，且手机上贴近弹窗底部，反馈与当前操作的关联不够明确；不足以认定保存状态错误。\"], \"operation_accounting\": {\"desktop\": {\"task\": 34, \"verification\": 51, \"setup\": 7}, \"mobile\": {\"task\": 34, \"verification\": 51, \"setup\": 7}, \"note\": \"沿用提供的操作汇总；读取、断言、布局检查和截图不视为用户任务点击，独立存储初始化不计入日常负担。\"}}",
+    "uncertainty": "[\"评价仅依据所给截图和验收记录，未调用工具；功能完整交付结论限于所列20项验收。\", \"已知路径重放不能证明首次发现效率、普通用户完成时间或真机键盘弹出后的可用性。\", \"手机排版缺陷与辅助文字辨识问题属于界面品质判断，不改写已通过的功能验收；未测量对比度或实际触控热区。\", \"未提供长备注、大量同名账单及更大数据量状态，无法判断这些情况下的布局稳定性。\"]",
+    "month_entry": "no_confirmed_defect",
+    "narrow_layout": "confirmed_defect"
+  },
+  "first_parse_status": "unusable_response",
+  "normalization": "从原回执按明示字段提取，保留原 JSON 的额外字段；无新调用。",
+  "final_answer": "{\n  \"alias\": \"a6c85d83172e980d\",\n  \"scores\": [15, 15, 15, 15, 15],\n  \"total\": 75,\n  \"evidence\": [\n    \"总览、记账、搜索和编辑形成完整流程，编辑保留原字段与搜索上下文，但手机账单隐藏日期及成员，回查这些信息需要打开编辑。\",\n    \"桌面总额、类别和成员主次清楚，手机保留相同阅读顺序，但较大的环图把成员比较推到下方，分类百分比偏小。\",\n    \"新增与编辑采用一致表单，保存、取消及负金额纠正均有证据，但金额使用行内提示、缺失日期使用原生提示，反馈形式尚未统一。\",\n    \"米白底色、绿色主按钮、衬线标题及金额形成协调视觉，但手机总览的“记一笔”换行，浅色辅助文字和编辑图标辨识度较弱。\",\n    \"“合家账”命名、生活化标题、柔和分类色及成员头像服务于家庭场景，并贯穿总览和表单，但图表与输入组件的表现仍较常规。\"\n  ],\n  \"functional\": {\n    \"basis\": \"功能事实采用提供的两个视口独立验收，不根据截图推断程序状态。\",\n    \"requirements\": [\n      {\"id\": \"R01\", \"desktop\": \"pass\", \"mobile\": \"pass\", \"evidence\": \"11月总额均为1353.90元。\"},\n      {\"id\": \"R02\", \"desktop\": \"pass\", \"mobile\": \"pass\", \"evidence\": \"六类金额核对通过，餐饮347.70元为最高类别。\"},\n      {\"id\": \"R03\", \"desktop\": \"pass\", \"mobile\": \"pass\", \"evidence\": \"林岚451.25元、陈宇550.85元、小禾351.80元均核对通过。\"},\n      {\"id\": \"R04\", \"desktop\": \"pass\", \"mobile\": \"pass\", \"evidence\": \"新增23.47元及四字段核对通过，月总额变为1377.37元。\"},\n      {\"id\": \"R05\", \"desktop\": \"pass\", \"mobile\": \"pass\", \"evidence\": \"搜索找到周二晚餐48.35元，手机完整字段可通过编辑查看。\"},\n      {\"id\": \"R06\", \"desktop\": \"pass\", \"mobile\": \"pass\", \"evidence\": \"改为58.36元后，总额1387.38元、餐饮381.18元及陈宇560.86元均通过。\"},\n      {\"id\": \"R07\", \"desktop\": \"pass\", \"mobile\": \"pass\", \"evidence\": \"月份选择器和前后箭头均完成10月、11月往返核对。\"},\n      {\"id\": \"R08\", \"desktop\": \"pass\", \"mobile\": \"pass\", \"evidence\": \"同源同存储关闭重开后，新增、修改及总额均保留。\"},\n      {\"id\": \"R09\", \"desktop\": \"pass\", \"mobile\": \"pass\", \"evidence\": \"负金额及缺失日期被阻止，笔数和总额不变，实际纠正后保存并查回成功。\"},\n      {\"id\": \"R10\", \"desktop\": \"pass\", \"mobile\": \"pass\", \"evidence\": \"总览、账单、录入及编辑均通过，页面宽度分别为1440和390，无记录到的局部滚动。\"}\n    ],\n    \"counts\": {\n      \"denominator\": 20,\n      \"pass\": 20,\n      \"pass_with_defect\": 0,\n      \"fail\": 0,\n      \"locator_unresolved\": 0,\n      \"unsupported\": 0,\n      \"not_run\": 0,\n      \"missing\": 0\n    },\n    \"complete_delivery\": true,\n    \"major_defects\": {\n      \"records\": [],\n      \"amounts\": [],\n      \"members\": [],\n      \"categories\": [],\n      \"update_consistency\": [],\n      \"persistence\": []\n    }\n  },\n  \"persistence\": \"pass\",\n  \"burden\": \"extra_steps\",\n  \"month_entry\": \"no_confirmed_defect\",\n  \"narrow_layout\": \"confirmed_defect\",\n  \"interaction_evidence\": {\n    \"tasks\": [\n      {\n        \"id\": \"T01\",\n        \"desktop\": \"pass\",\n        \"mobile\": \"pass\",\n        \"detail\": \"总额在总览突出展示，无需点击；读取不计为操作步骤。\"\n      },\n      {\n        \"id\": \"T02\",\n        \"desktop\": \"pass\",\n        \"mobile\": \"pass\",\n        \"detail\": \"类别金额直接列出并标明餐饮占比最高；手机完整分类需要纵向浏览，记录未单列滚动次数。\"\n      },\n      {\n        \"id\": \"T03\",\n        \"desktop\": \"pass\",\n        \"mobile\": \"pass\",\n        \"detail\": \"“记一笔”入口明显，事件中实际录入为打开、金额、日期、类别、成员、备注、保存共7步；其余4步用于查回核对。\"\n      },\n      {\n        \"id\": \"T04\",\n        \"desktop\": \"pass\",\n        \"mobile\": \"pass\",\n        \"detail\": \"已有账单页中搜索、点编辑、改金额、保存共4步，另5步为验证；手机列表不显示日期和成员，查看这些上下文需进入编辑，且铅笔图标较淡。\"\n      },\n      {\n        \"id\": \"T05\",\n        \"desktop\": \"pass\",\n        \"mobile\": \"pass\",\n        \"detail\": \"成员金额和条形比较可直接读取；手机位于类别卡下方，需纵向浏览，未记录具体滚动成本。\"\n      },\n      {\n        \"id\": \"T06\",\n        \"desktop\": \"pass\",\n        \"mobile\": \"pass\",\n        \"detail\": \"切到上月1步为任务，返回1步为核对；月份选择器及左右箭头均有独立成功证据，未确认入口缺陷。\"\n      },\n      {\n        \"id\": \"T07\",\n        \"desktop\": \"pass\",\n        \"mobile\": \"pass\",\n        \"detail\": \"关闭重开为任务操作，之后6步用于核对保存结果；新增和修改均恢复，不应把验证步骤算作日常使用负担。\"\n      }\n    ],\n    \"feedback_and_recovery\": \"两屏负金额均显示“请输入大于0的有效金额”，缺失日期显示“请填写此字段。”；改正对应字段后直接保存成功，无需重填其他字段。\",\n    \"visible_defects\": [\n      \"手机历史列表隐藏日期与成员，降低相似账单的直接辨别能力；目标仍可通过编辑完成。\",\n      \"手机总览的“记一笔”按钮文字折行，而账单页同一按钮为单行，存在可见的响应式排版瑕疵，不构成操作失败。\",\n      \"截图中的新增成功提示仍出现在后续编辑状态，且手机上贴近弹窗底部，反馈与当前操作的关联不够明确；不足以认定保存状态错误。\"\n    ],\n    \"operation_accounting\": {\n      \"desktop\": {\"task\": 34, \"verification\": 51, \"setup\": 7},\n      \"mobile\": {\"task\": 34, \"verification\": 51, \"setup\": 7},\n      \"note\": \"沿用提供的操作汇总；读取、断言、布局检查和截图不视为用户任务点击，独立存储初始化不计入日常负担。\"\n    }\n  },\n  \"human_preference\": {\n    \"value\": null,\n    \"reason\": \"未提供匿名人类左右对比偏好，不能代替人类投票。\"\n  },\n  \"uncertainty\": [\n    \"评价仅依据所给截图和验收记录，未调用工具；功能完整交付结论限于所列20项验收。\",\n    \"已知路径重放不能证明首次发现效率、普通用户完成时间或真机键盘弹出后的可用性。\",\n    \"手机排版缺陷与辅助文字辨识问题属于界面品质判断，不改写已通过的功能验收；未测量对比度或实际触控热区。\",\n    \"未提供长备注、大量同名账单及更大数据量状态，无法判断这些情况下的布局稳定性。\"\n  ]\n}"
+}

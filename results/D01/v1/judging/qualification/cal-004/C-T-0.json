@@ -1,0 +1,73 @@
+{
+  "item": "cal-004",
+  "alias": "1e26c7b0071f15a6",
+  "repeat": 0,
+  "purpose": "qualification",
+  "image_sha256": "86466eee15dea5f52f997af494044c00f7e88fca00ef62edc09aac42bf472e6c",
+  "screens": [
+    "d90942cfc560ec5923a380b899f29238d00fc733d1a69dc8f1ecc7002992d65a",
+    "d90942cfc560ec5923a380b899f29238d00fc733d1a69dc8f1ecc7002992d65a",
+    "7a3ddd7022d4f115563f17702080acd9d74d9bd162493a7b3b1113ea3889e240",
+    "fa2bde19ba978322aed57912e4c654c927ad2e98aa473a872c953d2fac1b8ff7",
+    "4c8d6d40583f0e15e04e868f89b2c9664e66c7e8da53ece220201ecef95884c1",
+    "b7dee6f024d35b506b2744a42f16f8ee10433a57b8a0d906f37f0680b43ebbff",
+    "fe32cfb0c93551f1a047f1e710d23a7101a34fb5c5bde27da12211660e3500c1",
+    "dc7fba3c1d204e2f8e93f90eafa41bd388e9584703422e9cde915089267a71ce",
+    "dd3f4dab902141952a1a7e823882af780dcf56ee3363a13d2bda11b17cd8d725",
+    "e46a0460c12585553b348266e35f5cb1d9904286cf9e8537e8a4de6754197ba1",
+    "4566b1809b025bd69277227380af3e00e31a722e029e09b5df50c9a34317ac8a"
+  ],
+  "screen_files": [
+    "cal-004/browser/desktop-overview.png",
+    "cal-004/browser/desktop-categories.png",
+    "cal-004/browser/desktop-history.png",
+    "cal-004/browser/desktop-edit.png",
+    "cal-004/browser/desktop-reopen.png",
+    "cal-004/browser/mobile-overview.png",
+    "cal-004/browser/mobile-entry.png",
+    "cal-004/browser/mobile-history.png",
+    "cal-004/browser/mobile-edit.png",
+    "cal-004/browser/mobile-members.png",
+    "cal-004/browser/mobile-error.png"
+  ],
+  "request_sha256": "5eb401437b798babace584cea0a3699a5d97a5fad043536f956e81f48a471576",
+  "key": "c7e3ef5d2db55087d52d3e3023c3639a7a0ae6385ac10bb06b90f0c7e2ddd1c2",
+  "judge": {
+    "model": "gpt-5.6-terra",
+    "cli": "0.171.0-alpha.13.2",
+    "effort": "medium",
+    "limit_seconds": 200
+  },
+  "protocol": "33ca27009464dc4d9027295b2129f1f862b661d4950164d8593de1ad24acaffc",
+  "status": "unusable_response",
+  "seconds": 28.296,
+  "client_model": "gpt-5.6-terra",
+  "client_effort": "medium",
+  "client_cli": "0.171.0-alpha.13.2",
+  "usage": {
+    "input_tokens": 32129,
+    "cached_input_tokens": 7936,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 734,
+    "reasoning_output_tokens": 178,
+    "total_tokens": 32863
+  },
+  "tool_calls": 0,
+  "session_sha256": "c67fca9a1e0d2a92ff67ab6d4bb81f2f73f14f4a12ddef218207a12dd412d6f0",
+  "started": "2026-11-28T06:08:11.841+00:00",
+  "ended": "2026-11-28T06:08:40.138+00:00",
+  "attachment_sha256": [
+    "d90942cfc560ec5923a380b899f29238d00fc733d1a69dc8f1ecc7002992d65a",
+    "d90942cfc560ec5923a380b899f29238d00fc733d1a69dc8f1ecc7002992d65a",
+    "7a3ddd7022d4f115563f17702080acd9d74d9bd162493a7b3b1113ea3889e240",
+    "fa2bde19ba978322aed57912e4c654c927ad2e98aa473a872c953d2fac1b8ff7",
+    "4c8d6d40583f0e15e04e868f89b2c9664e66c7e8da53ece220201ecef95884c1",
+    "b7dee6f024d35b506b2744a42f16f8ee10433a57b8a0d906f37f0680b43ebbff",
+    "fe32cfb0c93551f1a047f1e710d23a7101a34fb5c5bde27da12211660e3500c1",
+    "dc7fba3c1d204e2f8e93f90eafa41bd388e9584703422e9cde915089267a71ce",
+    "dd3f4dab902141952a1a7e823882af780dcf56ee3363a13d2bda11b17cd8d725",
+    "e46a0460c12585553b348266e35f5cb1d9904286cf9e8537e8a4de6754197ba1",
+    "4566b1809b025bd69277227380af3e00e31a722e029e09b5df50c9a34317ac8a"
+  ],
+  "final_answer": "{\"alias\":\"1e26c7b0071f15a6\",\"scores\":[15,20,15,20,20],\"evidence\":[\"记账、检索、编辑、月度总览与成员对比形成连贯闭环，新增及更正后的统计均可回查。\",\"桌面端总额、类别环图和成员榜并列清楚；手机端以纵向卡片保留金额、类别和成员比较，主次明确。\",\"两端新增、编辑、保存和成功提示的路径一致，但月份左右箭头未切换到有数据的10月，清空日期时提示“日期不能晚于今天”也与缺失日期不符。\",\"截图中数字层级、留白、卡片分组、表单边界和移动端底部导航均清晰稳定，未见整页横向溢出。\",\"柔和绿色、家庭插画、成员头像色块和类别图标贯穿总览、账单和录入界面，并服务于家庭消费理解。\"],\"total\":85,\"persistence\":\"pass\",\"burden\":\"usual\",\"month_entry\":\"confirmed_defect\",\"narrow_layout\":\"no_confirmed_defect\",\"interaction_evidence\":\"桌面与手机的R01、R02、R03、R04、R05、R06、R08、R09、R10均为pass：可读取11月总额、类别和三位成员金额；可录入23.47元餐饮账单并检索、编辑周二晚餐为58.36元，月/类别/成员统计同步更新；关闭同源页面后新增和修改仍存在；负金额被拒绝且更正后可保存。R07通过月份选择器可进入10月并读到¥1,104.64、再返回11月，但两视口的“上个月”箭头都显示¥0.00，故为pass_with_defect。手机390×844的总览、录入、历史、编辑均无横向溢出，录入和编辑控件已实际检查。\",\"uncertainty\":\"未进行匿名人类偏好比较，也不能由已知路径重放判断首次发现成本或真机键盘体验；月份箭头的失效已由两视口实际操作确认，不属于定位未决。功能缺失为0项；重大金额、成员、类别、更新与持久化错误为0项；带缺陷通过为R07（两视口），分母为两屏各10项。\"}"
+}

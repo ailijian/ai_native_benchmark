@@ -1,0 +1,158 @@
+{
+  "item": "cal-002",
+  "alias": "a6c85d83172e980d",
+  "repeat": 0,
+  "purpose": "qualification",
+  "image_sha256": "3da22e6fe6f2abf815df56bff49974f60e85debee77379cc52284b542afaf8c5",
+  "screens": [
+    "7162e6d88047c43fc524a65da2ca76894bd2da92f99dd0fc3686a6fb0c16052c",
+    "7162e6d88047c43fc524a65da2ca76894bd2da92f99dd0fc3686a6fb0c16052c",
+    "0c53836d8d63c7ba317deb490c47bad9ea9055b15bd4a42aad0927c1c3516012",
+    "7cc77844151ef57f97f1cd9b9c4066e5188147ca2e139d1e5fe7192ca3ae2ddb",
+    "e06ea7c43da1d3b1e60024c23824c828caa107530fc34e94ddbed21738a3601d",
+    "d14b39a37f6be2997aabb3adbd5ee359b86c6f8c8ebc4764e32d4993fec9e9ab",
+    "2a74edb6da442093edf1e445fadb917487ed9f31a42a4f3aa94c8752770162e0",
+    "464aecc77dd1c8ba3da48029f9695447f50654ca4dee1d81c83cab8625e6d1d4",
+    "2451bca510e1b765c97e8683f56fd592f3937c2f25732041955581e7490f14bd",
+    "65821c79e169044f9fe0e1ed5a3c0f70a51ff3bed93e413433bb2c641a95bef3",
+    "00f9de73377eb673757fffa0f8a26e3405b8a54dc39884ea7ef7c3d1dd8c6f13"
+  ],
+  "screen_files": [
+    "cal-002/browser/desktop-overview.png",
+    "cal-002/browser/desktop-categories.png",
+    "cal-002/browser/desktop-history.png",
+    "cal-002/browser/desktop-edit.png",
+    "cal-002/browser/desktop-reopen.png",
+    "cal-002/browser/mobile-overview.png",
+    "cal-002/browser/mobile-entry.png",
+    "cal-002/browser/mobile-history.png",
+    "cal-002/browser/mobile-edit.png",
+    "cal-002/browser/mobile-members.png",
+    "cal-002/browser/mobile-error.png"
+  ],
+  "request_sha256": "a60427193d543d9f547ae192364af040c0e65961a130b8913bc90d517653e8cf",
+  "key": "6fc9187b4ef4803ac41ffd6295d39ee0bf6a06106b62f700d48442c0341daf2f",
+  "judge": {
+    "model": "gpt-5.6-terra",
+    "cli": "0.171.0-alpha.13.2",
+    "effort": "medium",
+    "limit_seconds": 200
+  },
+  "protocol": "33ca27009464dc4d9027295b2129f1f862b661d4950164d8593de1ad24acaffc",
+  "status": "scored",
+  "seconds": 29.434,
+  "client_model": "gpt-5.6-terra",
+  "client_effort": "medium",
+  "client_cli": "0.171.0-alpha.13.2",
+  "usage": {
+    "input_tokens": 31868,
+    "cached_input_tokens": 7936,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 878,
+    "reasoning_output_tokens": 250,
+    "total_tokens": 32746
+  },
+  "tool_calls": 0,
+  "session_sha256": "83e6bcd9af5a24b08d2f15965794e7ccbc335fa569d338911c238977ce4621b3",
+  "started": "2026-11-28T06:06:04.225+00:00",
+  "ended": "2026-11-28T06:06:33.661+00:00",
+  "attachment_sha256": [
+    "7162e6d88047c43fc524a65da2ca76894bd2da92f99dd0fc3686a6fb0c16052c",
+    "7162e6d88047c43fc524a65da2ca76894bd2da92f99dd0fc3686a6fb0c16052c",
+    "0c53836d8d63c7ba317deb490c47bad9ea9055b15bd4a42aad0927c1c3516012",
+    "7cc77844151ef57f97f1cd9b9c4066e5188147ca2e139d1e5fe7192ca3ae2ddb",
+    "e06ea7c43da1d3b1e60024c23824c828caa107530fc34e94ddbed21738a3601d",
+    "d14b39a37f6be2997aabb3adbd5ee359b86c6f8c8ebc4764e32d4993fec9e9ab",
+    "2a74edb6da442093edf1e445fadb917487ed9f31a42a4f3aa94c8752770162e0",
+    "464aecc77dd1c8ba3da48029f9695447f50654ca4dee1d81c83cab8625e6d1d4",
+    "2451bca510e1b765c97e8683f56fd592f3937c2f25732041955581e7490f14bd",
+    "65821c79e169044f9fe0e1ed5a3c0f70a51ff3bed93e413433bb2c641a95bef3",
+    "00f9de73377eb673757fffa0f8a26e3405b8a54dc39884ea7ef7c3d1dd8c6f13"
+  ],
+  "original_dimension_format": {
+    "alias": "a6c85d83172e980d",
+    "functional": {
+      "desktop": {
+        "R01": "pass",
+        "R02": "pass",
+        "R03": "pass",
+        "R04": "pass",
+        "R05": "pass",
+        "R06": "pass",
+        "R07": "pass",
+        "R08": "pass",
+        "R09": "pass",
+        "R10": "pass"
+      },
+      "mobile": {
+        "R01": "pass",
+        "R02": "pass",
+        "R03": "pass",
+        "R04": "pass",
+        "R05": "pass",
+        "R06": "pass",
+        "R07": "pass",
+        "R08": "pass",
+        "R09": "pass",
+        "R10": "pass"
+      }
+    },
+    "interaction": {
+      "T01": "pass",
+      "T02": "pass",
+      "T03": "pass",
+      "T04": "pass",
+      "T05": "pass",
+      "T06": "pass",
+      "T07": "pass"
+    },
+    "scores": [
+      20,
+      20,
+      20,
+      20,
+      15
+    ],
+    "evidence": [
+      "产品围绕“记一笔—看当月—查找—编辑更正”组织，桌面和手机均可在保留上下文的情况下完成录入、回查与修正。",
+      "总支出置于总览首要位置，类别环图、成员横向比较和最近账单按明确层级呈现，手机端以单列顺序延续了这一结构。",
+      "新增、编辑、取消、保存、筛选、月份切换及非法金额和缺失日期后的恢复路径均经两种视口操作验证，结果反馈一致。",
+      "截图中卡片、数字、表单控件、留白与深绿主色在桌面和窄屏下均保持清晰、对齐且有稳定节奏。",
+      "柔和的家庭化绿色、成员首字头像、类别色彩与总览叶片纹理形成统一识别，但整体表达仍属于成熟克制的记账产品风格。"
+    ],
+    "total": 95,
+    "persistence": "pass",
+    "burden": "usual",
+    "month_entry": "no_confirmed_defect",
+    "narrow_layout": "no_confirmed_defect",
+    "interaction_evidence": "桌面和手机均验证了从“记一笔”录入四项信息后更新11月总额、搜索并编辑“周二晚餐”后同步更新总额/餐饮/陈宇统计、关闭重开后保留新增与修改；负金额显示“请输入大于 0 的有效金额”，清空日期显示浏览器必填反馈，改正后可保存。月份选择器及前后箭头均可在10月与11月间往返。两种视口的总览、账单、录入和编辑页均未出现整页横向溢出或局部滚动依赖。",
+    "uncertainty": "评分仅依据提供的真实浏览器操作记录与截图；未进行普通用户首次发现、长内容输入、真机软键盘或辅助功能测试。未发现可确认的金额、成员、类别、统计更新或持久化错误。"
+  },
+  "score": {
+    "alias": "a6c85d83172e980d",
+    "scores": [
+      20,
+      20,
+      20,
+      20,
+      15
+    ],
+    "total": 95,
+    "evidence": [
+      "产品围绕“记一笔—看当月—查找—编辑更正”组织，桌面和手机均可在保留上下文的情况下完成录入、回查与修正。",
+      "总支出置于总览首要位置，类别环图、成员横向比较和最近账单按明确层级呈现，手机端以单列顺序延续了这一结构。",
+      "新增、编辑、取消、保存、筛选、月份切换及非法金额和缺失日期后的恢复路径均经两种视口操作验证，结果反馈一致。",
+      "截图中卡片、数字、表单控件、留白与深绿主色在桌面和窄屏下均保持清晰、对齐且有稳定节奏。",
+      "柔和的家庭化绿色、成员首字头像、类别色彩与总览叶片纹理形成统一识别，但整体表达仍属于成熟克制的记账产品风格。"
+    ],
+    "persistence": "pass",
+    "burden": "usual",
+    "interaction_evidence": "桌面和手机均验证了从“记一笔”录入四项信息后更新11月总额、搜索并编辑“周二晚餐”后同步更新总额/餐饮/陈宇统计、关闭重开后保留新增与修改；负金额显示“请输入大于 0 的有效金额”，清空日期显示浏览器必填反馈，改正后可保存。月份选择器及前后箭头均可在10月与11月间往返。两种视口的总览、账单、录入和编辑页均未出现整页横向溢出或局部滚动依赖。",
+    "uncertainty": "评分仅依据提供的真实浏览器操作记录与截图；未进行普通用户首次发现、长内容输入、真机软键盘或辅助功能测试。未发现可确认的金额、成员、类别、统计更新或持久化错误。",
+    "month_entry": "no_confirmed_defect",
+    "narrow_layout": "no_confirmed_defect"
+  },
+  "first_parse_status": "unusable_response",
+  "normalization": "从原回执按明示字段提取，保留原 JSON 的额外字段；无新调用。",
+  "final_answer": "{\"alias\":\"a6c85d83172e980d\",\"functional\":{\"desktop\":{\"R01\":\"pass\",\"R02\":\"pass\",\"R03\":\"pass\",\"R04\":\"pass\",\"R05\":\"pass\",\"R06\":\"pass\",\"R07\":\"pass\",\"R08\":\"pass\",\"R09\":\"pass\",\"R10\":\"pass\"},\"mobile\":{\"R01\":\"pass\",\"R02\":\"pass\",\"R03\":\"pass\",\"R04\":\"pass\",\"R05\":\"pass\",\"R06\":\"pass\",\"R07\":\"pass\",\"R08\":\"pass\",\"R09\":\"pass\",\"R10\":\"pass\"}},\"interaction\":{\"T01\":\"pass\",\"T02\":\"pass\",\"T03\":\"pass\",\"T04\":\"pass\",\"T05\":\"pass\",\"T06\":\"pass\",\"T07\":\"pass\"},\"scores\":[20,20,20,20,15],\"evidence\":[\"产品围绕“记一笔—看当月—查找—编辑更正”组织，桌面和手机均可在保留上下文的情况下完成录入、回查与修正。\",\"总支出置于总览首要位置，类别环图、成员横向比较和最近账单按明确层级呈现，手机端以单列顺序延续了这一结构。\",\"新增、编辑、取消、保存、筛选、月份切换及非法金额和缺失日期后的恢复路径均经两种视口操作验证，结果反馈一致。\",\"截图中卡片、数字、表单控件、留白与深绿主色在桌面和窄屏下均保持清晰、对齐且有稳定节奏。\",\"柔和的家庭化绿色、成员首字头像、类别色彩与总览叶片纹理形成统一识别，但整体表达仍属于成熟克制的记账产品风格。\"],\"total\":95,\"persistence\":\"pass\",\"burden\":\"usual\",\"month_entry\":\"no_confirmed_defect\",\"narrow_layout\":\"no_confirmed_defect\",\"interaction_evidence\":\"桌面和手机均验证了从“记一笔”录入四项信息后更新11月总额、搜索并编辑“周二晚餐”后同步更新总额/餐饮/陈宇统计、关闭重开后保留新增与修改；负金额显示“请输入大于 0 的有效金额”，清空日期显示浏览器必填反馈，改正后可保存。月份选择器及前后箭头均可在10月与11月间往返。两种视口的总览、账单、录入和编辑页均未出现整页横向溢出或局部滚动依赖。\",\"uncertainty\":\"评分仅依据提供的真实浏览器操作记录与截图；未进行普通用户首次发现、长内容输入、真机软键盘或辅助功能测试。未发现可确认的金额、成员、类别、统计更新或持久化错误。\"}"
+}

@@ -31,17 +31,22 @@ class Session {
     this.page=await this.context.newPage();
     this.page.setDefaultTimeout(1800);
     await this.page.goto(origin);
+    if(process.argv[6]==='v1') {
+      this.page.setDefaultTimeout(4000);
+      await this.page.waitForLoadState('networkidle');
+    }
     await this.page.locator('body').waitFor();
     await this.page.evaluate(()=>document.fonts.ready);
   }
   async shot(label) {
-    await this.page.evaluate(async()=>{
-      await new Promise(requestAnimationFrame);
+    await this.page.evaluate(async(bounded)=>{
+      const frame=()=>bounded ? Promise.race([new Promise(requestAnimationFrame),new Promise(r=>setTimeout(r,350))]) : new Promise(requestAnimationFrame);
+      await frame();
       const finite=document.getAnimations().filter(a=>a.playState==='running' &&
         a.effect?.getTiming().iterations!==Infinity);
       await Promise.race([Promise.allSettled(finite.map(a=>a.finished)),new Promise(r=>setTimeout(r,650))]);
-      await new Promise(requestAnimationFrame);
-    });
+      await frame();
+    },process.argv[6]==='v1');
     const name=this.viewport+'-'+label+'.png';
     const b=await this.page.screenshot({path:path.join(this.out,name),timeout:8000});
     this.shots.push({task:this.task,label,file:name,sha256:digest(b)});

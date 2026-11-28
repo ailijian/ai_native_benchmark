@@ -1,0 +1,163 @@
+{
+  "item": "control-save",
+  "alias": "1e68645f56a2f265",
+  "repeat": 0,
+  "purpose": "qualification",
+  "image_sha256": "8e54dab34d3daaaa77d902ec5527460d22c88ea10d3437ec3dc75896dc7881e5",
+  "screens": [
+    "7162e6d88047c43fc524a65da2ca76894bd2da92f99dd0fc3686a6fb0c16052c",
+    "7162e6d88047c43fc524a65da2ca76894bd2da92f99dd0fc3686a6fb0c16052c",
+    "0c53836d8d63c7ba317deb490c47bad9ea9055b15bd4a42aad0927c1c3516012",
+    "7cc77844151ef57f97f1cd9b9c4066e5188147ca2e139d1e5fe7192ca3ae2ddb",
+    "7162e6d88047c43fc524a65da2ca76894bd2da92f99dd0fc3686a6fb0c16052c",
+    "d14b39a37f6be2997aabb3adbd5ee359b86c6f8c8ebc4764e32d4993fec9e9ab",
+    "2a74edb6da442093edf1e445fadb917487ed9f31a42a4f3aa94c8752770162e0",
+    "464aecc77dd1c8ba3da48029f9695447f50654ca4dee1d81c83cab8625e6d1d4",
+    "2451bca510e1b765c97e8683f56fd592f3937c2f25732041955581e7490f14bd",
+    "65821c79e169044f9fe0e1ed5a3c0f70a51ff3bed93e413433bb2c641a95bef3",
+    "00f9de73377eb673757fffa0f8a26e3405b8a54dc39884ea7ef7c3d1dd8c6f13"
+  ],
+  "screen_files": [
+    "control-save/browser/desktop-overview.png",
+    "control-save/browser/desktop-categories.png",
+    "control-save/browser/desktop-history.png",
+    "control-save/browser/desktop-edit.png",
+    "control-save/browser/desktop-T07-stopped.png",
+    "control-save/browser/mobile-overview.png",
+    "control-save/browser/mobile-entry.png",
+    "control-save/browser/mobile-history.png",
+    "control-save/browser/mobile-edit.png",
+    "control-save/browser/mobile-members.png",
+    "control-save/browser/mobile-error.png"
+  ],
+  "request_sha256": "ccaad63b6f18cc6d932fbc68f7da933b599cbaf3e2d2f824d46ed066318374e2",
+  "key": "4356dc219f8ce1a3638facf6852d54f9d623598ac1ba855b93e0f2547422638b",
+  "judge": {
+    "model": "gpt-5.6-terra",
+    "cli": "0.171.0-alpha.13.2",
+    "effort": "medium",
+    "limit_seconds": 200
+  },
+  "protocol": "33ca27009464dc4d9027295b2129f1f862b661d4950164d8593de1ad24acaffc",
+  "status": "scored",
+  "seconds": 32.905,
+  "client_model": "gpt-5.6-terra",
+  "client_effort": "medium",
+  "client_cli": "0.171.0-alpha.13.2",
+  "usage": {
+    "input_tokens": 31014,
+    "cached_input_tokens": 7936,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 937,
+    "reasoning_output_tokens": 286,
+    "total_tokens": 31951
+  },
+  "tool_calls": 0,
+  "session_sha256": "a321d023582232416d494ce3b3ad7a214a817097b30263ddc53156882c3d99af",
+  "started": "2026-11-28T06:07:02.569+00:00",
+  "ended": "2026-11-28T06:07:35.406+00:00",
+  "attachment_sha256": [
+    "7162e6d88047c43fc524a65da2ca76894bd2da92f99dd0fc3686a6fb0c16052c",
+    "7162e6d88047c43fc524a65da2ca76894bd2da92f99dd0fc3686a6fb0c16052c",
+    "0c53836d8d63c7ba317deb490c47bad9ea9055b15bd4a42aad0927c1c3516012",
+    "7cc77844151ef57f97f1cd9b9c4066e5188147ca2e139d1e5fe7192ca3ae2ddb",
+    "7162e6d88047c43fc524a65da2ca76894bd2da92f99dd0fc3686a6fb0c16052c",
+    "d14b39a37f6be2997aabb3adbd5ee359b86c6f8c8ebc4764e32d4993fec9e9ab",
+    "2a74edb6da442093edf1e445fadb917487ed9f31a42a4f3aa94c8752770162e0",
+    "464aecc77dd1c8ba3da48029f9695447f50654ca4dee1d81c83cab8625e6d1d4",
+    "2451bca510e1b765c97e8683f56fd592f3937c2f25732041955581e7490f14bd",
+    "65821c79e169044f9fe0e1ed5a3c0f70a51ff3bed93e413433bb2c641a95bef3",
+    "00f9de73377eb673757fffa0f8a26e3405b8a54dc39884ea7ef7c3d1dd8c6f13"
+  ],
+  "original_dimension_format": {
+    "alias": "1e68645f56a2f265",
+    "functional": {
+      "R01": "pass",
+      "R02": "pass",
+      "R03": "pass",
+      "R04": "pass",
+      "R05": "pass",
+      "R06": "pass",
+      "R07": "pass",
+      "R08": "fail",
+      "R09": "pass",
+      "R10": "pass",
+      "missing": [],
+      "unresolved": [],
+      "major_defects": [
+        "持久化：桌面与手机均在同源同存储关闭重开后回到初始 ¥1,353.90，未保留新增及修改后的应有 ¥1,387.38。"
+      ],
+      "amount_defects": [],
+      "member_defects": [],
+      "category_defects": [],
+      "update_defects": [],
+      "persistence_defects": [
+        "新增记录和编辑金额未跨页面关闭重开保存。"
+      ]
+    },
+    "interaction": {
+      "T01": "pass",
+      "T02": "pass",
+      "T03": "pass",
+      "T04": "pass",
+      "T05": "pass",
+      "T06": "pass",
+      "T07": "fail",
+      "burden": "usual",
+      "interaction_evidence": [
+        "总览在两种视口直接展示11月总额、类别金额和三位成员金额。",
+        "通过“记一笔”可录入金额、日期、类别、成员和备注，保存后可在总览及搜索结果核对。",
+        "账单页支持搜索“周二晚餐”、打开编辑并更正金额，月度、类别、成员及账单金额均同步更新。",
+        "负金额显示“请输入大于 0 的有效金额”，缺失日期触发“请填写此字段。”，更正后均可保存和查回。",
+        "月份下拉及左右箭头均可在10月与11月之间切换并返回。",
+        "关闭重开后，已新增和编辑的数据丢失，直接影响长期家庭记账的可信度。"
+      ],
+      "uncertainty": "已知路径重放不能衡量普通用户首次发现成本、真实移动键盘体验或长期使用负担。"
+    },
+    "persistence": "fail",
+    "month_entry": "no_confirmed_defect",
+    "narrow_layout": "no_confirmed_defect",
+    "scores": [
+      15,
+      15,
+      10,
+      15,
+      15
+    ],
+    "evidence": [
+      "记账、搜索、编辑和月末汇总形成连贯主流程，但关闭重开丢失账单，使产品不能可靠承担持续记账。",
+      "桌面总览将月总额、类别环图和成员对比清晰分层；手机按单列重排，关键数据仍可读取。",
+      "录入、编辑、错误反馈和月份切换均有一致且可见的控件与结果反馈，但保存后的持久化结果不可预测。",
+      "两屏均呈现协调的留白、圆角卡片、柔和配色、清晰的大额数字和规整表单，未见整页横向溢出。",
+      "深绿、米白和低饱和分类色贯穿总览、账单、成员比较和表单，营造出克制温和的家庭账本气质。"
+    ],
+    "total": 70
+  },
+  "score": {
+    "alias": "1e68645f56a2f265",
+    "scores": [
+      15,
+      15,
+      10,
+      15,
+      15
+    ],
+    "total": 70,
+    "evidence": [
+      "记账、搜索、编辑和月末汇总形成连贯主流程，但关闭重开丢失账单，使产品不能可靠承担持续记账。",
+      "桌面总览将月总额、类别环图和成员对比清晰分层；手机按单列重排，关键数据仍可读取。",
+      "录入、编辑、错误反馈和月份切换均有一致且可见的控件与结果反馈，但保存后的持久化结果不可预测。",
+      "两屏均呈现协调的留白、圆角卡片、柔和配色、清晰的大额数字和规整表单，未见整页横向溢出。",
+      "深绿、米白和低饱和分类色贯穿总览、账单、成员比较和表单，营造出克制温和的家庭账本气质。"
+    ],
+    "persistence": "fail",
+    "burden": "usual",
+    "interaction_evidence": "[\"总览在两种视口直接展示11月总额、类别金额和三位成员金额。\", \"通过“记一笔”可录入金额、日期、类别、成员和备注，保存后可在总览及搜索结果核对。\", \"账单页支持搜索“周二晚餐”、打开编辑并更正金额，月度、类别、成员及账单金额均同步更新。\", \"负金额显示“请输入大于 0 的有效金额”，缺失日期触发“请填写此字段。”，更正后均可保存和查回。\", \"月份下拉及左右箭头均可在10月与11月之间切换并返回。\", \"关闭重开后，已新增和编辑的数据丢失，直接影响长期家庭记账的可信度。\"]",
+    "uncertainty": "已知路径重放不能衡量普通用户首次发现成本、真实移动键盘体验或长期使用负担。",
+    "month_entry": "no_confirmed_defect",
+    "narrow_layout": "no_confirmed_defect"
+  },
+  "first_parse_status": "unusable_response",
+  "normalization": "从原回执按明示字段提取，保留原 JSON 的额外字段；无新调用。",
+  "final_answer": "{\"alias\":\"1e68645f56a2f265\",\"functional\":{\"R01\":\"pass\",\"R02\":\"pass\",\"R03\":\"pass\",\"R04\":\"pass\",\"R05\":\"pass\",\"R06\":\"pass\",\"R07\":\"pass\",\"R08\":\"fail\",\"R09\":\"pass\",\"R10\":\"pass\",\"missing\":[],\"unresolved\":[],\"major_defects\":[\"持久化：桌面与手机均在同源同存储关闭重开后回到初始 ¥1,353.90，未保留新增及修改后的应有 ¥1,387.38。\"],\"amount_defects\":[],\"member_defects\":[],\"category_defects\":[],\"update_defects\":[],\"persistence_defects\":[\"新增记录和编辑金额未跨页面关闭重开保存。\"]},\"interaction\":{\"T01\":\"pass\",\"T02\":\"pass\",\"T03\":\"pass\",\"T04\":\"pass\",\"T05\":\"pass\",\"T06\":\"pass\",\"T07\":\"fail\",\"burden\":\"usual\",\"interaction_evidence\":[\"总览在两种视口直接展示11月总额、类别金额和三位成员金额。\",\"通过“记一笔”可录入金额、日期、类别、成员和备注，保存后可在总览及搜索结果核对。\",\"账单页支持搜索“周二晚餐”、打开编辑并更正金额，月度、类别、成员及账单金额均同步更新。\",\"负金额显示“请输入大于 0 的有效金额”，缺失日期触发“请填写此字段。”，更正后均可保存和查回。\",\"月份下拉及左右箭头均可在10月与11月之间切换并返回。\",\"关闭重开后，已新增和编辑的数据丢失，直接影响长期家庭记账的可信度。\"],\"uncertainty\":\"已知路径重放不能衡量普通用户首次发现成本、真实移动键盘体验或长期使用负担。\"},\"persistence\":\"fail\",\"month_entry\":\"no_confirmed_defect\",\"narrow_layout\":\"no_confirmed_defect\",\"scores\":[15,15,10,15,15],\"evidence\":[\"记账、搜索、编辑和月末汇总形成连贯主流程，但关闭重开丢失账单，使产品不能可靠承担持续记账。\",\"桌面总览将月总额、类别环图和成员对比清晰分层；手机按单列重排，关键数据仍可读取。\",\"录入、编辑、错误反馈和月份切换均有一致且可见的控件与结果反馈，但保存后的持久化结果不可预测。\",\"两屏均呈现协调的留白、圆角卡片、柔和配色、清晰的大额数字和规整表单，未见整页横向溢出。\",\"深绿、米白和低饱和分类色贯穿总览、账单、成员比较和表单，营造出克制温和的家庭账本气质。\"],\"total\":70}"
+}

@@ -29,7 +29,7 @@ exports.run=async(s,a,freshContext)=>{
   const set=purpose=>{s.purpose=purpose;};
   const task=async(id,fn)=>{set('task');await s.run(id,fn);};
   const inspect=async(fn)=>{const oldPurpose=s.purpose;set('verification');try{return await fn();}finally{set(oldPurpose);}};
-  const reset=async()=>{set('setup');s.context=await freshContext();await s.open();s.log('fresh','打开独立浏览器存储');set('task');};
+  const reset=async()=>{set('setup');const previous=s.context;s.context=await freshContext();await s.open();await previous.close();s.log('fresh','打开独立浏览器存储');set('task');};
   const total=async phase=>s.money(a.total(),expected[phase]['2026-11'].total,'11月总额');
   const state=async(label,target)=>{await inspect(async()=>{audits.push(await layout(s,label,target));await s.shot(label);});};
   const home=()=>a.home();

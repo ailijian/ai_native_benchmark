@@ -4,12 +4,14 @@
     "benchmarks/D01-ledger/v1/protocol.md": "020a4f4985af249f185aef85cabe6128015faf12cb13373083d64c3ae2d6a689",
     "benchmarks/D01-ledger/v1/order.json": "ad764fe50d9b929736546baca83970ccf34d27f88195cbc2249e108fa83aa2ce",
     "judges/D01/v1/request.txt": "907a34661489a3ba26dff99a4e70973ff27e853175c224284890492ea7bbe668",
-    "runners/d01/suite_v1.cjs": "48694dbffc01ca1011cc64609303f601062f65e658a8fd7eef29d43bf0220bce",
+    "runners/d01/suite_v1.cjs": "b793019598b4cdb7fb502723e095b7d70715d66b49d9b1314e7efa112bba8412",
     "runners/d01/packet_v1.py": "5bab197797e3e68feb81d5a69d4360f7fd70a2e15c851240a0d21e280a4b2642",
-    "runners/d01/ratings_v1.py": "dfb8222909ca6f222987781cbb6ee38ca87b03935277d177f5c4e6e782180abe",
-    "runners/d01/browser.cjs": "78d2d407a761f649ed00bcd985534a57dcd228cbba7b1dd64617f6ed8800b506",
+    "runners/d01/ratings_v1.py": "edb9a086b7f4c6057a548f782b13e9496c3ff182132b1cb050971223bc9e582f",
+    "runners/d01/browser.cjs": "bbfdb8c25cca7e7ba61e1bd77ce9242513aad0fa288e6fa7d987dbe062d4e135",
     "runners/d01/recipe.cjs": "735fc9b29924aa2303cf9ff0b0888fbc906d9d0fe1120b9d897d51ed7b53084f",
     "judges/D01/rubric.md": "644451c41f4f55291674af9dfe2246a642a83f724048956ca973f10c664b466f"
   },
-  "browser_pilot_adjustment": "新存储页需重新定位月份按钮；更新重复验收操作归类和原字段纠错，原作品未变更。"
+  "browser_pilot_adjustment": "新存储页需重新定位月份按钮；更新重复验收操作归类和原字段纠错，原作品未变更。",
+  "replay_stability": "等待本地资源完成加载，释放前一独立存储上下文，为后台浏览器帧设置有界等待。仅改变取证执行稳定性。",
+  "receipt_extraction": "结构化判词按原字段原值提取；个别裁判把相同字段放入 interaction 子对象。保留完整最终答案。分项与自报总分不符时分别披露。"
 }

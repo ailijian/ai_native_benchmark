@@ -788,12 +788,57 @@
   "complete": 0,
   "qualification": {
     "C-H": {
-      "usable": 0,
-      "qualified": false
+      "usable": 6,
+      "qualified": false,
+      "checks": {
+        "complete_score_receipts": true,
+        "original_persists": true,
+        "lost_save": true,
+        "burden": false,
+        "interaction_penalty": true,
+        "month": true,
+        "narrow": true,
+        "repeat": true
+      },
+      "arithmetic_exceptions": [],
+      "repeat_total_gap": 0,
+      "repeat_dimension_gaps": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
     },
     "C-T": {
-      "usable": 0,
-      "qualified": false
+      "usable": 5,
+      "qualified": false,
+      "checks": {
+        "complete_score_receipts": false,
+        "original_persists": true,
+        "lost_save": true,
+        "burden": true,
+        "interaction_penalty": true,
+        "month": true,
+        "narrow": true,
+        "repeat": true
+      },
+      "arithmetic_exceptions": [
+        {
+          "item": "cal-004",
+          "repeat": 0,
+          "reported_total": 85,
+          "sum_of_dimensions": 90
+        }
+      ],
+      "repeat_total_gap": 0,
+      "repeat_dimension_gaps": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
     }
   }
 }

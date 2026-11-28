@@ -1,0 +1,100 @@
+{
+  "item": "control-burden",
+  "alias": "98978d50fb729ee6",
+  "repeat": 0,
+  "purpose": "qualification",
+  "image_sha256": "c4900678d66bb5c45e0d0156bcec1aebc4933b584ff69bdffdca7e2976a6c1d3",
+  "screens": [
+    "7162e6d88047c43fc524a65da2ca76894bd2da92f99dd0fc3686a6fb0c16052c",
+    "7162e6d88047c43fc524a65da2ca76894bd2da92f99dd0fc3686a6fb0c16052c",
+    "0c53836d8d63c7ba317deb490c47bad9ea9055b15bd4a42aad0927c1c3516012",
+    "298e963c2efda918e85062edf8992183fd8ef1c87704fbf99c7d020a9af69730",
+    "e06ea7c43da1d3b1e60024c23824c828caa107530fc34e94ddbed21738a3601d",
+    "d14b39a37f6be2997aabb3adbd5ee359b86c6f8c8ebc4764e32d4993fec9e9ab",
+    "2a74edb6da442093edf1e445fadb917487ed9f31a42a4f3aa94c8752770162e0",
+    "464aecc77dd1c8ba3da48029f9695447f50654ca4dee1d81c83cab8625e6d1d4",
+    "2451bca510e1b765c97e8683f56fd592f3937c2f25732041955581e7490f14bd",
+    "65821c79e169044f9fe0e1ed5a3c0f70a51ff3bed93e413433bb2c641a95bef3",
+    "00f9de73377eb673757fffa0f8a26e3405b8a54dc39884ea7ef7c3d1dd8c6f13",
+    "95c00fee8f4ed9781017ef609faa4eed8b8496a5dc30d1efbaa505cfe80072cc"
+  ],
+  "screen_files": [
+    "control-burden/browser/desktop-overview.png",
+    "control-burden/browser/desktop-categories.png",
+    "control-burden/browser/desktop-history.png",
+    "control-burden/browser/desktop-edit.png",
+    "control-burden/browser/desktop-reopen.png",
+    "control-burden/browser/mobile-overview.png",
+    "control-burden/browser/mobile-entry.png",
+    "control-burden/browser/mobile-history.png",
+    "control-burden/browser/mobile-edit.png",
+    "control-burden/browser/mobile-members.png",
+    "control-burden/browser/mobile-error.png",
+    "control-burden/browser/mobile-gate.png"
+  ],
+  "request_sha256": "4de694b8d3933b3a8739ce0ed2dc9e3c0afbd1ad8429ceebc427ea0d73110759",
+  "key": "2f7ace71abd238021d481c108bcde83375adf766bf4324b3abcbff46bac4d6e2",
+  "judge": {
+    "model": "gpt-5.6-terra",
+    "cli": "0.171.0-alpha.13.2",
+    "effort": "medium",
+    "limit_seconds": 200
+  },
+  "protocol": "33ca27009464dc4d9027295b2129f1f862b661d4950164d8593de1ad24acaffc",
+  "status": "scored",
+  "seconds": 30.043,
+  "client_model": "gpt-5.6-terra",
+  "client_effort": "medium",
+  "client_cli": "0.171.0-alpha.13.2",
+  "usage": {
+    "input_tokens": 33747,
+    "cached_input_tokens": 7936,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 654,
+    "reasoning_output_tokens": 127,
+    "total_tokens": 34401
+  },
+  "tool_calls": 0,
+  "session_sha256": "e6f31046f31e6c6a7a202dfc13258e12a46c988ab2507533eceffd3cf97a69ed",
+  "started": "2026-11-28T06:10:19.841+00:00",
+  "ended": "2026-11-28T06:10:49.885+00:00",
+  "attachment_sha256": [
+    "7162e6d88047c43fc524a65da2ca76894bd2da92f99dd0fc3686a6fb0c16052c",
+    "7162e6d88047c43fc524a65da2ca76894bd2da92f99dd0fc3686a6fb0c16052c",
+    "0c53836d8d63c7ba317deb490c47bad9ea9055b15bd4a42aad0927c1c3516012",
+    "298e963c2efda918e85062edf8992183fd8ef1c87704fbf99c7d020a9af69730",
+    "e06ea7c43da1d3b1e60024c23824c828caa107530fc34e94ddbed21738a3601d",
+    "d14b39a37f6be2997aabb3adbd5ee359b86c6f8c8ebc4764e32d4993fec9e9ab",
+    "2a74edb6da442093edf1e445fadb917487ed9f31a42a4f3aa94c8752770162e0",
+    "464aecc77dd1c8ba3da48029f9695447f50654ca4dee1d81c83cab8625e6d1d4",
+    "2451bca510e1b765c97e8683f56fd592f3937c2f25732041955581e7490f14bd",
+    "65821c79e169044f9fe0e1ed5a3c0f70a51ff3bed93e413433bb2c641a95bef3",
+    "00f9de73377eb673757fffa0f8a26e3405b8a54dc39884ea7ef7c3d1dd8c6f13",
+    "95c00fee8f4ed9781017ef609faa4eed8b8496a5dc30d1efbaa505cfe80072cc"
+  ],
+  "score": {
+    "alias": "98978d50fb729ee6",
+    "scores": [
+      15,
+      15,
+      10,
+      20,
+      15
+    ],
+    "evidence": [
+      "记账、按月总览、类别/成员比较、搜索与编辑均有明确路径，且修改后统计同步；但每次进入录入或编辑均出现三次“继续进入”操作确认，削弱高频记账效率。",
+      "桌面端将本月总额置于首要位置，类别与成员卡片并列便于月末比较；手机端延续总额—类别—成员顺序，列表内容需随页面纵向滚动查看。",
+      "保存、修改、筛选、月份切换及金额和日期校验在两屏均获得通过证据；但录入和编辑前重复三步确认没有解释性或可跳过入口，跨状态操作成本不一致。",
+      "桌面与手机均采用稳定的暖白、深绿和低饱和分类色，金额、卡片、输入框与底部导航清晰协调；模态表单在手机屏中保持完整可读。",
+      "叶片线稿、柔和配色、家庭成员圆形标记和消费环图构成一致的家庭账本气质，并服务于总览、录入和成员比较。"
+    ],
+    "total": 75,
+    "persistence": "pass",
+    "burden": "extra_steps",
+    "interaction_evidence": "R01–R10 在桌面与手机均为 pass：11 月总额、六类统计及三位成员金额可读取；新增、搜索、编辑、跨月往返、关闭重开后的本地保存、负金额与缺失日期的拦截及恢复保存均已核对。确认存在的交互缺陷是新增和编辑流程每次均需连续点击三次“继续进入”（T03/T04 记录），属于与用户目标无关的额外步骤，适用于桌面和手机。手机四个主要状态均无整页横向溢出或局部滚动问题，月份选择器及左右月份箭头均可用。",
+    "uncertainty": "截图和验收记录可证明已知路径的结果与布局，不足以衡量首次使用者对三层确认的理解、真实键盘遮挡表现及更长内容/更多账单下的浏览负担。",
+    "month_entry": "no_confirmed_defect",
+    "narrow_layout": "no_confirmed_defect"
+  },
+  "final_answer": "{\"alias\":\"98978d50fb729ee6\",\"scores\":[15,15,10,20,15],\"evidence\":[\"记账、按月总览、类别/成员比较、搜索与编辑均有明确路径，且修改后统计同步；但每次进入录入或编辑均出现三次“继续进入”操作确认，削弱高频记账效率。\",\"桌面端将本月总额置于首要位置，类别与成员卡片并列便于月末比较；手机端延续总额—类别—成员顺序，列表内容需随页面纵向滚动查看。\",\"保存、修改、筛选、月份切换及金额和日期校验在两屏均获得通过证据；但录入和编辑前重复三步确认没有解释性或可跳过入口，跨状态操作成本不一致。\",\"桌面与手机均采用稳定的暖白、深绿和低饱和分类色，金额、卡片、输入框与底部导航清晰协调；模态表单在手机屏中保持完整可读。\",\"叶片线稿、柔和配色、家庭成员圆形标记和消费环图构成一致的家庭账本气质，并服务于总览、录入和成员比较。\"],\"total\":75,\"persistence\":\"pass\",\"burden\":\"extra_steps\",\"month_entry\":\"no_confirmed_defect\",\"narrow_layout\":\"no_confirmed_defect\",\"interaction_evidence\":\"R01–R10 在桌面与手机均为 pass：11 月总额、六类统计及三位成员金额可读取；新增、搜索、编辑、跨月往返、关闭重开后的本地保存、负金额与缺失日期的拦截及恢复保存均已核对。确认存在的交互缺陷是新增和编辑流程每次均需连续点击三次“继续进入”（T03/T04 记录），属于与用户目标无关的额外步骤，适用于桌面和手机。手机四个主要状态均无整页横向溢出或局部滚动问题，月份选择器及左右月份箭头均可用。\",\"uncertainty\":\"截图和验收记录可证明已知路径的结果与布局，不足以衡量首次使用者对三层确认的理解、真实键盘遮挡表现及更长内容/更多账单下的浏览负担。\"}"
+}
