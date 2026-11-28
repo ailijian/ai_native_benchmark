@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7f6f2">
+  <title>一屋账 · 家庭记账本</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="一屋账首页">
+        <span class="brand-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V20H4v-9.5Z"/><path d="M9 20v-6h6v6"/></svg></span>
+        <span><strong>一屋账</strong><small>家的每一笔，都明白</small></span>
+      </a>
+      <nav aria-label="主导航">
+        <button class="nav-item active" data-view="overview"><span class="nav-icon">⌂</span>本月概览</button>
+        <button class="nav-item" data-view="bills"><span class="nav-icon">≡</span>全部账单</button>
+      </nav>
+      <div class="sidebar-tip">
+        <span>💡</span>
+        <p><strong>记账小提示</strong>随手记一笔，月底更轻松。</p>
+      </div>
+      <div class="family-card">
+        <span class="avatar avatar-green">家</span>
+        <span><strong>我们家</strong><small>3 位家庭成员</small></span>
+      </div>
+    </aside>
+
+    <main>
+      <header class="topbar">
+        <div>
+          <p class="eyebrow" id="eyebrow">家庭账本</p>
+          <h1 id="page-title">本月概览</h1>
+        </div>
+        <button class="primary-button" id="add-expense"><span>＋</span> 记一笔</button>
+      </header>
+
+      <section id="overview-view" class="view active-view">
+        <div class="month-row">
+          <div class="month-switcher">
+            <button id="prev-month" aria-label="上个月">‹</button>
+            <button id="month-picker" class="month-label" aria-label="选择月份"><span id="month-label"></span><span class="chevron">⌄</span></button>
+            <button id="next-month" aria-label="下个月">›</button>
+          </div>
+          <p class="month-note" id="month-note"></p>
+        </div>
+
+        <section class="hero-card">
+          <div class="hero-main">
+            <p>本月家庭支出</p>
+            <h2 id="month-total">¥0.00</h2>
+            <div class="hero-meta"><span id="expense-count">共 0 笔</span><span class="dot"></span><span id="daily-average">日均 ¥0.00</span></div>
+          </div>
+          <div class="hero-decoration" aria-hidden="true">
+            <svg viewBox="0 0 210 120"><path d="M18 100C38 69 59 79 79 51s42-5 57-21 31-8 51-21"/><circle cx="18" cy="100" r="3"/><circle cx="79" cy="51" r="3"/><circle cx="136" cy="30" r="3"/><circle cx="187" cy="9" r="3"/></svg>
+          </div>
+        </section>
+
+        <div class="dashboard-grid">
+          <section class="card category-card">
+            <div class="card-heading"><div><h3>钱花在哪儿了</h3><p>按支出类别统计</p></div><span class="soft-badge" id="category-count">0 个类别</span></div>
+            <div id="category-list" class="category-list"></div>
+          </section>
+
+          <section class="card member-card">
+            <div class="card-heading"><div><h3>家庭成员支出</h3><p>看看每个人花了多少</p></div></div>
+            <div id="member-list" class="member-list"></div>
+          </section>
+        </div>
+
+        <section class="card recent-card">
+          <div class="card-heading"><div><h3>最近账单</h3><p>本月最新的支出记录</p></div><button class="text-button" id="view-all">查看全部 <span>→</span></button></div>
+          <div id="recent-list" class="bill-list"></div>
+        </section>
+      </section>
+
+      <section id="bills-view" class="view">
+        <div class="bills-toolbar card">
+          <label class="search-box"><span>⌕</span><input id="search-input" type="search" placeholder="搜索备注、成员或类别"></label>
+          <label class="filter-select"><span>月份</span><select id="filter-month"></select></label>
+          <label class="filter-select"><span>成员</span><select id="filter-member"><option value="">全部成员</option></select></label>
+          <label class="filter-select"><span>类别</span><select id="filter-category"><option value="">全部类别</option></select></label>
+          <button class="ghost-button" id="clear-filters">重置</button>
+        </div>
+        <div class="list-summary"><strong id="result-count">0 笔账单</strong><span id="result-total">合计 ¥0.00</span></div>
+        <section class="card all-bills-card"><div id="all-bills-list" class="bill-list"></div></section>
+      </section>
+    </main>
+  </div>
+
+  <nav class="mobile-nav" aria-label="手机导航">
+    <button class="active" data-view="overview"><span>⌂</span>概览</button>
+    <button class="mobile-add" id="mobile-add" aria-label="记一笔"><span>＋</span></button>
+    <button data-view="bills"><span>≡</span>账单</button>
+  </nav>
+
+  <div class="modal-backdrop" id="expense-modal" hidden>
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-header"><div><p class="eyebrow">家庭支出</p><h2 id="modal-title">记一笔</h2></div><button class="icon-button" id="close-modal" aria-label="关闭">×</button></div>
+      <form id="expense-form" novalidate>
+        <input type="hidden" id="edit-id">
+        <label class="amount-field"><span>金额</span><div><b>¥</b><input id="amount" inputmode="decimal" autocomplete="off" placeholder="0.00" aria-describedby="amount-error"></div><small class="field-error" id="amount-error"></small></label>
+        <div class="form-row">
+          <label>日期<input id="expense-date" type="date" required></label>
+          <label>谁花的<select id="expense-member" required></select></label>
+        </div>
+        <fieldset><legend>花在哪儿</legend><div id="category-options" class="category-options"></div><small class="field-error" id="category-error"></small></fieldset>
+        <label>备注 <span class="optional">选填</span><input id="expense-note" maxlength="30" placeholder="例如：家庭买菜"></label>
+        <div class="form-actions"><button type="button" class="danger-button" id="delete-expense" hidden>删除账单</button><span class="action-spacer"></span><button type="button" class="secondary-button" id="cancel-modal">取消</button><button type="submit" class="primary-button">保存账单</button></div>
+      </form>
+    </section>
+  </div>
+
+  <div class="month-popover" id="month-popover" hidden></div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f7f4ee" />
+    <meta name="description" content="一家人的轻量家庭记账本" />
+    <title>合记 · 家庭记账本</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <svg class="svg-sprite" aria-hidden="true">
+      <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5v8a1 1 0 0 1-1 1h-5.5v-6h-5v6H4a1 1 0 0 1-1-1z"/></symbol>
+      <symbol id="i-list" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+      <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></symbol>
+      <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+      <symbol id="i-edit" viewBox="0 0 24 24"><path d="m14.5 5.5 4 4M5 19l2.3-5.5L16 4.8a1.4 1.4 0 0 1 2 0l1.2 1.2a1.4 1.4 0 0 1 0 2l-8.7 8.7zM5 19h14"/></symbol>
+      <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18"/></symbol>
+      <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M4 7.5h15a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-13a2 2 0 0 1 2-2h12v4"/><path d="M16 13h5"/></symbol>
+      <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 3h6l1 4H8zM7 7l1 14h8l1-14M10 11v6M14 11v6"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M14 7l5 5-5 5"/></symbol>
+    </svg>
+
+    <div class="app-shell">
+      <aside class="sidebar">
+        <a class="brand" href="#overview" aria-label="合记首页">
+          <span class="brand-mark">合</span>
+          <span><b>合记</b><small>一家人的账本</small></span>
+        </a>
+        <nav class="side-nav" aria-label="主要导航">
+          <button class="nav-item active" data-view="overview"><svg><use href="#i-home"/></svg><span>本月概览</span></button>
+          <button class="nav-item" data-view="records"><svg><use href="#i-list"/></svg><span>收支明细</span></button>
+        </nav>
+        <button class="add-button" data-open-entry><svg><use href="#i-plus"/></svg><span>记一笔</span></button>
+        <div class="family-card">
+          <div class="avatar-stack" id="sidebarAvatars"></div>
+          <div><b>我们的家</b><span id="sidebarFamilyMeta">3 位成员</span></div>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <section class="view active" id="overviewView">
+          <header class="page-header">
+            <div><p class="eyebrow" id="greeting">晚上好</p><h1>这个月，家里花得怎么样？</h1></div>
+            <label class="month-picker"><svg><use href="#i-calendar"/></svg><input id="overviewMonth" type="month" aria-label="选择月份" /></label>
+          </header>
+
+          <section class="summary-card">
+            <div class="summary-main">
+              <span>本月总支出</span>
+              <strong id="monthTotal">¥0.00</strong>
+              <div class="summary-note" id="monthComparison"></div>
+            </div>
+            <div class="summary-side">
+              <div><span>共记了</span><b id="monthCount">0 笔</b></div>
+              <div><span>日均支出</span><b id="dailyAverage">¥0.00</b></div>
+            </div>
+            <span class="summary-decoration" aria-hidden="true"></span>
+          </section>
+
+          <div class="dashboard-grid">
+            <section class="panel category-panel">
+              <div class="panel-heading"><div><p class="eyebrow">钱花去哪了</p><h2>支出分类</h2></div></div>
+              <div class="category-layout">
+                <div class="donut-wrap"><div class="donut" id="categoryDonut"><div><span>最高支出</span><b id="topCategory">—</b></div></div></div>
+                <div class="rank-list" id="categoryRank"></div>
+              </div>
+            </section>
+
+            <section class="panel member-panel">
+              <div class="panel-heading"><div><p class="eyebrow">谁花了多少</p><h2>家庭成员</h2></div></div>
+              <div class="member-list" id="memberList"></div>
+            </section>
+          </div>
+
+          <section class="panel recent-panel">
+            <div class="panel-heading">
+              <div><p class="eyebrow">最近记录</p><h2>最新账单</h2></div>
+              <button class="text-button" data-view="records">查看全部 <svg><use href="#i-arrow"/></svg></button>
+            </div>
+            <div class="expense-list" id="recentList"></div>
+          </section>
+        </section>
+
+        <section class="view" id="recordsView">
+          <header class="page-header records-header">
+            <div><p class="eyebrow">每一笔都清楚</p><h1>收支明细</h1></div>
+            <button class="primary-button" data-open-entry><svg><use href="#i-plus"/></svg>记一笔</button>
+          </header>
+          <div class="records-toolbar">
+            <label class="search-box"><svg><use href="#i-search"/></svg><input id="recordSearch" type="search" placeholder="搜索备注、成员或分类" autocomplete="off" /></label>
+            <div class="filters">
+              <select id="recordMonth" aria-label="按月份筛选"></select>
+              <select id="recordMember" aria-label="按成员筛选"></select>
+              <select id="recordCategory" aria-label="按分类筛选"></select>
+            </div>
+          </div>
+          <div class="results-summary"><span id="resultLabel">全部账单</span><strong id="resultTotal">¥0.00</strong></div>
+          <div id="recordsList" class="grouped-list"></div>
+        </section>
+      </main>
+
+      <nav class="mobile-nav" aria-label="移动端导航">
+        <button class="mobile-nav-item active" data-view="overview"><svg><use href="#i-home"/></svg><span>本月</span></button>
+        <button class="mobile-add" data-open-entry aria-label="记一笔"><svg><use href="#i-plus"/></svg></button>
+        <button class="mobile-nav-item" data-view="records"><svg><use href="#i-list"/></svg><span>明细</span></button>
+      </nav>
+    </div>
+
+    <dialog id="entryDialog" class="entry-dialog">
+      <form id="expenseForm" novalidate>
+        <div class="dialog-header">
+          <div><p class="eyebrow" id="dialogEyebrow">添加支出</p><h2 id="dialogTitle">记一笔</h2></div>
+          <button type="button" class="icon-button" data-close-dialog aria-label="关闭"><svg><use href="#i-close"/></svg></button>
+        </div>
+        <input type="hidden" id="expenseId" />
+        <div class="amount-field">
+          <span>¥</span><input id="expenseAmount" type="text" inputmode="decimal" placeholder="0.00" aria-label="支出金额" autocomplete="off" maxlength="12" />
+          <small class="field-error" id="amountError"></small>
+        </div>
+        <fieldset class="category-field"><legend>花在了哪里</legend><div class="category-options" id="categoryOptions"></div><small class="field-error" id="categoryError"></small></fieldset>
+        <div class="form-grid">
+          <label><span>谁花的</span><select id="expenseMember"></select><small class="field-error" id="memberError"></small></label>
+          <label><span>哪一天</span><input id="expenseDate" type="date" /><small class="field-error" id="dateError"></small></label>
+        </div>
+        <label class="note-field"><span>备注 <em>选填</em></span><input id="expenseNote" type="text" placeholder="例如：周末聚餐" maxlength="40" /></label>
+        <div class="dialog-actions">
+          <button type="button" id="deleteExpense" class="danger-button hidden"><svg><use href="#i-trash"/></svg>删除</button>
+          <span></span>
+          <button type="button" class="secondary-button" data-close-dialog>取消</button>
+          <button type="submit" class="primary-button" id="saveExpense">保存账单</button>
+        </div>
+      </form>
+    </dialog>
+
+    <dialog id="confirmDialog" class="confirm-dialog">
+      <div class="confirm-icon"><svg><use href="#i-trash"/></svg></div>
+      <h2>删除这笔账单？</h2><p>删除后将无法恢复，本月统计也会同步更新。</p>
+      <div><button class="secondary-button" id="cancelDelete">先保留</button><button class="confirm-delete" id="confirmDelete">确认删除</button></div>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"><span>✓</span><p></p></div>
+    <script src="app.js"></script>
+  </body>
+</html>

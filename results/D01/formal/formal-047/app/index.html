@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#223c32"><title>小满 · 家庭记账本</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+<aside class="sidebar">
+  <a class="brand" href="#overview"><span class="brand-mark" data-icon="sprout"></span><span>小满<span class="brand-sub">把日子，记得刚刚好</span></span></a>
+  <div class="household"><span class="house-icon" data-icon="home"></span><div>我们的小家<small>一起生活，一起记录</small></div><span class="house-dot"></span></div>
+  <div class="nav-label">我的账本</div>
+  <nav><button class="nav-item active" data-page="overview"><span data-icon="grid"></span>月度总览<span class="nav-dot"></span></button><button class="nav-item" data-page="bills"><span data-icon="receipt"></span>全部账单</button></nav>
+  <div class="sidebar-bottom"><div class="little-plant" aria-hidden="true">✳</div><p>每一笔小记录<br>都是认真生活的痕迹。</p><div class="local-status"><i></i> 数据保存在此浏览器</div></div>
+</aside>
+<div class="workspace">
+<header class="topbar"><div class="breadcrumb">我们的小家 <span>/</span> <b id="breadcrumb-page">月度总览</b></div><div class="header-right"><span class="today">2026 年 11 月 28 日 · 星期六</span><span class="profile" title="我们的小家">家</span></div></header>
+<main>
+  <section class="page-heading"><div><div class="eyebrow">A LITTLE RECORD, A FULLER LIFE</div><h1 id="page-title">日子有数，心里有底<span class="heading-dot">。</span></h1><p id="page-subtitle">把生活的点滴记下来，看看这个月的小日子。</p></div><button class="primary add-button"><span data-icon="plus"></span>记一笔</button></section>
+  <div class="period-row"><div class="month-control"><button id="prev-month" class="icon-button" aria-label="上个月" data-icon="left"></button><label class="month-label"><span data-icon="calendar"></span><input type="month" id="month-picker" aria-label="选择统计月份" value="2026-11"></label><button id="next-month" class="icon-button" aria-label="下个月" data-icon="right"></button></div><span class="period-note"><i></i><span id="period-note">一家人的花销，一目了然</span></span></div>
+  <section id="overview-view">
+    <div class="stats-grid">
+      <article class="stat-card total-card"><div class="stat-label">本月总支出<span class="stat-symbol" data-icon="wallet"></span></div><div class="total-value"><span>¥</span><strong id="total">0.00</strong></div><div class="total-footer"><span id="comparison"></span><span>较上月</span></div><div class="card-rings" aria-hidden="true"></div></article>
+      <article class="stat-card"><div class="stat-label">记账笔数<span class="stat-symbol light" data-icon="receipt"></span></div><div class="stat-value"><strong id="count">0</strong><span>笔</span></div><div class="stat-caption">认真记下每一份生活</div></article>
+      <article class="stat-card"><div class="stat-label">日均支出<span class="stat-symbol light" data-icon="calendar"></span></div><div class="stat-value"><span class="currency">¥</span><strong id="daily">0.00</strong></div><div class="stat-caption" id="daily-note"></div></article>
+      <article class="stat-card"><div class="stat-label">最大支出类别<span class="stat-symbol light" data-icon="chart"></span></div><div class="stat-value"><strong id="top-category">—</strong><span class="category-percent" id="top-percent"></span></div><div class="stat-caption" id="top-note"></div></article>
+    </div>
+    <div class="analysis-grid">
+      <section class="panel categories-panel"><div class="panel-heading"><div><h2>钱都花在哪儿了<span class="title-dot"></span></h2><p>每一份花销，都有生活的模样</p></div><span class="small-tag">支出分类</span></div><div class="category-content"><div class="donut-wrap"><div class="donut" id="donut"><div class="donut-center"><small>本月支出</small><strong id="donut-total"></strong><span id="category-count"></span></div></div></div><div id="category-legend" class="category-legend"></div></div><div class="insight"><span data-icon="sparkles"></span><span id="insight-text"></span></div></section>
+      <section class="panel members-panel"><div class="panel-heading"><div><h2>家人的支出</h2><p>一起把小家的账，理得明明白白</p></div><span class="soft-icon" data-icon="users"></span></div><div id="member-list" class="member-list"></div><div class="member-foot"><span data-icon="heart"></span>每个人的小日常，汇成我们的大生活</div></section>
+    </div>
+  </section>
+  <section class="panel transactions"><div class="panel-heading transaction-heading"><div><h2 id="transactions-title">最近账单</h2><p id="transactions-subtitle">生活的每一笔，都在这里</p></div><button class="text-button" id="all-bills">查看全部账单 <span data-icon="right"></span></button></div>
+    <div id="filters" class="filters" hidden><label class="search-field"><span data-icon="search"></span><input id="search" placeholder="搜索备注、成员或类别" aria-label="搜索账单"></label><select id="filter-member" aria-label="筛选成员"></select><select id="filter-category" aria-label="筛选类别"></select><label class="all-months"><input type="checkbox" id="all-months"> 所有月份</label><button class="text-button" id="reset-filters">重置</button></div>
+    <div class="table-wrap"><table><thead><tr><th>账单 / 类别</th><th>成员</th><th>日期</th><th class="amount-cell">支出金额</th><th class="action-cell">操作</th></tr></thead><tbody id="bill-list"></tbody></table></div><div id="empty-state" class="empty-state" hidden><span data-icon="receipt"></span><h3>这里还没有账单</h3><p>记下第一笔，让生活慢慢清晰起来。</p></div><div class="table-footer"><span id="table-summary"></span><span id="table-hint">点击修改，轻松更正每一笔</span></div>
+  </section>
+  <footer class="page-footer"><span class="footer-logo" data-icon="sprout"></span> 小满 · 让每一笔，都有着落 <span class="footer-right">平凡日常，也值得好好记录</span></footer>
+</main></div>
+<dialog id="expense-dialog"><form id="expense-form" novalidate><div class="modal-heading"><div><span class="eyebrow">LITTLE THINGS MATTER</span><h2 id="dialog-title">记下生活的一笔</h2></div><button type="button" class="icon-button close-dialog" data-icon="close" aria-label="关闭"></button></div><p class="modal-intro">一笔小记录，让家的花销更清楚。</p><label class="field-label" for="amount">支出金额 <span>*</span></label><div class="amount-input"><span>¥</span><input id="amount" name="amount" inputmode="decimal" placeholder="0.00" autocomplete="off" required aria-describedby="form-error"></div><div class="form-grid"><label>日期 <span>*</span><input type="date" id="date" required></label><label>家庭成员 <span>*</span><select id="member" required></select></label></div><fieldset><legend>支出类别 <span>*</span></legend><div id="category-choices" class="category-choices"></div></fieldset><label class="note-label" for="note">备注 <small>选填</small></label><input id="note" placeholder="这笔钱花在了哪里？" maxlength="100"><p id="form-error" class="form-error" role="alert"></p><div class="modal-footer"><button type="button" class="secondary close-dialog">取消</button><button class="primary" type="submit"><span data-icon="check"></span>保存账单</button></div></form></dialog>
+<div id="toast" class="toast" role="status" hidden></div><div id="load-error" class="load-error" hidden role="alert"></div>
+<script type="application/json" id="initial-data">
+{
+  "business_date": "2026-11-28",
+  "currency": "CNY",
+  "members": [
+    "林岚",
+    "陈宇",
+    "小禾"
+  ],
+  "categories": [
+    "餐饮",
+    "日用",
+    "交通",
+    "教育",
+    "健康",
+    "居住"
+  ],
+  "expenses": [
+    {
+      "id": "E001",
+      "date": "2026-10-02",
+      "member": "林岚",
+      "category": "餐饮",
+      "amount_fen": 3250,
+      "note": "早餐"
+    },
+    {
+      "id": "E002",
+      "date": "2026-10-04",
+      "member": "陈宇",
+      "category": "日用",
+      "amount_fen": 8620,
+      "note": "家庭日用品"
+    },
+    {
+      "id": "E003",
+      "date": "2026-10-05",
+      "member": "小禾",
+      "category": "交通",
+      "amount_fen": 1200,
+      "note": "公交充值"
+    },
+    {
+      "id": "E004",
+      "date": "2026-10-08",
+      "member": "小禾",
+      "category": "教育",
+      "amount_fen": 18900,
+      "note": "绘画课程"
+    },
+    {
+      "id": "E005",
+      "date": "2026-10-11",
+      "member": "林岚",
+      "category": "健康",
+      "amount_fen": 6850,
+      "note": "门诊"
+    },
+    {
+      "id": "E006",
+      "date": "2026-10-12",
+      "member": "陈宇",
+      "category": "居住",
+      "amount_fen": 21680,
+      "note": "水电费"
+    },
+    {
+      "id": "E007",
+      "date": "2026-10-15",
+      "member": "陈宇",
+      "category": "餐饮",
+      "amount_fen": 14650,
+      "note": "周末聚餐"
+    },
+    {
+      "id": "E008",
+      "date": "2026-10-18",
+      "member": "林岚",
+      "category": "日用",
+      "amount_fen": 4399,
+      "note": "清洁用品"
+    },
+    {
+      "id": "E009",
+      "date": "2026-10-21",
+      "member": "陈宇",
+      "category": "交通",
+      "amount_fen": 5600,
+      "note": "加油"
+    },
+    {
+      "id": "E010",
+      "date": "2026-10-24",
+      "member": "小禾",
+      "category": "教育",
+      "amount_fen": 3580,
+      "note": "练习册"
+    },
+    {
+      "id": "E011",
+      "date": "2026-10-26",
+      "member": "林岚",
+      "category": "餐饮",
+      "amount_fen": 9735,
+      "note": "蔬菜采购"
+    },
+    {
+      "id": "E012",
+      "date": "2026-10-30",
+      "member": "陈宇",
+      "category": "居住",
+      "amount_fen": 12000,
+      "note": "网络费"
+    },
+    {
+      "id": "E013",
+      "date": "2026-11-01",
+      "member": "林岚",
+      "category": "日用",
+      "amount_fen": 5680,
+      "note": "纸巾补货"
+    },
+    {
+      "id": "E014",
+      "date": "2026-11-03",
+      "member": "陈宇",
+      "category": "餐饮",
+      "amount_fen": 4835,
+      "note": "周二晚餐"
+    },
+    {
+      "id": "E015",
+      "date": "2026-11-04",
+      "member": "小禾",
+      "category": "交通",
+      "amount_fen": 1800,
+      "note": "交通卡"
+    },
+    {
+      "id": "E016",
+      "date": "2026-11-06",
+      "member": "林岚",
+      "category": "健康",
+      "amount_fen": 9750,
+      "note": "配药"
+    },
+    {
+      "id": "E017",
+      "date": "2026-11-07",
+      "member": "小禾",
+      "category": "教育",
+      "amount_fen": 26800,
+      "note": "游泳课"
+    },
+    {
+      "id": "E018",
+      "date": "2026-11-10",
+      "member": "陈宇",
+      "category": "居住",
+      "amount_fen": 23860,
+      "note": "水电费"
+    },
+    {
+      "id": "E019",
+      "date": "2026-11-12",
+      "member": "林岚",
+      "category": "餐饮",
+      "amount_fen": 12345,
+      "note": "家庭买菜"
+    },
+    {
+      "id": "E020",
+      "date": "2026-11-15",
+      "member": "陈宇",
+      "category": "交通",
+      "amount_fen": 8800,
+      "note": "加油"
+    },
+    {
+      "id": "E021",
+      "date": "2026-11-18",
+      "member": "小禾",
+      "category": "教育",
+      "amount_fen": 6580,
+      "note": "故事书"
+    },
+    {
+      "id": "E022",
+      "date": "2026-11-20",
+      "member": "林岚",
+      "category": "日用",
+      "amount_fen": 7450,
+      "note": "厨具"
+    },
+    {
+      "id": "E023",
+      "date": "2026-11-23",
+      "member": "陈宇",
+      "category": "餐饮",
+      "amount_fen": 17590,
+      "note": "家庭聚餐"
+    },
+    {
+      "id": "E024",
+      "date": "2026-11-26",
+      "member": "林岚",
+      "category": "居住",
+      "amount_fen": 9900,
+      "note": "物业维修"
+    }
+  ]
+}
+
+</script>
+<script src="app.js" defer></script>
+</body></html>

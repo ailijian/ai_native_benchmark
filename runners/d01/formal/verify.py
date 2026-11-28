@@ -55,6 +55,16 @@ def verify():
             if raw['status']=='scored':
                 verify_native(raw,j,meta)
                 assert raw['score']==score(parse_answer(raw['final_answer']),raw['alias'])
+            elif raw['status']=='unusable_response':
+                assert 'score' not in raw
+                if raw.get('final_answer'):
+                    try:
+                        verify_native(raw,j,meta)
+                        score(parse_answer(raw['final_answer']),raw['alias'])
+                    except ValueError:
+                        pass
+                    else:
+                        raise AssertionError((n,j,'valid response marked unusable'))
             if raw.get('session_sha256'):
                 assert raw['session_sha256'] not in sessions;sessions.add(raw['session_sha256'])
             packets.append(meta);counts['judge_receipts']+=1
