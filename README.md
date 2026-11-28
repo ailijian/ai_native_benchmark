@@ -20,3 +20,5 @@ ANB studies what coding agents deliver under different models and workflows. Bro
 [研究报告与数据](results/V01/summary.md) · [全部试验 CSV](results/V01/index.csv) · [研究原则](docs/method.md) · [自己运行这道题](benchmarks/V01-pelican/README.md) · [裁判与量表](judges/README.md)
 
 仓库已有 [Apache-2.0 LICENSE](LICENSE)。公开的第三方题目来源单独注明，当前仓库未列出独立的数据或作品许可声明。
+
+[六组匿名人工偏好与 AI 双评对照](results/V01/human-preferences.json)

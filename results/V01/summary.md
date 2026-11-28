@@ -4,7 +4,7 @@
 
 正式计划 60 次，已启动 60 次，结束 60 次，取得 55 件预算内有效交付。31 件有效作品已有两份独立评分，2 件触发分歧。校准另计。
 
-55 valid formal deliveries from 60 finished runs. 31 have paired visual scores, including 2 flagged disagreements. One human calibration preference was recorded.
+55 valid formal deliveries from 60 finished runs. 31 have paired visual scores, including 2 flagged disagreements. One human evaluator recorded one calibration preference and six formal pairwise preferences.
 
 [先做匿名人工盲评](blind/README.md) · [校准作品与异常](calibration.md) · [逐次索引](index.csv) · [完整分布与样本波动](statistics.csv)
 
@@ -93,11 +93,26 @@ Qoder 的既有账户在生成和评分中收到 HTTP 403，响应包含定价�
 
 The Qoder service returned HTTP 403 with a pricing response. Remaining Qoder judge requests were stopped. Single-judge observations stay visible, and only paired observations enter the quality comparisons.
 
-每组计划五次，分差仅描述本题这些样本。平台服务耗时包含排队和工具调用，不能兑换成统一费用。每 0.5 秒观察一次 SVG 内容版本，可能漏掉快速连续写入。多次写入不能证明画质提升。评分对部分作品可能集中在高档，已收到一对校准作品的人工偏好。正式抽样的人类意见另行收集。
+每组计划五次，分差仅描述本题这些样本。平台服务耗时包含排队和工具调用，不能兑换成统一费用。每 0.5 秒观察一次 SVG 内容版本，可能漏掉快速连续写入。多次写入不能证明画质提升。评分对部分作品可能集中在高档，已收到一对校准作品的人工偏好。同一位评价者已完成六组正式匿名偏好选择。
 
-These are within-configuration observations from a single drawing task. Platform-specific usage units, small samples and judge disagreement limit inference. One blind calibration preference is available. The formal human ballot remains open.
+These are within-configuration observations from a single drawing task. Platform-specific usage units, small samples and judge disagreement limit inference. The human evaluator also completed six blind formal pairs. Preferences are reported separately.
 
 Mean paired score differences versus N0, in the order L0 then PB1: gpt-6-astra (-2.5, -1.7); gpt-5.6-sol (-2.9, -1.7); Qwen3.8-Max (+1.7, -0.4); Qwen3.8-Flash (+2.5, +3.8). Each estimate uses the available valid, doubly scored works in that cell.
+
+## 正式人工盲评
+
+一位评价者比较了 12 件匿名作品，六组均已投票。未填写单图清晰度或具体视觉问题。
+
+| 组号 | 人类偏好 | 左图 AI 双评均分 | 右图 AI 双评均分 |
+|---:|---|---:|---:|
+| 1 | 右 | 87.5 | — |
+| 2 | 左 | 92.5 | 90.0 |
+| 3 | 右 | — | 95.0 |
+| 4 | 右 | — | 97.5 |
+| 5 | 左 | 90.0 | 95.0 |
+| 6 | 右 | 92.5 | — |
+
+两侧都有双评的两组中，第 2 组人类偏好与 AI 均分较高的一侧一致，第 5 组方向相反。其余四组缺少成对的双评依据。一个人的六个选择不能推断普遍偏好。[原始选票与匿名编号](human-preferences.json)
 
 ## 公开边界核对
 

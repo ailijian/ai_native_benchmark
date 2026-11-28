@@ -1,0 +1,94 @@
+{
+  "phase": "formal",
+  "evaluator": "H01",
+  "recorded_utc": "2026-11-28T04:14:37.837+00:00",
+  "response_verbatim": "1 右、2 左、3 右、4 右、5 左 6 右",
+  "ballot": "blind/README.md",
+  "combined_with_ai_score": false,
+  "responses": [
+    {
+      "pair": 1,
+      "left": "a89997aa97",
+      "right": "b36dd31569",
+      "preference": "right",
+      "left_clear": null,
+      "right_clear": null,
+      "visible_issue": null,
+      "paired_ai_totals": {
+        "left": 87.5,
+        "right": null
+      },
+      "ai_higher_side": null
+    },
+    {
+      "pair": 2,
+      "left": "74b09366c2",
+      "right": "17eb0f4632",
+      "preference": "left",
+      "left_clear": null,
+      "right_clear": null,
+      "visible_issue": null,
+      "paired_ai_totals": {
+        "left": 92.5,
+        "right": 90.0
+      },
+      "ai_higher_side": "left"
+    },
+    {
+      "pair": 3,
+      "left": "29edeb0db6",
+      "right": "786d65e758",
+      "preference": "right",
+      "left_clear": null,
+      "right_clear": null,
+      "visible_issue": null,
+      "paired_ai_totals": {
+        "left": null,
+        "right": 95.0
+      },
+      "ai_higher_side": null
+    },
+    {
+      "pair": 4,
+      "left": "3c516cf431",
+      "right": "03604a1cff",
+      "preference": "right",
+      "left_clear": null,
+      "right_clear": null,
+      "visible_issue": null,
+      "paired_ai_totals": {
+        "left": null,
+        "right": 97.5
+      },
+      "ai_higher_side": null
+    },
+    {
+      "pair": 5,
+      "left": "a5ef05a13b",
+      "right": "d7d5642bb1",
+      "preference": "left",
+      "left_clear": null,
+      "right_clear": null,
+      "visible_issue": null,
+      "paired_ai_totals": {
+        "left": 90.0,
+        "right": 95.0
+      },
+      "ai_higher_side": "right"
+    },
+    {
+      "pair": 6,
+      "left": "ccbc0acdde",
+      "right": "451c210d65",
+      "preference": "right",
+      "left_clear": null,
+      "right_clear": null,
+      "visible_issue": null,
+      "paired_ai_totals": {
+        "left": 92.5,
+        "right": null
+      },
+      "ai_higher_side": null
+    }
+  ]
+}
