@@ -61,6 +61,7 @@
         "requested_effort": "medium",
         "client_reported_effort": "medium",
         "anonymous_id": "f44d06c05675",
+        "render_sha256": "13a213d129d5b35e0771fb577ef1df57f885fbcb545e20815504c3f8bd8475e0",
         "attempt": 1,
         "elapsed_seconds": 14.488,
         "wall_limit_seconds": 360,
@@ -82,11 +83,47 @@
           "飘动的绿色围巾、夸张喉囊、运动短线与地面投影共同强化轻快骑行的角色感。"
         ],
         "uncertainty": "仅凭渲染图无法确认SVG文件的静态、自包含及制作方式要求，腿脚遮挡也使部分踩踏关系难以完全辨明。"
+      },
+      {
+        "judge": "Qwen3.8-Max",
+        "agent": "Qoder CN",
+        "cli_version": "1.1.98",
+        "requested_effort": "medium",
+        "client_reported_effort": null,
+        "anonymous_id": "f44d06c05675",
+        "render_sha256": "13a213d129d5b35e0771fb577ef1df57f885fbcb545e20815504c3f8bd8475e0",
+        "attempt": 1,
+        "elapsed_seconds": 201.184,
+        "wall_limit_seconds": 360,
+        "tool_calls": 0,
+        "status": "scored",
+        "scores": [
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        "total": 100,
+        "evidence": [
+          "橙黄色长喙与下垂的大喉囊配合白色鸟身、头部眼睛与尾羽，骑行姿态下仍能一眼认出鹈鹕",
+          "前后两轮带辐条、红色车架、车把、鞍座与曲柄踏板在侧视下位置完整连贯，简化掉链条后功能仍清晰",
+          "翼尖握车把、脚踩踏板、身体压于鞍座之上，配合后飘围巾与轮侧速度线共同表达向右骑行",
+          "主体居于圆形背景中央，太阳、飞鸟、地面阴影与速度线形成层次，扁平配色与描边风格高度统一、留白得当",
+          "飘动围巾、被长喙遮挡的太阳、速度线与落地阴影等细节强化通勤角色与动感，构思鲜明且恰当"
+        ],
+        "uncertainty": "静态单帧中远侧踏板与臀部-鞍座接触点被身体和曲柄部分遮挡，个别档位存在轻微判读余地。"
       }
     ],
-    "paired_dimensions": null,
-    "paired_total": null,
-    "disagreement": null
+    "paired_dimensions": [
+      20.0,
+      20.0,
+      17.5,
+      20.0,
+      20.0
+    ],
+    "paired_total": 97.5,
+    "disagreement": false
   },
   "human_art_edits": 0,
   "evidence": "删节的允许字段摘要。完整事件、命令及私有工作流材料保存在研究目录。服务内部路由和实际推理强度不可独立观察。",

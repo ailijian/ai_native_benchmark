@@ -52,9 +52,9 @@ run-028,formal,3,C-H,N0,valid_delivery,passed,81.808,95.0,False,run-028/result.j
 run-029,formal,3,C-H,PB1,valid_delivery,passed,96.901,97.5,False,run-029/result.json,run-029/pelican.svg,run-029/render.png
 run-030,formal,3,Q-H,PB1,valid_delivery,passed,301.269,,,run-030/result.json,run-030/pelican.svg,run-030/render.png
 run-031,formal,3,Q-L,PB1,valid_delivery,passed,52.429,92.5,False,run-031/result.json,run-031/pelican.svg,run-031/render.png
-run-032,formal,3,C-L,N0,valid_delivery,passed,103.853,,,run-032/result.json,run-032/pelican.svg,run-032/render.png
+run-032,formal,3,C-L,N0,valid_delivery,passed,103.853,92.5,False,run-032/result.json,run-032/pelican.svg,run-032/render.png
 run-033,formal,3,C-L,L0,valid_delivery,passed,100.261,,,run-033/result.json,run-033/pelican.svg,run-033/render.png
-run-034,formal,3,C-H,L0,valid_delivery,passed,87.298,,,run-034/result.json,run-034/pelican.svg,run-034/render.png
+run-034,formal,3,C-H,L0,valid_delivery,passed,87.298,97.5,False,run-034/result.json,run-034/pelican.svg,run-034/render.png
 run-035,formal,3,Q-L,L0,valid_delivery,passed,45.462,,,run-035/result.json,run-035/pelican.svg,run-035/render.png
 run-036,formal,3,Q-L,N0,valid_delivery,passed,57.236,,,run-036/result.json,run-036/pelican.svg,run-036/render.png
 run-037,formal,4,C-H,L0,valid_delivery,passed,82.746,,,run-037/result.json,run-037/pelican.svg,run-037/render.png

@@ -58,6 +58,7 @@
         "requested_effort": "medium",
         "client_reported_effort": "medium",
         "anonymous_id": "63d5dabf7320",
+        "render_sha256": "6d641443484c12933fe6b34d16b6f82525e26d386b0499f02773cfa70c4e4639",
         "attempt": 1,
         "elapsed_seconds": 14.441,
         "wall_limit_seconds": 360,

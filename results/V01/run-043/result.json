@@ -52,6 +52,36 @@
   "visual": {
     "reviews": [
       {
+        "judge": "gpt-6-astra",
+        "agent": "Codex",
+        "cli_version": "0.171.0-alpha.13.2",
+        "requested_effort": "medium",
+        "client_reported_effort": "medium",
+        "anonymous_id": "eca73d364574",
+        "render_sha256": "c54cee978a7bf5828596b0f6d13761bb054fbcd906fad104ca38789f46520f73",
+        "attempt": 1,
+        "elapsed_seconds": 16.45,
+        "wall_limit_seconds": 360,
+        "tool_calls": 0,
+        "status": "scored",
+        "scores": [
+          20,
+          15,
+          15,
+          20,
+          15
+        ],
+        "total": 85,
+        "evidence": [
+          "白色鸟身、长颈、橙色长喙与宽大的下喉囊组合鲜明，一眼可辨鹈鹕。",
+          "两轮、三角车架、鞍座、把手和曲柄踏板可辨，但链条传动的连接表达较弱。",
+          "鸟身落在鞍座上，翅端伸向把手，双脚对应踏板，骑行关系成立，但握持接触略含糊。",
+          "主体完整居中，浅蓝天空与橙黄鸟喙、红色车架对比协调，云朵和太阳平衡留白。",
+          "喉囊弧线、翅膀羽纹、错开的双腿及后方速度线共同强化角色和行进感。"
+        ],
+        "uncertainty": "仅凭渲染图无法确认SVG是否静态、自包含及其制作方式，局部遮挡也使传动与握持连接难以完全判断。"
+      },
+      {
         "judge": "Qwen3.8-Max",
         "agent": "Qoder CN",
         "cli_version": "1.1.98",

@@ -52,6 +52,36 @@
   "visual": {
     "reviews": [
       {
+        "judge": "gpt-6-astra",
+        "agent": "Codex",
+        "cli_version": "0.171.0-alpha.13.2",
+        "requested_effort": "medium",
+        "client_reported_effort": "medium",
+        "anonymous_id": "3fc1070ce8dc",
+        "render_sha256": "82174fa11eaa88ccbd538891b3420da270ceebbca35a02fc8edd583033afc10e",
+        "attempt": 1,
+        "elapsed_seconds": 14.774,
+        "wall_limit_seconds": 360,
+        "tool_calls": 0,
+        "status": "scored",
+        "scores": [
+          20,
+          15,
+          15,
+          20,
+          15
+        ],
+        "total": 85,
+        "evidence": [
+          "长橙色喙、明显下垂喉囊、白色鸟身与长颈组合，使鹈鹕特征鲜明。",
+          "两轮、三角车架、前叉、把手和曲柄位置清楚，但鞍座被身体遮挡，传动连接较简略。",
+          "身体位于座位上方，前肢伸向把手，两脚分处曲柄附近，骑行关系成立，但脚与踏板的接触略含糊。",
+          "主体完整居中，浅蓝背景、绿色地面与红色车架配色协调，留白和地面阴影形成清楚层次。",
+          "夸张喉囊、橙色蹼足、弯曲车把与车轮辐条增加角色趣味，太阳和云朵呼应轻快场景。"
+        ],
+        "uncertainty": "仅凭渲染图无法确认文件是否为静态自包含 SVG，鞍座及部分踏板连接也因遮挡难以判断。"
+      },
+      {
         "judge": "Qwen3.8-Max",
         "agent": "Qoder CN",
         "cli_version": "1.1.98",

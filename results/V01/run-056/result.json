@@ -55,6 +55,36 @@
   "visual": {
     "reviews": [
       {
+        "judge": "gpt-6-astra",
+        "agent": "Codex",
+        "cli_version": "0.171.0-alpha.13.2",
+        "requested_effort": "medium",
+        "client_reported_effort": "medium",
+        "anonymous_id": "dac5fae618d0",
+        "render_sha256": "f77a06f397765a9b94d0326d1eb274fde1e383ca53579b5d8d89d783dd0f9da8",
+        "attempt": 1,
+        "elapsed_seconds": 15.225,
+        "wall_limit_seconds": 360,
+        "tool_calls": 0,
+        "status": "scored",
+        "scores": [
+          20,
+          20,
+          15,
+          20,
+          20
+        ],
+        "total": 95,
+        "evidence": [
+          "长而宽的黄色喙、下垂喉囊、白色鸟身与弯曲长颈组合鲜明，可直接辨认为鹈鹕。",
+          "双轮、辐条、三角车架、前叉、弯把及曲柄踏板位置连贯，鞍座部分被鸟身遮挡。",
+          "鸟身坐于车架上方，翅膀前伸至把手，脚蹼落在踏板附近；远侧腿脚与踏板的接触稍含糊。",
+          "主体完整居中，圆形浅绿背景衬托轮廓，暖黄与珊瑚红形成焦点，线条和留白统一。",
+          "飘动围巾、翅膀扶把、脚蹼踩踏及喉囊分色共同塑造轻快的拟人骑行形象。"
+        ],
+        "uncertainty": "仅凭渲染图无法核验SVG文件名、静态自包含要求或制作方式，局部遮挡也使远侧踩踏连接难以完全确认。"
+      },
+      {
         "judge": "Qwen3.8-Max",
         "agent": "Qoder CN",
         "cli_version": "1.1.98",

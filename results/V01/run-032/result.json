@@ -61,6 +61,7 @@
         "requested_effort": "medium",
         "client_reported_effort": "medium",
         "anonymous_id": "7f541dd88419",
+        "render_sha256": "280c050a24a44e11cdaea6414f2505af6f99d9a4d69119dfffc8d9a33fdd2d80",
         "attempt": 1,
         "elapsed_seconds": 17.046,
         "wall_limit_seconds": 360,
@@ -82,11 +83,47 @@
           "夸张大喙、弯曲长颈、分层羽翼及海滨骑行场景赋予角色趣味，轮辐和脚部细节丰富表达。"
         ],
         "uncertainty": "仅凭渲染图无法验证 SVG 的静态、自包含及制作方式，遮挡处的鞍座和传动结构也无法确认。"
+      },
+      {
+        "judge": "Qwen3.8-Max",
+        "agent": "Qoder CN",
+        "cli_version": "1.1.98",
+        "requested_effort": "medium",
+        "client_reported_effort": null,
+        "anonymous_id": "7f541dd88419",
+        "render_sha256": "280c050a24a44e11cdaea6414f2505af6f99d9a4d69119dfffc8d9a33fdd2d80",
+        "attempt": 1,
+        "elapsed_seconds": 263.571,
+        "wall_limit_seconds": 360,
+        "tool_calls": 0,
+        "status": "scored",
+        "scores": [
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        "total": 100,
+        "evidence": [
+          "头部配巨大橙色长喙与喉囊弧线、黄圈眼睛与白色鸟身，骑行姿态下仍一眼可辨为鹈鹕",
+          "侧视图中两只辐条轮、青色钻石车架与前叉、被翅握住的把手、黄色链轮及两侧曲柄踏板连贯成立，鞍座被身体遮挡但落座位置明确",
+          "翅尖握把、双脚分踩上下踏板、身体坐于座管上方，腿在车架前形成遮挡，喙与轮向一致朝右，共同表达骑行",
+          "主体居中突出，天空—海—沙三层背景与太阳、云、飞鸟左右呼应，扁平配色与线条统一、层次清楚",
+          "海滨骑行场景构思完整：翅如手握把、双脚踩踏板、辐条与链轮、草丛沙点等细节均服务于角色与动作"
+        ],
+        "uncertainty": "鞍座与链条被骑者遮挡或简化、后轮上方黑色弧线用途不明，个别裁判可能据此将结构或创意档读低一级。"
       }
     ],
-    "paired_dimensions": null,
-    "paired_total": null,
-    "disagreement": null
+    "paired_dimensions": [
+      20.0,
+      17.5,
+      17.5,
+      20.0,
+      17.5
+    ],
+    "paired_total": 92.5,
+    "disagreement": false
   },
   "human_art_edits": 0,
   "evidence": "删节的允许字段摘要。完整事件、命令及私有工作流材料保存在研究目录。服务内部路由和实际推理强度不可独立观察。",

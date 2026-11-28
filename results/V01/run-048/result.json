@@ -55,6 +55,36 @@
   "visual": {
     "reviews": [
       {
+        "judge": "gpt-6-astra",
+        "agent": "Codex",
+        "cli_version": "0.171.0-alpha.13.2",
+        "requested_effort": "medium",
+        "client_reported_effort": "medium",
+        "anonymous_id": "ef024f0de325",
+        "render_sha256": "28f2640af9c2fe6d1cead3af657a57cad43ab8b042e6b7c6541396266435f8cf",
+        "attempt": 1,
+        "elapsed_seconds": 13.749,
+        "wall_limit_seconds": 360,
+        "tool_calls": 0,
+        "status": "scored",
+        "scores": [
+          20,
+          15,
+          15,
+          20,
+          20
+        ],
+        "total": 90,
+        "evidence": [
+          "长而宽的橙色鸟喙、明显下垂的喉囊与白色鸟身组合，鲜明呈现鹈鹕特征。",
+          "双轮、辐条、车架、前叉及把手清楚可见，但鞍座和中央传动连接受到身体与脚部遮挡。",
+          "身体位于车架上方，一侧翅膀伸向车把，双脚分布于曲柄附近，骑行成立但具体踩踏接触略含糊。",
+          "主体完整居中，深色轮廓统一，青蓝海天与橙黄沙地和鸟喙形成协调对比。",
+          "夸张大喙、头顶羽冠、弯曲翅膀及海滨背景共同强化轻松幽默的骑行场景。"
+        ],
+        "uncertainty": "仅凭渲染图无法确认SVG文件及自包含要求，遮挡也使鞍座与脚踏连接的准确性难以判断。"
+      },
+      {
         "judge": "Qwen3.8-Max",
         "agent": "Qoder CN",
         "cli_version": "1.1.98",

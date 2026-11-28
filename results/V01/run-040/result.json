@@ -48,6 +48,36 @@
   "visual": {
     "reviews": [
       {
+        "judge": "gpt-6-astra",
+        "agent": "Codex",
+        "cli_version": "0.171.0-alpha.13.2",
+        "requested_effort": "medium",
+        "client_reported_effort": "medium",
+        "anonymous_id": "e736b58c1273",
+        "render_sha256": "1c688f81b0256bef338494bdcd5f49789cba8c43adaf341c353a70c7293363a7",
+        "attempt": 1,
+        "elapsed_seconds": 13.882,
+        "wall_limit_seconds": 360,
+        "tool_calls": 0,
+        "status": "scored",
+        "scores": [
+          20,
+          20,
+          15,
+          20,
+          15
+        ],
+        "total": 90,
+        "evidence": [
+          "长而宽的黄色喙及下垂喉囊、白色鸟身与弯曲长颈组合鲜明，能直接辨认为鹈鹕。",
+          "双轮、辐条、红色车架、车把、鞍座和曲柄踏板齐全，遮挡后仍能读出自行车结构。",
+          "身体位于鞍座上方，翅端握住车把，双腿伸向踏板；远侧脚与踏板的接触关系略含糊。",
+          "蓝天与灰色道路形成清晰层次，白色鸟身、黄色喙和红色车架配色协调，主体完整且留白舒适。",
+          "翅膀拟人化握把、弯曲长腿踩踏，以及轮下投影和后方速度线共同强化骑行趣味。"
+        ],
+        "uncertainty": "仅凭渲染图无法确认 SVG 的静态、自包含及文件保存要求，远侧脚的具体踩踏接触也存在少量歧义。"
+      },
+      {
         "judge": "Qwen3.8-Max",
         "agent": "Qoder CN",
         "cli_version": "1.1.98",

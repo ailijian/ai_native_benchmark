@@ -53,6 +53,36 @@
   "visual": {
     "reviews": [
       {
+        "judge": "gpt-6-astra",
+        "agent": "Codex",
+        "cli_version": "0.171.0-alpha.13.2",
+        "requested_effort": "medium",
+        "client_reported_effort": "medium",
+        "anonymous_id": "4c1f7381dfca",
+        "render_sha256": "7027d90065465482ac08dd488a74c11ee45534e3cae189ee4c2a2b4eac925904",
+        "attempt": 1,
+        "elapsed_seconds": 15.07,
+        "wall_limit_seconds": 360,
+        "tool_calls": 0,
+        "status": "scored",
+        "scores": [
+          20,
+          10,
+          10,
+          15,
+          15
+        ],
+        "total": 70,
+        "evidence": [
+          "长而宽的橙黄喙、明显下垂的喉囊与浅色鸟身组合，鲜明呈现鹈鹕特征。",
+          "两只辐条车轮、红色车架及黑色鞍座清楚，但把手未明确呈现，传动与踏板连接较含糊。",
+          "鸟身位于车架上方，弯曲的腿伸向踏板，但身体与鞍座、翅膀与操控部件的接触不清楚。",
+          "浅蓝背景与红色车架、橙黄色鸟喙配色协调，主体完整，但画面重心偏右、左上留白较多。",
+          "蓝色帽子、翅膀纹线、喉囊弧线和弯腿姿态增添角色趣味，太阳与地面保持简洁。"
+        ],
+        "uncertainty": "鸟身遮挡了部分车架，无法确认隐藏的把手与乘坐接触关系；PNG也不能验证SVG文件及自包含要求。"
+      },
+      {
         "judge": "Qwen3.8-Max",
         "agent": "Qoder CN",
         "cli_version": "1.1.98",

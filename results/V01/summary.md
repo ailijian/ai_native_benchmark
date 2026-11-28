@@ -1,8 +1,10 @@
 # 鹈鹕作品展 · V01 results
 
-正式计划 60 次，已启动 60 次，结束 60 次，取得 55 件预算内有效交付。29 件有效作品已有两份独立评分，2 件触发分歧。校准另计。
+**ANB_B1_V01_PARTIAL** · 全部正式位置已执行，59 件原始作品可浏览。第二位裁判受既有服务访问限制，双评覆盖不完整。
 
-55 valid formal deliveries from 60 finished runs. 29 have paired visual scores, including 2 flagged disagreements. One human calibration preference was recorded.
+正式计划 60 次，已启动 60 次，结束 60 次，取得 55 件预算内有效交付。31 件有效作品已有两份独立评分，2 件触发分歧。校准另计。
+
+55 valid formal deliveries from 60 finished runs. 31 have paired visual scores, including 2 flagged disagreements. One human calibration preference was recorded.
 
 [先做匿名人工盲评](blind/README.md) · [校准作品与异常](calibration.md) · [逐次索引](index.csv) · [完整分布与样本波动](statistics.csv)
 
@@ -32,9 +34,9 @@ C-H 为 Codex / GPT-6 Astra，C-L 为 Codex / GPT-5.6 Sol。Q-H 为 Qoder CN / Q
 | 组合 | 条件 | 有效/计划 | 双评数 | 平均分 | 中位数 | 范围 | 样本 SD | 平均秒 | 平均输入 / 输出 Token | 平均 Credits | 多版本/有观测 |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | C-H | N0 | 5/5 | 3 | 97.5 | 97.5 | 95.0–100.0 | 2.5 | 87.9 | 45276 / 3311.2 | — | 3/5 |
-| C-H | L0 | 5/5 | 2 | 93.8 | 93.8 | 90.0–97.5 | 5.3 | 89.2 | 55414.4 / 3367.2 | — | 2/5 |
+| C-H | L0 | 5/5 | 3 | 95.0 | 97.5 | 90.0–97.5 | 4.3 | 89.2 | 55414.4 / 3367.2 | — | 2/5 |
 | C-H | PB1 | 5/5 | 3 | 95.8 | 95.0 | 95.0–97.5 | 1.4 | 99.9 | 57053 / 3645.6 | — | 0/5 |
-| C-L | N0 | 5/5 | 2 | 91.2 | 91.2 | 87.5–95.0 | 5.3 | 87.5 | 74092.8 / 3967.6 | — | 0/5 |
+| C-L | N0 | 5/5 | 3 | 91.7 | 92.5 | 87.5–95.0 | 3.8 | 87.5 | 74092.8 / 3967.6 | — | 0/5 |
 | C-L | L0 | 5/5 | 2 | 88.8 | 88.8 | 87.5–90.0 | 1.8 | 86.3 | 81548.6 / 4014.6 | — | 0/5 |
 | C-L | PB1 | 5/5 | 3 | 90.0 | 90.0 | 87.5–92.5 | 2.5 | 105.3 | 125385.8 / 4628 | — | 0/5 |
 | Q-H | N0 | 5/5 | 3 | 91.7 | 90.0 | 87.5–97.5 | 5.2 | 248.0 | — / — | 17.9 | 3/5 |
@@ -49,9 +51,9 @@ C-H 为 Codex / GPT-6 Astra，C-L 为 Codex / GPT-5.6 Sol。Q-H 为 Qoder CN / Q
 | 组合 / 条件 | 鹈鹕 | 自行车 | 骑行 | 构图 | 创意 |
 |---|---:|---:|---:|---:|---:|
 | C-H / N0 | 20.0 | 19.2 | 18.3 | 20.0 | 20.0 |
-| C-H / L0 | 20.0 | 17.5 | 16.2 | 20.0 | 20.0 |
+| C-H / L0 | 20.0 | 18.3 | 16.7 | 20.0 | 20.0 |
 | C-H / PB1 | 20.0 | 18.3 | 17.5 | 20.0 | 20.0 |
-| C-L / N0 | 20.0 | 17.5 | 16.2 | 20.0 | 17.5 |
+| C-L / N0 | 20.0 | 17.5 | 16.7 | 20.0 | 17.5 |
 | C-L / L0 | 20.0 | 16.2 | 16.2 | 20.0 | 16.2 |
 | C-L / PB1 | 20.0 | 17.5 | 16.7 | 20.0 | 15.8 |
 | Q-H / N0 | 20.0 | 18.3 | 18.3 | 19.2 | 15.8 |
@@ -63,8 +65,8 @@ C-H 为 Codex / GPT-6 Astra，C-L 为 Codex / GPT-5.6 Sol。Q-H 为 Qoder CN / Q
 
 ## 观察与限制
 
-- **gpt-6-astra** 在双评有效样本中，L0 与 PB1 相对 N0 的平均总分差分别为 -3.8 和 -1.7。各组实际分母见上表。
-- **gpt-5.6-sol** 在双评有效样本中，L0 与 PB1 相对 N0 的平均总分差分别为 -2.5 和 -1.2。各组实际分母见上表。
+- **gpt-6-astra** 在双评有效样本中，L0 与 PB1 相对 N0 的平均总分差分别为 -2.5 和 -1.7。各组实际分母见上表。
+- **gpt-5.6-sol** 在双评有效样本中，L0 与 PB1 相对 N0 的平均总分差分别为 -2.9 和 -1.7。各组实际分母见上表。
 - **Qwen3.8-Max** 在双评有效样本中，L0 与 PB1 相对 N0 的平均总分差分别为 +1.7 和 -0.4。各组实际分母见上表。
 - **Qwen3.8-Flash** 在双评有效样本中，L0 与 PB1 相对 N0 的平均总分差分别为 +2.5 和 +3.8。各组实际分母见上表。
 
@@ -74,8 +76,8 @@ C-H 为 Codex / GPT-6 Astra，C-L 为 Codex / GPT-5.6 Sol。Q-H 为 Qoder CN / Q
 
 | 裁判 | 同一批作品数 | 平均总分 | 给出 100 分 |
 |---|---:|---:|---:|
-| gpt-6-astra | 29 | 87.6 | 1 |
-| Qwen3.8-Max | 29 | 96.2 | 15 |
+| gpt-6-astra | 31 | 87.7 | 1 |
+| Qwen3.8-Max | 31 | 96.5 | 17 |
 
 按鹈鹕、自行车、骑行、构图、创意的顺序，单项相差两个档位以上（含两档）的作品数分别为 0、1、2、0、0。同一作品可在多个维度触发复核。
 
@@ -95,7 +97,11 @@ The Qoder service returned HTTP 403 with a pricing response. Remaining Qoder jud
 
 These are within-configuration observations from a single drawing task. Platform-specific usage units, small samples and judge disagreement limit inference. One blind calibration preference is available. The formal human ballot remains open.
 
-Mean paired score differences versus N0, in the order L0 then PB1: gpt-6-astra (-3.8, -1.7); gpt-5.6-sol (-2.5, -1.2); Qwen3.8-Max (+1.7, -0.4); Qwen3.8-Flash (+2.5, +3.8). Each estimate uses the available valid, doubly scored works in that cell.
+Mean paired score differences versus N0, in the order L0 then PB1: gpt-6-astra (-2.5, -1.7); gpt-5.6-sol (-2.9, -1.7); Qwen3.8-Max (+1.7, -0.4); Qwen3.8-Flash (+2.5, +3.8). Each estimate uses the available valid, doubly scored works in that cell.
+
+## 公开边界核对
+
+逐次比对原始任务与私有会话的输入，验证公开作品和渲染摘要，核对评分图片与对应展示 PNG 的字节身份。发布时检查允许路径、SVG 文本与注释、PNG 块、评价文本、提交树及待推送对象。公开树未包含私有安装材料、原始会话或凭据。完整原始事件仅在私有研究目录留存。
 
 ## 复核数据
 
