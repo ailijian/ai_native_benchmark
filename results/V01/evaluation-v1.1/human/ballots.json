@@ -1,0 +1,27 @@
+{
+  "evaluation": "V01-Evaluation/1.1",
+  "packet": "README.md",
+  "respondents": 1,
+  "additional_independent_respondents": 0,
+  "included_in_ai_score": false,
+  "respondent": "H01",
+  "response_verbatim": "第 1 组左图更可信，右图的脚已经脱离身体。\n第 2 组左图明显优于右图",
+  "responses": [
+    {
+      "pair": 1,
+      "question": "脚与踏板接触更可信的一侧",
+      "choice": "left",
+      "observation": "右图的脚已经脱离身体。",
+      "left_sha256": "6eddc18dd77661e2fa22c7d5cc50fe029e41a5e272ffc2d50084fd83bfbb2e18",
+      "right_sha256": "499886e7e655309f5633c4cc51b127a830a10c3fec0bbc99489136b014e7b7bf"
+    },
+    {
+      "pair": 2,
+      "question": "整体偏好",
+      "choice": "left",
+      "observation": null,
+      "left_sha256": "f0aa431b0144395899142e359dbc018d2ae4f126740b7c6a5c1f32ab61f778f6",
+      "right_sha256": "8501fdeaa3412192bb4d35ccd3ba84992f1fc86633c64e513097efbc7f9e4228"
+    }
+  ]
+}

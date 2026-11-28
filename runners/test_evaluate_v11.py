@@ -51,6 +51,15 @@ class CheckpointTests(unittest.TestCase):
         self.assertEqual(self.call(submit, lambda k: None)["status"], "in_progress")
         self.assertEqual(len(calls), 1)
 
+    def test_cached_identity_and_score_are_checked_before_reuse(self):
+        row = self.call(lambda key: self.receipt, lambda key: None)
+        path = Path(self.tmp.name)/(row["key"]+".json")
+        for change in ({"protocol": "other"}, {"score": dict(row["score"], total=55)},
+                       {"status": "unknown"}):
+            path.write_text(json.dumps(dict(row, **change)))
+            with self.assertRaises(ValueError):
+                self.call(lambda key: self.fail("duplicate"), lambda key: self.fail("recovery"))
+
     def test_identity_and_arithmetic(self):
         key = identity(self.job, "v11", self.judge)
         for job, version, model in [(dict(self.job, repeat=1), "v11", self.judge),

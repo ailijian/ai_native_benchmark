@@ -86,6 +86,10 @@ def identity(job, protocol, judge):
     return digest(canonical([protocol, judge, job["image_sha256"], job["purpose"], job["repeat"]]))
 
 
+TERMINAL_STATUSES = {"scored", "unusable_response", "service_denied",
+                     "budget_exceeded", "infrastructure_failure", "identity_mismatch"}
+
+
 def evaluate_once(directory, job, protocol, judge, submit, recover):
     """submit(key) executes once. recover(key) reads a durable receipt without a model request.
 
@@ -99,13 +103,18 @@ def evaluate_once(directory, job, protocol, judge, submit, recover):
     with (directory/(key+".lock")).open("a") as lock:
         fcntl.flock(lock, fcntl.LOCK_EX)
         old = json.loads(path.read_text()) if path.exists() else None
-        if old and (old["alias"] != job["alias"] or old["key"] != key):
-            raise ValueError("existing checkpoint belongs to another request")
-        if old and old["status"] != "in_progress":
-            return old
-        entry = {"key": key, "alias": job["alias"], "judge": judge, "protocol": protocol,
-                 "image_sha256": job["image_sha256"], "status": "in_progress"}
-        if old:
+        binding = {"key": key, "alias": job["alias"], "judge": judge, "protocol": protocol,
+                   "image_sha256": job["image_sha256"]}
+        entry = {**binding, "status": "in_progress"}
+        if old is not None:
+            if any(old.get(k) != v for k, v in binding.items()):
+                raise ValueError("existing checkpoint belongs to another request")
+            if old["status"] in TERMINAL_STATUSES:
+                if old["status"] == "scored":
+                    validate_score(old["score"], job["alias"])
+                return old
+            if old["status"] != "in_progress":
+                raise ValueError("invalid checkpoint state")
             result = recover(key)
             if result is None:
                 return old
@@ -114,8 +123,7 @@ def evaluate_once(directory, job, protocol, judge, submit, recover):
             result = submit(key)
         if result["status"] == "scored":
             validate_score(result["score"], job["alias"])
-        if result["status"] not in {"scored", "unusable_response", "service_denied",
-                                    "budget_exceeded", "infrastructure_failure", "identity_mismatch"}:
+        if result["status"] not in TERMINAL_STATUSES:
             raise ValueError("invalid attempt status")
         if set(entry).intersection(result) - {"status"}:
             raise ValueError("receipt tried to change request identity")
