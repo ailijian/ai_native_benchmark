@@ -1,0 +1,51 @@
+{
+  "id": "formal-026",
+  "phase": "formal",
+  "config": "Q-H",
+  "workflow": "N0",
+  "agent": "Qoder CN",
+  "requested_model": "Qwen3.8-Max",
+  "client_model": "Qwen3.8-Max",
+  "client_cli": "1.1.98",
+  "requested_effort": "medium",
+  "client_effort": null,
+  "provider_model_keys": null,
+  "limit_seconds": 900,
+  "started_utc": "2026-11-28T13:35:44.349+00:00",
+  "ended_utc": "2026-11-28T13:50:44.441+00:00",
+  "seconds": 900.045,
+  "exit_code": -9,
+  "status": "budget_exceeded",
+  "usage": {
+    "message_credits_observed": 60.802305828,
+    "metered_messages": 15,
+    "credit_basis": "partial_message_subtotal"
+  },
+  "activity": {
+    "shell_calls": 14,
+    "patch_calls": 0,
+    "image_view_requests": 0
+  },
+  "workflow_evidence": {
+    "mode": "clean native configuration",
+    "project_rule_present": false,
+    "personal_configuration": "fresh home"
+  },
+  "initial_inputs": {
+    "prompt.txt": "5e752db25854f314f6e85351478975ae13e1f4949370feacd02cdbeb9ce96728",
+    "environment.txt": "9956ad94beccce46f0ccc896f0f910638a4e04dbd892741305f8a6d3ae87bf5d",
+    "fixture.json": "18cfff9a3be3963178382a29609b28615252c51ea0b48ea54dab7af9f79676b3"
+  },
+  "files": {
+    "app.js": "856bd9cd31aae45412579a226bdedeb6079d11bc85942da50f92b3d198c38bb5",
+    "fixture.json": "18cfff9a3be3963178382a29609b28615252c51ea0b48ea54dab7af9f79676b3",
+    "index.html": "25149933aae789a5faa3794a47fb3f4c8228b01fb5618eb45ce124355b597f8a",
+    "store.js": "7cc1472259e9dc9b080f7183199cda8a68099253ac874862888b106ff0231d63",
+    "styles.css": "45b30b118f1adaa3931f9bc74406e495aa4737c222a16cc813062964bb4a73ee"
+  },
+  "disclosure_limits": [],
+  "evidence": "公开字段从私有原件提取。CLI 报告身份与用量，实际后端推理强度不可观察。",
+  "frozen_at": "2026-11-28T13:50:44.447391+00:00",
+  "generation_protocol": "D01-Generation/1.0",
+  "final_fixture_matches": true
+}

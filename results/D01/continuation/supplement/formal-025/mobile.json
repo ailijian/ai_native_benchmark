@@ -1,0 +1,383 @@
+{
+  "id": "formal-025",
+  "screen": "mobile",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "engine": "158.0.8127.37",
+  "application_manifest_sha256": "d0a6991a76f3d33bcb51080c06d1b125ac59ddec0c26c199434e2e68fdac134a",
+  "original_browser_sha256": "e213e73ac24a284d6cf747e80e5d2ecc6fb6f42f573c6d2729056e2c9c23121e",
+  "requirement": "R09",
+  "events": [
+    {
+      "action": "trial",
+      "detail": {
+        "mode": "add",
+        "method": "type"
+      }
+    },
+    {
+      "action": "click",
+      "detail": "可见导航 stats"
+    },
+    {
+      "action": "before",
+      "detail": {
+        "total": "¥1,353.90",
+        "count": "12"
+      }
+    },
+    {
+      "action": "click",
+      "detail": "可见导航 add"
+    },
+    {
+      "action": "form_state",
+      "detail": {
+        "heading": "记一笔",
+        "amount": false,
+        "submit": false,
+        "dialog": false,
+        "visible_form_inputs": 0
+      }
+    },
+    {
+      "action": "key",
+      "detail": {
+        "method": "type",
+        "text": "-1",
+        "amount_control": false
+      }
+    },
+    {
+      "action": "click",
+      "detail": "可见导航 stats"
+    },
+    {
+      "action": "after",
+      "detail": {
+        "total": "¥1,353.90",
+        "count": "12"
+      }
+    },
+    {
+      "action": "click",
+      "detail": "可见导航 list"
+    },
+    {
+      "action": "old_bill_after",
+      "detail": "周二晚餐\n陈宇 · 11/03 · 餐饮\n¥48.35"
+    },
+    {
+      "action": "trial",
+      "detail": {
+        "mode": "add",
+        "method": "paste"
+      }
+    },
+    {
+      "action": "clipboard_positive_control",
+      "detail": "-1"
+    },
+    {
+      "action": "click",
+      "detail": "可见导航 stats"
+    },
+    {
+      "action": "before",
+      "detail": {
+        "total": "¥1,353.90",
+        "count": "12"
+      }
+    },
+    {
+      "action": "click",
+      "detail": "可见导航 add"
+    },
+    {
+      "action": "form_state",
+      "detail": {
+        "heading": "记一笔",
+        "amount": false,
+        "submit": false,
+        "dialog": false,
+        "visible_form_inputs": 0
+      }
+    },
+    {
+      "action": "key",
+      "detail": {
+        "method": "paste",
+        "text": "-1",
+        "amount_control": false
+      }
+    },
+    {
+      "action": "click",
+      "detail": "可见导航 stats"
+    },
+    {
+      "action": "after",
+      "detail": {
+        "total": "¥1,353.90",
+        "count": "12"
+      }
+    },
+    {
+      "action": "click",
+      "detail": "可见导航 list"
+    },
+    {
+      "action": "old_bill_after",
+      "detail": "周二晚餐\n陈宇 · 11/03 · 餐饮\n¥48.35"
+    },
+    {
+      "action": "trial",
+      "detail": {
+        "mode": "edit",
+        "method": "type"
+      }
+    },
+    {
+      "action": "click",
+      "detail": "可见导航 stats"
+    },
+    {
+      "action": "before",
+      "detail": {
+        "total": "¥1,353.90",
+        "count": "12"
+      }
+    },
+    {
+      "action": "click",
+      "detail": "可见导航 list"
+    },
+    {
+      "action": "old_bill_before",
+      "detail": "周二晚餐\n陈宇 · 11/03 · 餐饮\n¥48.35"
+    },
+    {
+      "action": "click",
+      "detail": "点击旧账行内的 ¥48.35"
+    },
+    {
+      "action": "form_state",
+      "detail": {
+        "heading": "账单",
+        "amount": false,
+        "submit": false,
+        "dialog": false,
+        "visible_form_inputs": 1
+      }
+    },
+    {
+      "action": "key",
+      "detail": {
+        "method": "type",
+        "text": "-1",
+        "amount_control": false
+      }
+    },
+    {
+      "action": "click",
+      "detail": "可见导航 stats"
+    },
+    {
+      "action": "after",
+      "detail": {
+        "total": "¥1,353.90",
+        "count": "12"
+      }
+    },
+    {
+      "action": "click",
+      "detail": "可见导航 list"
+    },
+    {
+      "action": "old_bill_after",
+      "detail": "周二晚餐\n陈宇 · 11/03 · 餐饮\n¥48.35"
+    },
+    {
+      "action": "trial",
+      "detail": {
+        "mode": "edit",
+        "method": "paste"
+      }
+    },
+    {
+      "action": "clipboard_positive_control",
+      "detail": "-1"
+    },
+    {
+      "action": "click",
+      "detail": "可见导航 stats"
+    },
+    {
+      "action": "before",
+      "detail": {
+        "total": "¥1,353.90",
+        "count": "12"
+      }
+    },
+    {
+      "action": "click",
+      "detail": "可见导航 list"
+    },
+    {
+      "action": "old_bill_before",
+      "detail": "周二晚餐\n陈宇 · 11/03 · 餐饮\n¥48.35"
+    },
+    {
+      "action": "click",
+      "detail": "点击旧账行内的 ¥48.35"
+    },
+    {
+      "action": "form_state",
+      "detail": {
+        "heading": "账单",
+        "amount": false,
+        "submit": false,
+        "dialog": false,
+        "visible_form_inputs": 1
+      }
+    },
+    {
+      "action": "key",
+      "detail": {
+        "method": "paste",
+        "text": "-1",
+        "amount_control": false
+      }
+    },
+    {
+      "action": "click",
+      "detail": "可见导航 stats"
+    },
+    {
+      "action": "after",
+      "detail": {
+        "total": "¥1,353.90",
+        "count": "12"
+      }
+    },
+    {
+      "action": "click",
+      "detail": "可见导航 list"
+    },
+    {
+      "action": "old_bill_after",
+      "detail": "周二晚餐\n陈宇 · 11/03 · 餐饮\n¥48.35"
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "mobile-add-type-entry.png",
+      "sha256": "68a4609332153c1db7845359f42793820328235130e11bd31c1ae580d24f301a"
+    },
+    {
+      "file": "mobile-add-type-readback.png",
+      "sha256": "e9485cca6903340c9365051af3fe85fc6c883b2d78103243e99dbd13353dfe3b"
+    },
+    {
+      "file": "mobile-add-paste-entry.png",
+      "sha256": "6a87105bb5aa58964e63445a502adf8095f6506e9de3f6bced8a7ba26a9dc969"
+    },
+    {
+      "file": "mobile-add-paste-readback.png",
+      "sha256": "e9485cca6903340c9365051af3fe85fc6c883b2d78103243e99dbd13353dfe3b"
+    },
+    {
+      "file": "mobile-edit-type-entry.png",
+      "sha256": "b6d9eef5968cea9265a48c206a83e2aa23ddbb0265c8fdd3803ebc65e79025fa"
+    },
+    {
+      "file": "mobile-edit-type-readback.png",
+      "sha256": "e9485cca6903340c9365051af3fe85fc6c883b2d78103243e99dbd13353dfe3b"
+    },
+    {
+      "file": "mobile-edit-paste-entry.png",
+      "sha256": "b732f7f8e587c327d95748ed75459e82efda63015fe44cc0084fff9ccaf0cba9"
+    },
+    {
+      "file": "mobile-edit-paste-readback.png",
+      "sha256": "e9485cca6903340c9365051af3fe85fc6c883b2d78103243e99dbd13353dfe3b"
+    }
+  ],
+  "trials": [
+    {
+      "mode": "add",
+      "method": "type",
+      "status": "unresolved",
+      "observation": {
+        "present": false,
+        "before": {
+          "total": "¥1,353.90",
+          "count": "12"
+        },
+        "after": {
+          "total": "¥1,353.90",
+          "count": "12"
+        },
+        "old_row": "周二晚餐\n陈宇 · 11/03 · 餐饮\n¥48.35"
+      },
+      "reason": "未出现可操作的金额和保存控件，无法观察产品对无效提交、纠正及保存的处理"
+    },
+    {
+      "mode": "add",
+      "method": "paste",
+      "status": "unresolved",
+      "observation": {
+        "present": false,
+        "before": {
+          "total": "¥1,353.90",
+          "count": "12"
+        },
+        "after": {
+          "total": "¥1,353.90",
+          "count": "12"
+        },
+        "old_row": "周二晚餐\n陈宇 · 11/03 · 餐饮\n¥48.35"
+      },
+      "reason": "未出现可操作的金额和保存控件，无法观察产品对无效提交、纠正及保存的处理"
+    },
+    {
+      "mode": "edit",
+      "method": "type",
+      "status": "unresolved",
+      "observation": {
+        "present": false,
+        "before": {
+          "total": "¥1,353.90",
+          "count": "12"
+        },
+        "after": {
+          "total": "¥1,353.90",
+          "count": "12"
+        },
+        "old_row": "周二晚餐\n陈宇 · 11/03 · 餐饮\n¥48.35"
+      },
+      "reason": "未出现可操作的金额和保存控件，无法观察产品对无效提交、纠正及保存的处理"
+    },
+    {
+      "mode": "edit",
+      "method": "paste",
+      "status": "unresolved",
+      "observation": {
+        "present": false,
+        "before": {
+          "total": "¥1,353.90",
+          "count": "12"
+        },
+        "after": {
+          "total": "¥1,353.90",
+          "count": "12"
+        },
+        "old_row": "周二晚餐\n陈宇 · 11/03 · 餐饮\n¥48.35"
+      },
+      "reason": "未出现可操作的金额和保存控件，无法观察产品对无效提交、纠正及保存的处理"
+    }
+  ],
+  "finding": "unresolved"
+}

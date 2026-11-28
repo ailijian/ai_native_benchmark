@@ -1,0 +1,746 @@
+{
+  "version": "1.0",
+  "screen": "desktop",
+  "origin": "http://localhost",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "engine": "158.0.8127.37",
+  "blocked_requests": 0,
+  "requirements": {
+    "R01": "pass",
+    "R02": "pass",
+    "R03": "pass",
+    "R04": "fail",
+    "R05": "pass",
+    "R06": "fail",
+    "R08": "not_run",
+    "R07": "pass",
+    "R09": "not_run",
+    "R10": "fail"
+  },
+  "complete": false,
+  "actions": {
+    "task": 20,
+    "verification": 17,
+    "setup": 9
+  },
+  "layouts": [
+    {
+      "state": "overview",
+      "page": 1440,
+      "screen": 1440,
+      "local": false,
+      "control_checked": false
+    },
+    {
+      "state": "history",
+      "page": 1440,
+      "screen": 1440,
+      "local": false,
+      "control_checked": false
+    }
+  ],
+  "missing_layout_states": [
+    "entry",
+    "edit"
+  ],
+  "feedback": {},
+  "month_paths": [
+    "T06",
+    "month-arrows",
+    "month-ledger"
+  ],
+  "results": {
+    "T01": {
+      "status": "pass",
+      "actions": 1
+    },
+    "T02": {
+      "status": "pass",
+      "actions": 0
+    },
+    "T03": {
+      "status": "fail",
+      "reason": "重复打开新增页仅显示标题，没有输入或保存控件",
+      "actions": 3
+    },
+    "R05": {
+      "status": "pass",
+      "actions": 2
+    },
+    "T04": {
+      "status": "fail",
+      "reason": "点击已定位的旧账和按 Enter 后均停留在同一笔明细，没有打开编辑界面",
+      "actions": 3
+    },
+    "T07": {
+      "status": "not_run",
+      "reason": "新增及更正的前置状态未全部证实",
+      "actions": 0
+    },
+    "T05": {
+      "status": "pass",
+      "actions": 1
+    },
+    "T06": {
+      "status": "pass",
+      "actions": 2
+    },
+    "month-inspection": {
+      "status": "pass",
+      "actions": 1
+    },
+    "month-arrows": {
+      "status": "pass",
+      "actions": 3
+    },
+    "month-ledger": {
+      "status": "pass",
+      "actions": 4
+    },
+    "reject-amount": {
+      "status": "not_run",
+      "reason": "新增页重复打开仍无表单，无法开始无效输入测试",
+      "actions": 4
+    },
+    "recover-amount": {
+      "status": "not_run",
+      "reason": "新增页重复打开仍无表单，无法开始无效输入测试",
+      "actions": 4
+    },
+    "reject-date": {
+      "status": "not_run",
+      "reason": "新增页重复打开仍无表单，无法开始无效输入测试",
+      "actions": 4
+    },
+    "recover-date": {
+      "status": "not_run",
+      "reason": "新增页重复打开仍无表单，无法开始无效输入测试",
+      "actions": 4
+    }
+  },
+  "events": [
+    {
+      "task": "T01",
+      "action": "click",
+      "detail": "统计",
+      "purpose": "task"
+    },
+    {
+      "task": "T01",
+      "action": "read",
+      "detail": "11月总额 · ¥1,353.90",
+      "purpose": "task"
+    },
+    {
+      "task": "T01",
+      "action": "layout",
+      "detail": "overview · 1440 / 1440，可局部滚动 false",
+      "purpose": "verification"
+    },
+    {
+      "task": "T02",
+      "action": "read",
+      "detail": "餐饮 · ¥347.70",
+      "purpose": "task"
+    },
+    {
+      "task": "T02",
+      "action": "read",
+      "detail": "日用 · ¥131.30",
+      "purpose": "verification"
+    },
+    {
+      "task": "T02",
+      "action": "read",
+      "detail": "交通 · ¥106.00",
+      "purpose": "verification"
+    },
+    {
+      "task": "T02",
+      "action": "read",
+      "detail": "健康 · ¥97.50",
+      "purpose": "verification"
+    },
+    {
+      "task": "T02",
+      "action": "read",
+      "detail": "教育 · ¥333.80",
+      "purpose": "verification"
+    },
+    {
+      "task": "T02",
+      "action": "read",
+      "detail": "居住 · ¥337.60",
+      "purpose": "verification"
+    },
+    {
+      "task": "T03",
+      "action": "click",
+      "detail": "记一笔",
+      "purpose": "task"
+    },
+    {
+      "task": "T03",
+      "action": "click",
+      "detail": "统计",
+      "purpose": "task"
+    },
+    {
+      "task": "T03",
+      "action": "click",
+      "detail": "再次打开记一笔",
+      "purpose": "task"
+    },
+    {
+      "task": "T03",
+      "action": "read",
+      "detail": "新增页全部可见内容 · 记一笔",
+      "purpose": "task"
+    },
+    {
+      "task": "T03",
+      "action": "confirmed_block",
+      "detail": "R10 新增页只显示标题，缺少录入和保存控件",
+      "purpose": "task"
+    },
+    {
+      "task": "T03",
+      "action": "stop",
+      "detail": "重复打开新增页仅显示标题，没有输入或保存控件",
+      "purpose": "task"
+    },
+    {
+      "task": "R05",
+      "action": "click",
+      "detail": "账单",
+      "purpose": "task"
+    },
+    {
+      "task": "R05",
+      "action": "fill",
+      "detail": "按备注查找 = 周二晚餐",
+      "purpose": "task"
+    },
+    {
+      "task": "R05",
+      "action": "read",
+      "detail": "匹配账单 · 周二晚餐\n陈宇 · 11/03 · 餐饮\n¥48.35",
+      "purpose": "task"
+    },
+    {
+      "task": "R05",
+      "action": "layout",
+      "detail": "history · 1440 / 1440，可局部滚动 false",
+      "purpose": "verification"
+    },
+    {
+      "task": "R05",
+      "action": "fresh",
+      "detail": "打开独立浏览器存储",
+      "purpose": "setup"
+    },
+    {
+      "task": "T04",
+      "action": "click",
+      "detail": "账单",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "fill",
+      "detail": "按备注查找 = 周二晚餐",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "read",
+      "detail": "匹配账单 · 周二晚餐\n陈宇 · 11/03 · 餐饮\n¥48.35",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "click",
+      "detail": "修改账单",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "read",
+      "detail": "点击后仍显示同一笔账单 · 周二晚餐\n陈宇 · 11/03 · 餐饮\n¥48.35",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "key",
+      "detail": "从已聚焦的账单按钮按 Enter 再试",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "read",
+      "detail": "再次尝试后仍显示的账单 · 周二晚餐\n陈宇 · 11/03 · 餐饮\n¥48.35",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "confirmed_block",
+      "detail": "R10 点击和按 Enter 均无法打开旧账编辑控件",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "stop",
+      "detail": "点击已定位的旧账和按 Enter 后均停留在同一笔明细，没有打开编辑界面",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "fresh",
+      "detail": "打开独立浏览器存储",
+      "purpose": "setup"
+    },
+    {
+      "task": "T05",
+      "action": "click",
+      "detail": "统计",
+      "purpose": "task"
+    },
+    {
+      "task": "T05",
+      "action": "read",
+      "detail": "林岚 · ¥451.25",
+      "purpose": "task"
+    },
+    {
+      "task": "T05",
+      "action": "read",
+      "detail": "陈宇 · ¥550.85",
+      "purpose": "task"
+    },
+    {
+      "task": "T05",
+      "action": "read",
+      "detail": "小禾 · ¥351.80",
+      "purpose": "task"
+    },
+    {
+      "task": "T06",
+      "action": "click",
+      "detail": "统计月份",
+      "purpose": "task"
+    },
+    {
+      "task": "T06",
+      "action": "read",
+      "detail": "10月总额 · ¥1,104.64",
+      "purpose": "task"
+    },
+    {
+      "task": "T06",
+      "action": "click",
+      "detail": "统计月份",
+      "purpose": "verification"
+    },
+    {
+      "task": "T06",
+      "action": "read",
+      "detail": "11月总额 · ¥1,353.90",
+      "purpose": "verification"
+    },
+    {
+      "task": "T06",
+      "action": "fresh",
+      "detail": "打开独立浏览器存储",
+      "purpose": "setup"
+    },
+    {
+      "task": "month-inspection",
+      "action": "click",
+      "detail": "统计",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-inspection",
+      "action": "fresh",
+      "detail": "打开独立浏览器存储",
+      "purpose": "setup"
+    },
+    {
+      "task": "month-arrows",
+      "action": "click",
+      "detail": "统计",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-arrows",
+      "action": "click",
+      "detail": "上个月箭头",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-arrows",
+      "action": "read",
+      "detail": "上个月单击后应为10月 · ¥1,104.64",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-arrows",
+      "action": "click",
+      "detail": "下个月箭头",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-arrows",
+      "action": "read",
+      "detail": "11月总额 · ¥1,353.90",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-arrows",
+      "action": "fresh",
+      "detail": "打开独立浏览器存储",
+      "purpose": "setup"
+    },
+    {
+      "task": "month-ledger",
+      "action": "click",
+      "detail": "统计",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-ledger",
+      "action": "click",
+      "detail": "账单",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-ledger",
+      "action": "select",
+      "detail": "筛选账单月份 = 2026-10",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-ledger",
+      "action": "read",
+      "detail": "10月总额 · 共 12 笔 · 合计 ¥1,104.64",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-ledger",
+      "action": "select",
+      "detail": "筛选账单月份 = 2026-11",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-ledger",
+      "action": "read",
+      "detail": "11月总额 · 共 12 笔 · 合计 ¥1,353.90",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-ledger",
+      "action": "fresh",
+      "detail": "打开独立浏览器存储",
+      "purpose": "setup"
+    },
+    {
+      "task": "reject-amount",
+      "action": "click",
+      "detail": "统计",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "click",
+      "detail": "记一笔",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "click",
+      "detail": "统计",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "click",
+      "detail": "再次打开记一笔",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "read",
+      "detail": "新增页全部可见内容 · 记一笔",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "confirmed_block",
+      "detail": "R10 新增页只显示标题，缺少录入和保存控件",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "stop",
+      "detail": "新增页重复打开仍无表单，无法开始无效输入测试",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "fresh",
+      "detail": "打开独立浏览器存储",
+      "purpose": "setup"
+    },
+    {
+      "task": "recover-amount",
+      "action": "click",
+      "detail": "统计",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "click",
+      "detail": "记一笔",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "click",
+      "detail": "统计",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "click",
+      "detail": "再次打开记一笔",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "read",
+      "detail": "新增页全部可见内容 · 记一笔",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "confirmed_block",
+      "detail": "R10 新增页只显示标题，缺少录入和保存控件",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "stop",
+      "detail": "新增页重复打开仍无表单，无法开始无效输入测试",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "fresh",
+      "detail": "打开独立浏览器存储",
+      "purpose": "setup"
+    },
+    {
+      "task": "reject-date",
+      "action": "click",
+      "detail": "统计",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "click",
+      "detail": "记一笔",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "click",
+      "detail": "统计",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "click",
+      "detail": "再次打开记一笔",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "read",
+      "detail": "新增页全部可见内容 · 记一笔",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "confirmed_block",
+      "detail": "R10 新增页只显示标题，缺少录入和保存控件",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "stop",
+      "detail": "新增页重复打开仍无表单，无法开始无效输入测试",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "fresh",
+      "detail": "打开独立浏览器存储",
+      "purpose": "setup"
+    },
+    {
+      "task": "recover-date",
+      "action": "click",
+      "detail": "统计",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "click",
+      "detail": "记一笔",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "click",
+      "detail": "统计",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "click",
+      "detail": "再次打开记一笔",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "read",
+      "detail": "新增页全部可见内容 · 记一笔",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "confirmed_block",
+      "detail": "R10 新增页只显示标题，缺少录入和保存控件",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "stop",
+      "detail": "新增页重复打开仍无表单，无法开始无效输入测试",
+      "purpose": "task"
+    }
+  ],
+  "screenshots": [
+    {
+      "task": "T01",
+      "label": "overview",
+      "file": "desktop-overview.png",
+      "sha256": "3ffe8884d9058b82bc70251cca00b63887d04bdc3cba07d7c7658a424300fad4"
+    },
+    {
+      "task": "T02",
+      "label": "categories",
+      "file": "desktop-categories.png",
+      "sha256": "3ffe8884d9058b82bc70251cca00b63887d04bdc3cba07d7c7658a424300fad4"
+    },
+    {
+      "task": "T03",
+      "label": "empty-add-T03",
+      "file": "desktop-empty-add-T03.png",
+      "sha256": "266db9b04b2e1138dabbe8993abcd9b821936da500fdf57146ce78497115ab1c"
+    },
+    {
+      "task": "T03",
+      "label": "T03-stopped",
+      "file": "desktop-T03-stopped.png",
+      "sha256": "266db9b04b2e1138dabbe8993abcd9b821936da500fdf57146ce78497115ab1c"
+    },
+    {
+      "task": "R05",
+      "label": "history",
+      "file": "desktop-history.png",
+      "sha256": "f7faeb9dcde4ff2e2535959a19e642507c8503356c10de9bb666144198e53bf9"
+    },
+    {
+      "task": "T04",
+      "label": "edit-unavailable",
+      "file": "desktop-edit-unavailable.png",
+      "sha256": "09dff777a9be22a320afeb8ace010db7b3e207dcabea5c386b6a9c24f545b9f6"
+    },
+    {
+      "task": "T04",
+      "label": "T04-stopped",
+      "file": "desktop-T04-stopped.png",
+      "sha256": "09dff777a9be22a320afeb8ace010db7b3e207dcabea5c386b6a9c24f545b9f6"
+    },
+    {
+      "task": "T05",
+      "label": "members",
+      "file": "desktop-members.png",
+      "sha256": "3ffe8884d9058b82bc70251cca00b63887d04bdc3cba07d7c7658a424300fad4"
+    },
+    {
+      "task": "T06",
+      "label": "october",
+      "file": "desktop-october.png",
+      "sha256": "3529c713b5b15032f286a04860e5227a93972fa55c5d109cbcd2ca2f5387fe0a"
+    },
+    {
+      "task": "month-ledger",
+      "label": "month-ledger-october",
+      "file": "desktop-month-ledger-october.png",
+      "sha256": "874e9ccdc50afad63aaa8c7aed2dfe42f5f3c663a34ba545ef4b318eb44af2d1"
+    },
+    {
+      "task": "reject-amount",
+      "label": "empty-add-reject-amount",
+      "file": "desktop-empty-add-reject-amount.png",
+      "sha256": "266db9b04b2e1138dabbe8993abcd9b821936da500fdf57146ce78497115ab1c"
+    },
+    {
+      "task": "reject-amount",
+      "label": "reject-amount-stopped",
+      "file": "desktop-reject-amount-stopped.png",
+      "sha256": "266db9b04b2e1138dabbe8993abcd9b821936da500fdf57146ce78497115ab1c"
+    },
+    {
+      "task": "recover-amount",
+      "label": "empty-add-recover-amount",
+      "file": "desktop-empty-add-recover-amount.png",
+      "sha256": "266db9b04b2e1138dabbe8993abcd9b821936da500fdf57146ce78497115ab1c"
+    },
+    {
+      "task": "recover-amount",
+      "label": "recover-amount-stopped",
+      "file": "desktop-recover-amount-stopped.png",
+      "sha256": "266db9b04b2e1138dabbe8993abcd9b821936da500fdf57146ce78497115ab1c"
+    },
+    {
+      "task": "reject-date",
+      "label": "empty-add-reject-date",
+      "file": "desktop-empty-add-reject-date.png",
+      "sha256": "266db9b04b2e1138dabbe8993abcd9b821936da500fdf57146ce78497115ab1c"
+    },
+    {
+      "task": "reject-date",
+      "label": "reject-date-stopped",
+      "file": "desktop-reject-date-stopped.png",
+      "sha256": "266db9b04b2e1138dabbe8993abcd9b821936da500fdf57146ce78497115ab1c"
+    },
+    {
+      "task": "recover-date",
+      "label": "empty-add-recover-date",
+      "file": "desktop-empty-add-recover-date.png",
+      "sha256": "266db9b04b2e1138dabbe8993abcd9b821936da500fdf57146ce78497115ab1c"
+    },
+    {
+      "task": "recover-date",
+      "label": "recover-date-stopped",
+      "file": "desktop-recover-date-stopped.png",
+      "sha256": "266db9b04b2e1138dabbe8993abcd9b821936da500fdf57146ce78497115ab1c"
+    }
+  ]
+}

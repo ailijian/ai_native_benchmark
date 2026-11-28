@@ -278,6 +278,58 @@
           400
         ]
       }
+    },
+    {
+      "kind": "after",
+      "id": "formal-025",
+      "status": "budget_exceeded",
+      "denial": false,
+      "observed_message_credits": 58.870485696
+    },
+    {
+      "kind": "after",
+      "id": "formal-026",
+      "status": "budget_exceeded",
+      "denial": false,
+      "observed_message_credits": 60.802305828
+    },
+    {
+      "kind": "before",
+      "id": "formal-031",
+      "single_position_estimate": 82.137,
+      "admitted": true,
+      "prepaid_only": true,
+      "other_reserved": 0.0,
+      "account_meter": {
+        "utc": "2026-11-28T13:50:59.379585+00:00",
+        "PlanCreditsUsed": [
+          415,
+          2000
+        ],
+        "Add-onCreditsUsed": [
+          400,
+          400
+        ]
+      }
+    },
+    {
+      "kind": "before",
+      "id": "formal-039",
+      "single_position_estimate": 82.137,
+      "admitted": true,
+      "prepaid_only": true,
+      "other_reserved": 82.137,
+      "account_meter": {
+        "utc": "2026-11-28T13:51:16.519819+00:00",
+        "PlanCreditsUsed": [
+          415,
+          2000
+        ],
+        "Add-onCreditsUsed": [
+          400,
+          400
+        ]
+      }
     }
   ]
 }
