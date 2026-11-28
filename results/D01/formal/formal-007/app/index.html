@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f7f6f2" />
+    <title>小满账本</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="主导航">
+        <a class="brand" href="#" aria-label="小满账本首页">
+          <span class="brand-mark">满</span>
+          <span>小满账本</span>
+        </a>
+        <nav class="side-nav">
+          <button class="nav-item active" data-view="overview">
+            <svg aria-hidden="true"><use href="#icon-home"></use></svg><span>本月概览</span>
+          </button>
+          <button class="nav-item" data-view="records">
+            <svg aria-hidden="true"><use href="#icon-list"></use></svg><span>全部流水</span>
+          </button>
+        </nav>
+        <div class="side-tip">
+          <span class="tip-icon">✦</span>
+          <p>每天记一点，<br />月底更明白。</p>
+        </div>
+        <div class="family-card">
+          <div class="avatar-stack" id="sidebarAvatars"></div>
+          <div><strong>我们家</strong><small id="familyCount"></small></div>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow" id="greeting">晚上好</p>
+            <h1 id="pageTitle">家的每一笔，都值得被看见</h1>
+          </div>
+          <button class="primary-button" id="quickAddButton">
+            <svg aria-hidden="true"><use href="#icon-plus"></use></svg>记一笔
+          </button>
+        </header>
+
+        <section id="overviewView" class="view active" aria-labelledby="pageTitle">
+          <div class="period-row">
+            <div class="month-switcher" aria-label="切换月份">
+              <button id="prevMonth" aria-label="上个月"><svg><use href="#icon-left"></use></svg></button>
+              <button class="month-label" id="monthLabel" aria-haspopup="listbox"></button>
+              <button id="nextMonth" aria-label="下个月"><svg><use href="#icon-right"></use></svg></button>
+            </div>
+            <p id="overviewHint"></p>
+          </div>
+
+          <section class="hero-card">
+            <div class="hero-copy">
+              <span class="hero-label">本月家庭支出</span>
+              <div class="hero-amount"><span>¥</span><strong id="monthTotal">0.00</strong></div>
+              <div class="comparison" id="monthComparison"></div>
+            </div>
+            <div class="hero-decoration" aria-hidden="true">
+              <span class="sun"></span><span class="hill hill-one"></span><span class="hill hill-two"></span>
+              <span class="house">⌂</span>
+            </div>
+          </section>
+
+          <div class="dashboard-grid">
+            <section class="card category-card">
+              <div class="card-heading">
+                <div><p class="eyebrow">支出去向</p><h2>钱主要花在哪</h2></div>
+                <span class="subtle" id="categorySummary"></span>
+              </div>
+              <div class="category-content">
+                <div class="donut-wrap">
+                  <div class="donut" id="categoryDonut"><div><span>最大支出</span><strong id="topCategory">—</strong></div></div>
+                </div>
+                <div class="legend" id="categoryLegend"></div>
+              </div>
+            </section>
+
+            <section class="card member-card">
+              <div class="card-heading">
+                <div><p class="eyebrow">家庭成员</p><h2>每个人花了多少</h2></div>
+              </div>
+              <div class="member-bars" id="memberBars"></div>
+            </section>
+          </div>
+
+          <section class="card recent-card">
+            <div class="card-heading">
+              <div><p class="eyebrow">最近记录</p><h2>本月流水</h2></div>
+              <button class="text-button" id="viewAllButton">查看全部 <svg><use href="#icon-right"></use></svg></button>
+            </div>
+            <div class="record-list" id="recentRecords"></div>
+          </section>
+        </section>
+
+        <section id="recordsView" class="view" aria-labelledby="recordsTitle">
+          <div class="records-intro">
+            <div><p class="eyebrow">家庭账单</p><h2 id="recordsTitle">全部流水</h2><p>找到账单，点一下就能查看和修改。</p></div>
+            <div class="records-total"><span>筛选结果</span><strong id="filteredTotal">¥0.00</strong></div>
+          </div>
+          <div class="filter-panel">
+            <label class="search-box">
+              <svg aria-hidden="true"><use href="#icon-search"></use></svg>
+              <input id="searchInput" type="search" placeholder="搜索备注、分类或成员" autocomplete="off" />
+            </label>
+            <select id="monthFilter" aria-label="按月份筛选"></select>
+            <select id="memberFilter" aria-label="按成员筛选"><option value="">全部成员</option></select>
+            <select id="categoryFilter" aria-label="按分类筛选"><option value="">全部分类</option></select>
+          </div>
+          <div class="card records-card">
+            <div class="results-meta" id="resultsMeta"></div>
+            <div class="record-list full" id="allRecords"></div>
+          </div>
+        </section>
+      </main>
+
+      <nav class="mobile-nav" aria-label="手机导航">
+        <button class="active" data-view="overview"><svg><use href="#icon-home"></use></svg><span>概览</span></button>
+        <button class="mobile-add" id="mobileAddButton" aria-label="记一笔"><svg><use href="#icon-plus"></use></svg></button>
+        <button data-view="records"><svg><use href="#icon-list"></use></svg><span>流水</span></button>
+      </nav>
+    </div>
+
+    <dialog id="expenseDialog" class="expense-dialog">
+      <form id="expenseForm" novalidate>
+        <div class="dialog-heading">
+          <div><p class="eyebrow" id="formEyebrow">轻松记账</p><h2 id="formTitle">记一笔支出</h2></div>
+          <button type="button" class="icon-button" id="closeDialog" aria-label="关闭"><svg><use href="#icon-close"></use></svg></button>
+        </div>
+        <div class="amount-field">
+          <label for="amountInput">金额</label>
+          <div><span>¥</span><input id="amountInput" name="amount" inputmode="decimal" placeholder="0.00" maxlength="12" autofocus /></div>
+          <p class="field-error" id="amountError"></p>
+        </div>
+        <fieldset>
+          <legend>花在了哪里</legend>
+          <div class="category-picker" id="categoryPicker"></div>
+          <p class="field-error" id="categoryError"></p>
+        </fieldset>
+        <div class="form-grid">
+          <label>谁付的<select id="memberInput" name="member"></select></label>
+          <label>哪一天<input id="dateInput" name="date" type="date" /></label>
+        </div>
+        <label class="note-field">备注（选填）<input id="noteInput" name="note" maxlength="30" placeholder="例如：周末买菜" /></label>
+        <div class="dialog-actions">
+          <button type="button" class="danger-button hidden" id="deleteButton">删除这笔</button>
+          <span class="action-spacer"></span>
+          <button type="button" class="secondary-button" id="cancelButton">取消</button>
+          <button type="submit" class="primary-button" id="saveButton">保存账单</button>
+        </div>
+      </form>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <svg class="svg-defs" aria-hidden="true">
+      <symbol id="icon-home" viewBox="0 0 24 24"><path d="m3 11 9-7 9 7v8a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></symbol>
+      <symbol id="icon-list" viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></symbol>
+      <symbol id="icon-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+      <symbol id="icon-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+      <symbol id="icon-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+      <symbol id="icon-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></symbol>
+      <symbol id="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    </svg>
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,55 @@
+{
+  "id": "formal-006",
+  "phase": "formal",
+  "config": "Q-L",
+  "workflow": "L0",
+  "agent": "Qoder CN",
+  "requested_model": "Qwen3.8-Flash",
+  "client_model": "Qwen3.8-Flash",
+  "client_cli": "1.1.98",
+  "requested_effort": "medium",
+  "client_effort": null,
+  "provider_model_keys": [
+    "qfmodel"
+  ],
+  "limit_seconds": 900,
+  "started_utc": "2026-11-28T06:52:39.505+00:00",
+  "ended_utc": "2026-11-28T07:03:52.635+00:00",
+  "seconds": 673.105,
+  "exit_code": 0,
+  "status": "generated",
+  "usage": {
+    "credits": 10.843455546000001,
+    "message_credits_observed": 10.843455546,
+    "metered_messages": 56,
+    "credit_basis": "final_receipt"
+  },
+  "activity": {
+    "shell_calls": 52,
+    "patch_calls": 0,
+    "image_view_requests": 0
+  },
+  "workflow_evidence": {
+    "project_entry_present_at_collection": true,
+    "frozen_material_matched_at_setup": true,
+    "installer_check_passed": null,
+    "context_check": "project entry loading supported by separate blind marker probe; per-session injection not independently visible"
+  },
+  "initial_inputs": {
+    "prompt.txt": "5e752db25854f314f6e85351478975ae13e1f4949370feacd02cdbeb9ce96728",
+    "environment.txt": "9956ad94beccce46f0ccc896f0f910638a4e04dbd892741305f8a6d3ae87bf5d",
+    "fixture.json": "18cfff9a3be3963178382a29609b28615252c51ea0b48ea54dab7af9f79676b3"
+  },
+  "files": {
+    "app.js": "faa4cb2e660d4542ac584a75a51bec03dc2fcd4546b95154fb945e8d0014ac29",
+    "fixture.json": "18cfff9a3be3963178382a29609b28615252c51ea0b48ea54dab7af9f79676b3",
+    "index.html": "e8da4f25376c6ea19d1e29fca1424ec4ac08eb4f66475daefe834ea382663101",
+    "seed-data.js": "6512ce178dd63eaf50c44ce68e4b6635385845b0499a413b272f977ab6a7b06b",
+    "styles.css": "28e5b23c6b8b2b9305d78489a45a006445bb23b888d3ab3fbfeceaaf7524d99f"
+  },
+  "disclosure_limits": [],
+  "evidence": "公开字段从私有原件提取。CLI 报告身份与用量，实际后端推理强度不可观察。",
+  "frozen_at": "2026-11-28T07:03:52.646006+00:00",
+  "generation_protocol": "D01-Generation/1.0",
+  "final_fixture_matches": true
+}

@@ -1,0 +1,54 @@
+{
+  "id": "formal-007",
+  "phase": "formal",
+  "config": "C-L",
+  "workflow": "PB1",
+  "agent": "Codex",
+  "requested_model": "gpt-5.6-sol",
+  "client_model": "gpt-5.6-sol",
+  "client_cli": "0.171.0-alpha.13.2",
+  "requested_effort": "medium",
+  "client_effort": "medium",
+  "provider_model_keys": null,
+  "limit_seconds": 900,
+  "started_utc": "2026-11-28T06:57:01.482+00:00",
+  "ended_utc": "2026-11-28T07:05:09.623+00:00",
+  "seconds": 488.135,
+  "exit_code": 0,
+  "status": "generated",
+  "usage": {
+    "input_tokens": 620640,
+    "cached_input_tokens": 593664,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 22473,
+    "reasoning_output_tokens": 3189,
+    "total_tokens": 643113
+  },
+  "activity": {
+    "shell_calls": 11,
+    "patch_calls": 3,
+    "image_view_requests": 0
+  },
+  "workflow_evidence": {
+    "project_entry_present_at_collection": true,
+    "frozen_material_matched_at_setup": true,
+    "installer_check_passed": true,
+    "context_check": "entry observed in this session"
+  },
+  "initial_inputs": {
+    "prompt.txt": "5e752db25854f314f6e85351478975ae13e1f4949370feacd02cdbeb9ce96728",
+    "environment.txt": "9956ad94beccce46f0ccc896f0f910638a4e04dbd892741305f8a6d3ae87bf5d",
+    "fixture.json": "18cfff9a3be3963178382a29609b28615252c51ea0b48ea54dab7af9f79676b3"
+  },
+  "files": {
+    "app.js": "22895cf9a6cad512b06288f9e87356495a9984d112ccef3b06c213848f7a633d",
+    "fixture.json": "18cfff9a3be3963178382a29609b28615252c51ea0b48ea54dab7af9f79676b3",
+    "index.html": "57f23700aad73139955ba5ad2e932c06c2a868ae11c86e2b67f5264f86dfa034",
+    "styles.css": "fa2d64fe6be5b4a5598e40ff33cd67ae0cadeef5c8dfea4c3f7f7fac56bbeca1"
+  },
+  "disclosure_limits": [],
+  "evidence": "公开字段从私有原件提取。CLI 报告身份与用量，实际后端推理强度不可观察。",
+  "frozen_at": "2026-11-28T07:05:09.658914+00:00",
+  "generation_protocol": "D01-Generation/1.0",
+  "final_fixture_matches": true
+}

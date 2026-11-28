@@ -1,0 +1,94 @@
+{
+  "reviewed_utc": "2026-11-28T07:07:40.256332+00:00",
+  "forecast": {
+    "Q-H": {
+      "sessions": 15,
+      "visible_credit_extrapolation": 811.606,
+      "with_planning_margin": 1055.088
+    },
+    "Q-L": {
+      "sessions": 15,
+      "visible_credit_extrapolation": 184.184,
+      "with_planning_margin": 239.439
+    }
+  },
+  "source_scope": "Qoder CN CLI usage counters. Model receipts and account counters have distinct scopes. Native currency is Credits.",
+  "official_sources": [
+    "https://docs.qoder.cn/product-overview/credits",
+    "https://docs.qoder.cn/product-overview/billing-description",
+    "https://docs.qoder.cn/cli/usage"
+  ],
+  "observations": [
+    {
+      "utc": "2026-11-28T06:50:53.822924+00:00",
+      "PlanCreditsUsed": [
+        0,
+        2000
+      ],
+      "Add-onCreditsUsed": [
+        210,
+        400
+      ],
+      "plan_fields": [
+        "Plan:Pro"
+      ]
+    },
+    {
+      "utc": "2026-11-28T06:52:36.609045+00:00",
+      "PlanCreditsUsed": [
+        0,
+        2000
+      ],
+      "Add-onCreditsUsed": [
+        210,
+        400
+      ],
+      "plan_fields": [
+        "Plan:Pro"
+      ]
+    },
+    {
+      "utc": "2026-11-28T07:06:28.131229+00:00",
+      "PlanCreditsUsed": [
+        0,
+        2000
+      ],
+      "Add-onCreditsUsed": [
+        238,
+        400
+      ],
+      "plan_fields": [
+        "Plan:Pro"
+      ]
+    }
+  ],
+  "flash_block_admissions": [
+    {
+      "block": 1,
+      "planned": 47.89,
+      "remaining": 190,
+      "release": true
+    },
+    {
+      "block": 2,
+      "planned": 47.89,
+      "remaining": 162,
+      "release": true
+    }
+  ],
+  "actual_meter": {
+    "Q-H": {
+      "started": 0,
+      "with_message_meter": 0,
+      "sum_visible_message_credits": 0,
+      "with_final_credit_receipt": 0
+    },
+    "Q-L": {
+      "started": 5,
+      "with_message_meter": 3,
+      "sum_visible_message_credits": 28.153788,
+      "with_final_credit_receipt": 3
+    }
+  },
+  "full_resource_admission": false
+}

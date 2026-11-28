@@ -46,7 +46,10 @@ def verify():
             sys.path.insert(0,str(ROOT/'runners/d01/evaluation11'))
             from packet11 import prepare
             from scoring import score,parse_answer,verify_native
-            raw=read(d/'design'/(j+'.json'));source=d/'design/bundle.json'
+            raw=read(d/'design'/(j+'.json'));source=d/'browser/anonymous.json'
+            if source.is_file():
+                from anonymous import bundle
+                assert read(source)==bundle(d/'browser')
             meta,_,_,protocol=prepare(source if source.is_file() else d/'browser',raw['alias'])
             assert raw['protocol']==protocol and all(raw[k]==v for k,v in meta.items())
             if raw['status']=='scored':

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#2fa46f">
+<title>安心记账 · 家庭记账本</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app">
+  <header id="appbar">
+    <span id="app-title">安心记账</span>
+    <span id="app-date"></span>
+  </header>
+
+  <main>
+    <section id="view-report" class="view"></section>
+
+    <section id="view-add" class="view">
+      <div class="card add-card">
+        <div class="amt-line">
+          <span class="cur">¥</span>
+          <output id="add-amount" class="amt">0.00</output>
+        </div>
+        <div id="add-err" class="err-msg" role="alert"></div>
+        <div class="chip-label">类别</div>
+        <div id="add-cats" class="chips"></div>
+        <div class="chip-label">为谁记</div>
+        <div id="add-members" class="chips"></div>
+        <div class="field-row">
+          <label class="field-label" for="add-date">日期</label>
+          <input type="date" id="add-date">
+        </div>
+        <div class="field-row">
+          <label class="field-label" for="add-note">备注</label>
+          <input type="text" id="add-note" maxlength="30" placeholder="选填，例如：早餐">
+        </div>
+        <button id="btn-save" class="btn primary block">保存这笔支出</button>
+      </div>
+    </section>
+
+    <section id="view-bills" class="view"></section>
+  </main>
+
+  <nav id="tabbar" role="tablist">
+    <button class="tab" data-tab="add" role="tab">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg>
+      <span>记账</span>
+    </button>
+    <button class="tab" data-tab="bills" role="tab">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-2.4-1.6L13.2 21l-2.4-1.6L8.4 21 6 19.4z"/><path d="M9.5 8.5h5M9.5 12.5h5"/></svg>
+      <span>账单</span>
+    </button>
+    <button class="tab" data-tab="report" role="tab">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8.5"/><path d="M12 12V3.5A8.5 8.5 0 0 1 20.5 12z" fill="currentColor" stroke="none" opacity=".85"/></svg>
+      <span>报表</span>
+    </button>
+  </nav>
+
+  <div id="keypad" class="overlay hidden" aria-hidden="true">
+    <div class="kp-panel" id="kp-panel"></div>
+  </div>
+
+  <div id="modal" class="overlay hidden" aria-hidden="true"></div>
+  <div id="toast-host"></div>
+  <div id="boot">正在启动…</div>
+</div>
+
+<script src="js/seed.js"></script>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
