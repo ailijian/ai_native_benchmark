@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#167862"><title>小满 · 家庭记账本</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+<aside class="sidebar">
+  <a class="brand" href="./"><span class="brand-icon">✳</span><span>小满<small>让生活，心中有数</small></span></a>
+  <div class="home-label"><span class="home-symbol">⌂</span><div>我们的家<small>一起记录好好生活</small></div><span class="small-leaf">❧</span></div>
+  <div class="nav-caption">家庭账本</div>
+  <nav><button class="nav-item active" data-page="overview"><span>▦</span>月度总览</button><button class="nav-item" data-page="bills"><span>▤</span>账单明细</button></nav>
+  <div class="sidebar-bottom"><div class="plant-art"><span>✳</span><span>❧</span></div><p>每一笔小记录，<br>都是生活的足迹。</p><div class="local-status"><i></i> 数据保存在此浏览器</div></div>
+</aside>
+<main>
+  <header><div class="breadcrumb">我们的家 <span>/</span> <b id="breadcrumb-page">月度总览</b></div><div class="header-right"><span>简单记账，安心生活</span><div class="avatar">家</div></div></header>
+  <section class="content">
+    <div class="page-heading"><div><div class="eyebrow">A LITTLE RECORD, A FULLER LIFE</div><h1 id="page-title">家的每一笔，都心中有数<span>。</span></h1><p id="page-description">把日子记下来，让美好生活有迹可循。</p></div><button class="primary" id="add"><span>＋</span> 记一笔</button></div>
+    <div class="period-row"><div class="period-control"><button id="previous" aria-label="上个月">‹</button><input type="month" id="month" aria-label="查看月份"><button id="next" aria-label="下个月">›</button></div><span class="period-note" id="period-note"></span><span class="demo-badge">示例账本 · 可直接编辑</span></div>
+    <div id="overview">
+      <section class="stats" id="stats"></section>
+      <div class="charts"><section class="panel category-panel"><div class="panel-heading"><h2>钱都花在哪儿了</h2><span>支出分类</span></div><div class="category-content"><div class="donut" id="donut"><div><small>本月支出</small><strong id="donut-total"></strong><span>元</span></div></div><div class="legend" id="legend"></div></div><div class="insight" id="insight"></div></section>
+      <section class="panel members-panel"><div class="panel-heading"><h2>家人的支出</h2><span>一起把日子过好</span></div><div id="members"></div><div class="member-foot">按账单所属成员统计 <span>每一份付出，都有记录</span></div></section></div>
+      <section class="panel trend-panel"><div class="panel-heading"><h2>这个月的花钱节奏 <span>每日支出</span></h2><span class="trend-key"><i></i>支出金额（元）</span></div><div id="trend"></div></section>
+    </div>
+    <section class="panel bills-panel" id="bill-section"><div class="panel-heading"><div><h2 id="bills-heading">本月账单 <span id="bill-count"></span></h2></div><button class="text-button" id="export">↓ 导出账单</button></div>
+      <div class="filters"><label class="search"><span>⌕</span><input id="search" placeholder="搜索备注、类别或成员" aria-label="搜索账单"></label><select id="category-filter" aria-label="筛选类别"></select><select id="member-filter" aria-label="筛选成员"></select><label class="all-months"><input id="all-months" type="checkbox">全部月份</label><button class="text-button" id="reset">重置</button></div>
+      <div class="table-wrap"><table><thead><tr><th>账单 / 类别</th><th>日期</th><th>家庭成员</th><th class="amount-cell">支出金额</th><th class="action-cell">操作</th></tr></thead><tbody id="bill-list"></tbody></table></div><div class="table-footer"><span id="results"></span><span>生活的小事，值得好好记录。</span></div>
+    </section><footer>小满家庭记账本 <span>·</span> 不必精打细算每一刻，也能清楚每一笔。</footer>
+  </section>
+</main>
+<dialog id="editor"><form id="expense-form" novalidate><div class="dialog-heading"><div><small>记录生活的点滴</small><h2 id="editor-title">记一笔支出</h2></div><button type="button" class="close" id="close" aria-label="关闭">×</button></div><label class="amount-label">支出金额（元）<div class="amount-input"><span>¥</span><input id="amount" inputmode="decimal" placeholder="0.00" autocomplete="off" required></div></label><div class="form-grid"><label>支出日期<input id="date" type="date" required></label><label>家庭成员<select id="member" required></select></label></div><label class="form-label">支出类别<select id="category" required></select></label><label class="form-label">备注 <span>选填</span><input id="note" maxlength="100" placeholder="这笔钱花在哪里了？"></label><p class="form-error" id="form-error" role="alert"></p><div class="dialog-actions"><button id="delete" type="button" class="danger">删除账单</button><button type="button" class="secondary" id="cancel">取消</button><button type="submit" class="primary">保存账单</button></div><p class="save-note">仅保存在当前浏览器，无需登录。</p></form></dialog>
+<div id="toast" role="status"></div><script src="app.js"></script>
+</body></html>

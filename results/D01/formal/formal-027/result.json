@@ -1,0 +1,56 @@
+{
+  "id": "formal-027",
+  "phase": "formal",
+  "config": "Q-L",
+  "workflow": "PB1",
+  "agent": "Qoder CN",
+  "requested_model": "Qwen3.8-Flash",
+  "client_model": "Qwen3.8-Flash",
+  "client_cli": "1.1.98",
+  "requested_effort": "medium",
+  "client_effort": null,
+  "provider_model_keys": [
+    "qfmodel"
+  ],
+  "limit_seconds": 900,
+  "started_utc": "2026-11-28T07:25:05.494+00:00",
+  "ended_utc": "2026-11-28T07:32:59.985+00:00",
+  "seconds": 474.488,
+  "exit_code": 0,
+  "status": "generated",
+  "usage": {
+    "credits": 8.629303649999999,
+    "message_credits_observed": 8.62930365,
+    "metered_messages": 30,
+    "credit_basis": "final_receipt"
+  },
+  "activity": {
+    "shell_calls": 29,
+    "patch_calls": 0,
+    "image_view_requests": 0
+  },
+  "workflow_evidence": {
+    "project_entry_present_at_collection": true,
+    "frozen_material_matched_at_setup": true,
+    "installer_check_passed": true,
+    "context_check": "project entry loading supported by separate blind marker probe; per-session injection not independently visible"
+  },
+  "initial_inputs": {
+    "prompt.txt": "5e752db25854f314f6e85351478975ae13e1f4949370feacd02cdbeb9ce96728",
+    "environment.txt": "9956ad94beccce46f0ccc896f0f910638a4e04dbd892741305f8a6d3ae87bf5d",
+    "fixture.json": "18cfff9a3be3963178382a29609b28615252c51ea0b48ea54dab7af9f79676b3"
+  },
+  "files": {
+    "css/style.css": "14862c5a27657ada6f18e71502b64046f5c963469e8060b19a11806beaa95faa",
+    "fixture.json": "18cfff9a3be3963178382a29609b28615252c51ea0b48ea54dab7af9f79676b3",
+    "index.html": "31efdd7be4a9672fade978ffa7b78cdd95471a5a1744954a62e8282373b65aee",
+    "js/app.js": "cd91256c079aaab3e6bb34839b60bd84c60ecb550c7b102a0495c0a9e39f2b32",
+    "js/model.js": "9666c294b70e1e6110d38a8548da34265b856cef74abc23bd0865ad38258f6da",
+    "js/seed-data.js": "0ce000eee5c190b7a7eb1c73b999811e213173ba4f67e396e2f90bfdada8c25a"
+  },
+  "disclosure_limits": [],
+  "evidence": "公开字段从私有原件提取。CLI 报告身份与用量，实际后端推理强度不可观察。",
+  "frozen_at": "2026-11-28T07:33:00.027483+00:00",
+  "generation_protocol": "D01-Generation/1.0",
+  "final_fixture_matches": true
+}

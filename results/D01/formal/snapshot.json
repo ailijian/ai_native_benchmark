@@ -1,5 +1,5 @@
 {
-  "observed_utc": "2026-11-28T07:26:02.474684+00:00",
+  "observed_utc": "2026-11-28T07:40:32.817513+00:00",
   "entries": {
     "formal-001": {
       "status": "generated",
@@ -190,7 +190,10 @@
       "generation_evidence": true,
       "browser_evidence": true,
       "anonymous_evidence_available": true,
-      "judge_receipts": []
+      "judge_receipts": [
+        "Astra",
+        "Terra"
+      ]
     },
     "formal-020": {
       "status": "generated",
@@ -199,6 +202,7 @@
       "browser_evidence": true,
       "anonymous_evidence_available": true,
       "judge_receipts": [
+        "Astra",
         "Terra"
       ]
     },
@@ -206,18 +210,23 @@
       "status": "generated",
       "not_started_reason": null,
       "generation_evidence": true,
-      "browser_evidence": false,
-      "anonymous_evidence_available": false,
-      "judge_receipts": []
+      "browser_evidence": true,
+      "anonymous_evidence_available": true,
+      "judge_receipts": [
+        "Astra",
+        "Terra"
+      ]
     },
     "formal-022": {
-      "status": "running",
+      "status": "generated",
       "not_started_reason": null,
-      "generation_evidence": false,
-      "browser_evidence": false,
-      "anonymous_evidence_available": false,
-      "judge_receipts": [],
-      "started_utc": "2026-11-28T07:21:56.811+00:00"
+      "generation_evidence": true,
+      "browser_evidence": true,
+      "anonymous_evidence_available": true,
+      "judge_receipts": [
+        "Astra",
+        "Terra"
+      ]
     },
     "formal-023": {
       "status": "not_started",
@@ -228,13 +237,15 @@
       "judge_receipts": []
     },
     "formal-024": {
-      "status": "running",
+      "status": "generated",
       "not_started_reason": null,
-      "generation_evidence": false,
-      "browser_evidence": false,
-      "anonymous_evidence_available": false,
-      "judge_receipts": [],
-      "started_utc": "2026-11-28T07:23:17.146+00:00"
+      "generation_evidence": true,
+      "browser_evidence": true,
+      "anonymous_evidence_available": true,
+      "judge_receipts": [
+        "Astra",
+        "Terra"
+      ]
     },
     "formal-025": {
       "status": "not_started",
@@ -253,35 +264,42 @@
       "judge_receipts": []
     },
     "formal-027": {
-      "status": "running",
+      "status": "generated",
       "not_started_reason": null,
-      "generation_evidence": false,
-      "browser_evidence": false,
-      "anonymous_evidence_available": false,
-      "judge_receipts": [],
-      "started_utc": "2026-11-28T07:25:05.494+00:00"
+      "generation_evidence": true,
+      "browser_evidence": true,
+      "anonymous_evidence_available": true,
+      "judge_receipts": [
+        "Astra",
+        "Terra"
+      ]
     },
     "formal-028": {
-      "status": "not_started",
-      "not_started_reason": "waiting_registered_order",
-      "generation_evidence": false,
-      "browser_evidence": false,
-      "anonymous_evidence_available": false,
-      "judge_receipts": []
+      "status": "generated",
+      "not_started_reason": null,
+      "generation_evidence": true,
+      "browser_evidence": true,
+      "anonymous_evidence_available": true,
+      "judge_receipts": [
+        "Astra",
+        "Terra"
+      ]
     },
     "formal-029": {
-      "status": "running",
+      "status": "generated",
       "not_started_reason": null,
-      "generation_evidence": false,
-      "browser_evidence": false,
-      "anonymous_evidence_available": false,
-      "judge_receipts": [],
-      "started_utc": "2026-11-28T07:25:05.633+00:00"
+      "generation_evidence": true,
+      "browser_evidence": true,
+      "anonymous_evidence_available": true,
+      "judge_receipts": [
+        "Astra",
+        "Terra"
+      ]
     },
     "formal-030": {
-      "status": "not_started",
-      "not_started_reason": "waiting_registered_order",
-      "generation_evidence": false,
+      "status": "generated",
+      "not_started_reason": null,
+      "generation_evidence": true,
       "browser_evidence": false,
       "anonymous_evidence_available": false,
       "judge_receipts": []
@@ -295,33 +313,35 @@
       "judge_receipts": []
     },
     "formal-032": {
-      "status": "not_started",
-      "not_started_reason": "waiting_registered_order",
-      "generation_evidence": false,
+      "status": "generated",
+      "not_started_reason": null,
+      "generation_evidence": true,
       "browser_evidence": false,
       "anonymous_evidence_available": false,
       "judge_receipts": []
     },
     "formal-033": {
-      "status": "not_started",
-      "not_started_reason": "waiting_registered_order",
+      "status": "running",
+      "not_started_reason": null,
       "generation_evidence": false,
       "browser_evidence": false,
       "anonymous_evidence_available": false,
-      "judge_receipts": []
+      "judge_receipts": [],
+      "started_utc": "2026-11-28T07:38:29.521+00:00"
     },
     "formal-034": {
-      "status": "not_started",
-      "not_started_reason": "waiting_registered_order",
+      "status": "running",
+      "not_started_reason": null,
       "generation_evidence": false,
       "browser_evidence": false,
       "anonymous_evidence_available": false,
-      "judge_receipts": []
+      "judge_receipts": [],
+      "started_utc": "2026-11-28T07:39:17.963+00:00"
     },
     "formal-035": {
-      "status": "not_started",
-      "not_started_reason": "waiting_registered_order",
-      "generation_evidence": false,
+      "status": "generated",
+      "not_started_reason": null,
+      "generation_evidence": true,
       "browser_evidence": false,
       "anonymous_evidence_available": false,
       "judge_receipts": []
@@ -335,12 +355,13 @@
       "judge_receipts": []
     },
     "formal-037": {
-      "status": "not_started",
-      "not_started_reason": "unconfirmed_plan_credit_eligibility",
+      "status": "running",
+      "not_started_reason": null,
       "generation_evidence": false,
       "browser_evidence": false,
       "anonymous_evidence_available": false,
-      "judge_receipts": []
+      "judge_receipts": [],
+      "started_utc": "2026-11-28T07:40:28.940+00:00"
     },
     "formal-038": {
       "status": "not_started",
@@ -391,12 +412,13 @@
       "judge_receipts": []
     },
     "formal-044": {
-      "status": "not_started",
-      "not_started_reason": "unconfirmed_plan_credit_eligibility",
+      "status": "running",
+      "not_started_reason": null,
       "generation_evidence": false,
       "browser_evidence": false,
       "anonymous_evidence_available": false,
-      "judge_receipts": []
+      "judge_receipts": [],
+      "started_utc": "2026-11-28T07:40:30.477+00:00"
     },
     "formal-045": {
       "status": "not_started",
@@ -424,7 +446,7 @@
     },
     "formal-048": {
       "status": "not_started",
-      "not_started_reason": "unconfirmed_plan_credit_eligibility",
+      "not_started_reason": "balance_review_at_block_boundary",
       "generation_evidence": false,
       "browser_evidence": false,
       "anonymous_evidence_available": false,
@@ -448,7 +470,7 @@
     },
     "formal-051": {
       "status": "not_started",
-      "not_started_reason": "unconfirmed_plan_credit_eligibility",
+      "not_started_reason": "balance_review_at_block_boundary",
       "generation_evidence": false,
       "browser_evidence": false,
       "anonymous_evidence_available": false,
@@ -504,7 +526,7 @@
     },
     "formal-058": {
       "status": "not_started",
-      "not_started_reason": "unconfirmed_plan_credit_eligibility",
+      "not_started_reason": "balance_review_at_block_boundary",
       "generation_evidence": false,
       "browser_evidence": false,
       "anonymous_evidence_available": false,
@@ -512,7 +534,7 @@
     },
     "formal-059": {
       "status": "not_started",
-      "not_started_reason": "unconfirmed_plan_credit_eligibility",
+      "not_started_reason": "balance_review_at_block_boundary",
       "generation_evidence": false,
       "browser_evidence": false,
       "anonymous_evidence_available": false,

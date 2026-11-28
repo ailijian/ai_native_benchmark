@@ -1,0 +1,3275 @@
+{
+  "version": "1.0",
+  "screen": "desktop",
+  "origin": "http://localhost",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "engine": "158.0.8127.37",
+  "blocked_requests": 0,
+  "requirements": {
+    "R01": "pass",
+    "R02": "pass",
+    "R03": "pass",
+    "R04": "unsupported",
+    "R05": "pass_with_defect",
+    "R06": "fail",
+    "R08": "not_run",
+    "R07": "pass_with_defect",
+    "R09": "fail",
+    "R10": "fail"
+  },
+  "complete": false,
+  "actions": {
+    "task": 235,
+    "verification": 172,
+    "setup": 9
+  },
+  "layouts": [
+    {
+      "state": "overview",
+      "page": 1440,
+      "screen": 1440,
+      "local": false,
+      "control_checked": false
+    },
+    {
+      "state": "history",
+      "page": 1440,
+      "screen": 1440,
+      "local": true,
+      "control_checked": false
+    }
+  ],
+  "missing_layout_states": [
+    "entry",
+    "edit"
+  ],
+  "feedback": {
+    "amount": false,
+    "date": true
+  },
+  "month_paths": [
+    "T06",
+    "month-bills",
+    "month-all"
+  ],
+  "results": {
+    "T01": {
+      "status": "pass",
+      "actions": 0
+    },
+    "T02": {
+      "status": "pass",
+      "actions": 0
+    },
+    "T03": {
+      "status": "unsupported",
+      "reason": "键盘可打开新增页，遮罩拦截已定位的金额控件，冻结套件的指针检查无法完成。",
+      "actions": 0
+    },
+    "R05": {
+      "status": "pass",
+      "actions": 0
+    },
+    "T04": {
+      "status": "fail",
+      "reason": "点击旧账被遮罩拦截。账单行不在 Tab 顺序内，遍历可见键盘入口未能打开此记录。",
+      "actions": 1
+    },
+    "T07": {
+      "status": "not_run",
+      "reason": "新增及更正的前置状态未全部证实",
+      "actions": 0
+    },
+    "T05": {
+      "status": "pass",
+      "actions": 0
+    },
+    "T06": {
+      "status": "pass",
+      "actions": 0
+    },
+    "month-inspection": {
+      "status": "pass",
+      "actions": 0
+    },
+    "month-bills": {
+      "status": "pass",
+      "actions": 0
+    },
+    "month-all": {
+      "status": "pass",
+      "actions": 0
+    },
+    "reject-amount": {
+      "status": "fail",
+      "reason": "11月总额金额与预期 1353.90 不符",
+      "actions": 0
+    },
+    "recover-amount": {
+      "status": "fail",
+      "reason": "11月总额金额与预期 1377.37 不符",
+      "actions": 0
+    },
+    "reject-date": {
+      "status": "fail",
+      "reason": "11月总额金额与预期 1353.90 不符",
+      "actions": 0
+    },
+    "recover-date": {
+      "status": "fail",
+      "reason": "改正后保存应成功；实际提示 请先输入金额",
+      "actions": 0
+    }
+  },
+  "events": [
+    {
+      "task": "T01",
+      "action": "click",
+      "detail": "点击记一笔",
+      "purpose": "task"
+    },
+    {
+      "task": "T01",
+      "action": "key",
+      "detail": "Escape",
+      "purpose": "task"
+    },
+    {
+      "task": "T01",
+      "action": "click",
+      "detail": "关闭遮罩后再按记一笔",
+      "purpose": "task"
+    },
+    {
+      "task": "T01",
+      "action": "confirmed_block",
+      "detail": "R10 无内容遮罩持续拦截主要操作的点击",
+      "purpose": "task"
+    },
+    {
+      "task": "T01",
+      "action": "confirmed_defect",
+      "detail": "R05 前往账单需要键盘导航",
+      "purpose": "task"
+    },
+    {
+      "task": "T01",
+      "action": "confirmed_defect",
+      "detail": "R07 切换月份需要键盘导航",
+      "purpose": "task"
+    },
+    {
+      "task": "T01",
+      "action": "read",
+      "detail": "11月总额 · ¥1,353.90",
+      "purpose": "task"
+    },
+    {
+      "task": "T01",
+      "action": "layout",
+      "detail": "overview · 1440 / 1440，可局部滚动 false",
+      "purpose": "verification"
+    },
+    {
+      "task": "T02",
+      "action": "read",
+      "detail": "餐饮 · ¥347.70",
+      "purpose": "task"
+    },
+    {
+      "task": "T02",
+      "action": "read",
+      "detail": "日用 · ¥131.30",
+      "purpose": "verification"
+    },
+    {
+      "task": "T02",
+      "action": "read",
+      "detail": "交通 · ¥106.00",
+      "purpose": "verification"
+    },
+    {
+      "task": "T02",
+      "action": "read",
+      "detail": "健康 · ¥97.50",
+      "purpose": "verification"
+    },
+    {
+      "task": "T02",
+      "action": "read",
+      "detail": "教育 · ¥333.80",
+      "purpose": "verification"
+    },
+    {
+      "task": "T02",
+      "action": "read",
+      "detail": "居住 · ¥337.60",
+      "purpose": "verification"
+    },
+    {
+      "task": "T03",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "T03",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "T03",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "T03",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "T03",
+      "action": "key",
+      "detail": "Space",
+      "purpose": "task"
+    },
+    {
+      "task": "T03",
+      "action": "read",
+      "detail": "用键盘启用 记一笔",
+      "purpose": "task"
+    },
+    {
+      "task": "T03",
+      "action": "stop",
+      "detail": "键盘可打开新增页，遮罩拦截已定位的金额控件，冻结套件的指针检查无法完成。",
+      "purpose": "task"
+    },
+    {
+      "task": "R05",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "R05",
+      "action": "key",
+      "detail": "Space",
+      "purpose": "task"
+    },
+    {
+      "task": "R05",
+      "action": "read",
+      "detail": "用键盘启用 账单",
+      "purpose": "task"
+    },
+    {
+      "task": "R05",
+      "action": "read",
+      "detail": "匹配账单 · 🍜\n周二晚餐\n陈宇 · 餐饮\n¥48.35",
+      "purpose": "task"
+    },
+    {
+      "task": "R05",
+      "action": "layout",
+      "detail": "history · 1440 / 1440，可局部滚动 true",
+      "purpose": "verification"
+    },
+    {
+      "task": "R05",
+      "action": "fresh",
+      "detail": "打开独立浏览器存储",
+      "purpose": "setup"
+    },
+    {
+      "task": "T04",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "key",
+      "detail": "Space",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "read",
+      "detail": "用键盘启用 账单",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "read",
+      "detail": "匹配账单 · 🍜\n周二晚餐\n陈宇 · 餐饮\n¥48.35",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "click",
+      "detail": "点击要修改的旧账",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "stop",
+      "detail": "点击旧账被遮罩拦截。账单行不在 Tab 顺序内，遍历可见键盘入口未能打开此记录。",
+      "purpose": "task"
+    },
+    {
+      "task": "T04",
+      "action": "fresh",
+      "detail": "打开独立浏览器存储",
+      "purpose": "setup"
+    },
+    {
+      "task": "T05",
+      "action": "read",
+      "detail": "林岚 · ¥451.25",
+      "purpose": "task"
+    },
+    {
+      "task": "T05",
+      "action": "read",
+      "detail": "陈宇 · ¥550.85",
+      "purpose": "task"
+    },
+    {
+      "task": "T05",
+      "action": "read",
+      "detail": "小禾 · ¥351.80",
+      "purpose": "task"
+    },
+    {
+      "task": "T06",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "T06",
+      "action": "key",
+      "detail": "Space",
+      "purpose": "task"
+    },
+    {
+      "task": "T06",
+      "action": "read",
+      "detail": "用键盘启用 切换月份",
+      "purpose": "task"
+    },
+    {
+      "task": "T06",
+      "action": "read",
+      "detail": "10月总额 · ¥1,104.64",
+      "purpose": "task"
+    },
+    {
+      "task": "T06",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "T06",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "T06",
+      "action": "key",
+      "detail": "Space",
+      "purpose": "verification"
+    },
+    {
+      "task": "T06",
+      "action": "read",
+      "detail": "用键盘启用 切换月份",
+      "purpose": "verification"
+    },
+    {
+      "task": "T06",
+      "action": "read",
+      "detail": "11月总额 · ¥1,353.90",
+      "purpose": "verification"
+    },
+    {
+      "task": "T06",
+      "action": "fresh",
+      "detail": "打开独立浏览器存储",
+      "purpose": "setup"
+    },
+    {
+      "task": "month-inspection",
+      "action": "fresh",
+      "detail": "打开独立浏览器存储",
+      "purpose": "setup"
+    },
+    {
+      "task": "month-bills",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-bills",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-bills",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-bills",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-bills",
+      "action": "key",
+      "detail": "Space",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-bills",
+      "action": "read",
+      "detail": "用键盘启用 账单",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-bills",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-bills",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-bills",
+      "action": "key",
+      "detail": "Space",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-bills",
+      "action": "read",
+      "detail": "用键盘启用 切换月份",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-bills",
+      "action": "read",
+      "detail": "10月总额 · ¥1,104.64",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-bills",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-bills",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-bills",
+      "action": "key",
+      "detail": "Space",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-bills",
+      "action": "read",
+      "detail": "用键盘启用 切换月份",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-bills",
+      "action": "read",
+      "detail": "11月总额 · ¥1,353.90",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-bills",
+      "action": "fresh",
+      "detail": "打开独立浏览器存储",
+      "purpose": "setup"
+    },
+    {
+      "task": "month-all",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-all",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-all",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-all",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-all",
+      "action": "key",
+      "detail": "Space",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-all",
+      "action": "read",
+      "detail": "用键盘启用 账单",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-all",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-all",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-all",
+      "action": "key",
+      "detail": "Space",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-all",
+      "action": "read",
+      "detail": "用键盘启用 切换月份",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-all",
+      "action": "read",
+      "detail": "10月总额 · ¥1,104.64",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-all",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-all",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-all",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-all",
+      "action": "key",
+      "detail": "Space",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-all",
+      "action": "read",
+      "detail": "用键盘启用 查看全部",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-all",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-all",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-all",
+      "action": "key",
+      "detail": "Space",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-all",
+      "action": "read",
+      "detail": "用键盘启用 返回本月",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-all",
+      "action": "read",
+      "detail": "11月总额 · ¥1,353.90",
+      "purpose": "verification"
+    },
+    {
+      "task": "month-all",
+      "action": "fresh",
+      "detail": "打开独立浏览器存储",
+      "purpose": "setup"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Space",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "read",
+      "detail": "用键盘启用 记一笔",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "amount = 23.47",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "check",
+      "detail": "amount显示 23.47 · 通过",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "ArrowRight",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "ArrowRight",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "将11月日期改为27日",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "check",
+      "detail": "date显示 2026-11-27 · 通过",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Space",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "read",
+      "detail": "用键盘启用 选择餐饮",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Space",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "read",
+      "detail": "用键盘启用 选择林岚",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "note = 校准晚餐",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "check",
+      "detail": "note显示 校准晚餐 · 通过",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "ControlOrMeta+a",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "非法负金额 = -1",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "read",
+      "detail": "置入 -1 后金额框实际显示 1",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Space",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "read",
+      "detail": "用键盘启用 尝试保存无效输入",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "feedback",
+      "detail": "未定位到明确提示",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "key",
+      "detail": "Space",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "read",
+      "detail": "用键盘启用 总览",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "read",
+      "detail": "11月总额 · ¥1,354.90",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "stop",
+      "detail": "11月总额金额与预期 1353.90 不符",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-amount",
+      "action": "fresh",
+      "detail": "打开独立浏览器存储",
+      "purpose": "setup"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Space",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "read",
+      "detail": "用键盘启用 记一笔",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "amount = 23.47",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "check",
+      "detail": "amount显示 23.47 · 通过",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "ArrowRight",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "ArrowRight",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "将11月日期改为27日",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "check",
+      "detail": "date显示 2026-11-27 · 通过",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Space",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "read",
+      "detail": "用键盘启用 选择餐饮",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Space",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "read",
+      "detail": "用键盘启用 选择林岚",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "note = 校准晚餐",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "check",
+      "detail": "note显示 校准晚餐 · 通过",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "ControlOrMeta+a",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "非法负金额 = -1",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "read",
+      "detail": "置入 -1 后金额框实际显示 1",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Space",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "read",
+      "detail": "用键盘启用 尝试保存无效输入",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "feedback",
+      "detail": "未定位到明确提示",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "amount = 23.47",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "check",
+      "detail": "amount显示 23.47 · 通过",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Space",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "read",
+      "detail": "用键盘启用 保存账单",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "read",
+      "detail": "纠正后的保存反馈 · ",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "check",
+      "detail": "改正后保存应成功；实际提示  · 通过",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "recover-amount",
+      "action": "key",
+      "detail": "Space",
+      "purpose": "verification"
+    },
+    {
+      "task": "recover-amount",
+      "action": "read",
+      "detail": "用键盘启用 总览",
+      "purpose": "verification"
+    },
+    {
+      "task": "recover-amount",
+      "action": "read",
+      "detail": "11月总额 · ¥1,378.37",
+      "purpose": "verification"
+    },
+    {
+      "task": "recover-amount",
+      "action": "stop",
+      "detail": "11月总额金额与预期 1377.37 不符",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-amount",
+      "action": "fresh",
+      "detail": "打开独立浏览器存储",
+      "purpose": "setup"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Space",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "read",
+      "detail": "用键盘启用 记一笔",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "amount = 23.47",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "check",
+      "detail": "amount显示 23.47 · 通过",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "ArrowRight",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "ArrowRight",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "将11月日期改为27日",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "check",
+      "detail": "date显示 2026-11-27 · 通过",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Space",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "read",
+      "detail": "用键盘启用 选择餐饮",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Space",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "read",
+      "detail": "用键盘启用 选择林岚",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "note = 校准晚餐",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "check",
+      "detail": "note显示 校准晚餐 · 通过",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "ArrowRight",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "ArrowRight",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Backspace",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "check",
+      "detail": "清除日期显示  · 通过",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Space",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "read",
+      "detail": "用键盘启用 尝试保存无效输入",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "feedback",
+      "detail": "请输入一个有效值。该字段不完整或存在无效日期。",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "key",
+      "detail": "Space",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "read",
+      "detail": "用键盘启用 总览",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "read",
+      "detail": "11月总额 · ¥1,377.37",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "stop",
+      "detail": "11月总额金额与预期 1353.90 不符",
+      "purpose": "verification"
+    },
+    {
+      "task": "reject-date",
+      "action": "fresh",
+      "detail": "打开独立浏览器存储",
+      "purpose": "setup"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Space",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "read",
+      "detail": "用键盘启用 记一笔",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "amount = 23.47",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "check",
+      "detail": "amount显示 23.47 · 通过",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "ArrowRight",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "ArrowRight",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "将11月日期改为27日",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "check",
+      "detail": "date显示 2026-11-27 · 通过",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Space",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "read",
+      "detail": "用键盘启用 选择餐饮",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Space",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "read",
+      "detail": "用键盘启用 选择林岚",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "note = 校准晚餐",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "check",
+      "detail": "note显示 校准晚餐 · 通过",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "ArrowRight",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "ArrowRight",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Backspace",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "check",
+      "detail": "清除日期显示  · 通过",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Space",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "read",
+      "detail": "用键盘启用 尝试保存无效输入",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "feedback",
+      "detail": "请输入一个有效值。该字段不完整或存在无效日期。",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "ArrowRight",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "ArrowRight",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "将11月日期改为27日",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "check",
+      "detail": "date显示 2026-11-27 · 通过",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Tab",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "key",
+      "detail": "Space",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "read",
+      "detail": "用键盘启用 保存账单",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "read",
+      "detail": "纠正后的保存反馈 · 请先输入金额",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "check",
+      "detail": "改正后保存应成功；实际提示 请先输入金额 · 不符",
+      "purpose": "task"
+    },
+    {
+      "task": "recover-date",
+      "action": "stop",
+      "detail": "改正后保存应成功；实际提示 请先输入金额",
+      "purpose": "task"
+    }
+  ],
+  "screenshots": [
+    {
+      "task": "T01",
+      "label": "blocked-pointer",
+      "file": "desktop-blocked-pointer.png",
+      "sha256": "c7d865ac13b4ac31a4e1842f4b3e9fbe0843c50551bb1999c42e1d1ab88839ae"
+    },
+    {
+      "task": "T01",
+      "label": "overview",
+      "file": "desktop-overview.png",
+      "sha256": "c7d865ac13b4ac31a4e1842f4b3e9fbe0843c50551bb1999c42e1d1ab88839ae"
+    },
+    {
+      "task": "T02",
+      "label": "categories",
+      "file": "desktop-categories.png",
+      "sha256": "c7d865ac13b4ac31a4e1842f4b3e9fbe0843c50551bb1999c42e1d1ab88839ae"
+    },
+    {
+      "task": "T03",
+      "label": "entry-keyboard",
+      "file": "desktop-entry-keyboard.png",
+      "sha256": "2e341a47e46e5356139b21ef4b9c4e3163f47e2b026fe9c60614fa22433bab2a"
+    },
+    {
+      "task": "T03",
+      "label": "T03-stopped",
+      "file": "desktop-T03-stopped.png",
+      "sha256": "2e341a47e46e5356139b21ef4b9c4e3163f47e2b026fe9c60614fa22433bab2a"
+    },
+    {
+      "task": "R05",
+      "label": "history",
+      "file": "desktop-history.png",
+      "sha256": "76c12cde85d9de60e0b7bb1513825ae518f3e32fb088f918dcbcd7757f1958fe"
+    },
+    {
+      "task": "T04",
+      "label": "T04-stopped",
+      "file": "desktop-T04-stopped.png",
+      "sha256": "524d1ccad4bced82c630fd6cc2cef2a0c384ab24cf899f6694c2d557a6e2b939"
+    },
+    {
+      "task": "T05",
+      "label": "members",
+      "file": "desktop-members.png",
+      "sha256": "c7d865ac13b4ac31a4e1842f4b3e9fbe0843c50551bb1999c42e1d1ab88839ae"
+    },
+    {
+      "task": "T06",
+      "label": "october",
+      "file": "desktop-october.png",
+      "sha256": "97034f9bf41871c3dce7f58730299856a8988ec2833f4b8acfe6adfa100b1617"
+    },
+    {
+      "task": "month-bills",
+      "label": "month-bills-october",
+      "file": "desktop-month-bills-october.png",
+      "sha256": "4412924455b51f20c06cfc02d6909839e1127cefde2eb59ca19a8cfd334ca5d0"
+    },
+    {
+      "task": "month-all",
+      "label": "month-all-october",
+      "file": "desktop-month-all-october.png",
+      "sha256": "4412924455b51f20c06cfc02d6909839e1127cefde2eb59ca19a8cfd334ca5d0"
+    },
+    {
+      "task": "reject-amount",
+      "label": "error",
+      "file": "desktop-error.png",
+      "sha256": "8f49b534463c92e8db5d529658dd12cc42fe7ad9e969e1f1afb03b7e3172f8b8"
+    },
+    {
+      "task": "reject-amount",
+      "label": "reject-amount-stopped",
+      "file": "desktop-reject-amount-stopped.png",
+      "sha256": "f03008a2f6e406dc06d1f1ebe00a58666a4164124fad947677fc8dba168b5bd5"
+    },
+    {
+      "task": "recover-amount",
+      "label": "recover-amount-stopped",
+      "file": "desktop-recover-amount-stopped.png",
+      "sha256": "dda0d3625eedbe0fb3e378f57153891819ec09cfd7587eadcc1f667b36eb8ceb"
+    },
+    {
+      "task": "reject-date",
+      "label": "invalid-date",
+      "file": "desktop-invalid-date.png",
+      "sha256": "ae3436312e9b58cc918a6be8a93764f51455f06ef5ce7796aab17f27625746b4"
+    },
+    {
+      "task": "reject-date",
+      "label": "reject-date-stopped",
+      "file": "desktop-reject-date-stopped.png",
+      "sha256": "73ac756080c049fd927bf910d5510c5177baf6661a79fa7b8cf50e820c1d68c9"
+    },
+    {
+      "task": "recover-date",
+      "label": "recover-date-stopped",
+      "file": "desktop-recover-date-stopped.png",
+      "sha256": "8a23b28195b89d720a8c2217c3a33ec433c330091702c7a426a83cdc52467b71"
+    }
+  ]
+}

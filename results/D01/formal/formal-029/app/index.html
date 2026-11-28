@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>家庭记账本</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏠</text></svg>">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <div class="topbar-left">
+      <span class="logo">🏠</span>
+      <div>
+        <h1>家庭记账本</h1>
+        <p class="tagline">每一笔，都算数</p>
+      </div>
+    </div>
+    <span class="today-badge" id="today-badge"></span>
+  </header>
+
+  <main>
+    <section id="view-overview" class="view"></section>
+
+    <section id="view-add" class="view">
+      <div class="card add-amount-card">
+        <span class="add-amount-label">支出金额</span>
+        <div class="add-amount-row">
+          <span class="add-amount-yen">¥</span>
+          <input id="add-amount" class="add-amount-input" type="text" inputmode="decimal" autocomplete="off" placeholder="0.00">
+        </div>
+        <p class="field-error" id="add-amount-error"></p>
+      </div>
+
+      <div class="card">
+        <p class="field-label">类别</p>
+        <div class="chip-grid" id="add-category-chips"></div>
+        <p class="field-label">家庭成员</p>
+        <div class="chip-row" id="add-member-chips"></div>
+        <p class="field-label">日期</p>
+        <input type="date" id="add-date" class="text-input">
+        <p class="field-label">备注（可不填）</p>
+        <input type="text" id="add-note" class="text-input" maxlength="30" placeholder="例如：买菜、加油…" autocomplete="off">
+      </div>
+
+      <button class="btn-primary" id="add-save">保存这笔支出</button>
+    </section>
+
+    <section id="view-bills" class="view"></section>
+  </main>
+
+  <nav class="tabbar">
+    <button class="tab" data-view="overview"><span class="tab-ico">📊</span>总览</button>
+    <button class="tab tab-add" data-view="add"><span class="tab-ico">＋</span>记一笔</button>
+    <button class="tab" data-view="bills"><span class="tab-ico">🧾</span>账单</button>
+  </nav>
+</div>
+
+<div id="modal-root" class="modal-root" hidden></div>
+<div id="toast" class="toast" hidden></div>
+
+<script src="app.js"></script>
+</body>
+</html>
