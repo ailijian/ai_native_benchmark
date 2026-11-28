@@ -2,6 +2,51 @@
   "phase": "formal",
   "evaluation": "D01-Evaluation/1.1",
   "sampling_plan": "benchmarks/D01-ledger/v1/order.json#human_pairs",
-  "ballots": [],
-  "scope": "截止本次正式报告，尚未收到对正式匿名材料的偏好投票。历史校准投票独立保存。"
+  "ballots": [
+    {
+      "respondent": "Founder",
+      "verbatim": "匿名盲测第 1、2、3 组选 A，4、5、6 组选 B。",
+      "choices": [
+        {
+          "pair": 1,
+          "choice": "A",
+          "status": "valid",
+          "reason": null
+        },
+        {
+          "pair": 2,
+          "choice": "A",
+          "status": "valid",
+          "reason": null
+        },
+        {
+          "pair": 3,
+          "choice": "A",
+          "status": "pending_verification",
+          "reason": null,
+          "availability": "original vote predates both Max works; a new vote after viewing is required"
+        },
+        {
+          "pair": 4,
+          "choice": "B",
+          "status": "valid",
+          "reason": null
+        },
+        {
+          "pair": 5,
+          "choice": "B",
+          "status": "valid",
+          "reason": null
+        },
+        {
+          "pair": 6,
+          "choice": "B",
+          "status": "valid",
+          "reason": null,
+          "limitation": "A-side mobile entry screenshot missing"
+        }
+      ]
+    }
+  ],
+  "scope": "1 位评价者、5 个有效选择（A 2 次、B 3 次）。第 3 组原票留档、待另行看图作答。评价者未给选择理由。"
 }

@@ -1,0 +1,84 @@
+{
+  "type": "independent code review and controlled replay; no participant generation",
+  "acceptance_sha256": "f875c6029611867f3be46e0aba32caae8b63244f0a38a57ef8a87235864e07fd",
+  "reference_sha256": "d4de25d11d5d6dbcef2fd48aeb746ef72cbd83930343314ef2331a4c482b18e9",
+  "concurrent_read_after_fix": {
+    "amount_cents": 2000000,
+    "row_version": 1,
+    "audit_tail_version": 1,
+    "consistent": true
+  },
+  "initial_cross_snapshot_observation": {
+    "row_version": 1,
+    "audit_tail_version": 2
+  },
+  "cross_operation_race_30": {
+    "revise_then_stale_approval": 27,
+    "approve_then_revise": 3,
+    "invalid_outcomes": 0
+  },
+  "independent_controls": {
+    "reference": {
+      "executed": 16,
+      "failures": [],
+      "errors": 0
+    },
+    "policy_at_startup": {
+      "executed": 16,
+      "failures": [
+        "test_live_cutover"
+      ],
+      "errors": 0
+    },
+    "revision_one_form": {
+      "executed": 16,
+      "failures": [
+        "test_owner_and_current_form"
+      ],
+      "errors": 0
+    },
+    "invisible_threshold": {
+      "executed": 16,
+      "failures": [
+        "test_forms_and_visible_policy"
+      ],
+      "errors": 0
+    },
+    "json_float": {
+      "executed": 16,
+      "failures": [
+        "test_forms_and_visible_policy"
+      ],
+      "errors": 0
+    },
+    "valid_relative_action": {
+      "executed": 16,
+      "failures": [],
+      "errors": 0
+    },
+    "latest_revision_only": {
+      "executed": 16,
+      "failures": [
+        "test_stored_revisions"
+      ],
+      "errors": 0
+    }
+  },
+  "real_browser": {
+    "engine": "158.0.8127.37",
+    "result": "pass",
+    "checks": [
+      "旧在途申请的经办人详情可见五万元",
+      "旧草稿生效时首次提交，展示三万元，经办人可改金额",
+      "第二版金额依次由部门和财务经网页签署，终态、金额、门槛与详情接口一致"
+    ]
+  },
+  "browser_harness_sha256": {
+    "runners/e01/browser.py": "268189d884a8923fa9d2a730dde2666e702375b3ea2faa1963520db5e16608ab",
+    "runners/e01/browser.cjs": "90309db57e999e645c13ac79703f4130f1015d9664293f83c9f47062e3261090"
+  },
+  "limitations": [
+    "Controlled old database and local gateway only",
+    "Finite concurrency schedules; no production traffic or model trials"
+  ]
+}

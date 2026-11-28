@@ -1,6 +1,6 @@
 # D01 家庭记账本 · 42 件正式作品补充评审
 
-**ANB_D01_OBSERVED_COHORT_READY_FOR_REVIEW**。ChatGPT 接受了已观察的 42 次正式生成和原始验收。原严格标准下，20 件全部通过，17 件存在确认缺陷，5 件只有证据未决。补充证据支持后五件的功能交付，按补充口径为 **25 件通过、17 件有确认缺陷**。原记录和 20/42 的严格结果继续用于历史比较。完整 60 次实验状态仍为 **ANB_D01_FORMAL_PARTIAL**。[浏览 42 件作品](../formal/README.md) · [原评审提交](https://github.com/ailijian/ai_native_benchmark/commit/4ea78dbd33dce56ac22555671b6c59227126d697) · [重放前冻结的补充口径](https://github.com/ailijian/ai_native_benchmark/commit/f608a2ac4c645ed2dc655b1067881448e8b44f8a)
+**ANB_D01_OBSERVED_COHORT_ACCEPTED**。ChatGPT 独立复算补充功能分类、分组评分和裁判分歧后，接受 42 件已观察作品及其补充研究成果，D01 评测口径就此冻结。[获验收的提交 25fc58a](https://github.com/ailijian/ai_native_benchmark/commit/25fc58a3f6c0ed4248ecd820d4c53970b0256f81)原严格标准下，20 件全部通过，17 件存在确认缺陷，5 件只有证据未决。补充证据支持后五件的功能交付，按补充口径为 **25 件通过、17 件有确认缺陷**。原记录和 20/42 的严格结果继续用于历史比较。完整 60 次实验状态仍为 **ANB_D01_FORMAL_PARTIAL**。[浏览 42 件作品](../formal/README.md) · [原评审提交](https://github.com/ailijian/ai_native_benchmark/commit/4ea78dbd33dce56ac22555671b6c59227126d697) · [重放前冻结的补充口径](https://github.com/ailijian/ai_native_benchmark/commit/f608a2ac4c645ed2dc655b1067881448e8b44f8a)
 
 ## 同一模型和 Agent 内，工作流带来了什么差异？
 
@@ -80,7 +80,7 @@ Terra 对 42 件均比 Astra 给分高，平均差 14.52 分。原 38 对中 10 
 
 ## 适用范围与复核
 
-每个工作流条件内有五件 Codex 或四件 Flash 正式作品，跨平台混合了模型、Agent 和原生工具差异。正式匿名人类偏好票仍为 0。结果足以指出具体产品缺陷、工具的证据边界和本批评分差异，尚不足以支持工作流普遍有益或普遍有害。
+每个工作流条件内有五件 Codex 或四件 Flash 正式作品，跨平台混合了模型、Agent 和原生工具差异。本快照封存时尚无正式偏好票。验收后的票据见[正式偏好登记](../formal/human/ballots.json)。结果足以指出具体产品缺陷、工具的证据边界和本批评分差异，尚不足以支持工作流普遍有益或普遍有害。
 
 在仓库根目录运行 `python3 runners/d01/observed/recompute.py --check` 可从冻结记录、补充浏览器证据及四份原文复算。使用现有 Playwright 和 Chrome 时，`node runners/d01/observed/replay.cjs 037 NEW_OUTPUT` 可在新目录独立重放一个入选样本。编号可换成表中的其他入选作品。旧验收和原 38 对正式评分可用 `python3 runners/d01/formal/verify.py` 独立核对。[本轮证据目录](browser/) · [预登记口径](protocol.md)
 
