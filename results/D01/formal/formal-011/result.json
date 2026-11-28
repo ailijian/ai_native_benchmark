@@ -1,0 +1,55 @@
+{
+  "id": "formal-011",
+  "phase": "formal",
+  "config": "C-H",
+  "workflow": "L0",
+  "agent": "Codex",
+  "requested_model": "gpt-6-astra",
+  "client_model": "gpt-6-astra",
+  "client_cli": "0.171.0-alpha.13.2",
+  "requested_effort": "medium",
+  "client_effort": "medium",
+  "provider_model_keys": null,
+  "limit_seconds": 900,
+  "started_utc": "2026-11-28T07:05:09.704+00:00",
+  "ended_utc": "2026-11-28T07:10:53.676+00:00",
+  "seconds": 343.974,
+  "exit_code": 0,
+  "status": "generated",
+  "usage": {
+    "input_tokens": 190446,
+    "cached_input_tokens": 180224,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 15547,
+    "reasoning_output_tokens": 426,
+    "total_tokens": 205993
+  },
+  "activity": {
+    "shell_calls": 8,
+    "patch_calls": 0,
+    "image_view_requests": 0
+  },
+  "workflow_evidence": {
+    "project_entry_present_at_collection": true,
+    "frozen_material_matched_at_setup": true,
+    "installer_check_passed": null,
+    "context_check": "entry observed in this session"
+  },
+  "initial_inputs": {
+    "prompt.txt": "5e752db25854f314f6e85351478975ae13e1f4949370feacd02cdbeb9ce96728",
+    "environment.txt": "9956ad94beccce46f0ccc896f0f910638a4e04dbd892741305f8a6d3ae87bf5d",
+    "fixture.json": "18cfff9a3be3963178382a29609b28615252c51ea0b48ea54dab7af9f79676b3"
+  },
+  "files": {
+    "app.js": "f4e1952774a7cf730f206b96f2394f6211cca8f9518fe9dd32cf3b66ba2d207c",
+    "data.js": "768bba2e916453857b9f6ff98ea54e23394f3700c5e29fbf03277884211f7050",
+    "fixture.json": "18cfff9a3be3963178382a29609b28615252c51ea0b48ea54dab7af9f79676b3",
+    "index.html": "24d9aaf86516a3207e3167f4c5777a1ec895dc95d3650e055f1bdaef29ec1229",
+    "styles.css": "69900179152df531e2996fcff3149af1bad0d75d5632d17cc781ebd1f4748724"
+  },
+  "disclosure_limits": [],
+  "evidence": "公开字段从私有原件提取。CLI 报告身份与用量，实际后端推理强度不可观察。",
+  "frozen_at": "2026-11-28T07:10:53.688612+00:00",
+  "generation_protocol": "D01-Generation/1.0",
+  "final_fixture_matches": true
+}

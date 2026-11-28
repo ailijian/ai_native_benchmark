@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#264f43"><title>家常账 · 把日子记在一起</title><link rel="stylesheet" href="styles.css"><script src="seed.js" defer></script><script src="app.js" defer></script></head>
+<body>
+<aside class="sidebar">
+  <a class="brand" href="#overview"><span class="brand-icon">⌂</span><span>家常账<small>把日子记在一起</small></span></a>
+  <div class="family-label">我们的家庭账本 <span>共享的生活，清楚的每一笔</span></div>
+  <nav aria-label="主导航"><button class="nav-item active" data-view="overview"><span>▦</span>账本概览</button><button class="nav-item" data-view="bills"><span>☷</span>全部账单</button><button class="nav-item" data-view="members"><span>♧</span>家庭成员</button></nav>
+  <div class="sidebar-note"><svg viewBox="0 0 160 110" aria-hidden="true"><path d="M20 90h120M40 88V49l40-30 40 30v39M67 88V63h26v25"/><path d="M26 56 80 15l54 41M49 57h9v11h-9M103 57h9v11h-9"/><path class="leaf" d="M128 87c-17-19 1-28 1-28s16 11-1 28M30 87c-16-15-7-26-7-26s19 4 7 26"/><path d="M80 37c-9-10-20 3 0 14 20-11 9-24 0-14"/></svg><h3>小小记录，好好生活</h3><p>每一笔日常，都是家的模样。</p></div>
+  <div class="local-status"><i></i> 数据保存在此浏览器</div>
+</aside>
+<main>
+  <header class="topbar"><div class="breadcrumb">我们的家 <span>/</span> <span id="crumb">账本概览</span></div><div class="header-right"><span class="today">2026年11月28日 · 星期六</span><span class="family-avatar">家</span></div></header>
+  <div class="workspace">
+    <section class="page-heading"><div><div class="eyebrow">EVERY LITTLE THING COUNTS</div><h1 id="page-title">生活有数，心里有底<span class="title-dot">。</span></h1><p id="page-subtitle">把每一笔日常记下来，看见一家人的生活。</p></div><button class="primary" id="add-button"><span>＋</span> 记一笔</button></section>
+    <div class="period-row"><div class="period-control"><button id="prev-month" aria-label="上个月">‹</button><label><input id="month" type="month" value="2026-11" aria-label="查看月份"></label><button id="next-month" aria-label="下个月">›</button></div><span class="period-hint" id="period-hint">每一笔，都算数</span><button class="text-button" id="this-month">回到本月 ↗</button></div>
+    <div id="overview-view">
+      <section class="stats" aria-label="月度支出摘要">
+        <article class="stat-card total-card"><div class="stat-label">本月总支出 <span>↗</span></div><div class="total-number" id="total">¥ 0.00</div><div class="total-bottom"><span id="comparison"></span><span class="subtle">用心生活，明白花钱</span></div><div class="rings" aria-hidden="true"></div></article>
+        <article class="stat-card"><div class="stat-label">日均支出 <span class="stat-icon">◷</span></div><div class="stat-number" id="daily">¥ 0.00</div><p id="daily-caption">按本月已过天数计算</p></article>
+        <article class="stat-card"><div class="stat-label">本月记录 <span class="stat-icon">☷</span></div><div class="stat-number"><span id="count">0</span><small> 笔</small></div><p id="count-caption">一家人的日常，都在这里</p></article>
+      </section>
+      <section class="charts-grid">
+        <article class="panel category-panel"><div class="panel-heading"><h2>钱花在哪里</h2><span class="muted">支出分类</span></div><div class="category-content"><div class="donut-wrap"><div id="donut" class="donut"><div class="donut-center"><span>本月支出</span><strong id="donut-total"></strong><small>人民币 / 元</small></div></div></div><div id="category-list" class="category-list"></div></div><div class="insight" id="insight"></div></article>
+        <article class="panel member-panel"><div class="panel-heading"><h2>家人支出</h2><button class="text-button" id="member-detail">查看明细 ↗</button></div><div id="member-list"></div><div class="member-foot">一起记录，让家的每一笔更清晰。</div></article>
+      </section>
+    </div>
+    <section id="members-view" hidden><div class="panel"><div class="panel-heading"><h2>一家人的支出</h2><span class="muted">点击成员，查看本月账单</span></div><div id="member-cards" class="member-cards"></div></div></section>
+    <section class="panel bills-panel" id="bills-panel"><div class="panel-heading"><div class="bill-title"><h2 id="bill-heading">最近账单</h2><span id="bill-count" class="count-pill"></span></div><button class="text-button" id="all-bills">查看全部账单 ↗</button></div><div class="filters" id="filters" hidden><label class="search"><span>⌕</span><input id="search" placeholder="搜索备注、成员或分类" aria-label="搜索账单"></label><select id="filter-category" aria-label="筛选分类"></select><select id="filter-member" aria-label="筛选成员"></select><label class="all-time"><input id="all-time" type="checkbox"> 全部月份</label><button class="text-button" id="reset-filters">重置</button></div><div class="table-scroll"><table><thead><tr><th>账单 / 分类</th><th>家庭成员</th><th>日期</th><th class="amount-column">支出金额</th><th class="action-column">操作</th></tr></thead><tbody id="bills-body"></tbody></table></div><div id="empty" class="empty" hidden><span>☷</span><h3>这里还没有账单</h3><p>换个筛选条件，或记下生活中的第一笔。</p><button class="primary" id="empty-add">＋ 记一笔</button></div><div class="table-footer" id="table-footer"></div></section>
+    <footer class="page-footer"><span>家常账 <i>·</i> 认真记录，安心生活</span><span>本地保存，无需登录</span></footer>
+  </div>
+</main>
+<dialog id="expense-dialog"><form id="expense-form" novalidate><div class="modal-heading"><div><span class="eyebrow">A LITTLE NOTE FOR LIFE</span><h2 id="dialog-title">记一笔日常</h2></div><button class="close" type="button" id="close-dialog" aria-label="关闭">×</button></div><div class="amount-input"><label for="amount">支出金额</label><div><span>¥</span><input id="amount" name="amount" inputmode="decimal" placeholder="0.00" autocomplete="off" required></div></div><label class="field-label">支出分类</label><div id="category-options" class="category-options"></div><div class="form-row"><label>家庭成员<select id="member" name="member"></select></label><label>账单日期<input type="date" id="date" name="date" required></label></div><label class="note-label">备注 <span>选填</span><input id="note" name="note" maxlength="80" placeholder="这笔钱花在了什么地方？"></label><p id="form-error" class="form-error" role="alert"></p><div class="form-actions"><button class="secondary" id="cancel-dialog" type="button">取消</button><button class="primary" type="submit">保存账单</button></div><p class="save-hint">保存后，月度统计会自动更新</p></form></dialog>
+<div id="toast" role="status" hidden></div><noscript>请启用 JavaScript 以使用家庭记账本。</noscript>
+</body></html>

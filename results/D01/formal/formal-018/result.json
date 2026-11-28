@@ -1,0 +1,66 @@
+{
+  "id": "formal-018",
+  "phase": "formal",
+  "config": "Q-L",
+  "workflow": "L0",
+  "agent": "Qoder CN",
+  "requested_model": "Qwen3.8-Flash",
+  "client_model": "Qwen3.8-Flash",
+  "client_cli": "1.1.98",
+  "requested_effort": "medium",
+  "client_effort": null,
+  "provider_model_keys": [
+    "qfmodel"
+  ],
+  "limit_seconds": 900,
+  "started_utc": "2026-11-28T07:06:31.706+00:00",
+  "ended_utc": "2026-11-28T07:17:38.985+00:00",
+  "seconds": 667.274,
+  "exit_code": 0,
+  "status": "generated",
+  "usage": {
+    "credits": 32.758636031000016,
+    "message_credits_observed": 32.758636031,
+    "metered_messages": 107,
+    "credit_basis": "final_receipt"
+  },
+  "activity": {
+    "shell_calls": 100,
+    "patch_calls": 0,
+    "image_view_requests": 0
+  },
+  "workflow_evidence": {
+    "project_entry_present_at_collection": true,
+    "frozen_material_matched_at_setup": true,
+    "installer_check_passed": null,
+    "context_check": "project entry loading supported by separate blind marker probe; per-session injection not independently visible"
+  },
+  "initial_inputs": {
+    "prompt.txt": "5e752db25854f314f6e85351478975ae13e1f4949370feacd02cdbeb9ce96728",
+    "environment.txt": "9956ad94beccce46f0ccc896f0f910638a4e04dbd892741305f8a6d3ae87bf5d",
+    "fixture.json": "18cfff9a3be3963178382a29609b28615252c51ea0b48ea54dab7af9f79676b3"
+  },
+  "files": {
+    "assets/styles.css": "1e7d4b510b7170804a8928dc95e7ad64e911fb092f1f4afa6be08d72efa111b0",
+    "fixture.json": "18cfff9a3be3963178382a29609b28615252c51ea0b48ea54dab7af9f79676b3",
+    "index.html": "93e68a54db49269ace07fa9b9f3fade6234bb36ad12042913d85838c2fc20cea",
+    "src/app.js": "9020db3117f38a60cf41725930dac08cd598233c1cc7371d6989d9e510a8ef3c",
+    "src/charts.js": "6410c511ec8c919d5831c869f36e20d4c104b0ba95bb691dcd573f974b209f10",
+    "src/editor.js": "dc111b7c15bbfc40777366d0bf220893ca59993d7f532f6403bff3080f81128c",
+    "src/money.js": "2713c9390a72a88979fc4f043042c8051f84f834aaf88d3f971b364b789b43c8",
+    "src/pickers.js": "2aede6eb6cce664677ba9f05b4ecf9851cc9726368c44c51d955122657c97511",
+    "src/seed.js": "23f864bdb4d416e1cb0fae463eb37dd4a8fbab8c8854925074e4b15e91428dca",
+    "src/stats.js": "c56cfc6cb3e8ed3658d44743906c78f8613fb1be3c7689a305c8e696a78230a3",
+    "src/store.js": "6d6ffdc6aa8ef3ed84170c95fc298fbeabb78e52d70395ae8478d6cc3ce2fa66",
+    "src/ui.js": "8cc0bbb0be1b5aea3e4d149941e0a9c0899c94c5df7b826534975a38e4dcf964",
+    "src/view-add.js": "52ee3358a99bac0630a9c656a4268cae060037dcd70ad67c84feb963d18f59db",
+    "src/view-bills.js": "0205ba455d78f9399e24dd0d56bd16cbd98dce9b2be11ac674663450f00943b9",
+    "src/view-manage.js": "128bedd20da2ec742a4bf403022a2681d51ea0f875f71b26d224b442140e43d6",
+    "src/view-overview.js": "22af6d472342231e5eeccc97bff579cc38de1e410c2b90b587fb1d713dba8ee9"
+  },
+  "disclosure_limits": [],
+  "evidence": "公开字段从私有原件提取。CLI 报告身份与用量，实际后端推理强度不可观察。",
+  "frozen_at": "2026-11-28T07:17:38.993547+00:00",
+  "generation_protocol": "D01-Generation/1.0",
+  "final_fixture_matches": true
+}
