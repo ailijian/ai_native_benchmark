@@ -16,6 +16,9 @@ def verify():
     task=ROOT/'benchmarks/D01-ledger'
     for name,expected in read(task/'calibration-freeze.json').items():
         assert digest(ROOT/name)==expected,name
+    snapshot=read(task/'v1/review-snapshot.json')
+    for name,expected in snapshot['files'].items():
+        assert digest(ROOT/name)==expected,name
     receipt_count=0
     for f in D.glob('*/result.json'):
         row=read(f)
@@ -34,11 +37,14 @@ def verify():
         for image in rec['screenshots']:
             assert digest(f.parent/image['file'])==image['sha256'],image['file']
     sessions=set()
+    paired_inputs={}
     for path in sorted(D.glob('judging/*/*/*.json')):
         data=read(path);group=path.parents[1].name
         job,_,protocol=packet(data['item'],data['alias'],data['repeat'],group)
         assert data['protocol']==protocol
         assert all(data[k]==v for k,v in job.items()),path
+        pair=(group,data['item'],data['repeat'])
+        assert paired_inputs.setdefault(pair,job)==job,path
         if data.get('attachment_sha256') is not None:
             assert job['screens']==data['attachment_sha256']
         if data.get('session_sha256'):
@@ -48,6 +54,12 @@ def verify():
             assert data['score']==validate(json.loads(data['final_answer'].strip().removeprefix('```json').removesuffix('```')),data['alias']),path
         receipt_count+=1
     assert read(D/'statistics.json')==summary()
+    if read(D/'decision.json')['formal_release'] is False:
+        assert snapshot['formal_protocol_frozen'] is False
+        assert all(row['status']=='not_started' for row in read(D/'statistics.json')['formal'])
+    for replay in read(D/'replay-confirmation.json'):
+        screen=D/replay['item']/'browser'/(replay['viewport']+'.json')
+        assert replay['observed_requirements']==read(screen)['requirements']==replay['published_requirements']
     print(f'Verified frozen task, existing artifacts, two-viewport evidence, {receipt_count} receipts and 60 positions.')
 
 if __name__=='__main__':

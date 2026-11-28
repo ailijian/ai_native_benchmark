@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f6f3ee">
+<title>家庭记账本</title>
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <div class="brand">
+      <svg class="brand-mark" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19a1 1 0 0 1 1 1v14a2 2 0 0 1-2 2H6.5A2.5 2.5 0 0 1 4 17.5v-12Z" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M8 8h8M8 12h6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="16.5" cy="15.5" r="1.4" fill="currentColor"/></svg>
+      <h1>家庭记账本</h1>
+    </div>
+    <div class="today" id="today-label"></div>
+  </header>
+
+  <main id="view-ledger" class="view"></main>
+  <main id="view-bills" class="view hidden"></main>
+
+  <nav class="tabbar" role="tablist">
+    <button class="tab active" id="tab-ledger" type="button">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <span>账本</span>
+    </button>
+    <button class="tab tab-add" id="tab-add" type="button" aria-label="记一笔">
+      <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+    </button>
+    <button class="tab" id="tab-bills" type="button">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2V3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 8h6M9 12h6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      <span>账单</span>
+    </button>
+  </nav>
+</div>
+
+<div class="sheet-overlay hidden" id="sheet-overlay"></div>
+<section class="sheet hidden" id="expense-sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title">
+  <header class="sheet-head">
+    <h2 id="sheet-title">记一笔</h2>
+    <button class="icon-btn" id="sheet-close" type="button" aria-label="关闭">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </button>
+  </header>
+  <form id="expense-form" novalidate>
+    <label class="field amount-field">
+      <span class="field-label">金额</span>
+      <div class="amount-input"><span>¥</span><input id="f-amount" type="text" inputmode="decimal" autocomplete="off" placeholder="0.00"></div>
+    </label>
+    <div class="field">
+      <span class="field-label">日期</span>
+      <input id="f-date" type="date">
+    </div>
+    <div class="field">
+      <span class="field-label">家庭成员</span>
+      <div class="chips" id="f-members" role="radiogroup" aria-label="家庭成员"></div>
+    </div>
+    <div class="field">
+      <span class="field-label">类别</span>
+      <div class="chips" id="f-categories" role="radiogroup" aria-label="类别"></div>
+    </div>
+    <label class="field">
+      <span class="field-label">备注（选填）</span>
+      <input id="f-note" type="text" maxlength="30" autocomplete="off" placeholder="例如：买菜">
+    </label>
+    <div class="form-errors hidden" id="form-errors" role="alert"></div>
+    <div class="sheet-actions">
+      <button type="submit" class="btn-primary" id="f-save">保存</button>
+      <button type="button" class="btn-danger-text hidden" id="f-delete">删除这笔</button>
+    </div>
+  </form>
+</section>
+
+<div class="modal-overlay hidden" id="confirm-overlay">
+  <div class="modal" role="alertdialog" aria-modal="true" aria-labelledby="confirm-text">
+    <p id="confirm-text">确定删除这笔账单吗？删除后无法恢复。</p>
+    <div class="modal-actions">
+      <button class="btn-ghost" id="confirm-cancel" type="button">取消</button>
+      <button class="btn-danger" id="confirm-ok" type="button">删除</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast hidden" id="toast" role="status"></div>
+<script src="assets/core.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

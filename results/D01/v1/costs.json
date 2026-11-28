@@ -1,0 +1,95 @@
+{
+  "judge_actual": {
+    "gpt-5.6-terra": {
+      "n": 12,
+      "seconds": 324.32,
+      "input_tokens": 358578,
+      "cached_input_tokens": 95232,
+      "output_tokens": 9116
+    },
+    "gpt-6-astra": {
+      "n": 12,
+      "seconds": 716.72,
+      "input_tokens": 372649,
+      "cached_input_tokens": 109056,
+      "output_tokens": 24283
+    }
+  },
+  "browser_seconds": {
+    "control-burden": 56.24,
+    "cal-003": 40.43,
+    "cal-004": 51.92,
+    "cal-005": 40.73,
+    "cal-002": 48.72,
+    "cal-016": 52.34,
+    "cal-018": 29.39,
+    "cal-017": 77.06,
+    "control-save": 47.26,
+    "cal-001": 41.31,
+    "cal-006": 50.33,
+    "cal-015": 32.23,
+    "cal-013": 3.02,
+    "cal-014": 36.84
+  },
+  "recorded_screens": 338,
+  "browser_measurement": "本机最终证据目录建立至第二视口回执写入的时间；开发重放和人工检查另计。",
+  "available_credit_windows": [
+    {
+      "utc": "2026-11-28T06:15:55.217835+00:00",
+      "PlanCreditsUsed": [
+        0,
+        2000
+      ],
+      "Add-onCreditsUsed": [
+        83,
+        400
+      ]
+    },
+    {
+      "utc": "2026-11-28T06:41:59.016218+00:00",
+      "PlanCreditsUsed": [
+        0,
+        2000
+      ],
+      "Add-onCreditsUsed": [
+        210,
+        400
+      ]
+    }
+  ],
+  "credit_scope": "账户用量面板整数读数。可能含同账户其他活动，不作单次生成的结算依据。",
+  "estimates": {
+    "C": {
+      "measured_cells": 6,
+      "planned_generations": 30,
+      "projected_serial_seconds": 11240.48,
+      "input_tokens": 10714825,
+      "cached_input_tokens": 10202240,
+      "output_tokens": 521385
+    },
+    "Q": {
+      "measured_cells": 6,
+      "planned_generations": 30,
+      "projected_serial_seconds": 17742.14,
+      "cells_with_message_credits": 6,
+      "cells_without_final_meter": 2,
+      "five_times_observed_message_credits": 995.79
+    }
+  },
+  "browser_replay_60_seconds": 2521.6,
+  "judge_120_seconds": 5205.200000000001,
+  "judge_120_native_tokens": {
+    "gpt-5.6-terra": {
+      "input_tokens": 1792890,
+      "cached_input_tokens": 476160,
+      "output_tokens": 45580
+    },
+    "gpt-6-astra": {
+      "input_tokens": 1863245,
+      "cached_input_tokens": 545280,
+      "output_tokens": 121415
+    }
+  },
+  "human_work": "工程操作者根据真实界面定位与复核，人工有效工时未计量。本轮未增加人工评分回执。",
+  "limits": "生成并发上限每平台2、总4；裁判200秒/份。外推每格仅一次。有超时时，消息小计遗漏在途请求。"
+}

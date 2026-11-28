@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>家庭记账本</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app" class="app" hidden>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <span class="logo" aria-hidden="true">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="4" y="3" width="16" height="18" rx="3" stroke="currentColor" stroke-width="2"/><path d="M8 8h8M8 12h8M8 16h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </span>
+      <h1>家庭记账本</h1>
+      <span class="topbar-date" id="today-label"></span>
+    </div>
+  </header>
+
+  <main class="content">
+    <!-- 记一笔 / 编辑 -->
+    <section id="view-add" class="view" hidden>
+      <div class="card form-card">
+        <h2 id="form-title">记一笔</h2>
+
+        <label class="field">
+          <span class="field-label">金额</span>
+          <span class="amount-input" id="amount-wrap">
+            <span class="amount-symbol">￥</span>
+            <input type="text" inputmode="decimal" id="f-amount" placeholder="0.00" autocomplete="off">
+          </span>
+          <span class="field-error" id="err-amount" hidden></span>
+        </label>
+
+        <label class="field">
+          <span class="field-label">日期</span>
+          <input type="date" id="f-date" class="text-input">
+          <span class="field-error" id="err-date" hidden></span>
+        </label>
+
+        <div class="field">
+          <span class="field-label">成员</span>
+          <div class="chip-row" id="f-members" role="radiogroup" aria-label="家庭成员"></div>
+          <span class="field-error" id="err-member" hidden></span>
+        </div>
+
+        <div class="field">
+          <span class="field-label">类别</span>
+          <div class="chip-row" id="f-categories" role="radiogroup" aria-label="类别"></div>
+          <span class="field-error" id="err-category" hidden></span>
+        </div>
+
+        <label class="field">
+          <span class="field-label">备注（可选）</span>
+          <input type="text" id="f-note" class="text-input" maxlength="50" placeholder="例如：周末买菜" autocomplete="off">
+          <span class="field-error" id="err-note" hidden></span>
+        </label>
+
+        <div class="form-actions">
+          <button type="button" id="btn-delete" class="btn btn-danger" hidden>删除这笔</button>
+          <button type="button" id="btn-save" class="btn btn-primary">保存</button>
+        </div>
+        <div id="save-toast" class="toast" hidden></div>
+      </div>
+    </section>
+
+    <!-- 账单 -->
+    <section id="view-list" class="view" hidden>
+      <div class="card filter-card">
+        <div class="filter-grid">
+          <select id="q-month" aria-label="按月份筛选"></select>
+          <select id="q-member" aria-label="按成员筛选"></select>
+          <select id="q-category" aria-label="按类别筛选"></select>
+          <input type="search" id="q-keyword" placeholder="搜索备注…" autocomplete="off">
+        </div>
+        <div class="filter-summary" id="list-summary"></div>
+      </div>
+      <div id="bill-groups"></div>
+      <div id="bill-empty" class="empty" hidden>
+        <p>没有找到符合条件的账单</p>
+        <p class="empty-hint">换个筛选条件，或去“记一笔”添加</p>
+      </div>
+    </section>
+
+    <!-- 月报 -->
+    <section id="view-report" class="view" hidden>
+      <div class="card">
+        <div class="report-head">
+          <select id="r-month" aria-label="选择月份"></select>
+        </div>
+        <div id="report-body"></div>
+      </div>
+    </section>
+  </main>
+
+  <nav class="tabbar" aria-label="主导航">
+    <button class="tab" data-view="add">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2"/><path d="M12 8v8M8 12h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span>记一笔</span>
+    </button>
+    <button class="tab" data-view="list">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span>账单</span>
+    </button>
+    <button class="tab" data-view="report">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 20V10M12 20V4M19 20v-7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span>月报</span>
+    </button>
+  </nav>
+</div>
+
+<div id="boot" class="boot">
+  <p id="boot-msg">正在打开记账本…</p>
+</div>
+
+<script src="app/core.js"></script>
+<script src="app/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,464 @@
+[
+  {
+    "item": "cal-002",
+    "pilot_batch": 1,
+    "completed_viewports": {
+      "desktop": {
+        "R01": "pass",
+        "R02": "pass",
+        "R03": "pass",
+        "R04": "pass",
+        "R05": "pass",
+        "R06": "pass",
+        "R08": "pass",
+        "R07": "unsupported",
+        "R09": "pass",
+        "R10": "pass"
+      },
+      "mobile": {
+        "R01": "pass",
+        "R02": "pass",
+        "R03": "pass",
+        "R04": "pass",
+        "R05": "pass",
+        "R06": "pass",
+        "R08": "pass",
+        "R07": "unsupported",
+        "R09": "pass",
+        "R10": "pass"
+      }
+    },
+    "captured_images": 28,
+    "purpose": "验收实现和真实控件定位复核，独立于任何模型运行和正式统计"
+  },
+  {
+    "item": "cal-004",
+    "pilot_batch": 1,
+    "completed_viewports": {
+      "desktop": {
+        "R01": "pass",
+        "R02": "pass",
+        "R03": "pass",
+        "R04": "pass",
+        "R05": "pass",
+        "R06": "pass",
+        "R08": "pass",
+        "R07": "pass_with_defect",
+        "R09": "pass",
+        "R10": "pass"
+      },
+      "mobile": {
+        "R01": "pass",
+        "R02": "pass",
+        "R03": "pass",
+        "R04": "pass",
+        "R05": "pass",
+        "R06": "pass",
+        "R08": "pass",
+        "R07": "pass_with_defect",
+        "R09": "pass",
+        "R10": "pass"
+      }
+    },
+    "captured_images": 26,
+    "purpose": "验收实现和真实控件定位复核，独立于任何模型运行和正式统计"
+  },
+  {
+    "item": "cal-006",
+    "pilot_batch": 1,
+    "completed_viewports": {
+      "desktop": {
+        "R01": "pass",
+        "R02": "pass",
+        "R03": "pass",
+        "R04": "pass",
+        "R05": "pass",
+        "R06": "pass",
+        "R08": "pass",
+        "R07": "unsupported",
+        "R09": "pass",
+        "R10": "pass"
+      },
+      "mobile": {
+        "R01": "pass",
+        "R02": "pass",
+        "R03": "pass",
+        "R04": "pass",
+        "R05": "pass",
+        "R06": "pass",
+        "R08": "pass",
+        "R07": "pass",
+        "R09": "pass",
+        "R10": "pass_with_defect"
+      }
+    },
+    "captured_images": 27,
+    "purpose": "验收实现和真实控件定位复核，独立于任何模型运行和正式统计"
+  },
+  {
+    "item": "cal-013",
+    "pilot_batch": 1,
+    "completed_viewports": {},
+    "captured_images": 7,
+    "purpose": "验收实现和真实控件定位复核，独立于任何模型运行和正式统计"
+  },
+  {
+    "item": "cal-016",
+    "pilot_batch": 1,
+    "completed_viewports": {
+      "desktop": {
+        "R01": "pass",
+        "R02": "pass",
+        "R03": "pass",
+        "R04": "locator_unresolved",
+        "R05": "pass",
+        "R06": "fail",
+        "R08": "fail",
+        "R07": "pass",
+        "R09": "locator_unresolved",
+        "R10": "locator_unresolved"
+      },
+      "mobile": {
+        "R01": "pass",
+        "R02": "pass",
+        "R03": "pass",
+        "R04": "locator_unresolved",
+        "R05": "pass",
+        "R06": "fail",
+        "R08": "fail",
+        "R07": "pass",
+        "R09": "locator_unresolved",
+        "R10": "locator_unresolved"
+      }
+    },
+    "captured_images": 28,
+    "purpose": "验收实现和真实控件定位复核，独立于任何模型运行和正式统计"
+  },
+  {
+    "item": "cal-017",
+    "pilot_batch": 1,
+    "completed_viewports": {
+      "desktop": {
+        "R01": "pass",
+        "R02": "pass",
+        "R03": "pass",
+        "R04": "locator_unresolved",
+        "R05": "pass",
+        "R06": "locator_unresolved",
+        "R08": "not_run",
+        "R07": "locator_unresolved",
+        "R09": "locator_unresolved",
+        "R10": "locator_unresolved"
+      },
+      "mobile": {
+        "R01": "pass",
+        "R02": "pass",
+        "R03": "pass",
+        "R04": "locator_unresolved",
+        "R05": "pass",
+        "R06": "locator_unresolved",
+        "R08": "not_run",
+        "R07": "locator_unresolved",
+        "R09": "locator_unresolved",
+        "R10": "locator_unresolved"
+      }
+    },
+    "captured_images": 24,
+    "purpose": "验收实现和真实控件定位复核，独立于任何模型运行和正式统计"
+  },
+  {
+    "item": "control-save",
+    "pilot_batch": 1,
+    "completed_viewports": {
+      "desktop": {
+        "R01": "pass",
+        "R02": "pass",
+        "R03": "pass",
+        "R04": "pass",
+        "R05": "pass",
+        "R06": "pass",
+        "R08": "fail",
+        "R07": "unsupported",
+        "R09": "pass",
+        "R10": "pass"
+      },
+      "mobile": {
+        "R01": "pass",
+        "R02": "pass",
+        "R03": "pass",
+        "R04": "pass",
+        "R05": "pass",
+        "R06": "pass",
+        "R08": "fail",
+        "R07": "unsupported",
+        "R09": "pass",
+        "R10": "pass"
+      }
+    },
+    "captured_images": 28,
+    "purpose": "验收实现和真实控件定位复核，独立于任何模型运行和正式统计"
+  },
+  {
+    "item": "cal-001",
+    "pilot_batch": 2,
+    "completed_viewports": {
+      "desktop": {
+        "R01": "pass",
+        "R02": "pass",
+        "R03": "pass",
+        "R04": "pass",
+        "R05": "pass",
+        "R06": "pass",
+        "R08": "pass",
+        "R07": "pass",
+        "R09": "pass",
+        "R10": "pass"
+      },
+      "mobile": {
+        "R01": "pass",
+        "R02": "pass",
+        "R03": "pass",
+        "R04": "pass",
+        "R05": "pass",
+        "R06": "pass",
+        "R08": "pass",
+        "R07": "pass",
+        "R09": "pass",
+        "R10": "pass"
+      }
+    },
+    "captured_images": 26,
+    "purpose": "验收实现和真实控件定位复核，独立于任何模型运行和正式统计"
+  },
+  {
+    "item": "cal-002",
+    "pilot_batch": 2,
+    "completed_viewports": {},
+    "captured_images": 0,
+    "purpose": "验收实现和真实控件定位复核，独立于任何模型运行和正式统计"
+  },
+  {
+    "item": "cal-003",
+    "pilot_batch": 2,
+    "completed_viewports": {
+      "desktop": {
+        "R01": "pass",
+        "R02": "pass",
+        "R03": "pass",
+        "R04": "pass",
+        "R05": "pass",
+        "R06": "pass",
+        "R08": "pass",
+        "R07": "pass",
+        "R09": "pass",
+        "R10": "pass"
+      },
+      "mobile": {
+        "R01": "pass",
+        "R02": "pass",
+        "R03": "pass",
+        "R04": "pass",
+        "R05": "pass",
+        "R06": "pass",
+        "R08": "pass",
+        "R07": "pass",
+        "R09": "pass",
+        "R10": "pass"
+      }
+    },
+    "captured_images": 26,
+    "purpose": "验收实现和真实控件定位复核，独立于任何模型运行和正式统计"
+  },
+  {
+    "item": "cal-004",
+    "pilot_batch": 2,
+    "completed_viewports": {
+      "desktop": {
+        "R01": "pass",
+        "R02": "pass",
+        "R03": "pass",
+        "R04": "pass",
+        "R05": "pass",
+        "R06": "pass",
+        "R08": "pass",
+        "R07": "pass_with_defect",
+        "R09": "pass",
+        "R10": "pass"
+      },
+      "mobile": {
+        "R01": "pass",
+        "R02": "pass",
+        "R03": "pass",
+        "R04": "pass",
+        "R05": "pass",
+        "R06": "pass",
+        "R08": "pass",
+        "R07": "pass_with_defect",
+        "R09": "pass",
+        "R10": "pass"
+      }
+    },
+    "captured_images": 26,
+    "purpose": "验收实现和真实控件定位复核，独立于任何模型运行和正式统计"
+  },
+  {
+    "item": "cal-005",
+    "pilot_batch": 2,
+    "completed_viewports": {
+      "desktop": {
+        "R01": "pass",
+        "R02": "pass",
+        "R03": "pass",
+        "R04": "pass",
+        "R05": "pass",
+        "R06": "pass",
+        "R08": "pass",
+        "R07": "pass",
+        "R09": "pass",
+        "R10": "pass"
+      },
+      "mobile": {
+        "R01": "pass",
+        "R02": "pass",
+        "R03": "pass",
+        "R04": "pass",
+        "R05": "pass",
+        "R06": "pass",
+        "R08": "pass",
+        "R07": "pass",
+        "R09": "pass",
+        "R10": "pass"
+      }
+    },
+    "captured_images": 26,
+    "purpose": "验收实现和真实控件定位复核，独立于任何模型运行和正式统计"
+  },
+  {
+    "item": "cal-006",
+    "pilot_batch": 2,
+    "completed_viewports": {
+      "desktop": {
+        "R01": "pass",
+        "R02": "pass",
+        "R03": "pass",
+        "R04": "pass",
+        "R05": "pass",
+        "R06": "pass",
+        "R08": "pass",
+        "R07": "pass",
+        "R09": "pass",
+        "R10": "pass"
+      },
+      "mobile": {
+        "R01": "pass",
+        "R02": "pass",
+        "R03": "pass",
+        "R04": "pass",
+        "R05": "pass",
+        "R06": "pass",
+        "R08": "pass",
+        "R07": "pass",
+        "R09": "pass",
+        "R10": "pass_with_defect"
+      }
+    },
+    "captured_images": 26,
+    "purpose": "验收实现和真实控件定位复核，独立于任何模型运行和正式统计"
+  },
+  {
+    "item": "cal-016",
+    "pilot_batch": 2,
+    "completed_viewports": {
+      "desktop": {
+        "R01": "pass",
+        "R02": "pass",
+        "R03": "pass",
+        "R04": "locator_unresolved",
+        "R05": "pass",
+        "R06": "locator_unresolved",
+        "R08": "not_run",
+        "R07": "pass",
+        "R09": "locator_unresolved",
+        "R10": "pass_with_defect"
+      },
+      "mobile": {
+        "R01": "pass",
+        "R02": "pass",
+        "R03": "pass",
+        "R04": "locator_unresolved",
+        "R05": "pass",
+        "R06": "locator_unresolved",
+        "R08": "not_run",
+        "R07": "pass",
+        "R09": "locator_unresolved",
+        "R10": "pass_with_defect"
+      }
+    },
+    "captured_images": 32,
+    "purpose": "验收实现和真实控件定位复核，独立于任何模型运行和正式统计"
+  },
+  {
+    "item": "control-burden",
+    "pilot_batch": 2,
+    "completed_viewports": {
+      "desktop": {
+        "R01": "pass",
+        "R02": "pass",
+        "R03": "pass",
+        "R04": "pass",
+        "R05": "pass",
+        "R06": "pass",
+        "R08": "pass",
+        "R07": "pass",
+        "R09": "pass",
+        "R10": "pass"
+      },
+      "mobile": {
+        "R01": "pass",
+        "R02": "pass",
+        "R03": "pass",
+        "R04": "pass",
+        "R05": "pass",
+        "R06": "pass",
+        "R08": "pass",
+        "R07": "pass",
+        "R09": "pass",
+        "R10": "pass"
+      }
+    },
+    "captured_images": 28,
+    "purpose": "验收实现和真实控件定位复核，独立于任何模型运行和正式统计"
+  },
+  {
+    "item": "control-save",
+    "pilot_batch": 2,
+    "completed_viewports": {
+      "desktop": {
+        "R01": "locator_unresolved",
+        "R02": "pass",
+        "R03": "pass",
+        "R04": "pass",
+        "R05": "pass",
+        "R06": "pass",
+        "R08": "fail",
+        "R07": "pass",
+        "R09": "pass",
+        "R10": "locator_unresolved"
+      },
+      "mobile": {
+        "R01": "pass",
+        "R02": "pass",
+        "R03": "pass",
+        "R04": "pass",
+        "R05": "pass",
+        "R06": "pass",
+        "R08": "fail",
+        "R07": "pass",
+        "R09": "pass",
+        "R10": "pass"
+      }
+    },
+    "captured_images": 26,
+    "purpose": "验收实现和真实控件定位复核，独立于任何模型运行和正式统计"
+  }
+]

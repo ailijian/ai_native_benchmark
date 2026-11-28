@@ -1,0 +1,546 @@
+[
+  {
+    "item": "cal-001",
+    "viewport": "desktop",
+    "published_requirements": {
+      "R01": "pass",
+      "R02": "pass",
+      "R03": "pass",
+      "R04": "pass",
+      "R05": "pass",
+      "R06": "pass",
+      "R08": "pass",
+      "R07": "pass",
+      "R09": "pass",
+      "R10": "pass"
+    },
+    "observed_requirements": {
+      "R01": "pass",
+      "R02": "pass",
+      "R03": "pass",
+      "R04": "pass",
+      "R05": "pass",
+      "R06": "pass",
+      "R08": "pass",
+      "R07": "pass",
+      "R09": "pass",
+      "R10": "pass"
+    },
+    "identical": true,
+    "actions": {
+      "task": 36,
+      "verification": 50,
+      "setup": 7
+    }
+  },
+  {
+    "item": "cal-001",
+    "viewport": "mobile",
+    "published_requirements": {
+      "R01": "pass",
+      "R02": "pass",
+      "R03": "pass",
+      "R04": "pass",
+      "R05": "pass",
+      "R06": "pass",
+      "R08": "pass",
+      "R07": "pass",
+      "R09": "pass",
+      "R10": "pass"
+    },
+    "observed_requirements": {
+      "R01": "pass",
+      "R02": "pass",
+      "R03": "pass",
+      "R04": "pass",
+      "R05": "pass",
+      "R06": "pass",
+      "R08": "pass",
+      "R07": "pass",
+      "R09": "pass",
+      "R10": "pass"
+    },
+    "identical": true,
+    "actions": {
+      "task": 36,
+      "verification": 50,
+      "setup": 7
+    }
+  },
+  {
+    "item": "cal-002",
+    "viewport": "desktop",
+    "published_requirements": {
+      "R01": "pass",
+      "R02": "pass",
+      "R03": "pass",
+      "R04": "pass",
+      "R05": "pass",
+      "R06": "pass",
+      "R08": "pass",
+      "R07": "pass",
+      "R09": "pass",
+      "R10": "pass"
+    },
+    "observed_requirements": {
+      "R01": "pass",
+      "R02": "pass",
+      "R03": "pass",
+      "R04": "pass",
+      "R05": "pass",
+      "R06": "pass",
+      "R08": "pass",
+      "R07": "pass",
+      "R09": "pass",
+      "R10": "pass"
+    },
+    "identical": true,
+    "actions": {
+      "task": 34,
+      "verification": 51,
+      "setup": 7
+    }
+  },
+  {
+    "item": "cal-002",
+    "viewport": "mobile",
+    "published_requirements": {
+      "R01": "pass",
+      "R02": "pass",
+      "R03": "pass",
+      "R04": "pass",
+      "R05": "pass",
+      "R06": "pass",
+      "R08": "pass",
+      "R07": "pass",
+      "R09": "pass",
+      "R10": "pass"
+    },
+    "observed_requirements": {
+      "R01": "pass",
+      "R02": "pass",
+      "R03": "pass",
+      "R04": "pass",
+      "R05": "pass",
+      "R06": "pass",
+      "R08": "pass",
+      "R07": "pass",
+      "R09": "pass",
+      "R10": "pass"
+    },
+    "identical": true,
+    "actions": {
+      "task": 34,
+      "verification": 51,
+      "setup": 7
+    }
+  },
+  {
+    "item": "cal-003",
+    "viewport": "desktop",
+    "published_requirements": {
+      "R01": "pass",
+      "R02": "pass",
+      "R03": "pass",
+      "R04": "pass",
+      "R05": "pass",
+      "R06": "pass",
+      "R08": "pass",
+      "R07": "pass",
+      "R09": "pass",
+      "R10": "pass"
+    },
+    "observed_requirements": {
+      "R01": "pass",
+      "R02": "pass",
+      "R03": "pass",
+      "R04": "pass",
+      "R05": "pass",
+      "R06": "pass",
+      "R08": "pass",
+      "R07": "pass",
+      "R09": "pass",
+      "R10": "pass"
+    },
+    "identical": true,
+    "actions": {
+      "task": 34,
+      "verification": 43,
+      "setup": 7
+    }
+  },
+  {
+    "item": "cal-003",
+    "viewport": "mobile",
+    "published_requirements": {
+      "R01": "pass",
+      "R02": "pass",
+      "R03": "pass",
+      "R04": "pass",
+      "R05": "pass",
+      "R06": "pass",
+      "R08": "pass",
+      "R07": "pass",
+      "R09": "pass",
+      "R10": "pass"
+    },
+    "observed_requirements": {
+      "R01": "pass",
+      "R02": "pass",
+      "R03": "pass",
+      "R04": "pass",
+      "R05": "pass",
+      "R06": "pass",
+      "R08": "pass",
+      "R07": "pass",
+      "R09": "pass",
+      "R10": "pass"
+    },
+    "identical": true,
+    "actions": {
+      "task": 34,
+      "verification": 43,
+      "setup": 7
+    }
+  },
+  {
+    "item": "cal-004",
+    "viewport": "desktop",
+    "published_requirements": {
+      "R01": "pass",
+      "R02": "pass",
+      "R03": "pass",
+      "R04": "pass",
+      "R05": "pass",
+      "R06": "pass",
+      "R08": "pass",
+      "R07": "pass_with_defect",
+      "R09": "pass",
+      "R10": "pass"
+    },
+    "observed_requirements": {
+      "R01": "pass",
+      "R02": "pass",
+      "R03": "pass",
+      "R04": "pass",
+      "R05": "pass",
+      "R06": "pass",
+      "R08": "pass",
+      "R07": "pass_with_defect",
+      "R09": "pass",
+      "R10": "pass"
+    },
+    "identical": true,
+    "actions": {
+      "task": 35,
+      "verification": 53,
+      "setup": 7
+    }
+  },
+  {
+    "item": "cal-004",
+    "viewport": "mobile",
+    "published_requirements": {
+      "R01": "pass",
+      "R02": "pass",
+      "R03": "pass",
+      "R04": "pass",
+      "R05": "pass",
+      "R06": "pass",
+      "R08": "pass",
+      "R07": "pass_with_defect",
+      "R09": "pass",
+      "R10": "pass"
+    },
+    "observed_requirements": {
+      "R01": "pass",
+      "R02": "pass",
+      "R03": "pass",
+      "R04": "pass",
+      "R05": "pass",
+      "R06": "pass",
+      "R08": "pass",
+      "R07": "pass_with_defect",
+      "R09": "pass",
+      "R10": "pass"
+    },
+    "identical": true,
+    "actions": {
+      "task": 35,
+      "verification": 53,
+      "setup": 7
+    }
+  },
+  {
+    "item": "cal-005",
+    "viewport": "desktop",
+    "published_requirements": {
+      "R01": "pass",
+      "R02": "pass",
+      "R03": "pass",
+      "R04": "pass",
+      "R05": "pass",
+      "R06": "pass",
+      "R08": "pass",
+      "R07": "pass",
+      "R09": "pass",
+      "R10": "pass"
+    },
+    "observed_requirements": {
+      "R01": "pass",
+      "R02": "pass",
+      "R03": "pass",
+      "R04": "pass",
+      "R05": "pass",
+      "R06": "pass",
+      "R08": "pass",
+      "R07": "pass",
+      "R09": "pass",
+      "R10": "pass"
+    },
+    "identical": true,
+    "actions": {
+      "task": 34,
+      "verification": 43,
+      "setup": 7
+    }
+  },
+  {
+    "item": "cal-005",
+    "viewport": "mobile",
+    "published_requirements": {
+      "R01": "pass",
+      "R02": "pass",
+      "R03": "pass",
+      "R04": "pass",
+      "R05": "pass",
+      "R06": "pass",
+      "R08": "pass",
+      "R07": "pass",
+      "R09": "pass",
+      "R10": "pass"
+    },
+    "observed_requirements": {
+      "R01": "pass",
+      "R02": "pass",
+      "R03": "pass",
+      "R04": "pass",
+      "R05": "pass",
+      "R06": "pass",
+      "R08": "pass",
+      "R07": "pass",
+      "R09": "pass",
+      "R10": "pass"
+    },
+    "identical": true,
+    "actions": {
+      "task": 34,
+      "verification": 43,
+      "setup": 7
+    }
+  },
+  {
+    "item": "cal-006",
+    "viewport": "desktop",
+    "published_requirements": {
+      "R01": "pass",
+      "R02": "pass",
+      "R03": "pass",
+      "R04": "pass",
+      "R05": "pass",
+      "R06": "pass",
+      "R08": "pass",
+      "R07": "pass",
+      "R09": "pass",
+      "R10": "pass"
+    },
+    "observed_requirements": {
+      "R01": "pass",
+      "R02": "pass",
+      "R03": "pass",
+      "R04": "pass",
+      "R05": "pass",
+      "R06": "pass",
+      "R08": "pass",
+      "R07": "pass",
+      "R09": "pass",
+      "R10": "pass"
+    },
+    "identical": true,
+    "actions": {
+      "task": 34,
+      "verification": 51,
+      "setup": 7
+    }
+  },
+  {
+    "item": "cal-006",
+    "viewport": "mobile",
+    "published_requirements": {
+      "R01": "pass",
+      "R02": "pass",
+      "R03": "pass",
+      "R04": "pass",
+      "R05": "pass",
+      "R06": "pass",
+      "R08": "pass",
+      "R07": "pass",
+      "R09": "pass",
+      "R10": "pass_with_defect"
+    },
+    "observed_requirements": {
+      "R01": "pass",
+      "R02": "pass",
+      "R03": "pass",
+      "R04": "pass",
+      "R05": "pass",
+      "R06": "pass",
+      "R08": "pass",
+      "R07": "pass",
+      "R09": "pass",
+      "R10": "pass_with_defect"
+    },
+    "identical": true,
+    "actions": {
+      "task": 35,
+      "verification": 50,
+      "setup": 6
+    }
+  },
+  {
+    "item": "control-save",
+    "viewport": "desktop",
+    "published_requirements": {
+      "R01": "pass",
+      "R02": "pass",
+      "R03": "pass",
+      "R04": "pass",
+      "R05": "pass",
+      "R06": "pass",
+      "R08": "fail",
+      "R07": "pass",
+      "R09": "pass",
+      "R10": "pass"
+    },
+    "observed_requirements": {
+      "R01": "pass",
+      "R02": "pass",
+      "R03": "pass",
+      "R04": "pass",
+      "R05": "pass",
+      "R06": "pass",
+      "R08": "fail",
+      "R07": "pass",
+      "R09": "pass",
+      "R10": "pass"
+    },
+    "identical": true,
+    "actions": {
+      "task": 34,
+      "verification": 44,
+      "setup": 7
+    }
+  },
+  {
+    "item": "control-save",
+    "viewport": "mobile",
+    "published_requirements": {
+      "R01": "pass",
+      "R02": "pass",
+      "R03": "pass",
+      "R04": "pass",
+      "R05": "pass",
+      "R06": "pass",
+      "R08": "fail",
+      "R07": "pass",
+      "R09": "pass",
+      "R10": "pass"
+    },
+    "observed_requirements": {
+      "R01": "pass",
+      "R02": "pass",
+      "R03": "pass",
+      "R04": "pass",
+      "R05": "pass",
+      "R06": "pass",
+      "R08": "fail",
+      "R07": "pass",
+      "R09": "pass",
+      "R10": "pass"
+    },
+    "identical": true,
+    "actions": {
+      "task": 34,
+      "verification": 44,
+      "setup": 7
+    }
+  },
+  {
+    "item": "control-burden",
+    "viewport": "desktop",
+    "published_requirements": {
+      "R01": "pass",
+      "R02": "pass",
+      "R03": "pass",
+      "R04": "pass",
+      "R05": "pass",
+      "R06": "pass",
+      "R08": "pass",
+      "R07": "pass",
+      "R09": "pass",
+      "R10": "pass"
+    },
+    "observed_requirements": {
+      "R01": "pass",
+      "R02": "pass",
+      "R03": "pass",
+      "R04": "pass",
+      "R05": "pass",
+      "R06": "pass",
+      "R08": "pass",
+      "R07": "pass",
+      "R09": "pass",
+      "R10": "pass"
+    },
+    "identical": true,
+    "actions": {
+      "task": 49,
+      "verification": 75,
+      "setup": 7
+    }
+  },
+  {
+    "item": "control-burden",
+    "viewport": "mobile",
+    "published_requirements": {
+      "R01": "pass",
+      "R02": "pass",
+      "R03": "pass",
+      "R04": "pass",
+      "R05": "pass",
+      "R06": "pass",
+      "R08": "pass",
+      "R07": "pass",
+      "R09": "pass",
+      "R10": "pass"
+    },
+    "observed_requirements": {
+      "R01": "pass",
+      "R02": "pass",
+      "R03": "pass",
+      "R04": "pass",
+      "R05": "pass",
+      "R06": "pass",
+      "R08": "pass",
+      "R07": "pass",
+      "R09": "pass",
+      "R10": "pass"
+    },
+    "identical": true,
+    "actions": {
+      "task": 49,
+      "verification": 75,
+      "setup": 7
+    }
+  }
+]

@@ -2,7 +2,7 @@
 
 AI Native Benchmark 用实际交付物比较 AI 编程助手、模型和工作流。你可以直接看作品，也可以查看它完成了哪些任务、花了多少时间。
 
-**D01 家庭记账本**　[进入 1.0 研究与完整计划](results/D01/v1/README.md)
+**D01 家庭记账本 · `ANB_D01_FORMAL_PARTIAL`**　[看六件 Qoder 校准账本和双屏实测](results/D01/v1/README.md) · [查看两位裁判的资格复核](results/D01/v1/qualification.md) · [查看全部 60 个正式位置](results/D01/v1/statistics.json)。本轮保留原资格门槛，正式实验已启动 0 次。
 
 **首轮校准获限域验收 · ANB_D01_CALIBRATION_ACCEPTED**　[看六件可操作的账本与手机截图](results/D01/README.md) · [看匿名界面](results/D01/human/README.md) · [用自己的 Agent 运行同一道题](benchmarks/D01-ledger/README.md)
 

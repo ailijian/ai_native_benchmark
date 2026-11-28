@@ -1,0 +1,20 @@
+[
+  {
+    "config": "Q-L",
+    "condition": "neutral marker in native project entry",
+    "tools_enabled": false,
+    "matched": true,
+    "seconds": 2.288,
+    "credits": 0.112463197,
+    "exit": 0
+  },
+  {
+    "config": "Q-H",
+    "condition": "neutral marker in native project entry",
+    "tools_enabled": false,
+    "matched": true,
+    "seconds": 3.837,
+    "credits": 1.393194,
+    "exit": 0
+  }
+]

@@ -1,0 +1,64 @@
+{
+  "static_app": "HTML/CSS/JS, same-origin offline browser",
+  "agent_cli": {
+    "Codex": "0.171.0-alpha.13.2",
+    "Qoder CN": "1.1.98"
+  },
+  "desktop": [
+    1440,
+    900
+  ],
+  "mobile": [
+    390,
+    844
+  ],
+  "locale": "zh-CN",
+  "timezone": "Asia/Shanghai",
+  "business_date": "2026-11-28",
+  "browser": "158.0.8127.37",
+  "generation_models": [
+    "gpt-6-astra",
+    "gpt-5.6-sol",
+    "Qwen3.8-Max",
+    "Qwen3.8-Flash"
+  ],
+  "judge_models": [
+    "gpt-6-astra",
+    "gpt-5.6-terra"
+  ],
+  "requested_effort": "medium",
+  "seconds_per_generation": 900,
+  "seconds_per_judge": 200,
+  "caps": {
+    "Codex": 2,
+    "Qoder CN": 2,
+    "global_generation": 4
+  },
+  "codex_sol_probe": {
+    "actual_model": "gpt-5.6-sol",
+    "actual_effort": "medium",
+    "prompt": "Reply with only the integer sum of 32 and 17.",
+    "answer": "49",
+    "usage": {
+      "input_tokens": 9874,
+      "cached_input_tokens": 8192,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 5,
+      "reasoning_output_tokens": 0,
+      "total_tokens": 9879
+    },
+    "elapsed": 7.077
+  },
+  "codex_astra_terra": "Confirmed in actual targeted image judgments, see judging/qualification.",
+  "capacity_observation": {
+    "observed_at": "2026-11-28T06:12:37.892+00:00",
+    "client_windows": {
+      "primary": {
+        "window_minutes": 10080,
+        "used_percent": 45.0
+      }
+    },
+    "source": "isolated evaluation session"
+  },
+  "qoder": "Named vision probes, neutral entry probes and six isolated calibration sessions; actual backend effort unobservable."
+}

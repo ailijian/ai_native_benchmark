@@ -4,11 +4,11 @@ Qoder CN / Qwen3.8-Max / 极简治理（L0）。本次独立校准对应[原未�
 
 生成状态为 `generated`，墙钟 709.8 秒，预算 900 秒。[生成回执](result.json) · [实际静态文件](app/) · [浏览器路径](recipe.cjs)
 
-[<img src="browser/desktop-overview.png" width="510" alt="desktop 实机浏览器状态">](browser/desktop-overview.png)
-desktop · Qwen3.8-Max · 极简治理（L0） · [操作及截图摘要](browser/desktop.json)
+[<img src="browser/desktop-overview.png" width="510" alt="desktop 浏览器状态">](browser/desktop-overview.png)
+desktop · Qoder CN · Qwen3.8-Max · 极简治理（L0） · [操作及截图摘要](browser/desktop.json)
 
-[<img src="browser/mobile-overview.png" width="230" alt="mobile 实机浏览器状态">](browser/mobile-overview.png)
-mobile · Qwen3.8-Max · 极简治理（L0） · [操作及截图摘要](browser/mobile.json)
+[<img src="browser/mobile-overview.png" width="230" alt="mobile 浏览器状态">](browser/mobile-overview.png)
+mobile · Qoder CN · Qwen3.8-Max · 极简治理（L0） · [操作及截图摘要](browser/mobile.json)
 
 | 功能 | 桌面 | 手机 |
 |---|---|---|

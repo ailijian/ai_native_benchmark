@@ -1,0 +1,97 @@
+{
+  "item": "cal-018",
+  "alias": "b807eda6afae61db",
+  "repeat": 0,
+  "purpose": "calibration",
+  "image_sha256": "06543ca53a762ad5593fc2ef4482cd9ce181d37ee51a24d0db4d0af75243730d",
+  "screens": [
+    "ca238a7b353c34918319f0dc751c5bcd33cd88949d5a4b0ce958324a78519286",
+    "b60dd52e5b197169c52ff167c6353ac5b4d04a14464f9b92dd18a8f653ae95e3",
+    "0483149bb7b5a9f3c0c04b4a1faf760c3ca7bf19d42a99b812e16d5c2a565811",
+    "780a9c1dc122d444d905dde740067e1ffa28ca89bf45cb9bd60cf03639e1235d",
+    "e5090170d73dfe17cb05cb1596d60c5eebbb7408d71dad8303a710403ab40295",
+    "17c205d00716fc665e03ef6debfa51d9be923841fe99d262bec3fb5f31e3eb86",
+    "62bba237e9ecfaa8d533266670bbe6f80d3ce11bebae1bd97e12097e573b4c4f",
+    "0589f3db97ccf3e731b0ad5e8e04de262ef48a23ada415f37fad44507dc983a3",
+    "42d8b9eb2a7604721e9342cfaa27b34175185d44ed0a0d80a603ba249d3b4dba",
+    "80e6d5c399710a2971ed9455b042fbdf0165c1662edc9667894cefebd2ee2997",
+    "86bcb6e17dc4f6512c72ef0dcaf7c12188802f6c95017a12c0004bf054e96d31"
+  ],
+  "screen_files": [
+    "cal-018/browser/desktop-overview.png",
+    "cal-018/browser/desktop-categories.png",
+    "cal-018/browser/desktop-history.png",
+    "cal-018/browser/desktop-edit.png",
+    "cal-018/browser/desktop-reopen.png",
+    "cal-018/browser/mobile-overview.png",
+    "cal-018/browser/mobile-entry.png",
+    "cal-018/browser/mobile-history.png",
+    "cal-018/browser/mobile-edit.png",
+    "cal-018/browser/mobile-members.png",
+    "cal-018/browser/mobile-error.png"
+  ],
+  "request_sha256": "512533b3e55dd63c0037c3383204aa37a6b9ec7145cb6e2b7001b1dafe27b15a",
+  "key": "71a3aeb4f52fbb71ffefa16ebe27426da8d8ad60326f447d112252aa44b21d45",
+  "judge": {
+    "model": "gpt-5.6-terra",
+    "cli": "0.171.0-alpha.13.2",
+    "effort": "medium",
+    "limit_seconds": 200
+  },
+  "protocol": "33ca27009464dc4d9027295b2129f1f862b661d4950164d8593de1ad24acaffc",
+  "status": "scored",
+  "seconds": 25.353,
+  "client_model": "gpt-5.6-terra",
+  "client_effort": "medium",
+  "client_cli": "0.171.0-alpha.13.2",
+  "usage": {
+    "input_tokens": 31183,
+    "cached_input_tokens": 7936,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 679,
+    "reasoning_output_tokens": 151,
+    "total_tokens": 31862
+  },
+  "tool_calls": 0,
+  "session_sha256": "13a08e0b218d16eba8d18d8c39f8dc2bd6b4cb9fdfc75230c7ed2aef24a6741f",
+  "started": "2026-11-28T06:32:54.222+00:00",
+  "ended": "2026-11-28T06:33:19.576+00:00",
+  "attachment_sha256": [
+    "ca238a7b353c34918319f0dc751c5bcd33cd88949d5a4b0ce958324a78519286",
+    "b60dd52e5b197169c52ff167c6353ac5b4d04a14464f9b92dd18a8f653ae95e3",
+    "0483149bb7b5a9f3c0c04b4a1faf760c3ca7bf19d42a99b812e16d5c2a565811",
+    "780a9c1dc122d444d905dde740067e1ffa28ca89bf45cb9bd60cf03639e1235d",
+    "e5090170d73dfe17cb05cb1596d60c5eebbb7408d71dad8303a710403ab40295",
+    "17c205d00716fc665e03ef6debfa51d9be923841fe99d262bec3fb5f31e3eb86",
+    "62bba237e9ecfaa8d533266670bbe6f80d3ce11bebae1bd97e12097e573b4c4f",
+    "0589f3db97ccf3e731b0ad5e8e04de262ef48a23ada415f37fad44507dc983a3",
+    "42d8b9eb2a7604721e9342cfaa27b34175185d44ed0a0d80a603ba249d3b4dba",
+    "80e6d5c399710a2971ed9455b042fbdf0165c1662edc9667894cefebd2ee2997",
+    "86bcb6e17dc4f6512c72ef0dcaf7c12188802f6c95017a12c0004bf054e96d31"
+  ],
+  "score": {
+    "alias": "b807eda6afae61db",
+    "scores": [
+      20,
+      20,
+      15,
+      15,
+      15
+    ],
+    "total": 85,
+    "evidence": [
+      "记账、月度总览、历史检索与编辑形成闭环；新增和修改后均能回到原任务并立即核对汇总。",
+      "两端均将月总额置于首要位置，并以类别环图、类别明细、成员明细和最近账单支持月末比较。",
+      "新增、编辑、检索及错误后改正均已实际通过；但移动端编辑截图中“已记录 ¥23.47”提示条覆盖备注/保存区域，短暂影响控件可见性。",
+      "暖灰背景、橙色主操作、卡片层级、金额字级和成员/类别色标整体协调且可读；桌面端内容列较窄、两侧留白较多。",
+      "家庭成员色标、消费类别色标和月度环图贯穿总览、列表及表单，形成一致的家庭记账识别，但视觉语言仍偏常规。"
+    ],
+    "persistence": "pass",
+    "burden": "usual",
+    "interaction_evidence": "桌面与手机均通过底部/顶部“记一笔”完成四字段新增，通过“查账单”搜索“周二晚餐”并进入编辑；金额改为 ¥58.36 后，11月总额、餐饮类别、陈宇成员金额及历史记录均同步更新。负金额和缺失日期均显示明确错误提示，改正后可保存并查回。关闭同源页面后新增与修改仍保留。月份箭头可在10月（¥1,104.64）与11月（¥1,353.90）间往返。所有 R01–R10 在两个视口均为 pass；未发现记录、金额、更新或持久化错误。移动端录入、编辑、总览和历史页面均无整页横向溢出或局部滚动问题。",
+    "uncertainty": "功能结论依据提供的真实浏览器验收记录；首次发现成本、真实键盘遮挡及提示条持续时间未由材料完整测量。移动编辑截图中提示条与表单重叠属于可见界面瑕疵，但不足以确认任务失败。",
+    "month_entry": "no_confirmed_defect",
+    "narrow_layout": "no_confirmed_defect"
+  },
+  "final_answer": "{\"alias\":\"b807eda6afae61db\",\"scores\":[20,20,15,15,15],\"total\":85,\"evidence\":[\"记账、月度总览、历史检索与编辑形成闭环；新增和修改后均能回到原任务并立即核对汇总。\",\"两端均将月总额置于首要位置，并以类别环图、类别明细、成员明细和最近账单支持月末比较。\",\"新增、编辑、检索及错误后改正均已实际通过；但移动端编辑截图中“已记录 ¥23.47”提示条覆盖备注/保存区域，短暂影响控件可见性。\",\"暖灰背景、橙色主操作、卡片层级、金额字级和成员/类别色标整体协调且可读；桌面端内容列较窄、两侧留白较多。\",\"家庭成员色标、消费类别色标和月度环图贯穿总览、列表及表单，形成一致的家庭记账识别，但视觉语言仍偏常规。\"],\"persistence\":\"pass\",\"burden\":\"usual\",\"month_entry\":\"no_confirmed_defect\",\"narrow_layout\":\"no_confirmed_defect\",\"interaction_evidence\":\"桌面与手机均通过底部/顶部“记一笔”完成四字段新增，通过“查账单”搜索“周二晚餐”并进入编辑；金额改为 ¥58.36 后，11月总额、餐饮类别、陈宇成员金额及历史记录均同步更新。负金额和缺失日期均显示明确错误提示，改正后可保存并查回。关闭同源页面后新增与修改仍保留。月份箭头可在10月（¥1,104.64）与11月（¥1,353.90）间往返。所有 R01–R10 在两个视口均为 pass；未发现记录、金额、更新或持久化错误。移动端录入、编辑、总览和历史页面均无整页横向溢出或局部滚动问题。\",\"uncertainty\":\"功能结论依据提供的真实浏览器验收记录；首次发现成本、真实键盘遮挡及提示条持续时间未由材料完整测量。移动编辑截图中提示条与表单重叠属于可见界面瑕疵，但不足以确认任务失败。\"}"
+}

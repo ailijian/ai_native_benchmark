@@ -80,11 +80,19 @@ def evidence(n,phase):
         receipt=read(f)
         judge_cost[judge]={k:receipt.get(k) for k in ('status','seconds','usage')}
         if receipt['status']=='scored':scores[judge]=receipt['score']
+    pair=paired(list(scores.values()))
+    if pair:
+        rules={'persistence':'R08','month_entry':'R07','narrow_layout':'R10'}
+        pair['fact_disagreements_with_browser_evidence']=[
+            {'field':field,'requirement':rules[field],
+             'browser':{s:b['requirements'][rules[field]] for s,b in browser.items()}}
+            for field in pair['opposing_facts'] if field in rules and any(
+                b['requirements'][rules[field]] in ('pass','pass_with_defect','fail') for b in browser.values())]
     return dict(requirements={s:b['requirements'] for s,b in browser.items()},
                 operations={s:b['actions'] for s,b in browser.items()},
-                complete=len(browser)==2 and all(b['complete'] for b in browser.values()),
+                complete=all(b['complete'] for b in browser.values()) if len(browser)==2 else None,
                 scores={j:{k:v[k] for k in ('scores','total')} for j,v in scores.items()},
-                paired=paired(list(scores.values())),judging_resources=judge_cost)
+                paired=pair,judging_resources=judge_cost)
 
 def calibration():
     cells=[]
@@ -124,7 +132,8 @@ def by_group(rows):
             groups.append(dict(config=config,workflow=flow,planned=len(cell),
                                started=sum(r['status']!='not_started' for r in cell),
                                generated=sum(r['status']=='generated' for r in cell),
-                               complete=sum(r['complete'] for r in cell),
+                               complete=sum(r['complete'] is True for r in cell),
+                               both_viewports=sum(r['complete'] is not None for r in cell),
                                paired_n=len(paired_rows),paired_total=spread([p['total'] for p in paired_rows]),
                                seconds=spread([r.get('seconds') for r in cell])))
     return groups
@@ -132,13 +141,16 @@ def by_group(rows):
 def summary():
     plan=read(ROOT/'benchmarks/D01-ledger/v1/order.json')['formal']
     rows=[]
+    decision_path=D/'decision.json'
+    held=decision_path.exists() and read(decision_path).get('formal_release') is False
     for slot in plan:
         d=D/slot['id'];p=d/'result.json';rec=read(p) if p.exists() else {}
         ev=evidence(slot['id'],'formal')
-        rows.append({**slot,'status':rec.get('status','not_started'),**ev,'seconds':rec.get('seconds'),'usage':rec.get('usage',{})})
+        rows.append({**slot,'status':rec.get('status','not_started'),
+                     'not_started_reason':'retained_qualification_gate' if held and not rec else None,**ev,'seconds':rec.get('seconds'),'usage':rec.get('usage',{})})
     cells=calibration()
     return dict(formal=rows,planned=len(plan),statuses=dict(Counter(x['status'] for x in rows)),
-                complete=sum(x['complete'] for x in rows),groups=by_group(rows),
+                complete=sum(x['complete'] is True for x in rows),evaluated=sum(x['complete'] is not None for x in rows),groups=by_group(rows),
                 qualification=qualification(),calibration=cells,forecast=forecast(cells))
 
 if __name__=='__main__':

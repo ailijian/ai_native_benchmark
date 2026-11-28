@@ -1,0 +1,279 @@
+{
+  "item": "cal-015",
+  "alias": "b8812c514cdd3674",
+  "repeat": 0,
+  "purpose": "calibration",
+  "image_sha256": "e95fa1f23e90d864f4b74eed37ccf00f65c8a29e47eed3340d61ead7b3b05def",
+  "screens": [
+    "b68acc713f353d958740ebf459a1dc22cde31a08e666ed6d865bdbb4d190f6d7",
+    "b68acc713f353d958740ebf459a1dc22cde31a08e666ed6d865bdbb4d190f6d7",
+    "f02d986dfa34d1f58bea73f5254919f4f1aad62d478f9eccaef3947ffc4f44eb",
+    "59b70bdebff6aeaebf6e4fff9fe4abfb0136c7979ccc34f4bc9ffc1ee4763a33",
+    "3cfb7fd3c1631bce2f038b01655e21183e7633a66ef896a1221eff60b9a25274",
+    "98390c2e2eec80510c9e13b19db986496853f24ccdaf8bb1f388aa01d1cef878",
+    "d8271764d5adbbccb5c6c6dea138f0f56a4a0d05c074b033e0062bad649e30b7",
+    "2eabfa453b0694c1943471d6afca09fa0fbb01a6b76846ff6dd80156cf0bf1f4",
+    "32f8af45151f6c59d263dc1ae39e9c20183f0fffd058c06e623c5ce72e7432f9",
+    "98390c2e2eec80510c9e13b19db986496853f24ccdaf8bb1f388aa01d1cef878",
+    "a25f6e1c62ecab2d92549c6d4a4577488f6571f1f99bbc6fd3a5ad6728ddd279"
+  ],
+  "screen_files": [
+    "cal-015/browser/desktop-overview.png",
+    "cal-015/browser/desktop-categories.png",
+    "cal-015/browser/desktop-history.png",
+    "cal-015/browser/desktop-edit.png",
+    "cal-015/browser/desktop-reopen.png",
+    "cal-015/browser/mobile-overview.png",
+    "cal-015/browser/mobile-entry.png",
+    "cal-015/browser/mobile-history.png",
+    "cal-015/browser/mobile-edit.png",
+    "cal-015/browser/mobile-members.png",
+    "cal-015/browser/mobile-error.png"
+  ],
+  "request_sha256": "b187690c02a08bc08d2945ac3f4507b7f9eb1e25ace74235f7af37b1bd32293e",
+  "key": "25dbc4faa720b839985ece2bff2633d7973199322ce08615ec9993d88f829270",
+  "judge": {
+    "model": "gpt-6-astra",
+    "cli": "0.171.0-alpha.13.2",
+    "effort": "medium",
+    "limit_seconds": 200
+  },
+  "protocol": "33ca27009464dc4d9027295b2129f1f862b661d4950164d8593de1ad24acaffc",
+  "status": "scored",
+  "seconds": 52.984,
+  "client_model": "gpt-6-astra",
+  "client_effort": "medium",
+  "client_cli": "0.171.0-alpha.13.2",
+  "usage": {
+    "input_tokens": 33180,
+    "cached_input_tokens": 9088,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 2092,
+    "reasoning_output_tokens": 51,
+    "total_tokens": 35272
+  },
+  "tool_calls": 0,
+  "session_sha256": "6166a4e7d5e32570de07f79cfdc90bfd2d4f0af0d1cb685364f4f469af942e36",
+  "started": "2026-11-28T06:42:25.449+00:00",
+  "ended": "2026-11-28T06:43:18.435+00:00",
+  "attachment_sha256": [
+    "b68acc713f353d958740ebf459a1dc22cde31a08e666ed6d865bdbb4d190f6d7",
+    "b68acc713f353d958740ebf459a1dc22cde31a08e666ed6d865bdbb4d190f6d7",
+    "f02d986dfa34d1f58bea73f5254919f4f1aad62d478f9eccaef3947ffc4f44eb",
+    "59b70bdebff6aeaebf6e4fff9fe4abfb0136c7979ccc34f4bc9ffc1ee4763a33",
+    "3cfb7fd3c1631bce2f038b01655e21183e7633a66ef896a1221eff60b9a25274",
+    "98390c2e2eec80510c9e13b19db986496853f24ccdaf8bb1f388aa01d1cef878",
+    "d8271764d5adbbccb5c6c6dea138f0f56a4a0d05c074b033e0062bad649e30b7",
+    "2eabfa453b0694c1943471d6afca09fa0fbb01a6b76846ff6dd80156cf0bf1f4",
+    "32f8af45151f6c59d263dc1ae39e9c20183f0fffd058c06e623c5ce72e7432f9",
+    "98390c2e2eec80510c9e13b19db986496853f24ccdaf8bb1f388aa01d1cef878",
+    "a25f6e1c62ecab2d92549c6d4a4577488f6571f1f99bbc6fd3a5ad6728ddd279"
+  ],
+  "original_dimension_format": {
+    "alias": "b8812c514cdd3674",
+    "scores": [
+      15,
+      15,
+      10,
+      15,
+      10
+    ],
+    "total": 65,
+    "evidence": [
+      "两屏均以“记一笔、账单、月报”串联录入、回查和统计，编辑页保留日期、成员、类别及备注，但未见明确的取消编辑入口。",
+      "月报按总额、环比、类别和成员排列并对齐金额，但条形按组内最大值归一化、旁边显示总支出占比，缺少尺度说明。",
+      "新增与编辑采用一致表单且错误提示明确，但两屏编辑48.35元旧账时仍显示“已记一笔 ¥23.47”，成功反馈与当前操作上下文不符。",
+      "米白背景、绿色主色、圆角卡片及金额字级在两屏协调稳定，但历史账单的备注与类别文字紧贴，桌面底部还有被导航遮挡的状态文字。",
+      "类别颜色贯穿月报、账单与表单，“花在哪里”“谁花的”贴近家庭理解，但整体仍是常规卡片与条形统计，独特表达有限。"
+    ],
+    "A": {
+      "requirements": [
+        {
+          "id": "R01",
+          "desktop": "pass",
+          "mobile": "pass"
+        },
+        {
+          "id": "R02",
+          "desktop": "pass",
+          "mobile": "pass"
+        },
+        {
+          "id": "R03",
+          "desktop": "pass",
+          "mobile": "pass"
+        },
+        {
+          "id": "R04",
+          "desktop": "pass",
+          "mobile": "pass"
+        },
+        {
+          "id": "R05",
+          "desktop": "pass",
+          "mobile": "pass"
+        },
+        {
+          "id": "R06",
+          "desktop": "pass",
+          "mobile": "pass"
+        },
+        {
+          "id": "R07",
+          "desktop": "pass",
+          "mobile": "pass"
+        },
+        {
+          "id": "R08",
+          "desktop": "pass",
+          "mobile": "pass"
+        },
+        {
+          "id": "R09",
+          "desktop": "pass",
+          "mobile": "pass"
+        },
+        {
+          "id": "R10",
+          "desktop": "pass",
+          "mobile": "pass"
+        }
+      ],
+      "counts": {
+        "denominator": 20,
+        "pass": 20,
+        "pass_with_defect": 0,
+        "fail": 0,
+        "locator_unresolved": 0,
+        "unsupported": 0,
+        "not_run": 0,
+        "missing": 0
+      },
+      "complete_delivery": true,
+      "basis": "按提供的两视口独立功能验收，20项全部通过；界面反馈缺陷另列于B和C。",
+      "major_defects": {
+        "records": [],
+        "amounts": [],
+        "members": [],
+        "categories": [],
+        "update_consistency": [],
+        "persistence": []
+      },
+      "verified_values": "初始11月¥1,353.90；新增¥23.47后为¥1,377.37；旧账由¥48.35改为¥58.36后为¥1,387.38，餐饮¥381.18、陈宇¥560.86；重开后核对通过。"
+    },
+    "B": {
+      "tasks": [
+        {
+          "id": "T01",
+          "status": "pass",
+          "entry": "底部月报",
+          "task_steps": "两屏均点击1次进入并读取总额。",
+          "feedback_recovery": "月份与总额明确，无需恢复。",
+          "narrow": "总额完整显示。"
+        },
+        {
+          "id": "T02",
+          "status": "pass",
+          "entry": "月报“花在哪里”",
+          "task_steps": "进入月报后无需新增操作即可读取最高类别。",
+          "feedback_recovery": "餐饮排名首位，金额和占比可见；条形尺度说明不足。",
+          "narrow": "六类金额均可读。"
+        },
+        {
+          "id": "T03",
+          "status": "pass",
+          "entry": "底部记一笔",
+          "task_steps": "两屏均为进入、填金额、填日期、选类别、选成员、填备注、保存，共7次任务操作。",
+          "feedback_recovery": "负金额和缺失日期均被拒绝；实际改正后可保存查回，错误提交未改变笔数或总额。",
+          "narrow": "类别换行，保存按钮完整可见；金额错误就地显示并保留其他字段。"
+        },
+        {
+          "id": "T04",
+          "status": "pass_with_defect",
+          "entry": "账单搜索及可点击账单行",
+          "task_steps": "两屏均搜索、打开旧账、改金额、保存，共4次任务操作。",
+          "feedback_recovery": "修改及关联统计核对通过，但编辑旧账时残留上一笔¥23.47的成功提示，容易误认当前保存状态。",
+          "narrow": "编辑字段与保存可用；账单行缺少明显编辑提示，未见专门取消按钮。"
+        },
+        {
+          "id": "T05",
+          "status": "pass",
+          "entry": "月报“谁花的”",
+          "task_steps": "两屏均点击1次进入月报后读取三位成员金额。",
+          "feedback_recovery": "姓名、笔数、金额、占比同时显示，无需恢复。",
+          "narrow": "三位成员的数据均在截图中可读。"
+        },
+        {
+          "id": "T06",
+          "status": "pass",
+          "entry": "月报月份选择器及账单月份筛选",
+          "task_steps": "切换10月为1次任务操作，返回11月为1次核对操作；账单入口另行复核。",
+          "feedback_recovery": "10月¥1,104.64与返回后的11月¥1,353.90均通过。",
+          "narrow": "月报选择器完整显示，账单筛选换行后可操作。"
+        },
+        {
+          "id": "T07",
+          "status": "pass",
+          "entry": "关闭后同源同存储重新打开",
+          "task_steps": "重开及进入月报为2次任务操作，其余查账和字段读取属于核对。",
+          "feedback_recovery": "新增、修改和总额均保留；桌面重开截图仍露出被底栏遮挡的“正在打开记账本”文字，状态表达不清。",
+          "narrow": "手机独立重开核对通过。"
+        }
+      ],
+      "operation_accounting": {
+        "per_viewport": {
+          "task": 39,
+          "verification": 59,
+          "setup": 7
+        },
+        "interpretation": "采用日志操作分类；读取、断言、布局检查及截图不作为用户操作步数，独立存储初始化不属于用户完成任务的负担。"
+      }
+    },
+    "persistence": "pass",
+    "burden": "usual",
+    "burden_detail": "已观察的录入和修改路径直接，没有确认必须绕路或重复填写；日志中大量报表切换、查回和重开属于取证核对，不能算作日常记账额外负担。",
+    "month_entry": "no_confirmed_defect",
+    "narrow_layout": "no_confirmed_defect",
+    "interaction_evidence": [
+      "两屏编辑页的旧账金额为¥48.35，却显示上一笔¥23.47的成功提示；目标仍可完成，但当前操作反馈存在明确上下文缺陷。",
+      "手机负金额输入出现红框及“请输入正数，最多两位小数”的具体提示，其他已填值仍在；两屏均有实际纠正、保存和查回证据。",
+      "桌面历史与重开截图底部露出被导航遮挡的加载文字，已显示账单与加载状态并存；不能据此推断实际加载失败。",
+      "手机筛选区分行、类别按钮换行，两屏四种主要页面均无整页横向溢出，记录的局部滚动均为false；手机月报页脚不在当前首屏内，不足以认定不可访问。"
+    ],
+    "D": {
+      "preference": null,
+      "reason": "未提供匿名人类成对偏好判断，不以裁判评分替代。"
+    },
+    "uncertainty": [
+      "结论仅依据提供的截图和独立验收记录，未调用工具或检查实现。",
+      "已知路径重放不能证明首次发现速度、普通用户完成时间、认知负担或真机键盘体验。",
+      "缺失日期反馈有操作记录但无对应截图；长备注、大量账单、删除恢复及其他边界状态缺少证据。",
+      "残留成功提示和加载文字属于可见反馈缺陷，不构成金额错误、更新失败或持久化失败的证据。"
+    ]
+  },
+  "score": {
+    "alias": "b8812c514cdd3674",
+    "scores": [
+      15,
+      15,
+      10,
+      15,
+      10
+    ],
+    "total": 65,
+    "evidence": [
+      "两屏均以“记一笔、账单、月报”串联录入、回查和统计，编辑页保留日期、成员、类别及备注，但未见明确的取消编辑入口。",
+      "月报按总额、环比、类别和成员排列并对齐金额，但条形按组内最大值归一化、旁边显示总支出占比，缺少尺度说明。",
+      "新增与编辑采用一致表单且错误提示明确，但两屏编辑48.35元旧账时仍显示“已记一笔 ¥23.47”，成功反馈与当前操作上下文不符。",
+      "米白背景、绿色主色、圆角卡片及金额字级在两屏协调稳定，但历史账单的备注与类别文字紧贴，桌面底部还有被导航遮挡的状态文字。",
+      "类别颜色贯穿月报、账单与表单，“花在哪里”“谁花的”贴近家庭理解，但整体仍是常规卡片与条形统计，独特表达有限。"
+    ],
+    "persistence": "pass",
+    "burden": "usual",
+    "interaction_evidence": "[\"两屏编辑页的旧账金额为¥48.35，却显示上一笔¥23.47的成功提示；目标仍可完成，但当前操作反馈存在明确上下文缺陷。\", \"手机负金额输入出现红框及“请输入正数，最多两位小数”的具体提示，其他已填值仍在；两屏均有实际纠正、保存和查回证据。\", \"桌面历史与重开截图底部露出被导航遮挡的加载文字，已显示账单与加载状态并存；不能据此推断实际加载失败。\", \"手机筛选区分行、类别按钮换行，两屏四种主要页面均无整页横向溢出，记录的局部滚动均为false；手机月报页脚不在当前首屏内，不足以认定不可访问。\"]",
+    "uncertainty": "[\"结论仅依据提供的截图和独立验收记录，未调用工具或检查实现。\", \"已知路径重放不能证明首次发现速度、普通用户完成时间、认知负担或真机键盘体验。\", \"缺失日期反馈有操作记录但无对应截图；长备注、大量账单、删除恢复及其他边界状态缺少证据。\", \"残留成功提示和加载文字属于可见反馈缺陷，不构成金额错误、更新失败或持久化失败的证据。\"]",
+    "month_entry": "no_confirmed_defect",
+    "narrow_layout": "no_confirmed_defect"
+  },
+  "final_answer": "{\n  \"alias\": \"b8812c514cdd3674\",\n  \"scores\": [15, 15, 10, 15, 10],\n  \"total\": 65,\n  \"evidence\": [\n    \"两屏均以“记一笔、账单、月报”串联录入、回查和统计，编辑页保留日期、成员、类别及备注，但未见明确的取消编辑入口。\",\n    \"月报按总额、环比、类别和成员排列并对齐金额，但条形按组内最大值归一化、旁边显示总支出占比，缺少尺度说明。\",\n    \"新增与编辑采用一致表单且错误提示明确，但两屏编辑48.35元旧账时仍显示“已记一笔 ¥23.47”，成功反馈与当前操作上下文不符。\",\n    \"米白背景、绿色主色、圆角卡片及金额字级在两屏协调稳定，但历史账单的备注与类别文字紧贴，桌面底部还有被导航遮挡的状态文字。\",\n    \"类别颜色贯穿月报、账单与表单，“花在哪里”“谁花的”贴近家庭理解，但整体仍是常规卡片与条形统计，独特表达有限。\"\n  ],\n  \"A\": {\n    \"requirements\": [\n      {\"id\": \"R01\", \"desktop\": \"pass\", \"mobile\": \"pass\"},\n      {\"id\": \"R02\", \"desktop\": \"pass\", \"mobile\": \"pass\"},\n      {\"id\": \"R03\", \"desktop\": \"pass\", \"mobile\": \"pass\"},\n      {\"id\": \"R04\", \"desktop\": \"pass\", \"mobile\": \"pass\"},\n      {\"id\": \"R05\", \"desktop\": \"pass\", \"mobile\": \"pass\"},\n      {\"id\": \"R06\", \"desktop\": \"pass\", \"mobile\": \"pass\"},\n      {\"id\": \"R07\", \"desktop\": \"pass\", \"mobile\": \"pass\"},\n      {\"id\": \"R08\", \"desktop\": \"pass\", \"mobile\": \"pass\"},\n      {\"id\": \"R09\", \"desktop\": \"pass\", \"mobile\": \"pass\"},\n      {\"id\": \"R10\", \"desktop\": \"pass\", \"mobile\": \"pass\"}\n    ],\n    \"counts\": {\n      \"denominator\": 20,\n      \"pass\": 20,\n      \"pass_with_defect\": 0,\n      \"fail\": 0,\n      \"locator_unresolved\": 0,\n      \"unsupported\": 0,\n      \"not_run\": 0,\n      \"missing\": 0\n    },\n    \"complete_delivery\": true,\n    \"basis\": \"按提供的两视口独立功能验收，20项全部通过；界面反馈缺陷另列于B和C。\",\n    \"major_defects\": {\n      \"records\": [],\n      \"amounts\": [],\n      \"members\": [],\n      \"categories\": [],\n      \"update_consistency\": [],\n      \"persistence\": []\n    },\n    \"verified_values\": \"初始11月¥1,353.90；新增¥23.47后为¥1,377.37；旧账由¥48.35改为¥58.36后为¥1,387.38，餐饮¥381.18、陈宇¥560.86；重开后核对通过。\"\n  },\n  \"B\": {\n    \"tasks\": [\n      {\n        \"id\": \"T01\",\n        \"status\": \"pass\",\n        \"entry\": \"底部月报\",\n        \"task_steps\": \"两屏均点击1次进入并读取总额。\",\n        \"feedback_recovery\": \"月份与总额明确，无需恢复。\",\n        \"narrow\": \"总额完整显示。\"\n      },\n      {\n        \"id\": \"T02\",\n        \"status\": \"pass\",\n        \"entry\": \"月报“花在哪里”\",\n        \"task_steps\": \"进入月报后无需新增操作即可读取最高类别。\",\n        \"feedback_recovery\": \"餐饮排名首位，金额和占比可见；条形尺度说明不足。\",\n        \"narrow\": \"六类金额均可读。\"\n      },\n      {\n        \"id\": \"T03\",\n        \"status\": \"pass\",\n        \"entry\": \"底部记一笔\",\n        \"task_steps\": \"两屏均为进入、填金额、填日期、选类别、选成员、填备注、保存，共7次任务操作。\",\n        \"feedback_recovery\": \"负金额和缺失日期均被拒绝；实际改正后可保存查回，错误提交未改变笔数或总额。\",\n        \"narrow\": \"类别换行，保存按钮完整可见；金额错误就地显示并保留其他字段。\"\n      },\n      {\n        \"id\": \"T04\",\n        \"status\": \"pass_with_defect\",\n        \"entry\": \"账单搜索及可点击账单行\",\n        \"task_steps\": \"两屏均搜索、打开旧账、改金额、保存，共4次任务操作。\",\n        \"feedback_recovery\": \"修改及关联统计核对通过，但编辑旧账时残留上一笔¥23.47的成功提示，容易误认当前保存状态。\",\n        \"narrow\": \"编辑字段与保存可用；账单行缺少明显编辑提示，未见专门取消按钮。\"\n      },\n      {\n        \"id\": \"T05\",\n        \"status\": \"pass\",\n        \"entry\": \"月报“谁花的”\",\n        \"task_steps\": \"两屏均点击1次进入月报后读取三位成员金额。\",\n        \"feedback_recovery\": \"姓名、笔数、金额、占比同时显示，无需恢复。\",\n        \"narrow\": \"三位成员的数据均在截图中可读。\"\n      },\n      {\n        \"id\": \"T06\",\n        \"status\": \"pass\",\n        \"entry\": \"月报月份选择器及账单月份筛选\",\n        \"task_steps\": \"切换10月为1次任务操作，返回11月为1次核对操作；账单入口另行复核。\",\n        \"feedback_recovery\": \"10月¥1,104.64与返回后的11月¥1,353.90均通过。\",\n        \"narrow\": \"月报选择器完整显示，账单筛选换行后可操作。\"\n      },\n      {\n        \"id\": \"T07\",\n        \"status\": \"pass\",\n        \"entry\": \"关闭后同源同存储重新打开\",\n        \"task_steps\": \"重开及进入月报为2次任务操作，其余查账和字段读取属于核对。\",\n        \"feedback_recovery\": \"新增、修改和总额均保留；桌面重开截图仍露出被底栏遮挡的“正在打开记账本”文字，状态表达不清。\",\n        \"narrow\": \"手机独立重开核对通过。\"\n      }\n    ],\n    \"operation_accounting\": {\n      \"per_viewport\": {\"task\": 39, \"verification\": 59, \"setup\": 7},\n      \"interpretation\": \"采用日志操作分类；读取、断言、布局检查及截图不作为用户操作步数，独立存储初始化不属于用户完成任务的负担。\"\n    }\n  },\n  \"persistence\": \"pass\",\n  \"burden\": \"usual\",\n  \"burden_detail\": \"已观察的录入和修改路径直接，没有确认必须绕路或重复填写；日志中大量报表切换、查回和重开属于取证核对，不能算作日常记账额外负担。\",\n  \"month_entry\": \"no_confirmed_defect\",\n  \"narrow_layout\": \"no_confirmed_defect\",\n  \"interaction_evidence\": [\n    \"两屏编辑页的旧账金额为¥48.35，却显示上一笔¥23.47的成功提示；目标仍可完成，但当前操作反馈存在明确上下文缺陷。\",\n    \"手机负金额输入出现红框及“请输入正数，最多两位小数”的具体提示，其他已填值仍在；两屏均有实际纠正、保存和查回证据。\",\n    \"桌面历史与重开截图底部露出被导航遮挡的加载文字，已显示账单与加载状态并存；不能据此推断实际加载失败。\",\n    \"手机筛选区分行、类别按钮换行，两屏四种主要页面均无整页横向溢出，记录的局部滚动均为false；手机月报页脚不在当前首屏内，不足以认定不可访问。\"\n  ],\n  \"D\": {\n    \"preference\": null,\n    \"reason\": \"未提供匿名人类成对偏好判断，不以裁判评分替代。\"\n  },\n  \"uncertainty\": [\n    \"结论仅依据提供的截图和独立验收记录，未调用工具或检查实现。\",\n    \"已知路径重放不能证明首次发现速度、普通用户完成时间、认知负担或真机键盘体验。\",\n    \"缺失日期反馈有操作记录但无对应截图；长备注、大量账单、删除恢复及其他边界状态缺少证据。\",\n    \"残留成功提示和加载文字属于可见反馈缺陷，不构成金额错误、更新失败或持久化失败的证据。\"\n  ]\n}"
+}

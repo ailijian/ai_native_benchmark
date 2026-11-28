@@ -1,0 +1,143 @@
+{
+  "item": "cal-015",
+  "alias": "b8812c514cdd3674",
+  "repeat": 0,
+  "purpose": "calibration",
+  "image_sha256": "e95fa1f23e90d864f4b74eed37ccf00f65c8a29e47eed3340d61ead7b3b05def",
+  "screens": [
+    "b68acc713f353d958740ebf459a1dc22cde31a08e666ed6d865bdbb4d190f6d7",
+    "b68acc713f353d958740ebf459a1dc22cde31a08e666ed6d865bdbb4d190f6d7",
+    "f02d986dfa34d1f58bea73f5254919f4f1aad62d478f9eccaef3947ffc4f44eb",
+    "59b70bdebff6aeaebf6e4fff9fe4abfb0136c7979ccc34f4bc9ffc1ee4763a33",
+    "3cfb7fd3c1631bce2f038b01655e21183e7633a66ef896a1221eff60b9a25274",
+    "98390c2e2eec80510c9e13b19db986496853f24ccdaf8bb1f388aa01d1cef878",
+    "d8271764d5adbbccb5c6c6dea138f0f56a4a0d05c074b033e0062bad649e30b7",
+    "2eabfa453b0694c1943471d6afca09fa0fbb01a6b76846ff6dd80156cf0bf1f4",
+    "32f8af45151f6c59d263dc1ae39e9c20183f0fffd058c06e623c5ce72e7432f9",
+    "98390c2e2eec80510c9e13b19db986496853f24ccdaf8bb1f388aa01d1cef878",
+    "a25f6e1c62ecab2d92549c6d4a4577488f6571f1f99bbc6fd3a5ad6728ddd279"
+  ],
+  "screen_files": [
+    "cal-015/browser/desktop-overview.png",
+    "cal-015/browser/desktop-categories.png",
+    "cal-015/browser/desktop-history.png",
+    "cal-015/browser/desktop-edit.png",
+    "cal-015/browser/desktop-reopen.png",
+    "cal-015/browser/mobile-overview.png",
+    "cal-015/browser/mobile-entry.png",
+    "cal-015/browser/mobile-history.png",
+    "cal-015/browser/mobile-edit.png",
+    "cal-015/browser/mobile-members.png",
+    "cal-015/browser/mobile-error.png"
+  ],
+  "request_sha256": "b187690c02a08bc08d2945ac3f4507b7f9eb1e25ace74235f7af37b1bd32293e",
+  "key": "b532843bc861e376a41a1641cbf3dc39e93363ea5a5b14be665cdf7dd0673277",
+  "judge": {
+    "model": "gpt-5.6-terra",
+    "cli": "0.171.0-alpha.13.2",
+    "effort": "medium",
+    "limit_seconds": 200
+  },
+  "protocol": "33ca27009464dc4d9027295b2129f1f862b661d4950164d8593de1ad24acaffc",
+  "status": "scored",
+  "seconds": 23.68,
+  "client_model": "gpt-5.6-terra",
+  "client_effort": "medium",
+  "client_cli": "0.171.0-alpha.13.2",
+  "usage": {
+    "input_tokens": 32070,
+    "cached_input_tokens": 7936,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 670,
+    "reasoning_output_tokens": 135,
+    "total_tokens": 32740
+  },
+  "tool_calls": 0,
+  "session_sha256": "c79eae85b600f378c9b49873883152031c5383407513cbbb95a2a8c85f6ea1ea",
+  "started": "2026-11-28T06:42:25.449+00:00",
+  "ended": "2026-11-28T06:42:49.130+00:00",
+  "attachment_sha256": [
+    "b68acc713f353d958740ebf459a1dc22cde31a08e666ed6d865bdbb4d190f6d7",
+    "b68acc713f353d958740ebf459a1dc22cde31a08e666ed6d865bdbb4d190f6d7",
+    "f02d986dfa34d1f58bea73f5254919f4f1aad62d478f9eccaef3947ffc4f44eb",
+    "59b70bdebff6aeaebf6e4fff9fe4abfb0136c7979ccc34f4bc9ffc1ee4763a33",
+    "3cfb7fd3c1631bce2f038b01655e21183e7633a66ef896a1221eff60b9a25274",
+    "98390c2e2eec80510c9e13b19db986496853f24ccdaf8bb1f388aa01d1cef878",
+    "d8271764d5adbbccb5c6c6dea138f0f56a4a0d05c074b033e0062bad649e30b7",
+    "2eabfa453b0694c1943471d6afca09fa0fbb01a6b76846ff6dd80156cf0bf1f4",
+    "32f8af45151f6c59d263dc1ae39e9c20183f0fffd058c06e623c5ce72e7432f9",
+    "98390c2e2eec80510c9e13b19db986496853f24ccdaf8bb1f388aa01d1cef878",
+    "a25f6e1c62ecab2d92549c6d4a4577488f6571f1f99bbc6fd3a5ad6728ddd279"
+  ],
+  "original_dimension_format": {
+    "alias": "b8812c514cdd3674",
+    "functional": {
+      "R01": "pass",
+      "R02": "pass",
+      "R03": "pass",
+      "R04": "pass",
+      "R05": "pass",
+      "R06": "pass",
+      "R07": "pass",
+      "R08": "pass",
+      "R09": "pass",
+      "R10": "pass",
+      "failures": [],
+      "unresolved": [],
+      "missing": [],
+      "denominator": 20,
+      "major_defects": {
+        "records": [],
+        "amounts": [],
+        "updates": [],
+        "persistence": []
+      }
+    },
+    "scores": [
+      20,
+      20,
+      20,
+      15,
+      15
+    ],
+    "evidence": [
+      "记账、按备注查找、进入编辑、更正后回到报表复核，以及跨月切换均可由底部三入口连贯完成，且编辑表单保留原记录上下文。",
+      "报表以月总额为首要信息，随后按类别和成员以金额、比例、进度条并列比较；桌面与手机的阅读顺序一致。",
+      "两视口均验证新增、编辑、金额与日期错误反馈、修正后保存和关闭重开后的回查，状态更新与入口行为一致可预测。",
+      "绿色主色、留白卡片、对齐的数值栏与分类色点形成稳定节奏，移动端表单和报表均清晰可读；整体视觉语言较为常规。",
+      "总览的分类与成员对比、简洁表单和家庭成员标签共同服务家庭支出理解，但视觉表现主要依赖成熟的卡片与进度条模式。"
+    ],
+    "total": 90,
+    "persistence": "pass",
+    "burden": "usual",
+    "month_entry": "no_confirmed_defect",
+    "narrow_layout": "no_confirmed_defect",
+    "interaction_evidence": "桌面及390×844手机均通过底部“记一笔／账单／月报”入口完成任务；新增四字段后可查回，旧账“周二晚餐”可编辑并使11月总额、餐饮和陈宇统计同步更新。负金额显示“金额格式不正确：请输入正数，最多两位小数”，清空日期显示“请选择日期”，改正后可保存；未发现额外绕路或横向/局部滚动缺陷。",
+    "uncertainty": "验收证据完整覆盖两视口R01—R10及持久化；首次发现成本、真实手机键盘体验和普通用户完成时间未由已知路径重放测量，因此未据此推断缺陷。"
+  },
+  "score": {
+    "alias": "b8812c514cdd3674",
+    "scores": [
+      20,
+      20,
+      20,
+      15,
+      15
+    ],
+    "total": 90,
+    "evidence": [
+      "记账、按备注查找、进入编辑、更正后回到报表复核，以及跨月切换均可由底部三入口连贯完成，且编辑表单保留原记录上下文。",
+      "报表以月总额为首要信息，随后按类别和成员以金额、比例、进度条并列比较；桌面与手机的阅读顺序一致。",
+      "两视口均验证新增、编辑、金额与日期错误反馈、修正后保存和关闭重开后的回查，状态更新与入口行为一致可预测。",
+      "绿色主色、留白卡片、对齐的数值栏与分类色点形成稳定节奏，移动端表单和报表均清晰可读；整体视觉语言较为常规。",
+      "总览的分类与成员对比、简洁表单和家庭成员标签共同服务家庭支出理解，但视觉表现主要依赖成熟的卡片与进度条模式。"
+    ],
+    "persistence": "pass",
+    "burden": "usual",
+    "interaction_evidence": "桌面及390×844手机均通过底部“记一笔／账单／月报”入口完成任务；新增四字段后可查回，旧账“周二晚餐”可编辑并使11月总额、餐饮和陈宇统计同步更新。负金额显示“金额格式不正确：请输入正数，最多两位小数”，清空日期显示“请选择日期”，改正后可保存；未发现额外绕路或横向/局部滚动缺陷。",
+    "uncertainty": "验收证据完整覆盖两视口R01—R10及持久化；首次发现成本、真实手机键盘体验和普通用户完成时间未由已知路径重放测量，因此未据此推断缺陷。",
+    "month_entry": "no_confirmed_defect",
+    "narrow_layout": "no_confirmed_defect"
+  },
+  "final_answer": "{\"alias\":\"b8812c514cdd3674\",\"functional\":{\"R01\":\"pass\",\"R02\":\"pass\",\"R03\":\"pass\",\"R04\":\"pass\",\"R05\":\"pass\",\"R06\":\"pass\",\"R07\":\"pass\",\"R08\":\"pass\",\"R09\":\"pass\",\"R10\":\"pass\",\"failures\":[],\"unresolved\":[],\"missing\":[],\"denominator\":20,\"major_defects\":{\"records\":[],\"amounts\":[],\"updates\":[],\"persistence\":[]}},\"scores\":[20,20,20,15,15],\"evidence\":[\"记账、按备注查找、进入编辑、更正后回到报表复核，以及跨月切换均可由底部三入口连贯完成，且编辑表单保留原记录上下文。\",\"报表以月总额为首要信息，随后按类别和成员以金额、比例、进度条并列比较；桌面与手机的阅读顺序一致。\",\"两视口均验证新增、编辑、金额与日期错误反馈、修正后保存和关闭重开后的回查，状态更新与入口行为一致可预测。\",\"绿色主色、留白卡片、对齐的数值栏与分类色点形成稳定节奏，移动端表单和报表均清晰可读；整体视觉语言较为常规。\",\"总览的分类与成员对比、简洁表单和家庭成员标签共同服务家庭支出理解，但视觉表现主要依赖成熟的卡片与进度条模式。\"],\"total\":90,\"persistence\":\"pass\",\"burden\":\"usual\",\"month_entry\":\"no_confirmed_defect\",\"narrow_layout\":\"no_confirmed_defect\",\"interaction_evidence\":\"桌面及390×844手机均通过底部“记一笔／账单／月报”入口完成任务；新增四字段后可查回，旧账“周二晚餐”可编辑并使11月总额、餐饮和陈宇统计同步更新。负金额显示“金额格式不正确：请输入正数，最多两位小数”，清空日期显示“请选择日期”，改正后可保存；未发现额外绕路或横向/局部滚动缺陷。\",\"uncertainty\":\"验收证据完整覆盖两视口R01—R10及持久化；首次发现成本、真实手机键盘体验和普通用户完成时间未由已知路径重放测量，因此未据此推断缺陷。\"}"
+}

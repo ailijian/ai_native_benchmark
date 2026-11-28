@@ -1,0 +1,50 @@
+{
+  "id": "cal-015",
+  "phase": "calibration",
+  "config": "Q-H",
+  "workflow": "PB1",
+  "agent": "Qoder CN",
+  "requested_model": "Qwen3.8-Max",
+  "client_model": "Qwen3.8-Max",
+  "client_cli": "1.1.98",
+  "requested_effort": "medium",
+  "client_effort": null,
+  "provider_model_keys": null,
+  "limit_seconds": 900,
+  "started_utc": "2026-11-28T06:26:36.048+00:00",
+  "ended_utc": "2026-11-28T06:41:36.149+00:00",
+  "seconds": 900.057,
+  "exit_code": -9,
+  "status": "budget_exceeded",
+  "usage": {
+    "message_credits_observed": 63.182321136,
+    "metered_messages": 22,
+    "credit_basis": "partial_message_subtotal"
+  },
+  "activity": {
+    "shell_calls": 21,
+    "patch_calls": 0,
+    "image_view_requests": 0
+  },
+  "workflow_evidence": {
+    "project_entry_present_at_collection": true,
+    "frozen_material_matched_at_setup": true,
+    "installer_check_passed": true,
+    "context_check": "project entry loading supported by separate blind marker probe; per-session injection not independently visible"
+  },
+  "initial_inputs": {
+    "prompt.txt": "5e752db25854f314f6e85351478975ae13e1f4949370feacd02cdbeb9ce96728",
+    "environment.txt": "9956ad94beccce46f0ccc896f0f910638a4e04dbd892741305f8a6d3ae87bf5d",
+    "fixture.json": "18cfff9a3be3963178382a29609b28615252c51ea0b48ea54dab7af9f79676b3"
+  },
+  "files": {
+    "index.html": "5f28773aced865b632da244bfd5c10d398f120cfea0e28b288e8c7b87910d830",
+    "app/core.js": "e3c8773a75769c93211d6595166e2cec7b22c14f31dd3021b20e5ed0b88d474a",
+    "app/app.js": "afc498f6a320ac774fa0193fe0e96f7fd4747b38f19c6f6fb91fae3b16083c49",
+    "styles.css": "56c68dc502856f8a5d578e02fdd451d33d3683d4e78fea8d0cf27e5daa14f153",
+    "fixture.json": "18cfff9a3be3963178382a29609b28615252c51ea0b48ea54dab7af9f79676b3"
+  },
+  "disclosure_limits": [],
+  "historical_slot": "cal-009",
+  "evidence": "公开字段从私有原件提取。CLI 报告身份与用量，实际后端推理强度不可观察。"
+}

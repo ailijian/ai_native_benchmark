@@ -1,0 +1,25 @@
+{
+  "scope": "本轮研究评审使用的验收实现、评分口径与题面摘要",
+  "stage": "calibration_review",
+  "formal_protocol_frozen": false,
+  "preregistration": "149747a",
+  "targeted_replay": "ed92a46",
+  "formal_release_decision": "results/D01/v1/decision.json",
+  "files": {
+    "benchmarks/D01-ledger/v1/protocol.md": "020a4f4985af249f185aef85cabe6128015faf12cb13373083d64c3ae2d6a689",
+    "benchmarks/D01-ledger/v1/order.json": "ad764fe50d9b929736546baca83970ccf34d27f88195cbc2249e108fa83aa2ce",
+    "judges/D01/v1/request.txt": "907a34661489a3ba26dff99a4e70973ff27e853175c224284890492ea7bbe668",
+    "runners/d01/suite_v1.cjs": "c20f18f6ea068435e90653ff34794547cee7fcae0783675c3f6dbcf79534684b",
+    "runners/d01/packet_v1.py": "e3b3f410276cb1d9c7cf4d95f205a76033b5e1ee79f2beeaa5be6c940add5a4d",
+    "runners/d01/ratings_v1.py": "edb9a086b7f4c6057a548f782b13e9496c3ff182132b1cb050971223bc9e582f",
+    "runners/d01/browser.cjs": "1cf7cfddc05fa160e2cd98a0d081b3b77a848feaa7745216332376ea029221cf",
+    "runners/d01/recipe.cjs": "735fc9b29924aa2303cf9ff0b0888fbc906d9d0fe1120b9d897d51ed7b53084f",
+    "judges/D01/rubric.md": "644451c41f4f55291674af9dfe2246a642a83f724048956ca973f10c664b466f",
+    "benchmarks/D01-ledger/prompt.txt": "5e752db25854f314f6e85351478975ae13e1f4949370feacd02cdbeb9ce96728",
+    "benchmarks/D01-ledger/environment.txt": "9956ad94beccce46f0ccc896f0f910638a4e04dbd892741305f8a6d3ae87bf5d",
+    "benchmarks/D01-ledger/fixture.json": "18cfff9a3be3963178382a29609b28615252c51ea0b48ea54dab7af9f79676b3",
+    "benchmarks/D01-ledger/expected.json": "1cd4710a6f1ac704b10d10a7140af03ff79e7d9a533c582a8b77a9925838f6a8",
+    "runners/d01/report_v1.py": "5eae674a40288626e4a3b5622b7c3c86ec67ab7e5ca0b950c55da7fd50d6b537",
+    "runners/d01/verify_v1.py": "4acf887e7002fe333d7b117ddaa7a89ff79df25b7cfcbcc72c75278a40d4fdf8"
+  }
+}
