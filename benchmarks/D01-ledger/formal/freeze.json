@@ -1,0 +1,53 @@
+{
+  "generation_protocol": "D01-Generation/1.0",
+  "review": "b5cc41f454fd62c78e6af34beca30edf23e4946d",
+  "frozen_utc": "2026-11-28T06:50:23.212687+00:00",
+  "inputs_and_objective_acceptance": {
+    "benchmarks/D01-ledger/v1/protocol.md": "020a4f4985af249f185aef85cabe6128015faf12cb13373083d64c3ae2d6a689",
+    "benchmarks/D01-ledger/v1/order.json": "ad764fe50d9b929736546baca83970ccf34d27f88195cbc2249e108fa83aa2ce",
+    "runners/d01/suite_v1.cjs": "c20f18f6ea068435e90653ff34794547cee7fcae0783675c3f6dbcf79534684b",
+    "runners/d01/browser.cjs": "1cf7cfddc05fa160e2cd98a0d081b3b77a848feaa7745216332376ea029221cf",
+    "runners/d01/recipe.cjs": "735fc9b29924aa2303cf9ff0b0888fbc906d9d0fe1120b9d897d51ed7b53084f",
+    "benchmarks/D01-ledger/prompt.txt": "5e752db25854f314f6e85351478975ae13e1f4949370feacd02cdbeb9ce96728",
+    "benchmarks/D01-ledger/environment.txt": "9956ad94beccce46f0ccc896f0f910638a4e04dbd892741305f8a6d3ae87bf5d",
+    "benchmarks/D01-ledger/fixture.json": "18cfff9a3be3963178382a29609b28615252c51ea0b48ea54dab7af9f79676b3",
+    "benchmarks/D01-ledger/expected.json": "1cd4710a6f1ac704b10d10a7140af03ff79e7d9a533c582a8b77a9925838f6a8"
+  },
+  "formal_order": "benchmarks/D01-ledger/v1/order.json",
+  "configurations": {
+    "C-H": "gpt-6-astra",
+    "C-L": "gpt-5.6-sol",
+    "Q-H": "Qwen3.8-Max",
+    "Q-L": "Qwen3.8-Flash"
+  },
+  "cli": {
+    "Codex": "0.171.0-alpha.13.2",
+    "Qoder CN": "1.1.98"
+  },
+  "requested_effort": "medium",
+  "generation_wall_seconds": 900,
+  "max_concurrent": {
+    "Codex": 2,
+    "Qoder CN": 2,
+    "global": 4
+  },
+  "workflows": [
+    "N0",
+    "L0",
+    "PB1"
+  ],
+  "generation_gate": "Independent project and verified private setup per condition, accepted dual-viewport acceptance and current platform resources. G2 is separate.",
+  "codex_account_capacity": {
+    "time": "2026-11-28T06:49:44.780380+00:00",
+    "windows": {
+      "primary": {
+        "usedPercent": 48,
+        "windowDurationMins": 10080,
+        "resetsAt": 1796315724
+      }
+    },
+    "read_status": "observed"
+  },
+  "design_gate": "D01-Evaluation/1.1. Only qualified judges may score, with the same fixed anonymous evidence.",
+  "scope": "All 60 positions retain their registered identities. Resume unstarted positions after resource recovery. Each started project is retained including timeouts, infrastructure errors and incomplete deliveries."
+}

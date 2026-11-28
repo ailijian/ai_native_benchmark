@@ -1,0 +1,489 @@
+{
+  "observed_utc": "2026-11-28T06:57:40.089700+00:00",
+  "entries": {
+    "formal-001": {
+      "status": "running",
+      "not_started_reason": null,
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "started_utc": "2026-11-28T06:52:39.396+00:00"
+    },
+    "formal-002": {
+      "status": "not_started",
+      "not_started_reason": "unconfirmed_plan_credit_eligibility",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": []
+    },
+    "formal-003": {
+      "status": "generated",
+      "not_started_reason": null,
+      "generation_evidence": true,
+      "browser_evidence": true,
+      "anonymous_evidence_available": true,
+      "judge_receipts": []
+    },
+    "formal-004": {
+      "status": "generated",
+      "not_started_reason": null,
+      "generation_evidence": true,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": []
+    },
+    "formal-005": {
+      "status": "running",
+      "not_started_reason": null,
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "started_utc": "2026-11-28T06:55:22.506+00:00"
+    },
+    "formal-006": {
+      "status": "running",
+      "not_started_reason": null,
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "started_utc": "2026-11-28T06:52:39.505+00:00"
+    },
+    "formal-007": {
+      "status": "running",
+      "not_started_reason": null,
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "started_utc": "2026-11-28T06:57:01.482+00:00"
+    },
+    "formal-008": {
+      "status": "not_started",
+      "not_started_reason": "unconfirmed_plan_credit_eligibility",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": []
+    },
+    "formal-009": {
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": []
+    },
+    "formal-010": {
+      "status": "not_started",
+      "not_started_reason": "unconfirmed_plan_credit_eligibility",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": []
+    },
+    "formal-011": {
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": []
+    },
+    "formal-012": {
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": []
+    },
+    "formal-013": {
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": []
+    },
+    "formal-014": {
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": []
+    },
+    "formal-015": {
+      "status": "not_started",
+      "not_started_reason": "unconfirmed_plan_credit_eligibility",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": []
+    },
+    "formal-016": {
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": []
+    },
+    "formal-017": {
+      "status": "not_started",
+      "not_started_reason": "unconfirmed_plan_credit_eligibility",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": []
+    },
+    "formal-018": {
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": []
+    },
+    "formal-019": {
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": []
+    },
+    "formal-020": {
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": []
+    },
+    "formal-021": {
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": []
+    },
+    "formal-022": {
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": []
+    },
+    "formal-023": {
+      "status": "not_started",
+      "not_started_reason": "unconfirmed_plan_credit_eligibility",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": []
+    },
+    "formal-024": {
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": []
+    },
+    "formal-025": {
+      "status": "not_started",
+      "not_started_reason": "unconfirmed_plan_credit_eligibility",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": []
+    },
+    "formal-026": {
+      "status": "not_started",
+      "not_started_reason": "unconfirmed_plan_credit_eligibility",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": []
+    },
+    "formal-027": {
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": []
+    },
+    "formal-028": {
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": []
+    },
+    "formal-029": {
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": []
+    },
+    "formal-030": {
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": []
+    },
+    "formal-031": {
+      "status": "not_started",
+      "not_started_reason": "unconfirmed_plan_credit_eligibility",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": []
+    },
+    "formal-032": {
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": []
+    },
+    "formal-033": {
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": []
+    },
+    "formal-034": {
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": []
+    },
+    "formal-035": {
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": []
+    },
+    "formal-036": {
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": []
+    },
+    "formal-037": {
+      "status": "not_started",
+      "not_started_reason": "unconfirmed_plan_credit_eligibility",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": []
+    },
+    "formal-038": {
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": []
+    },
+    "formal-039": {
+      "status": "not_started",
+      "not_started_reason": "unconfirmed_plan_credit_eligibility",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": []
+    },
+    "formal-040": {
+      "status": "not_started",
+      "not_started_reason": "unconfirmed_plan_credit_eligibility",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": []
+    },
+    "formal-041": {
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": []
+    },
+    "formal-042": {
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": []
+    },
+    "formal-043": {
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": []
+    },
+    "formal-044": {
+      "status": "not_started",
+      "not_started_reason": "unconfirmed_plan_credit_eligibility",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": []
+    },
+    "formal-045": {
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": []
+    },
+    "formal-046": {
+      "status": "not_started",
+      "not_started_reason": "unconfirmed_plan_credit_eligibility",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": []
+    },
+    "formal-047": {
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": []
+    },
+    "formal-048": {
+      "status": "not_started",
+      "not_started_reason": "unconfirmed_plan_credit_eligibility",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": []
+    },
+    "formal-049": {
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": []
+    },
+    "formal-050": {
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": []
+    },
+    "formal-051": {
+      "status": "not_started",
+      "not_started_reason": "unconfirmed_plan_credit_eligibility",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": []
+    },
+    "formal-052": {
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": []
+    },
+    "formal-053": {
+      "status": "not_started",
+      "not_started_reason": "unconfirmed_plan_credit_eligibility",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": []
+    },
+    "formal-054": {
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": []
+    },
+    "formal-055": {
+      "status": "not_started",
+      "not_started_reason": "unconfirmed_plan_credit_eligibility",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": []
+    },
+    "formal-056": {
+      "status": "not_started",
+      "not_started_reason": "unconfirmed_plan_credit_eligibility",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": []
+    },
+    "formal-057": {
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": []
+    },
+    "formal-058": {
+      "status": "not_started",
+      "not_started_reason": "unconfirmed_plan_credit_eligibility",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": []
+    },
+    "formal-059": {
+      "status": "not_started",
+      "not_started_reason": "unconfirmed_plan_credit_eligibility",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": []
+    },
+    "formal-060": {
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": []
+    }
+  }
+}

@@ -1,0 +1,2735 @@
+{
+  "generation_version": "D01-Generation/1.0",
+  "evaluation_version": "D01-Evaluation/1.1",
+  "snapshot_utc": "2026-11-28T06:57:40.089700+00:00",
+  "totals": {
+    "planned": 60,
+    "started": 6,
+    "generated": 2,
+    "status_counts": {
+      "running": 4,
+      "not_started": 54,
+      "generated": 2
+    },
+    "evaluated": 1,
+    "both_screens_complete": 1,
+    "within_budget_complete": 1,
+    "scoreable": 1,
+    "paired": 0,
+    "design": {
+      "mean_totals": {
+        "n": 0
+      },
+      "dimensions": [
+        {
+          "n": 0
+        },
+        {
+          "n": 0
+        },
+        {
+          "n": 0
+        },
+        {
+          "n": 0
+        },
+        {
+          "n": 0
+        }
+      ],
+      "score_disagreements": 0,
+      "individual": {
+        "Astra": {
+          "n": 0
+        },
+        "Terra": {
+          "n": 0
+        }
+      }
+    },
+    "requirements": {
+      "desktop": {
+        "R01": {
+          "pass": 1
+        },
+        "R02": {
+          "pass": 1
+        },
+        "R03": {
+          "pass": 1
+        },
+        "R04": {
+          "pass": 1
+        },
+        "R05": {
+          "pass": 1
+        },
+        "R06": {
+          "pass": 1
+        },
+        "R07": {
+          "pass": 1
+        },
+        "R08": {
+          "pass": 1
+        },
+        "R09": {
+          "pass": 1
+        },
+        "R10": {
+          "pass": 1
+        }
+      },
+      "mobile": {
+        "R01": {
+          "pass": 1
+        },
+        "R02": {
+          "pass": 1
+        },
+        "R03": {
+          "pass": 1
+        },
+        "R04": {
+          "pass": 1
+        },
+        "R05": {
+          "pass": 1
+        },
+        "R06": {
+          "pass": 1
+        },
+        "R07": {
+          "pass": 1
+        },
+        "R08": {
+          "pass": 1
+        },
+        "R09": {
+          "pass": 1
+        },
+        "R10": {
+          "pass": 1
+        }
+      }
+    },
+    "actions": {
+      "desktop": {
+        "task": {
+          "n": 1,
+          "mean": 34,
+          "median": 34,
+          "min": 34,
+          "max": 34,
+          "sample_sd": null
+        },
+        "verification": {
+          "n": 1,
+          "mean": 48,
+          "median": 48,
+          "min": 48,
+          "max": 48,
+          "sample_sd": null
+        },
+        "setup": {
+          "n": 1,
+          "mean": 8,
+          "median": 8,
+          "min": 8,
+          "max": 8,
+          "sample_sd": null
+        }
+      },
+      "mobile": {
+        "task": {
+          "n": 1,
+          "mean": 34,
+          "median": 34,
+          "min": 34,
+          "max": 34,
+          "sample_sd": null
+        },
+        "verification": {
+          "n": 1,
+          "mean": 48,
+          "median": 48,
+          "min": 48,
+          "max": 48,
+          "sample_sd": null
+        },
+        "setup": {
+          "n": 1,
+          "mean": 8,
+          "median": 8,
+          "min": 8,
+          "max": 8,
+          "sample_sd": null
+        }
+      }
+    },
+    "seconds": {
+      "n": 2,
+      "mean": 348.2575,
+      "median": 348.2575,
+      "min": 299.073,
+      "max": 397.442,
+      "sample_sd": 69.55738695853951
+    },
+    "usage": {
+      "input_tokens": {
+        "n": 2,
+        "mean": 217218,
+        "median": 217218.0,
+        "min": 210226,
+        "max": 224210,
+        "sample_sd": 9888.18122811268,
+        "sum": 434436
+      },
+      "cached_input_tokens": {
+        "n": 2,
+        "mean": 205696,
+        "median": 205696.0,
+        "min": 199936,
+        "max": 211456,
+        "sample_sd": 8145.870119269028,
+        "sum": 411392
+      },
+      "output_tokens": {
+        "n": 2,
+        "mean": 16245.5,
+        "median": 16245.5,
+        "min": 15289,
+        "max": 17202,
+        "sample_sd": 1352.6952724098653,
+        "sum": 32491
+      }
+    }
+  },
+  "groups": [
+    {
+      "config": "C-H",
+      "workflow": "N0",
+      "planned": 5,
+      "started": 1,
+      "generated": 1,
+      "status_counts": {
+        "generated": 1,
+        "not_started": 4
+      },
+      "evaluated": 0,
+      "both_screens_complete": 0,
+      "within_budget_complete": 0,
+      "scoreable": 0,
+      "paired": 0,
+      "design": {
+        "mean_totals": {
+          "n": 0
+        },
+        "dimensions": [
+          {
+            "n": 0
+          },
+          {
+            "n": 0
+          },
+          {
+            "n": 0
+          },
+          {
+            "n": 0
+          },
+          {
+            "n": 0
+          }
+        ],
+        "score_disagreements": 0,
+        "individual": {
+          "Astra": {
+            "n": 0
+          },
+          "Terra": {
+            "n": 0
+          }
+        }
+      },
+      "requirements": {
+        "desktop": {
+          "R01": {},
+          "R02": {},
+          "R03": {},
+          "R04": {},
+          "R05": {},
+          "R06": {},
+          "R07": {},
+          "R08": {},
+          "R09": {},
+          "R10": {}
+        },
+        "mobile": {
+          "R01": {},
+          "R02": {},
+          "R03": {},
+          "R04": {},
+          "R05": {},
+          "R06": {},
+          "R07": {},
+          "R08": {},
+          "R09": {},
+          "R10": {}
+        }
+      },
+      "actions": {
+        "desktop": {
+          "task": {
+            "n": 0
+          },
+          "verification": {
+            "n": 0
+          },
+          "setup": {
+            "n": 0
+          }
+        },
+        "mobile": {
+          "task": {
+            "n": 0
+          },
+          "verification": {
+            "n": 0
+          },
+          "setup": {
+            "n": 0
+          }
+        }
+      },
+      "seconds": {
+        "n": 1,
+        "mean": 397.442,
+        "median": 397.442,
+        "min": 397.442,
+        "max": 397.442,
+        "sample_sd": null
+      },
+      "usage": {
+        "input_tokens": {
+          "n": 1,
+          "mean": 210226,
+          "median": 210226,
+          "min": 210226,
+          "max": 210226,
+          "sample_sd": null,
+          "sum": 210226
+        },
+        "cached_input_tokens": {
+          "n": 1,
+          "mean": 199936,
+          "median": 199936,
+          "min": 199936,
+          "max": 199936,
+          "sample_sd": null,
+          "sum": 199936
+        },
+        "output_tokens": {
+          "n": 1,
+          "mean": 17202,
+          "median": 17202,
+          "min": 17202,
+          "max": 17202,
+          "sample_sd": null,
+          "sum": 17202
+        }
+      }
+    },
+    {
+      "config": "C-H",
+      "workflow": "L0",
+      "planned": 5,
+      "started": 0,
+      "generated": 0,
+      "status_counts": {
+        "not_started": 5
+      },
+      "evaluated": 0,
+      "both_screens_complete": 0,
+      "within_budget_complete": 0,
+      "scoreable": 0,
+      "paired": 0,
+      "design": {
+        "mean_totals": {
+          "n": 0
+        },
+        "dimensions": [
+          {
+            "n": 0
+          },
+          {
+            "n": 0
+          },
+          {
+            "n": 0
+          },
+          {
+            "n": 0
+          },
+          {
+            "n": 0
+          }
+        ],
+        "score_disagreements": 0,
+        "individual": {
+          "Astra": {
+            "n": 0
+          },
+          "Terra": {
+            "n": 0
+          }
+        }
+      },
+      "requirements": {
+        "desktop": {
+          "R01": {},
+          "R02": {},
+          "R03": {},
+          "R04": {},
+          "R05": {},
+          "R06": {},
+          "R07": {},
+          "R08": {},
+          "R09": {},
+          "R10": {}
+        },
+        "mobile": {
+          "R01": {},
+          "R02": {},
+          "R03": {},
+          "R04": {},
+          "R05": {},
+          "R06": {},
+          "R07": {},
+          "R08": {},
+          "R09": {},
+          "R10": {}
+        }
+      },
+      "actions": {
+        "desktop": {
+          "task": {
+            "n": 0
+          },
+          "verification": {
+            "n": 0
+          },
+          "setup": {
+            "n": 0
+          }
+        },
+        "mobile": {
+          "task": {
+            "n": 0
+          },
+          "verification": {
+            "n": 0
+          },
+          "setup": {
+            "n": 0
+          }
+        }
+      },
+      "seconds": {
+        "n": 0
+      },
+      "usage": {}
+    },
+    {
+      "config": "C-H",
+      "workflow": "PB1",
+      "planned": 5,
+      "started": 0,
+      "generated": 0,
+      "status_counts": {
+        "not_started": 5
+      },
+      "evaluated": 0,
+      "both_screens_complete": 0,
+      "within_budget_complete": 0,
+      "scoreable": 0,
+      "paired": 0,
+      "design": {
+        "mean_totals": {
+          "n": 0
+        },
+        "dimensions": [
+          {
+            "n": 0
+          },
+          {
+            "n": 0
+          },
+          {
+            "n": 0
+          },
+          {
+            "n": 0
+          },
+          {
+            "n": 0
+          }
+        ],
+        "score_disagreements": 0,
+        "individual": {
+          "Astra": {
+            "n": 0
+          },
+          "Terra": {
+            "n": 0
+          }
+        }
+      },
+      "requirements": {
+        "desktop": {
+          "R01": {},
+          "R02": {},
+          "R03": {},
+          "R04": {},
+          "R05": {},
+          "R06": {},
+          "R07": {},
+          "R08": {},
+          "R09": {},
+          "R10": {}
+        },
+        "mobile": {
+          "R01": {},
+          "R02": {},
+          "R03": {},
+          "R04": {},
+          "R05": {},
+          "R06": {},
+          "R07": {},
+          "R08": {},
+          "R09": {},
+          "R10": {}
+        }
+      },
+      "actions": {
+        "desktop": {
+          "task": {
+            "n": 0
+          },
+          "verification": {
+            "n": 0
+          },
+          "setup": {
+            "n": 0
+          }
+        },
+        "mobile": {
+          "task": {
+            "n": 0
+          },
+          "verification": {
+            "n": 0
+          },
+          "setup": {
+            "n": 0
+          }
+        }
+      },
+      "seconds": {
+        "n": 0
+      },
+      "usage": {}
+    },
+    {
+      "config": "C-L",
+      "workflow": "N0",
+      "planned": 5,
+      "started": 1,
+      "generated": 0,
+      "status_counts": {
+        "running": 1,
+        "not_started": 4
+      },
+      "evaluated": 0,
+      "both_screens_complete": 0,
+      "within_budget_complete": 0,
+      "scoreable": 0,
+      "paired": 0,
+      "design": {
+        "mean_totals": {
+          "n": 0
+        },
+        "dimensions": [
+          {
+            "n": 0
+          },
+          {
+            "n": 0
+          },
+          {
+            "n": 0
+          },
+          {
+            "n": 0
+          },
+          {
+            "n": 0
+          }
+        ],
+        "score_disagreements": 0,
+        "individual": {
+          "Astra": {
+            "n": 0
+          },
+          "Terra": {
+            "n": 0
+          }
+        }
+      },
+      "requirements": {
+        "desktop": {
+          "R01": {},
+          "R02": {},
+          "R03": {},
+          "R04": {},
+          "R05": {},
+          "R06": {},
+          "R07": {},
+          "R08": {},
+          "R09": {},
+          "R10": {}
+        },
+        "mobile": {
+          "R01": {},
+          "R02": {},
+          "R03": {},
+          "R04": {},
+          "R05": {},
+          "R06": {},
+          "R07": {},
+          "R08": {},
+          "R09": {},
+          "R10": {}
+        }
+      },
+      "actions": {
+        "desktop": {
+          "task": {
+            "n": 0
+          },
+          "verification": {
+            "n": 0
+          },
+          "setup": {
+            "n": 0
+          }
+        },
+        "mobile": {
+          "task": {
+            "n": 0
+          },
+          "verification": {
+            "n": 0
+          },
+          "setup": {
+            "n": 0
+          }
+        }
+      },
+      "seconds": {
+        "n": 0
+      },
+      "usage": {}
+    },
+    {
+      "config": "C-L",
+      "workflow": "L0",
+      "planned": 5,
+      "started": 1,
+      "generated": 1,
+      "status_counts": {
+        "generated": 1,
+        "not_started": 4
+      },
+      "evaluated": 1,
+      "both_screens_complete": 1,
+      "within_budget_complete": 1,
+      "scoreable": 1,
+      "paired": 0,
+      "design": {
+        "mean_totals": {
+          "n": 0
+        },
+        "dimensions": [
+          {
+            "n": 0
+          },
+          {
+            "n": 0
+          },
+          {
+            "n": 0
+          },
+          {
+            "n": 0
+          },
+          {
+            "n": 0
+          }
+        ],
+        "score_disagreements": 0,
+        "individual": {
+          "Astra": {
+            "n": 0
+          },
+          "Terra": {
+            "n": 0
+          }
+        }
+      },
+      "requirements": {
+        "desktop": {
+          "R01": {
+            "pass": 1
+          },
+          "R02": {
+            "pass": 1
+          },
+          "R03": {
+            "pass": 1
+          },
+          "R04": {
+            "pass": 1
+          },
+          "R05": {
+            "pass": 1
+          },
+          "R06": {
+            "pass": 1
+          },
+          "R07": {
+            "pass": 1
+          },
+          "R08": {
+            "pass": 1
+          },
+          "R09": {
+            "pass": 1
+          },
+          "R10": {
+            "pass": 1
+          }
+        },
+        "mobile": {
+          "R01": {
+            "pass": 1
+          },
+          "R02": {
+            "pass": 1
+          },
+          "R03": {
+            "pass": 1
+          },
+          "R04": {
+            "pass": 1
+          },
+          "R05": {
+            "pass": 1
+          },
+          "R06": {
+            "pass": 1
+          },
+          "R07": {
+            "pass": 1
+          },
+          "R08": {
+            "pass": 1
+          },
+          "R09": {
+            "pass": 1
+          },
+          "R10": {
+            "pass": 1
+          }
+        }
+      },
+      "actions": {
+        "desktop": {
+          "task": {
+            "n": 1,
+            "mean": 34,
+            "median": 34,
+            "min": 34,
+            "max": 34,
+            "sample_sd": null
+          },
+          "verification": {
+            "n": 1,
+            "mean": 48,
+            "median": 48,
+            "min": 48,
+            "max": 48,
+            "sample_sd": null
+          },
+          "setup": {
+            "n": 1,
+            "mean": 8,
+            "median": 8,
+            "min": 8,
+            "max": 8,
+            "sample_sd": null
+          }
+        },
+        "mobile": {
+          "task": {
+            "n": 1,
+            "mean": 34,
+            "median": 34,
+            "min": 34,
+            "max": 34,
+            "sample_sd": null
+          },
+          "verification": {
+            "n": 1,
+            "mean": 48,
+            "median": 48,
+            "min": 48,
+            "max": 48,
+            "sample_sd": null
+          },
+          "setup": {
+            "n": 1,
+            "mean": 8,
+            "median": 8,
+            "min": 8,
+            "max": 8,
+            "sample_sd": null
+          }
+        }
+      },
+      "seconds": {
+        "n": 1,
+        "mean": 299.073,
+        "median": 299.073,
+        "min": 299.073,
+        "max": 299.073,
+        "sample_sd": null
+      },
+      "usage": {
+        "input_tokens": {
+          "n": 1,
+          "mean": 224210,
+          "median": 224210,
+          "min": 224210,
+          "max": 224210,
+          "sample_sd": null,
+          "sum": 224210
+        },
+        "cached_input_tokens": {
+          "n": 1,
+          "mean": 211456,
+          "median": 211456,
+          "min": 211456,
+          "max": 211456,
+          "sample_sd": null,
+          "sum": 211456
+        },
+        "output_tokens": {
+          "n": 1,
+          "mean": 15289,
+          "median": 15289,
+          "min": 15289,
+          "max": 15289,
+          "sample_sd": null,
+          "sum": 15289
+        }
+      }
+    },
+    {
+      "config": "C-L",
+      "workflow": "PB1",
+      "planned": 5,
+      "started": 1,
+      "generated": 0,
+      "status_counts": {
+        "running": 1,
+        "not_started": 4
+      },
+      "evaluated": 0,
+      "both_screens_complete": 0,
+      "within_budget_complete": 0,
+      "scoreable": 0,
+      "paired": 0,
+      "design": {
+        "mean_totals": {
+          "n": 0
+        },
+        "dimensions": [
+          {
+            "n": 0
+          },
+          {
+            "n": 0
+          },
+          {
+            "n": 0
+          },
+          {
+            "n": 0
+          },
+          {
+            "n": 0
+          }
+        ],
+        "score_disagreements": 0,
+        "individual": {
+          "Astra": {
+            "n": 0
+          },
+          "Terra": {
+            "n": 0
+          }
+        }
+      },
+      "requirements": {
+        "desktop": {
+          "R01": {},
+          "R02": {},
+          "R03": {},
+          "R04": {},
+          "R05": {},
+          "R06": {},
+          "R07": {},
+          "R08": {},
+          "R09": {},
+          "R10": {}
+        },
+        "mobile": {
+          "R01": {},
+          "R02": {},
+          "R03": {},
+          "R04": {},
+          "R05": {},
+          "R06": {},
+          "R07": {},
+          "R08": {},
+          "R09": {},
+          "R10": {}
+        }
+      },
+      "actions": {
+        "desktop": {
+          "task": {
+            "n": 0
+          },
+          "verification": {
+            "n": 0
+          },
+          "setup": {
+            "n": 0
+          }
+        },
+        "mobile": {
+          "task": {
+            "n": 0
+          },
+          "verification": {
+            "n": 0
+          },
+          "setup": {
+            "n": 0
+          }
+        }
+      },
+      "seconds": {
+        "n": 0
+      },
+      "usage": {}
+    },
+    {
+      "config": "Q-H",
+      "workflow": "N0",
+      "planned": 5,
+      "started": 0,
+      "generated": 0,
+      "status_counts": {
+        "not_started": 5
+      },
+      "evaluated": 0,
+      "both_screens_complete": 0,
+      "within_budget_complete": 0,
+      "scoreable": 0,
+      "paired": 0,
+      "design": {
+        "mean_totals": {
+          "n": 0
+        },
+        "dimensions": [
+          {
+            "n": 0
+          },
+          {
+            "n": 0
+          },
+          {
+            "n": 0
+          },
+          {
+            "n": 0
+          },
+          {
+            "n": 0
+          }
+        ],
+        "score_disagreements": 0,
+        "individual": {
+          "Astra": {
+            "n": 0
+          },
+          "Terra": {
+            "n": 0
+          }
+        }
+      },
+      "requirements": {
+        "desktop": {
+          "R01": {},
+          "R02": {},
+          "R03": {},
+          "R04": {},
+          "R05": {},
+          "R06": {},
+          "R07": {},
+          "R08": {},
+          "R09": {},
+          "R10": {}
+        },
+        "mobile": {
+          "R01": {},
+          "R02": {},
+          "R03": {},
+          "R04": {},
+          "R05": {},
+          "R06": {},
+          "R07": {},
+          "R08": {},
+          "R09": {},
+          "R10": {}
+        }
+      },
+      "actions": {
+        "desktop": {
+          "task": {
+            "n": 0
+          },
+          "verification": {
+            "n": 0
+          },
+          "setup": {
+            "n": 0
+          }
+        },
+        "mobile": {
+          "task": {
+            "n": 0
+          },
+          "verification": {
+            "n": 0
+          },
+          "setup": {
+            "n": 0
+          }
+        }
+      },
+      "seconds": {
+        "n": 0
+      },
+      "usage": {}
+    },
+    {
+      "config": "Q-H",
+      "workflow": "L0",
+      "planned": 5,
+      "started": 0,
+      "generated": 0,
+      "status_counts": {
+        "not_started": 5
+      },
+      "evaluated": 0,
+      "both_screens_complete": 0,
+      "within_budget_complete": 0,
+      "scoreable": 0,
+      "paired": 0,
+      "design": {
+        "mean_totals": {
+          "n": 0
+        },
+        "dimensions": [
+          {
+            "n": 0
+          },
+          {
+            "n": 0
+          },
+          {
+            "n": 0
+          },
+          {
+            "n": 0
+          },
+          {
+            "n": 0
+          }
+        ],
+        "score_disagreements": 0,
+        "individual": {
+          "Astra": {
+            "n": 0
+          },
+          "Terra": {
+            "n": 0
+          }
+        }
+      },
+      "requirements": {
+        "desktop": {
+          "R01": {},
+          "R02": {},
+          "R03": {},
+          "R04": {},
+          "R05": {},
+          "R06": {},
+          "R07": {},
+          "R08": {},
+          "R09": {},
+          "R10": {}
+        },
+        "mobile": {
+          "R01": {},
+          "R02": {},
+          "R03": {},
+          "R04": {},
+          "R05": {},
+          "R06": {},
+          "R07": {},
+          "R08": {},
+          "R09": {},
+          "R10": {}
+        }
+      },
+      "actions": {
+        "desktop": {
+          "task": {
+            "n": 0
+          },
+          "verification": {
+            "n": 0
+          },
+          "setup": {
+            "n": 0
+          }
+        },
+        "mobile": {
+          "task": {
+            "n": 0
+          },
+          "verification": {
+            "n": 0
+          },
+          "setup": {
+            "n": 0
+          }
+        }
+      },
+      "seconds": {
+        "n": 0
+      },
+      "usage": {}
+    },
+    {
+      "config": "Q-H",
+      "workflow": "PB1",
+      "planned": 5,
+      "started": 0,
+      "generated": 0,
+      "status_counts": {
+        "not_started": 5
+      },
+      "evaluated": 0,
+      "both_screens_complete": 0,
+      "within_budget_complete": 0,
+      "scoreable": 0,
+      "paired": 0,
+      "design": {
+        "mean_totals": {
+          "n": 0
+        },
+        "dimensions": [
+          {
+            "n": 0
+          },
+          {
+            "n": 0
+          },
+          {
+            "n": 0
+          },
+          {
+            "n": 0
+          },
+          {
+            "n": 0
+          }
+        ],
+        "score_disagreements": 0,
+        "individual": {
+          "Astra": {
+            "n": 0
+          },
+          "Terra": {
+            "n": 0
+          }
+        }
+      },
+      "requirements": {
+        "desktop": {
+          "R01": {},
+          "R02": {},
+          "R03": {},
+          "R04": {},
+          "R05": {},
+          "R06": {},
+          "R07": {},
+          "R08": {},
+          "R09": {},
+          "R10": {}
+        },
+        "mobile": {
+          "R01": {},
+          "R02": {},
+          "R03": {},
+          "R04": {},
+          "R05": {},
+          "R06": {},
+          "R07": {},
+          "R08": {},
+          "R09": {},
+          "R10": {}
+        }
+      },
+      "actions": {
+        "desktop": {
+          "task": {
+            "n": 0
+          },
+          "verification": {
+            "n": 0
+          },
+          "setup": {
+            "n": 0
+          }
+        },
+        "mobile": {
+          "task": {
+            "n": 0
+          },
+          "verification": {
+            "n": 0
+          },
+          "setup": {
+            "n": 0
+          }
+        }
+      },
+      "seconds": {
+        "n": 0
+      },
+      "usage": {}
+    },
+    {
+      "config": "Q-L",
+      "workflow": "N0",
+      "planned": 5,
+      "started": 1,
+      "generated": 0,
+      "status_counts": {
+        "running": 1,
+        "not_started": 4
+      },
+      "evaluated": 0,
+      "both_screens_complete": 0,
+      "within_budget_complete": 0,
+      "scoreable": 0,
+      "paired": 0,
+      "design": {
+        "mean_totals": {
+          "n": 0
+        },
+        "dimensions": [
+          {
+            "n": 0
+          },
+          {
+            "n": 0
+          },
+          {
+            "n": 0
+          },
+          {
+            "n": 0
+          },
+          {
+            "n": 0
+          }
+        ],
+        "score_disagreements": 0,
+        "individual": {
+          "Astra": {
+            "n": 0
+          },
+          "Terra": {
+            "n": 0
+          }
+        }
+      },
+      "requirements": {
+        "desktop": {
+          "R01": {},
+          "R02": {},
+          "R03": {},
+          "R04": {},
+          "R05": {},
+          "R06": {},
+          "R07": {},
+          "R08": {},
+          "R09": {},
+          "R10": {}
+        },
+        "mobile": {
+          "R01": {},
+          "R02": {},
+          "R03": {},
+          "R04": {},
+          "R05": {},
+          "R06": {},
+          "R07": {},
+          "R08": {},
+          "R09": {},
+          "R10": {}
+        }
+      },
+      "actions": {
+        "desktop": {
+          "task": {
+            "n": 0
+          },
+          "verification": {
+            "n": 0
+          },
+          "setup": {
+            "n": 0
+          }
+        },
+        "mobile": {
+          "task": {
+            "n": 0
+          },
+          "verification": {
+            "n": 0
+          },
+          "setup": {
+            "n": 0
+          }
+        }
+      },
+      "seconds": {
+        "n": 0
+      },
+      "usage": {}
+    },
+    {
+      "config": "Q-L",
+      "workflow": "L0",
+      "planned": 5,
+      "started": 1,
+      "generated": 0,
+      "status_counts": {
+        "running": 1,
+        "not_started": 4
+      },
+      "evaluated": 0,
+      "both_screens_complete": 0,
+      "within_budget_complete": 0,
+      "scoreable": 0,
+      "paired": 0,
+      "design": {
+        "mean_totals": {
+          "n": 0
+        },
+        "dimensions": [
+          {
+            "n": 0
+          },
+          {
+            "n": 0
+          },
+          {
+            "n": 0
+          },
+          {
+            "n": 0
+          },
+          {
+            "n": 0
+          }
+        ],
+        "score_disagreements": 0,
+        "individual": {
+          "Astra": {
+            "n": 0
+          },
+          "Terra": {
+            "n": 0
+          }
+        }
+      },
+      "requirements": {
+        "desktop": {
+          "R01": {},
+          "R02": {},
+          "R03": {},
+          "R04": {},
+          "R05": {},
+          "R06": {},
+          "R07": {},
+          "R08": {},
+          "R09": {},
+          "R10": {}
+        },
+        "mobile": {
+          "R01": {},
+          "R02": {},
+          "R03": {},
+          "R04": {},
+          "R05": {},
+          "R06": {},
+          "R07": {},
+          "R08": {},
+          "R09": {},
+          "R10": {}
+        }
+      },
+      "actions": {
+        "desktop": {
+          "task": {
+            "n": 0
+          },
+          "verification": {
+            "n": 0
+          },
+          "setup": {
+            "n": 0
+          }
+        },
+        "mobile": {
+          "task": {
+            "n": 0
+          },
+          "verification": {
+            "n": 0
+          },
+          "setup": {
+            "n": 0
+          }
+        }
+      },
+      "seconds": {
+        "n": 0
+      },
+      "usage": {}
+    },
+    {
+      "config": "Q-L",
+      "workflow": "PB1",
+      "planned": 5,
+      "started": 0,
+      "generated": 0,
+      "status_counts": {
+        "not_started": 5
+      },
+      "evaluated": 0,
+      "both_screens_complete": 0,
+      "within_budget_complete": 0,
+      "scoreable": 0,
+      "paired": 0,
+      "design": {
+        "mean_totals": {
+          "n": 0
+        },
+        "dimensions": [
+          {
+            "n": 0
+          },
+          {
+            "n": 0
+          },
+          {
+            "n": 0
+          },
+          {
+            "n": 0
+          },
+          {
+            "n": 0
+          }
+        ],
+        "score_disagreements": 0,
+        "individual": {
+          "Astra": {
+            "n": 0
+          },
+          "Terra": {
+            "n": 0
+          }
+        }
+      },
+      "requirements": {
+        "desktop": {
+          "R01": {},
+          "R02": {},
+          "R03": {},
+          "R04": {},
+          "R05": {},
+          "R06": {},
+          "R07": {},
+          "R08": {},
+          "R09": {},
+          "R10": {}
+        },
+        "mobile": {
+          "R01": {},
+          "R02": {},
+          "R03": {},
+          "R04": {},
+          "R05": {},
+          "R06": {},
+          "R07": {},
+          "R08": {},
+          "R09": {},
+          "R10": {}
+        }
+      },
+      "actions": {
+        "desktop": {
+          "task": {
+            "n": 0
+          },
+          "verification": {
+            "n": 0
+          },
+          "setup": {
+            "n": 0
+          }
+        },
+        "mobile": {
+          "task": {
+            "n": 0
+          },
+          "verification": {
+            "n": 0
+          },
+          "setup": {
+            "n": 0
+          }
+        }
+      },
+      "seconds": {
+        "n": 0
+      },
+      "usage": {}
+    }
+  ],
+  "rows": [
+    {
+      "id": "formal-001",
+      "block": 1,
+      "config": "Q-L",
+      "workflow": "N0",
+      "status": "running",
+      "not_started_reason": null,
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "started_utc": "2026-11-28T06:52:39.396+00:00",
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null
+    },
+    {
+      "id": "formal-002",
+      "block": 1,
+      "config": "Q-H",
+      "workflow": "N0",
+      "status": "not_started",
+      "not_started_reason": "unconfirmed_plan_credit_eligibility",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null
+    },
+    {
+      "id": "formal-003",
+      "block": 1,
+      "config": "C-L",
+      "workflow": "L0",
+      "status": "generated",
+      "not_started_reason": null,
+      "generation_evidence": true,
+      "browser_evidence": true,
+      "anonymous_evidence_available": true,
+      "judge_receipts": [],
+      "complete_function": true,
+      "within_budget_complete": true,
+      "viewports": {
+        "desktop": {
+          "requirements": {
+            "R01": "pass",
+            "R02": "pass",
+            "R03": "pass",
+            "R04": "pass",
+            "R05": "pass",
+            "R06": "pass",
+            "R08": "pass",
+            "R07": "pass",
+            "R09": "pass",
+            "R10": "pass"
+          },
+          "actions": {
+            "task": 34,
+            "verification": 48,
+            "setup": 8
+          },
+          "tasks": {
+            "T01": "pass",
+            "T02": "pass",
+            "T03": "pass",
+            "R05": "pass",
+            "T04": "pass",
+            "T07": "pass",
+            "T05": "pass",
+            "T06": "pass",
+            "month-inspection": "pass",
+            "month-arrows": "pass",
+            "month-ledger": "pass",
+            "reject-amount": "pass",
+            "recover-amount": "pass",
+            "reject-date": "pass",
+            "recover-date": "pass"
+          },
+          "screenshots": 13
+        },
+        "mobile": {
+          "requirements": {
+            "R01": "pass",
+            "R02": "pass",
+            "R03": "pass",
+            "R04": "pass",
+            "R05": "pass",
+            "R06": "pass",
+            "R08": "pass",
+            "R07": "pass",
+            "R09": "pass",
+            "R10": "pass"
+          },
+          "actions": {
+            "task": 34,
+            "verification": 48,
+            "setup": 8
+          },
+          "tasks": {
+            "T01": "pass",
+            "T02": "pass",
+            "T03": "pass",
+            "R05": "pass",
+            "T04": "pass",
+            "T07": "pass",
+            "T05": "pass",
+            "T06": "pass",
+            "month-inspection": "pass",
+            "month-arrows": "pass",
+            "month-ledger": "pass",
+            "reject-amount": "pass",
+            "recover-amount": "pass",
+            "reject-date": "pass",
+            "recover-date": "pass"
+          },
+          "screenshots": 13
+        }
+      },
+      "judges": {},
+      "scoreable": true,
+      "paired": null,
+      "seconds": 299.073,
+      "usage": {
+        "input_tokens": 224210,
+        "cached_input_tokens": 211456,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 15289,
+        "reasoning_output_tokens": 1091,
+        "total_tokens": 239499
+      },
+      "runtime_assets": 4,
+      "index_present": true
+    },
+    {
+      "id": "formal-004",
+      "block": 1,
+      "config": "C-H",
+      "workflow": "N0",
+      "status": "generated",
+      "not_started_reason": null,
+      "generation_evidence": true,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null,
+      "seconds": 397.442,
+      "usage": {
+        "input_tokens": 210226,
+        "cached_input_tokens": 199936,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 17202,
+        "reasoning_output_tokens": 651,
+        "total_tokens": 227428
+      },
+      "runtime_assets": 5,
+      "index_present": true
+    },
+    {
+      "id": "formal-005",
+      "block": 1,
+      "config": "C-L",
+      "workflow": "N0",
+      "status": "running",
+      "not_started_reason": null,
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "started_utc": "2026-11-28T06:55:22.506+00:00",
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null
+    },
+    {
+      "id": "formal-006",
+      "block": 1,
+      "config": "Q-L",
+      "workflow": "L0",
+      "status": "running",
+      "not_started_reason": null,
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "started_utc": "2026-11-28T06:52:39.505+00:00",
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null
+    },
+    {
+      "id": "formal-007",
+      "block": 1,
+      "config": "C-L",
+      "workflow": "PB1",
+      "status": "running",
+      "not_started_reason": null,
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "started_utc": "2026-11-28T06:57:01.482+00:00",
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null
+    },
+    {
+      "id": "formal-008",
+      "block": 1,
+      "config": "Q-H",
+      "workflow": "L0",
+      "status": "not_started",
+      "not_started_reason": "unconfirmed_plan_credit_eligibility",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null
+    },
+    {
+      "id": "formal-009",
+      "block": 1,
+      "config": "C-H",
+      "workflow": "PB1",
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null
+    },
+    {
+      "id": "formal-010",
+      "block": 1,
+      "config": "Q-H",
+      "workflow": "PB1",
+      "status": "not_started",
+      "not_started_reason": "unconfirmed_plan_credit_eligibility",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null
+    },
+    {
+      "id": "formal-011",
+      "block": 1,
+      "config": "C-H",
+      "workflow": "L0",
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null
+    },
+    {
+      "id": "formal-012",
+      "block": 1,
+      "config": "Q-L",
+      "workflow": "PB1",
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null
+    },
+    {
+      "id": "formal-013",
+      "block": 2,
+      "config": "C-L",
+      "workflow": "PB1",
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null
+    },
+    {
+      "id": "formal-014",
+      "block": 2,
+      "config": "Q-L",
+      "workflow": "PB1",
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null
+    },
+    {
+      "id": "formal-015",
+      "block": 2,
+      "config": "Q-H",
+      "workflow": "L0",
+      "status": "not_started",
+      "not_started_reason": "unconfirmed_plan_credit_eligibility",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null
+    },
+    {
+      "id": "formal-016",
+      "block": 2,
+      "config": "C-L",
+      "workflow": "N0",
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null
+    },
+    {
+      "id": "formal-017",
+      "block": 2,
+      "config": "Q-H",
+      "workflow": "PB1",
+      "status": "not_started",
+      "not_started_reason": "unconfirmed_plan_credit_eligibility",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null
+    },
+    {
+      "id": "formal-018",
+      "block": 2,
+      "config": "Q-L",
+      "workflow": "L0",
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null
+    },
+    {
+      "id": "formal-019",
+      "block": 2,
+      "config": "C-L",
+      "workflow": "L0",
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null
+    },
+    {
+      "id": "formal-020",
+      "block": 2,
+      "config": "C-H",
+      "workflow": "PB1",
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null
+    },
+    {
+      "id": "formal-021",
+      "block": 2,
+      "config": "Q-L",
+      "workflow": "N0",
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null
+    },
+    {
+      "id": "formal-022",
+      "block": 2,
+      "config": "C-H",
+      "workflow": "L0",
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null
+    },
+    {
+      "id": "formal-023",
+      "block": 2,
+      "config": "Q-H",
+      "workflow": "N0",
+      "status": "not_started",
+      "not_started_reason": "unconfirmed_plan_credit_eligibility",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null
+    },
+    {
+      "id": "formal-024",
+      "block": 2,
+      "config": "C-H",
+      "workflow": "N0",
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null
+    },
+    {
+      "id": "formal-025",
+      "block": 3,
+      "config": "Q-H",
+      "workflow": "PB1",
+      "status": "not_started",
+      "not_started_reason": "unconfirmed_plan_credit_eligibility",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null
+    },
+    {
+      "id": "formal-026",
+      "block": 3,
+      "config": "Q-H",
+      "workflow": "N0",
+      "status": "not_started",
+      "not_started_reason": "unconfirmed_plan_credit_eligibility",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null
+    },
+    {
+      "id": "formal-027",
+      "block": 3,
+      "config": "Q-L",
+      "workflow": "PB1",
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null
+    },
+    {
+      "id": "formal-028",
+      "block": 3,
+      "config": "C-H",
+      "workflow": "PB1",
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null
+    },
+    {
+      "id": "formal-029",
+      "block": 3,
+      "config": "Q-L",
+      "workflow": "N0",
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null
+    },
+    {
+      "id": "formal-030",
+      "block": 3,
+      "config": "C-L",
+      "workflow": "PB1",
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null
+    },
+    {
+      "id": "formal-031",
+      "block": 3,
+      "config": "Q-H",
+      "workflow": "L0",
+      "status": "not_started",
+      "not_started_reason": "unconfirmed_plan_credit_eligibility",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null
+    },
+    {
+      "id": "formal-032",
+      "block": 3,
+      "config": "C-H",
+      "workflow": "L0",
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null
+    },
+    {
+      "id": "formal-033",
+      "block": 3,
+      "config": "C-L",
+      "workflow": "L0",
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null
+    },
+    {
+      "id": "formal-034",
+      "block": 3,
+      "config": "C-L",
+      "workflow": "N0",
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null
+    },
+    {
+      "id": "formal-035",
+      "block": 3,
+      "config": "Q-L",
+      "workflow": "L0",
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null
+    },
+    {
+      "id": "formal-036",
+      "block": 3,
+      "config": "C-H",
+      "workflow": "N0",
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null
+    },
+    {
+      "id": "formal-037",
+      "block": 4,
+      "config": "Q-L",
+      "workflow": "N0",
+      "status": "not_started",
+      "not_started_reason": "unconfirmed_plan_credit_eligibility",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null
+    },
+    {
+      "id": "formal-038",
+      "block": 4,
+      "config": "C-H",
+      "workflow": "N0",
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null
+    },
+    {
+      "id": "formal-039",
+      "block": 4,
+      "config": "Q-H",
+      "workflow": "N0",
+      "status": "not_started",
+      "not_started_reason": "unconfirmed_plan_credit_eligibility",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null
+    },
+    {
+      "id": "formal-040",
+      "block": 4,
+      "config": "Q-H",
+      "workflow": "PB1",
+      "status": "not_started",
+      "not_started_reason": "unconfirmed_plan_credit_eligibility",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null
+    },
+    {
+      "id": "formal-041",
+      "block": 4,
+      "config": "C-L",
+      "workflow": "L0",
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null
+    },
+    {
+      "id": "formal-042",
+      "block": 4,
+      "config": "C-H",
+      "workflow": "PB1",
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null
+    },
+    {
+      "id": "formal-043",
+      "block": 4,
+      "config": "C-L",
+      "workflow": "PB1",
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null
+    },
+    {
+      "id": "formal-044",
+      "block": 4,
+      "config": "Q-L",
+      "workflow": "PB1",
+      "status": "not_started",
+      "not_started_reason": "unconfirmed_plan_credit_eligibility",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null
+    },
+    {
+      "id": "formal-045",
+      "block": 4,
+      "config": "C-L",
+      "workflow": "N0",
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null
+    },
+    {
+      "id": "formal-046",
+      "block": 4,
+      "config": "Q-H",
+      "workflow": "L0",
+      "status": "not_started",
+      "not_started_reason": "unconfirmed_plan_credit_eligibility",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null
+    },
+    {
+      "id": "formal-047",
+      "block": 4,
+      "config": "C-H",
+      "workflow": "L0",
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null
+    },
+    {
+      "id": "formal-048",
+      "block": 4,
+      "config": "Q-L",
+      "workflow": "L0",
+      "status": "not_started",
+      "not_started_reason": "unconfirmed_plan_credit_eligibility",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null
+    },
+    {
+      "id": "formal-049",
+      "block": 5,
+      "config": "C-H",
+      "workflow": "N0",
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null
+    },
+    {
+      "id": "formal-050",
+      "block": 5,
+      "config": "C-H",
+      "workflow": "L0",
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null
+    },
+    {
+      "id": "formal-051",
+      "block": 5,
+      "config": "Q-L",
+      "workflow": "L0",
+      "status": "not_started",
+      "not_started_reason": "unconfirmed_plan_credit_eligibility",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null
+    },
+    {
+      "id": "formal-052",
+      "block": 5,
+      "config": "C-L",
+      "workflow": "N0",
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null
+    },
+    {
+      "id": "formal-053",
+      "block": 5,
+      "config": "Q-H",
+      "workflow": "N0",
+      "status": "not_started",
+      "not_started_reason": "unconfirmed_plan_credit_eligibility",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null
+    },
+    {
+      "id": "formal-054",
+      "block": 5,
+      "config": "C-L",
+      "workflow": "PB1",
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null
+    },
+    {
+      "id": "formal-055",
+      "block": 5,
+      "config": "Q-H",
+      "workflow": "PB1",
+      "status": "not_started",
+      "not_started_reason": "unconfirmed_plan_credit_eligibility",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null
+    },
+    {
+      "id": "formal-056",
+      "block": 5,
+      "config": "Q-H",
+      "workflow": "L0",
+      "status": "not_started",
+      "not_started_reason": "unconfirmed_plan_credit_eligibility",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null
+    },
+    {
+      "id": "formal-057",
+      "block": 5,
+      "config": "C-H",
+      "workflow": "PB1",
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null
+    },
+    {
+      "id": "formal-058",
+      "block": 5,
+      "config": "Q-L",
+      "workflow": "PB1",
+      "status": "not_started",
+      "not_started_reason": "unconfirmed_plan_credit_eligibility",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null
+    },
+    {
+      "id": "formal-059",
+      "block": 5,
+      "config": "Q-L",
+      "workflow": "N0",
+      "status": "not_started",
+      "not_started_reason": "unconfirmed_plan_credit_eligibility",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null
+    },
+    {
+      "id": "formal-060",
+      "block": 5,
+      "config": "C-L",
+      "workflow": "L0",
+      "status": "not_started",
+      "not_started_reason": "waiting_registered_order",
+      "generation_evidence": false,
+      "browser_evidence": false,
+      "anonymous_evidence_available": false,
+      "judge_receipts": [],
+      "complete_function": null,
+      "within_budget_complete": null,
+      "viewports": {},
+      "judges": {},
+      "scoreable": false,
+      "paired": null
+    }
+  ]
+}
