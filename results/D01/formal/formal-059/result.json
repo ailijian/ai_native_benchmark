@@ -1,0 +1,57 @@
+{
+  "id": "formal-059",
+  "phase": "formal",
+  "config": "Q-L",
+  "workflow": "N0",
+  "agent": "Qoder CN",
+  "requested_model": "Qwen3.8-Flash",
+  "client_model": "Qwen3.8-Flash",
+  "client_cli": "1.1.98",
+  "requested_effort": "medium",
+  "client_effort": null,
+  "provider_model_keys": [
+    "qfmodel"
+  ],
+  "limit_seconds": 900,
+  "started_utc": "2026-11-28T12:26:01.844+00:00",
+  "ended_utc": "2026-11-28T12:35:59.327+00:00",
+  "seconds": 597.514,
+  "exit_code": 0,
+  "status": "generated",
+  "usage": {
+    "credits": 20.727902558000007,
+    "message_credits_observed": 20.727902558,
+    "metered_messages": 64,
+    "credit_basis": "final_receipt"
+  },
+  "activity": {
+    "shell_calls": 63,
+    "patch_calls": 0,
+    "image_view_requests": 0
+  },
+  "workflow_evidence": {
+    "mode": "clean native configuration",
+    "project_rule_present": false,
+    "personal_configuration": "fresh home"
+  },
+  "initial_inputs": {
+    "prompt.txt": "5e752db25854f314f6e85351478975ae13e1f4949370feacd02cdbeb9ce96728",
+    "environment.txt": "9956ad94beccce46f0ccc896f0f910638a4e04dbd892741305f8a6d3ae87bf5d",
+    "fixture.json": "18cfff9a3be3963178382a29609b28615252c51ea0b48ea54dab7af9f79676b3"
+  },
+  "files": {
+    "css/app.css": "91ad6fb3e54428b78442687d8982563617d5ef8cae6ae72c1260af38cdeec7d7",
+    "fixture.json": "18cfff9a3be3963178382a29609b28615252c51ea0b48ea54dab7af9f79676b3",
+    "index.html": "17c55424e7fbaf4df2489d3118252c8fee79170ebbab2638906bb26b01350a52",
+    "js/app.js": "47f01d2399e51000f99d94d7810dbeebdbade403a33590c63a9c0dd195886a84",
+    "js/charts.js": "9dcd19a952f02061cdd6ae207249a1eb22adb041f7fe7ca237f5b0070a6b81d6",
+    "js/data.js": "7f3e228910cda85f50f80c1f4c68d58f2e8abe56ee63633a61fedca0b7e38b8f",
+    "js/store.js": "146f97ac2f0e1f7da7f63047f1e54da991b31ca55630bf109a8f9eedf2aeed7e",
+    "js/ui.js": "23e031207edb0c457da0d77f6650b294a6f54bf654e46e9c2d4877651a0a8f91"
+  },
+  "disclosure_limits": [],
+  "evidence": "公开字段从私有原件提取。CLI 报告身份与用量，实际后端推理强度不可观察。",
+  "frozen_at": "2026-11-28T12:35:59.334799+00:00",
+  "generation_protocol": "D01-Generation/1.0",
+  "final_fixture_matches": true
+}

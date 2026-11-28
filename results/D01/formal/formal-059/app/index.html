@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f5f3ee">
+<meta name="description" content="一个简单好看的家庭记账本：随手记一笔，月底一眼看懂钱花在哪里。">
+<title>我们家的账本 · 家庭记账</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%279%27 fill=%27%2314776a%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-size=%2717%27 font-family=%27sans-serif%27 font-weight=%27700%27 fill=%27white%27 text-anchor=%27middle%27%3E%E5%AE%B6%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<noscript><p style="max-width:640px;margin:24px auto;padding:16px;font-size:15px">这个记账本需要浏览器允许 JavaScript。请换用 Chrome、Safari 或 Edge 打开，或在设置里开启 JavaScript。</p></noscript>
+
+<div class="app" id="app">
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">家</span>
+        <div class="brand-text">
+          <h1>我们家的账本</h1>
+          <p id="brand-sub" class="brand-sub">正在读取账本…</p>
+        </div>
+      </div>
+      <button class="icon-btn" id="btn-settings" type="button" aria-label="设置与数据">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15.5A3.5 3.5 0 1 1 12 8.5a3.5 3.5 0 0 1 0 7Z"/><path d="M19.4 15a1.7 1.7 0 0 0 .34 1.87l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.7 1.7 0 0 0-1.87-.34 1.7 1.7 0 0 0-1 1.55V22a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1-1.55 1.7 1.7 0 0 0-1.87.34l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.7 1.7 0 0 0 4.6 15a1.7 1.7 0 0 0-1.55 1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.45-1 1.7 1.7 0 0 0-.34-1.87l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.7 1.7 0 0 0 9 6.6 1.7 1.7 0 0 0 10 5.05V5a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.87-.34l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.7 1.7 0 0 0 19.4 11H20a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-.5 0Z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main" class="main">
+
+    <!-- ============ 本月 ============ -->
+    <section class="view" id="view-overview" tabindex="-1"></section>
+
+    <!-- ============ 记一笔 ============ -->
+    <section class="view view-add" id="view-add" tabindex="-1" hidden>
+
+      <div class="add-top">
+        <div class="date-chips" id="date-chips"></div>
+        <div class="date-pick">
+          <label class="sr-only" for="input-date">记账日期</label>
+          <input type="date" id="input-date" class="date-input">
+        </div>
+      </div>
+
+      <div class="card amount-card">
+        <p class="card-eyebrow">这一笔花了</p>
+        <div class="amount-line">
+          <span class="amount-currency">¥</span>
+          <div class="amount-display" id="amount-display" aria-live="polite">0.00</div>
+        </div>
+        <p class="field-error" id="error-amount" role="alert" hidden></p>
+
+        <div class="keypad" id="keypad" role="group" aria-label="数字键盘">
+          <button class="key" type="button" data-key="1">1</button>
+          <button class="key" type="button" data-key="2">2</button>
+          <button class="key" type="button" data-key="3">3</button>
+          <button class="key" type="button" data-key="4">4</button>
+          <button class="key" type="button" data-key="5">5</button>
+          <button class="key" type="button" data-key="6">6</button>
+          <button class="key" type="button" data-key="7">7</button>
+          <button class="key" type="button" data-key="8">8</button>
+          <button class="key" type="button" data-key="9">9</button>
+          <button class="key key-fn" type="button" data-key="." aria-label="小数点">.</button>
+          <button class="key" type="button" data-key="0">0</button>
+          <button class="key key-fn" type="button" data-key="del" aria-label="删除一位">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6.5H9.2L4.6 11a1.7 1.7 0 0 0 0 2.4l4.6 4.5H20a1.5 1.5 0 0 0 1.5-1.5V8A1.5 1.5 0 0 0 20 6.5Z"/><path d="M12.5 9.5 17 14M17 9.5 12.5 14"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="chip-block">
+          <p class="card-eyebrow">花在哪里</p>
+          <div class="chip-row" id="category-chips"></div>
+        </div>
+        <div class="chip-block">
+          <p class="card-eyebrow">为哪位家人</p>
+          <div class="chip-row" id="member-chips"></div>
+        </div>
+        <div class="chip-block">
+          <label class="card-eyebrow" for="input-note">备注（可不填）</label>
+          <input class="text-input" id="input-note" type="text" maxlength="24" placeholder="例：买菜、加油、学费" autocomplete="off">
+        </div>
+        <p class="field-error" id="error-form" role="alert" hidden></p>
+      </div>
+
+      <button class="btn btn-primary btn-block" id="btn-save" type="button">保存这一笔</button>
+
+      <div class="card card-quiet">
+        <div class="mini-head">
+          <p class="card-eyebrow">今天已经记了</p>
+          <span class="mini-sum" id="today-sum">¥0.00 · 0 笔</span>
+        </div>
+        <ul class="mini-list" id="today-list"></ul>
+      </div>
+    </section>
+
+    <!-- ============ 账单 ============ -->
+    <section class="view" id="view-ledger" tabindex="-1" hidden></section>
+
+  </main>
+
+  <nav class="tabbar" role="tablist" aria-label="主导航">
+    <button class="tab" type="button" role="tab" data-view="overview" id="tab-overview">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5m0 14h16M8 15v-4m4 4V7m4 8v-6"/></svg>
+      <span>本月</span>
+    </button>
+    <button class="tab tab-primary" type="button" role="tab" data-view="add" id="tab-add">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6v12M6 12h12"/></svg>
+      <span>记一笔</span>
+    </button>
+    <button class="tab" type="button" role="tab" data-view="ledger" id="tab-ledger">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v16H6z"/><path d="M9 8h6M9 12h6M9 16h3"/></svg>
+      <span>账单</span>
+    </button>
+  </nav>
+</div>
+
+<div class="sheet-layer" id="sheet-root" hidden></div>
+<div class="toast-stack" id="toast-root" aria-live="polite" aria-atomic="false"></div>
+
+<script src="js/data.js"></script>
+<script src="js/store.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

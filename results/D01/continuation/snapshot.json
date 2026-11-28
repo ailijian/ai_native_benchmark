@@ -1,5 +1,5 @@
 {
-  "observed_utc": "2026-11-28T12:35:42.640087+00:00",
+  "observed_utc": "2026-11-28T12:43:27.102500+00:00",
   "entries": {
     "formal-001": {
       "status": "generated",
@@ -13,12 +13,13 @@
       ]
     },
     "formal-002": {
-      "status": "not_started",
-      "not_started_reason": "waiting_registered_order",
+      "status": "running",
+      "not_started_reason": null,
       "generation_evidence": false,
       "browser_evidence": false,
       "anonymous_evidence_available": false,
-      "judge_receipts": []
+      "judge_receipts": [],
+      "started_utc": "2026-11-28T12:36:16.503+00:00"
     },
     "formal-003": {
       "status": "generated",
@@ -595,13 +596,15 @@
       ]
     },
     "formal-059": {
-      "status": "running",
+      "status": "generated",
       "not_started_reason": null,
-      "generation_evidence": false,
-      "browser_evidence": false,
-      "anonymous_evidence_available": false,
-      "judge_receipts": [],
-      "started_utc": "2026-11-28T12:26:01.844+00:00"
+      "generation_evidence": true,
+      "browser_evidence": true,
+      "anonymous_evidence_available": true,
+      "judge_receipts": [
+        "Astra",
+        "Terra"
+      ]
     },
     "formal-060": {
       "status": "generated",

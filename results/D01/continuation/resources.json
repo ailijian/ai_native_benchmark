@@ -72,6 +72,31 @@
           400
         ]
       }
+    },
+    {
+      "kind": "after",
+      "id": "formal-059",
+      "status": "generated",
+      "denial": false,
+      "observed_message_credits": 20.727902558
+    },
+    {
+      "kind": "before",
+      "id": "formal-002",
+      "single_position_estimate": 82.137,
+      "admitted": true,
+      "prepaid_only": true,
+      "account_meter": {
+        "utc": "2026-11-28T12:36:13.719066+00:00",
+        "PlanCreditsUsed": [
+          0,
+          2000
+        ],
+        "Add-onCreditsUsed": [
+          386,
+          400
+        ]
+      }
     }
   ]
 }
