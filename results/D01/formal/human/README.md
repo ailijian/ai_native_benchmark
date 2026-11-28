@@ -18,6 +18,14 @@
 | 手机记账 | [<img src="2-A-mobile-entry.png" width="300" alt="A 手机记账">](2-A-mobile-entry.png) | [<img src="2-B-mobile-entry.png" width="300" alt="B 手机记账">](2-B-mobile-entry.png) |
 | 纠正旧账 | [<img src="2-A-mobile-edit.png" width="300" alt="A 纠正旧账">](2-A-mobile-edit.png) | [<img src="2-B-mobile-edit.png" width="300" alt="B 纠正旧账">](2-B-mobile-edit.png) |
 
+## 第 3 组
+
+| 任务状态 | A | B |
+|---|---|---|
+| 月底看账 | [<img src="3-A-desktop-overview.png" width="300" alt="A 月底看账">](3-A-desktop-overview.png) | [<img src="3-B-desktop-overview.png" width="300" alt="B 月底看账">](3-B-desktop-overview.png) |
+| 手机记账 | [<img src="3-A-mobile-entry.png" width="300" alt="A 手机记账">](3-A-mobile-entry.png) | 未取得该状态 |
+| 纠正旧账 | [<img src="3-A-mobile-edit.png" width="300" alt="A 纠正旧账">](3-A-mobile-edit.png) | 未取得该状态 |
+
 ## 第 4 组
 
 | 任务状态 | A | B |
@@ -42,6 +50,6 @@
 | 手机记账 | 未取得该状态 | [<img src="6-B-mobile-entry.png" width="300" alt="B 手机记账">](6-B-mobile-entry.png) |
 | 纠正旧账 | [<img src="6-A-mobile-edit.png" width="300" alt="A 纠正旧账">](6-A-mobile-edit.png) | [<img src="6-B-mobile-edit.png" width="300" alt="B 纠正旧账">](6-B-mobile-edit.png) |
 
-预登记 6 对，当前有可比界面的组号为 1、2、4、5、6。样本来自正式位置。每位评价者的原话与专业设计评分分别记录。
+预登记 6 对，当前有可比界面的组号为 1、2、3、4、5、6。样本来自正式位置。每位评价者的原话与专业设计评分分别记录。
 
-Founder 的有效选择为第 1、2 组 A，第 4、5、6 组 B。第 6 组 A 侧缺少手机记账截图。第 3 组原票 A 早于作品生成，待实际看图后另行登记。[正式偏好记录](ballots.json)
+Founder 的有效选择为第 1、2 组 A，第 4、5、6 组 B。第 6 组 A 侧缺少手机记账截图。第 3 组的两件实际作品现已开放。原票 A 早于作品生成，待看过本页第 3 组后另行登记。[正式偏好记录](ballots.json)
