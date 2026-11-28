@@ -136,7 +136,12 @@ def recompute():
                     assert val==native['score']
                 elif judge=='Terra' and native['status']=='unusable_response' and (d/'design/Astra.json').is_file():
                     try:
-                        recovery=recover_terra(d,native)
+                        # JSON permits terminal whitespace outside the value. Keep the native receipt intact.
+                        answer=native['final_answer']
+                        value=answer.rstrip(' \t\r\n')
+                        recovery=recover_terra(d,{**native,'final_answer':value})
+                        if value!=answer:
+                            recovery['outer_json_whitespace_bytes']=len(answer[len(value):].encode())
                     except (ValueError,AssertionError):
                         continue
                     recoveries.append(recovery)

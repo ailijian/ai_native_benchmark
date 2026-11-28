@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>家庭记账本</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="page">
+  <header class="app-header">
+    <div>
+      <h1>家庭记账本</h1>
+      <p class="header-sub" id="todayLabel"></p>
+    </div>
+  </header>
+
+  <main>
+    <section class="card summary-card">
+      <div class="month-nav">
+        <button type="button" class="nav-btn" id="prevMonth" aria-label="上个月">‹</button>
+        <strong id="monthLabel"></strong>
+        <button type="button" class="nav-btn" id="nextMonth" aria-label="下个月">›</button>
+      </div>
+
+      <div class="total-block">
+        <span class="total-label">本月支出</span>
+        <strong class="total-amount" id="monthTotal">¥0.00</strong>
+        <span class="total-meta" id="monthMeta"></span>
+      </div>
+
+      <div class="cat-section">
+        <h2 class="section-title">花在哪里</h2>
+        <div class="donut-row">
+          <div id="donutWrap"></div>
+          <ul class="legend" id="catLegend"></ul>
+        </div>
+      </div>
+
+      <div class="member-section">
+        <h2 class="section-title">谁花的</h2>
+        <div id="memberBars"></div>
+      </div>
+    </section>
+
+    <section class="card list-card">
+      <div class="list-head">
+        <h2 class="section-title" id="listTitle">账单明细</h2>
+        <input type="search" id="searchInput" placeholder="搜索备注、成员、类别、金额…" autocomplete="off">
+        <p class="list-hint" id="listHint" hidden></p>
+      </div>
+      <ul class="bill-list" id="billList"></ul>
+      <p class="empty" id="listEmpty" hidden></p>
+    </section>
+  </main>
+</div>
+
+<button type="button" class="fab" id="addBtn">＋ 记一笔</button>
+
+<div class="backdrop" id="backdrop" hidden></div>
+<section class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle" hidden>
+  <h2 id="sheetTitle">记一笔</h2>
+
+  <div class="field">
+    <label for="amountInput">金额（元）</label>
+    <div class="amount-box">
+      <span class="amount-prefix">¥</span>
+      <input id="amountInput" type="text" inputmode="decimal" autocomplete="off" placeholder="0.00">
+    </div>
+  </div>
+
+  <div class="field">
+    <label>类别</label>
+    <div class="chips" id="categoryChips"></div>
+  </div>
+
+  <div class="field">
+    <label>成员</label>
+    <div class="chips" id="memberChips"></div>
+  </div>
+
+  <div class="field-row">
+    <div class="field">
+      <label for="dateInput">日期</label>
+      <input id="dateInput" type="date">
+    </div>
+    <div class="field grow">
+      <label for="noteInput">备注</label>
+      <input id="noteInput" type="text" maxlength="40" autocomplete="off" placeholder="选填">
+    </div>
+  </div>
+
+  <p class="form-error" id="formError" hidden></p>
+
+  <div class="sheet-actions">
+    <button type="button" class="btn danger" id="deleteBtn" hidden>删除</button>
+    <span class="spacer"></span>
+    <button type="button" class="btn ghost" id="cancelBtn">取消</button>
+    <button type="button" class="btn primary" id="saveBtn">保存</button>
+  </div>
+</section>
+
+<div class="toast" id="toast" hidden></div>
+<noscript><p style="text-align:center;padding:24px">本记账本需要启用 JavaScript 才能使用。</p></noscript>
+
+<script src="js/core.js"></script>
+<script src="js/seed.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

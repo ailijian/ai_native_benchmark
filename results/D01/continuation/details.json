@@ -3,104 +3,104 @@
     "requirements": {
       "desktop": {
         "R01": {
-          "pass": 49,
+          "pass": 51,
           "pass_with_defect": 4
         },
         "R02": {
-          "pass": 52,
+          "pass": 54,
           "pass_with_defect": 1
         },
         "R03": {
-          "pass": 52,
+          "pass": 54,
           "pass_with_defect": 1
         },
         "R04": {
-          "pass": 47,
+          "pass": 49,
           "unsupported": 4,
           "pass_with_defect": 1,
           "fail": 1
         },
         "R05": {
-          "pass": 50,
+          "pass": 52,
           "pass_with_defect": 3
         },
         "R06": {
-          "pass": 48,
-          "pass_with_defect": 2,
-          "unsupported": 1,
-          "fail": 2
-        },
-        "R07": {
-          "pass": 40,
-          "pass_with_defect": 9,
-          "unsupported": 1,
-          "locator_unresolved": 3
-        },
-        "R08": {
-          "pass": 48,
-          "not_run": 5
-        },
-        "R09": {
-          "unsupported": 4,
-          "pass": 36,
-          "fail": 11,
-          "pass_with_defect": 1,
-          "not_run": 1
-        },
-        "R10": {
-          "pass": 46,
-          "fail": 5,
-          "pass_with_defect": 2
-        }
-      },
-      "mobile": {
-        "R01": {
-          "pass": 49,
-          "pass_with_defect": 4
-        },
-        "R02": {
-          "pass": 52,
-          "pass_with_defect": 1
-        },
-        "R03": {
-          "pass": 52,
-          "pass_with_defect": 1
-        },
-        "R04": {
-          "pass": 47,
-          "unsupported": 4,
-          "pass_with_defect": 1,
-          "fail": 1
-        },
-        "R05": {
           "pass": 50,
-          "pass_with_defect": 3
-        },
-        "R06": {
-          "pass": 48,
           "pass_with_defect": 2,
           "unsupported": 1,
           "fail": 2
         },
         "R07": {
           "pass": 41,
-          "pass_with_defect": 9,
+          "pass_with_defect": 10,
           "unsupported": 1,
-          "locator_unresolved": 2
+          "locator_unresolved": 3
         },
         "R08": {
-          "pass": 48,
+          "pass": 50,
           "not_run": 5
         },
         "R09": {
           "unsupported": 4,
-          "pass": 36,
+          "pass": 38,
           "fail": 11,
           "pass_with_defect": 1,
           "not_run": 1
         },
         "R10": {
-          "pass": 45,
+          "pass": 48,
+          "fail": 5,
+          "pass_with_defect": 2
+        }
+      },
+      "mobile": {
+        "R01": {
+          "pass": 51,
+          "pass_with_defect": 4
+        },
+        "R02": {
+          "pass": 54,
+          "pass_with_defect": 1
+        },
+        "R03": {
+          "pass": 54,
+          "pass_with_defect": 1
+        },
+        "R04": {
+          "pass": 49,
+          "unsupported": 4,
+          "pass_with_defect": 1,
+          "fail": 1
+        },
+        "R05": {
+          "pass": 52,
+          "pass_with_defect": 3
+        },
+        "R06": {
+          "pass": 50,
+          "pass_with_defect": 2,
+          "unsupported": 1,
+          "fail": 2
+        },
+        "R07": {
+          "pass": 42,
+          "pass_with_defect": 10,
+          "unsupported": 1,
+          "locator_unresolved": 2
+        },
+        "R08": {
+          "pass": 50,
+          "not_run": 5
+        },
+        "R09": {
+          "unsupported": 4,
+          "pass": 38,
+          "fail": 11,
+          "pass_with_defect": 1,
+          "not_run": 1
+        },
+        "R10": {
+          "pass": 47,
           "pass_with_defect": 3,
           "fail": 5
         }
@@ -110,19 +110,19 @@
       "desktop": {
         "T01": {
           "status_counts": {
-            "pass": 53
+            "pass": 55
           },
           "actions_on_passed_replays": {
             "task": {
-              "n": 53,
-              "mean": 1.150943396226415,
+              "n": 55,
+              "mean": 1.1272727272727272,
               "median": 0,
               "min": 0,
               "max": 32,
-              "sample_sd": 4.542094681189313
+              "sample_sd": 4.4599225431512926
             },
             "verification": {
-              "n": 53,
+              "n": 55,
               "mean": 0,
               "median": 0,
               "min": 0,
@@ -130,7 +130,7 @@
               "sample_sd": 0.0
             },
             "setup": {
-              "n": 53,
+              "n": 55,
               "mean": 0,
               "median": 0,
               "min": 0,
@@ -141,27 +141,27 @@
         },
         "T02": {
           "status_counts": {
-            "pass": 53
+            "pass": 55
           },
           "actions_on_passed_replays": {
             "task": {
-              "n": 53,
-              "mean": 0.16981132075471697,
+              "n": 55,
+              "mean": 0.16363636363636364,
               "median": 0,
               "min": 0,
               "max": 5,
-              "sample_sd": 0.8712468752091359
+              "sample_sd": 0.8555621146278813
             },
             "verification": {
-              "n": 53,
-              "mean": 0.9433962264150944,
+              "n": 55,
+              "mean": 0.9090909090909091,
               "median": 0,
               "min": 0,
               "max": 25,
-              "sample_sd": 4.391491311176573
+              "sample_sd": 4.313084001349105
             },
             "setup": {
-              "n": 53,
+              "n": 55,
               "mean": 0,
               "median": 0,
               "min": 0,
@@ -172,29 +172,29 @@
         },
         "T03": {
           "status_counts": {
-            "pass": 48,
+            "pass": 50,
             "unsupported": 4,
             "fail": 1
           },
           "actions_on_passed_replays": {
             "task": {
-              "n": 48,
-              "mean": 7.583333333333333,
+              "n": 50,
+              "mean": 7.56,
               "median": 7.0,
               "min": 7,
               "max": 13,
-              "sample_sd": 1.5956501154012874
+              "sample_sd": 1.567006765805953
             },
             "verification": {
-              "n": 48,
-              "mean": 4.020833333333333,
+              "n": 50,
+              "mean": 4.02,
               "median": 4.0,
               "min": 3,
               "max": 6,
-              "sample_sd": 0.7852248176060135
+              "sample_sd": 0.7951382885757569
             },
             "setup": {
-              "n": 48,
+              "n": 50,
               "mean": 0,
               "median": 0.0,
               "min": 0,
@@ -205,52 +205,52 @@
         },
         "T04": {
           "status_counts": {
-            "pass": 50,
+            "pass": 52,
             "unsupported": 1,
             "fail": 2
           },
           "actions_on_passed_replays": {
             "task": {
-              "n": 50,
-              "mean": 6.42,
+              "n": 52,
+              "mean": 6.288461538461538,
               "median": 4.0,
               "min": 3,
               "max": 61,
-              "sample_sd": 10.212217572843914
+              "sample_sd": 10.03198128821616
             },
             "verification": {
-              "n": 50,
-              "mean": 5.7,
+              "n": 52,
+              "mean": 5.596153846153846,
               "median": 4.0,
               "min": 2,
               "max": 61,
-              "sample_sd": 8.251777792372616
+              "sample_sd": 8.107753769790591
             },
             "setup": {
-              "n": 50,
-              "mean": 0.04,
+              "n": 52,
+              "mean": 0.038461538461538464,
               "median": 0.0,
               "min": 0,
               "max": 1,
-              "sample_sd": 0.19794866372215741
+              "sample_sd": 0.19418390934515434
             }
           }
         },
         "T05": {
           "status_counts": {
-            "pass": 53
+            "pass": 55
           },
           "actions_on_passed_replays": {
             "task": {
-              "n": 53,
-              "mean": 0.5660377358490566,
+              "n": 55,
+              "mean": 0.5636363636363636,
               "median": 0,
               "min": 0,
               "max": 12,
-              "sample_sd": 1.7376977913127578
+              "sample_sd": 1.7079729849068799
             },
             "verification": {
-              "n": 53,
+              "n": 55,
               "mean": 0,
               "median": 0,
               "min": 0,
@@ -258,7 +258,7 @@
               "sample_sd": 0.0
             },
             "setup": {
-              "n": 53,
+              "n": 55,
               "mean": 0,
               "median": 0,
               "min": 0,
@@ -269,27 +269,27 @@
         },
         "T06": {
           "status_counts": {
-            "pass": 53
+            "pass": 55
           },
           "actions_on_passed_replays": {
             "task": {
-              "n": 53,
-              "mean": 1.169811320754717,
+              "n": 55,
+              "mean": 1.1636363636363636,
               "median": 1,
               "min": 1,
               "max": 4,
-              "sample_sd": 0.5454655406377401
+              "sample_sd": 0.5362295101372989
             },
             "verification": {
-              "n": 53,
-              "mean": 1.150943396226415,
+              "n": 55,
+              "mean": 1.1454545454545455,
               "median": 1,
               "min": 1,
               "max": 3,
-              "sample_sd": 0.45557345160942025
+              "sample_sd": 0.44796584766408326
             },
             "setup": {
-              "n": 53,
+              "n": 55,
               "mean": 1,
               "median": 1,
               "min": 1,
@@ -300,28 +300,28 @@
         },
         "T07": {
           "status_counts": {
-            "pass": 48,
+            "pass": 50,
             "not_run": 5
           },
           "actions_on_passed_replays": {
             "task": {
-              "n": 48,
-              "mean": 1.25,
+              "n": 50,
+              "mean": 1.26,
               "median": 1.0,
               "min": 1,
               "max": 2,
-              "sample_sd": 0.4375949744936837
+              "sample_sd": 0.44308749769345207
             },
             "verification": {
-              "n": 48,
-              "mean": 6.854166666666667,
+              "n": 50,
+              "mean": 6.84,
               "median": 7.0,
               "min": 6,
               "max": 9,
-              "sample_sd": 0.6519882303249572
+              "sample_sd": 0.6502746672423453
             },
             "setup": {
-              "n": 48,
+              "n": 50,
               "mean": 1,
               "median": 1.0,
               "min": 1,
@@ -334,19 +334,19 @@
       "mobile": {
         "T01": {
           "status_counts": {
-            "pass": 53
+            "pass": 55
           },
           "actions_on_passed_replays": {
             "task": {
-              "n": 53,
-              "mean": 1.0566037735849056,
+              "n": 55,
+              "mean": 1.0363636363636364,
               "median": 0,
               "min": 0,
               "max": 34,
-              "sample_sd": 4.679805610441949
+              "sample_sd": 4.594536354167231
             },
             "verification": {
-              "n": 53,
+              "n": 55,
               "mean": 0,
               "median": 0,
               "min": 0,
@@ -354,7 +354,7 @@
               "sample_sd": 0.0
             },
             "setup": {
-              "n": 53,
+              "n": 55,
               "mean": 0,
               "median": 0,
               "min": 0,
@@ -365,27 +365,27 @@
         },
         "T02": {
           "status_counts": {
-            "pass": 53
+            "pass": 55
           },
           "actions_on_passed_replays": {
             "task": {
-              "n": 53,
-              "mean": 0.16981132075471697,
+              "n": 55,
+              "mean": 0.16363636363636364,
               "median": 0,
               "min": 0,
               "max": 5,
-              "sample_sd": 0.8712468752091359
+              "sample_sd": 0.8555621146278813
             },
             "verification": {
-              "n": 53,
-              "mean": 1.0943396226415094,
+              "n": 55,
+              "mean": 1.0545454545454545,
               "median": 0,
               "min": 0,
               "max": 25,
-              "sample_sd": 4.49471549088224
+              "sample_sd": 4.415537305580115
             },
             "setup": {
-              "n": 53,
+              "n": 55,
               "mean": 0,
               "median": 0,
               "min": 0,
@@ -396,29 +396,29 @@
         },
         "T03": {
           "status_counts": {
-            "pass": 48,
+            "pass": 50,
             "unsupported": 4,
             "fail": 1
           },
           "actions_on_passed_replays": {
             "task": {
-              "n": 48,
-              "mean": 7.583333333333333,
+              "n": 50,
+              "mean": 7.56,
               "median": 7.0,
               "min": 7,
               "max": 13,
-              "sample_sd": 1.5956501154012874
+              "sample_sd": 1.567006765805953
             },
             "verification": {
-              "n": 48,
-              "mean": 4.020833333333333,
+              "n": 50,
+              "mean": 4.02,
               "median": 4.0,
               "min": 3,
               "max": 6,
-              "sample_sd": 0.7852248176060135
+              "sample_sd": 0.7951382885757569
             },
             "setup": {
-              "n": 48,
+              "n": 50,
               "mean": 0,
               "median": 0.0,
               "min": 0,
@@ -429,52 +429,52 @@
         },
         "T04": {
           "status_counts": {
-            "pass": 50,
+            "pass": 52,
             "unsupported": 1,
             "fail": 2
           },
           "actions_on_passed_replays": {
             "task": {
-              "n": 50,
-              "mean": 6.42,
+              "n": 52,
+              "mean": 6.288461538461538,
               "median": 4.0,
               "min": 3,
               "max": 61,
-              "sample_sd": 10.212217572843914
+              "sample_sd": 10.03198128821616
             },
             "verification": {
-              "n": 50,
-              "mean": 5.7,
+              "n": 52,
+              "mean": 5.596153846153846,
               "median": 4.0,
               "min": 2,
               "max": 61,
-              "sample_sd": 8.251777792372616
+              "sample_sd": 8.107753769790591
             },
             "setup": {
-              "n": 50,
-              "mean": 0.04,
+              "n": 52,
+              "mean": 0.038461538461538464,
               "median": 0.0,
               "min": 0,
               "max": 1,
-              "sample_sd": 0.19794866372215741
+              "sample_sd": 0.19418390934515434
             }
           }
         },
         "T05": {
           "status_counts": {
-            "pass": 53
+            "pass": 55
           },
           "actions_on_passed_replays": {
             "task": {
-              "n": 53,
-              "mean": 1.0377358490566038,
+              "n": 55,
+              "mean": 1.018181818181818,
               "median": 0,
               "min": 0,
               "max": 29,
-              "sample_sd": 4.256046667574822
+              "sample_sd": 4.178830729118644
             },
             "verification": {
-              "n": 53,
+              "n": 55,
               "mean": 0,
               "median": 0,
               "min": 0,
@@ -482,7 +482,7 @@
               "sample_sd": 0.0
             },
             "setup": {
-              "n": 53,
+              "n": 55,
               "mean": 0,
               "median": 0,
               "min": 0,
@@ -493,27 +493,27 @@
         },
         "T06": {
           "status_counts": {
-            "pass": 53
+            "pass": 55
           },
           "actions_on_passed_replays": {
             "task": {
-              "n": 53,
-              "mean": 1.3396226415094339,
+              "n": 55,
+              "mean": 1.3272727272727274,
               "median": 1,
               "min": 1,
               "max": 6,
-              "sample_sd": 0.9186820875248641
+              "sample_sd": 0.9037892546578637
             },
             "verification": {
-              "n": 53,
-              "mean": 1.2641509433962264,
+              "n": 55,
+              "mean": 1.2545454545454546,
               "median": 1,
               "min": 1,
               "max": 3,
-              "sample_sd": 0.6248366985499988
+              "sample_sd": 0.6151838574370905
             },
             "setup": {
-              "n": 53,
+              "n": 55,
               "mean": 1,
               "median": 1,
               "min": 1,
@@ -524,28 +524,28 @@
         },
         "T07": {
           "status_counts": {
-            "pass": 48,
+            "pass": 50,
             "not_run": 5
           },
           "actions_on_passed_replays": {
             "task": {
-              "n": 48,
-              "mean": 1.25,
+              "n": 50,
+              "mean": 1.26,
               "median": 1.0,
               "min": 1,
               "max": 2,
-              "sample_sd": 0.4375949744936837
+              "sample_sd": 0.44308749769345207
             },
             "verification": {
-              "n": 48,
-              "mean": 6.854166666666667,
+              "n": 50,
+              "mean": 6.84,
               "median": 7.0,
               "min": 6,
               "max": 9,
-              "sample_sd": 0.6519882303249572
+              "sample_sd": 0.6502746672423453
             },
             "setup": {
-              "n": 48,
+              "n": 50,
               "mean": 1,
               "median": 1.0,
               "min": 1,
@@ -559,207 +559,207 @@
     "actions": {
       "desktop": {
         "task": {
-          "n": 53,
-          "mean": 73.35849056603773,
+          "n": 55,
+          "mean": 71.98181818181818,
           "median": 35,
           "min": 20,
           "max": 772,
-          "sample_sd": 132.73920271019912
+          "sample_sd": 130.45497178451905
         },
         "verification": {
-          "n": 53,
-          "mean": 80.18867924528301,
+          "n": 55,
+          "mean": 79.21818181818182,
           "median": 50,
           "min": 17,
           "max": 613,
-          "sample_sd": 111.39759985740847
+          "sample_sd": 109.46226999376795
         },
         "setup": {
-          "n": 53,
-          "mean": 8.169811320754716,
+          "n": 55,
+          "mean": 8.2,
           "median": 8,
           "min": 6,
           "max": 11,
-          "sample_sd": 1.104812010751216
+          "sample_sd": 1.1122216672215288
         }
       },
       "mobile": {
         "task": {
-          "n": 53,
-          "mean": 75.83018867924528,
+          "n": 55,
+          "mean": 74.36363636363636,
           "median": 35,
           "min": 20,
           "max": 762,
-          "sample_sd": 139.02818417211125
+          "sample_sd": 136.64273010385767
         },
         "verification": {
-          "n": 53,
-          "mean": 82.9622641509434,
+          "n": 55,
+          "mean": 81.89090909090909,
           "median": 51,
           "min": 17,
           "max": 613,
-          "sample_sd": 120.39405848235185
+          "sample_sd": 118.303074805423
         },
         "setup": {
-          "n": 53,
-          "mean": 8.11320754716981,
+          "n": 55,
+          "mean": 8.145454545454545,
           "median": 8,
           "min": 6,
           "max": 11,
-          "sample_sd": 1.137818042748261
+          "sample_sd": 1.1453316165131004
         }
       }
     },
-    "screenshots": 1528,
+    "screenshots": 1588,
     "paired_design_dimensions": {
       "产品设计合理性": {
         "Astra": {
-          "n": 53,
-          "mean": 15.471698113207546,
+          "n": 55,
+          "mean": 15.454545454545455,
           "median": 15,
           "min": 5,
           "max": 20,
-          "sample_sd": 4.190666247677027
+          "sample_sd": 4.113294533484312
         },
         "Terra": {
-          "n": 53,
-          "mean": 17.641509433962263,
+          "n": 55,
+          "mean": 17.636363636363637,
           "median": 20,
           "min": 10,
           "max": 20,
-          "sample_sd": 3.340280617084563
+          "sample_sd": 3.3130697210337994
         },
         "paired": {
-          "n": 53,
-          "mean": 16.556603773584907,
+          "n": 55,
+          "mean": 16.545454545454547,
           "median": 17.5,
           "min": 7.5,
           "max": 20.0,
-          "sample_sd": 3.5769835505289533
+          "sample_sd": 3.5188286235841155
         }
       },
       "信息层级与布局": {
         "Astra": {
-          "n": 53,
-          "mean": 14.339622641509434,
+          "n": 55,
+          "mean": 14.272727272727273,
           "median": 15,
           "min": 10,
           "max": 15,
-          "sample_sd": 1.709064028894798
+          "sample_sd": 1.7790399559827668
         },
         "Terra": {
-          "n": 53,
-          "mean": 18.20754716981132,
+          "n": 55,
+          "mean": 18.09090909090909,
           "median": 20,
           "min": 10,
           "max": 20,
-          "sample_sd": 2.611796394512035
+          "sample_sd": 2.6336337892780266
         },
         "paired": {
-          "n": 53,
-          "mean": 16.27358490566038,
+          "n": 55,
+          "mean": 16.181818181818183,
           "median": 17.5,
           "min": 10.0,
           "max": 17.5,
-          "sample_sd": 1.9378964550607471
+          "sample_sd": 1.9752253419585197
         }
       },
       "交互一致性": {
         "Astra": {
-          "n": 53,
-          "mean": 13.20754716981132,
+          "n": 55,
+          "mean": 13.272727272727273,
           "median": 15,
           "min": 5,
           "max": 15,
-          "sample_sd": 3.2661344510812644
+          "sample_sd": 3.222918768322495
         },
         "Terra": {
-          "n": 53,
-          "mean": 15.754716981132075,
+          "n": 55,
+          "mean": 15.818181818181818,
           "median": 15,
           "min": 5,
           "max": 20,
-          "sample_sd": 4.843336661281537
+          "sample_sd": 4.7884541273038135
         },
         "paired": {
-          "n": 53,
-          "mean": 14.481132075471699,
+          "n": 55,
+          "mean": 14.545454545454545,
           "median": 15.0,
           "min": 5.0,
           "max": 17.5,
-          "sample_sd": 3.933292641216946
+          "sample_sd": 3.88166717627105
         }
       },
       "视觉品质": {
         "Astra": {
-          "n": 53,
-          "mean": 14.528301886792454,
+          "n": 55,
+          "mean": 14.545454545454545,
           "median": 15,
           "min": 5,
           "max": 20,
-          "sample_sd": 2.024881512059653
+          "sample_sd": 1.9890271381328501
         },
         "Terra": {
-          "n": 53,
-          "mean": 17.92452830188679,
+          "n": 55,
+          "mean": 17.90909090909091,
           "median": 20,
           "min": 10,
           "max": 20,
-          "sample_sd": 3.011829603693343
+          "sample_sd": 2.995507298115625
         },
         "paired": {
-          "n": 53,
-          "mean": 16.22641509433962,
+          "n": 55,
+          "mean": 16.227272727272727,
           "median": 17.5,
           "min": 7.5,
           "max": 20.0,
-          "sample_sd": 2.279857531260386
+          "sample_sd": 2.2501402874334997
         }
       },
       "设计表现力": {
         "Astra": {
-          "n": 53,
-          "mean": 13.39622641509434,
+          "n": 55,
+          "mean": 13.272727272727273,
           "median": 15,
           "min": 10,
           "max": 15,
-          "sample_sd": 2.356167215574982
+          "sample_sd": 2.3994948963429277
         },
         "Terra": {
-          "n": 53,
-          "mean": 16.132075471698112,
+          "n": 55,
+          "mean": 16.09090909090909,
           "median": 15,
           "min": 10,
           "max": 20,
-          "sample_sd": 2.710646643324009
+          "sample_sd": 2.66855993397415
         },
         "paired": {
-          "n": 53,
-          "mean": 14.764150943396226,
+          "n": 55,
+          "mean": 14.681818181818182,
           "median": 15.0,
           "min": 10.0,
           "max": 17.5,
-          "sample_sd": 2.207077282431246
+          "sample_sd": 2.2076542695216963
         }
       }
     },
     "evaluation_cost": {
       "Astra": {
-        "native_calls": 53,
-        "observed_seconds": 2365.124,
+        "native_calls": 55,
+        "observed_seconds": 2446.367,
         "usage_observed": {
-          "input_tokens": 1910936,
-          "cached_input_tokens": 472576,
-          "output_tokens": 58762
+          "input_tokens": 1982534,
+          "cached_input_tokens": 490752,
+          "output_tokens": 60945
         }
       },
       "Terra": {
-        "native_calls": 53,
-        "observed_seconds": 1828.825,
+        "native_calls": 55,
+        "observed_seconds": 1886.184,
         "usage_observed": {
-          "input_tokens": 1848770,
-          "cached_input_tokens": 402432,
-          "output_tokens": 57215
+          "input_tokens": 1917941,
+          "cached_input_tokens": 413184,
+          "output_tokens": 59010
         }
       }
     }
@@ -5089,66 +5089,68 @@
         "requirements": {
           "desktop": {
             "R01": {
-              "pass": 3
+              "pass": 4
             },
             "R02": {
-              "pass": 3
+              "pass": 4
             },
             "R03": {
-              "pass": 3
+              "pass": 4
             },
             "R04": {
-              "pass": 3
+              "pass": 4
             },
             "R05": {
-              "pass": 3
+              "pass": 4
             },
             "R06": {
-              "pass": 3
+              "pass": 4
             },
             "R07": {
-              "pass": 3
+              "pass": 3,
+              "pass_with_defect": 1
             },
             "R08": {
-              "pass": 3
+              "pass": 4
             },
             "R09": {
-              "pass": 3
+              "pass": 4
             },
             "R10": {
-              "pass": 3
+              "pass": 4
             }
           },
           "mobile": {
             "R01": {
-              "pass": 3
+              "pass": 4
             },
             "R02": {
-              "pass": 3
+              "pass": 4
             },
             "R03": {
-              "pass": 3
+              "pass": 4
             },
             "R04": {
-              "pass": 3
+              "pass": 4
             },
             "R05": {
-              "pass": 3
+              "pass": 4
             },
             "R06": {
-              "pass": 3
+              "pass": 4
             },
             "R07": {
-              "pass": 3
+              "pass": 3,
+              "pass_with_defect": 1
             },
             "R08": {
-              "pass": 3
+              "pass": 4
             },
             "R09": {
-              "pass": 3
+              "pass": 4
             },
             "R10": {
-              "pass": 3
+              "pass": 4
             }
           }
         },
@@ -5156,29 +5158,29 @@
           "desktop": {
             "T01": {
               "status_counts": {
-                "pass": 3
+                "pass": 4
               },
               "actions_on_passed_replays": {
                 "task": {
-                  "n": 3,
-                  "mean": 0.6666666666666666,
-                  "median": 1,
+                  "n": 4,
+                  "mean": 0.75,
+                  "median": 1.0,
                   "min": 0,
                   "max": 1,
-                  "sample_sd": 0.5773502691896257
+                  "sample_sd": 0.5
                 },
                 "verification": {
-                  "n": 3,
+                  "n": 4,
                   "mean": 0,
-                  "median": 0,
+                  "median": 0.0,
                   "min": 0,
                   "max": 0,
                   "sample_sd": 0.0
                 },
                 "setup": {
-                  "n": 3,
+                  "n": 4,
                   "mean": 0,
-                  "median": 0,
+                  "median": 0.0,
                   "min": 0,
                   "max": 0,
                   "sample_sd": 0.0
@@ -5187,29 +5189,29 @@
             },
             "T02": {
               "status_counts": {
-                "pass": 3
+                "pass": 4
               },
               "actions_on_passed_replays": {
                 "task": {
-                  "n": 3,
+                  "n": 4,
                   "mean": 0,
-                  "median": 0,
+                  "median": 0.0,
                   "min": 0,
                   "max": 0,
                   "sample_sd": 0.0
                 },
                 "verification": {
-                  "n": 3,
+                  "n": 4,
                   "mean": 0,
-                  "median": 0,
+                  "median": 0.0,
                   "min": 0,
                   "max": 0,
                   "sample_sd": 0.0
                 },
                 "setup": {
-                  "n": 3,
+                  "n": 4,
                   "mean": 0,
-                  "median": 0,
+                  "median": 0.0,
                   "min": 0,
                   "max": 0,
                   "sample_sd": 0.0
@@ -5218,29 +5220,29 @@
             },
             "T03": {
               "status_counts": {
-                "pass": 3
+                "pass": 4
               },
               "actions_on_passed_replays": {
                 "task": {
-                  "n": 3,
+                  "n": 4,
                   "mean": 7,
-                  "median": 7,
+                  "median": 7.0,
                   "min": 7,
                   "max": 7,
                   "sample_sd": 0.0
                 },
                 "verification": {
-                  "n": 3,
-                  "mean": 4.666666666666667,
-                  "median": 5,
+                  "n": 4,
+                  "mean": 4.75,
+                  "median": 5.0,
                   "min": 4,
                   "max": 5,
-                  "sample_sd": 0.5773502691896257
+                  "sample_sd": 0.5
                 },
                 "setup": {
-                  "n": 3,
+                  "n": 4,
                   "mean": 0,
-                  "median": 0,
+                  "median": 0.0,
                   "min": 0,
                   "max": 0,
                   "sample_sd": 0.0
@@ -5249,29 +5251,29 @@
             },
             "T04": {
               "status_counts": {
-                "pass": 3
+                "pass": 4
               },
               "actions_on_passed_replays": {
                 "task": {
-                  "n": 3,
+                  "n": 4,
                   "mean": 3,
-                  "median": 3,
+                  "median": 3.0,
                   "min": 3,
                   "max": 3,
                   "sample_sd": 0.0
                 },
                 "verification": {
-                  "n": 3,
+                  "n": 4,
                   "mean": 4,
-                  "median": 4,
+                  "median": 4.0,
                   "min": 4,
                   "max": 4,
                   "sample_sd": 0.0
                 },
                 "setup": {
-                  "n": 3,
+                  "n": 4,
                   "mean": 0,
-                  "median": 0,
+                  "median": 0.0,
                   "min": 0,
                   "max": 0,
                   "sample_sd": 0.0
@@ -5280,29 +5282,29 @@
             },
             "T05": {
               "status_counts": {
-                "pass": 3
+                "pass": 4
               },
               "actions_on_passed_replays": {
                 "task": {
-                  "n": 3,
-                  "mean": 0.6666666666666666,
-                  "median": 1,
+                  "n": 4,
+                  "mean": 0.75,
+                  "median": 1.0,
                   "min": 0,
                   "max": 1,
-                  "sample_sd": 0.5773502691896257
+                  "sample_sd": 0.5
                 },
                 "verification": {
-                  "n": 3,
+                  "n": 4,
                   "mean": 0,
-                  "median": 0,
+                  "median": 0.0,
                   "min": 0,
                   "max": 0,
                   "sample_sd": 0.0
                 },
                 "setup": {
-                  "n": 3,
+                  "n": 4,
                   "mean": 0,
-                  "median": 0,
+                  "median": 0.0,
                   "min": 0,
                   "max": 0,
                   "sample_sd": 0.0
@@ -5311,29 +5313,29 @@
             },
             "T06": {
               "status_counts": {
-                "pass": 3
+                "pass": 4
               },
               "actions_on_passed_replays": {
                 "task": {
-                  "n": 3,
+                  "n": 4,
                   "mean": 1,
-                  "median": 1,
+                  "median": 1.0,
                   "min": 1,
                   "max": 1,
                   "sample_sd": 0.0
                 },
                 "verification": {
-                  "n": 3,
+                  "n": 4,
                   "mean": 1,
-                  "median": 1,
+                  "median": 1.0,
                   "min": 1,
                   "max": 1,
                   "sample_sd": 0.0
                 },
                 "setup": {
-                  "n": 3,
+                  "n": 4,
                   "mean": 1,
-                  "median": 1,
+                  "median": 1.0,
                   "min": 1,
                   "max": 1,
                   "sample_sd": 0.0
@@ -5342,29 +5344,29 @@
             },
             "T07": {
               "status_counts": {
-                "pass": 3
+                "pass": 4
               },
               "actions_on_passed_replays": {
                 "task": {
-                  "n": 3,
-                  "mean": 1.6666666666666667,
-                  "median": 2,
+                  "n": 4,
+                  "mean": 1.75,
+                  "median": 2.0,
                   "min": 1,
                   "max": 2,
-                  "sample_sd": 0.5773502691896257
+                  "sample_sd": 0.5
                 },
                 "verification": {
-                  "n": 3,
+                  "n": 4,
                   "mean": 7,
-                  "median": 7,
+                  "median": 7.0,
                   "min": 7,
                   "max": 7,
                   "sample_sd": 0.0
                 },
                 "setup": {
-                  "n": 3,
+                  "n": 4,
                   "mean": 1,
-                  "median": 1,
+                  "median": 1.0,
                   "min": 1,
                   "max": 1,
                   "sample_sd": 0.0
@@ -5375,29 +5377,29 @@
           "mobile": {
             "T01": {
               "status_counts": {
-                "pass": 3
+                "pass": 4
               },
               "actions_on_passed_replays": {
                 "task": {
-                  "n": 3,
-                  "mean": 0.6666666666666666,
-                  "median": 1,
+                  "n": 4,
+                  "mean": 0.75,
+                  "median": 1.0,
                   "min": 0,
                   "max": 1,
-                  "sample_sd": 0.5773502691896257
+                  "sample_sd": 0.5
                 },
                 "verification": {
-                  "n": 3,
+                  "n": 4,
                   "mean": 0,
-                  "median": 0,
+                  "median": 0.0,
                   "min": 0,
                   "max": 0,
                   "sample_sd": 0.0
                 },
                 "setup": {
-                  "n": 3,
+                  "n": 4,
                   "mean": 0,
-                  "median": 0,
+                  "median": 0.0,
                   "min": 0,
                   "max": 0,
                   "sample_sd": 0.0
@@ -5406,29 +5408,29 @@
             },
             "T02": {
               "status_counts": {
-                "pass": 3
+                "pass": 4
               },
               "actions_on_passed_replays": {
                 "task": {
-                  "n": 3,
+                  "n": 4,
                   "mean": 0,
-                  "median": 0,
+                  "median": 0.0,
                   "min": 0,
                   "max": 0,
                   "sample_sd": 0.0
                 },
                 "verification": {
-                  "n": 3,
+                  "n": 4,
                   "mean": 0,
-                  "median": 0,
+                  "median": 0.0,
                   "min": 0,
                   "max": 0,
                   "sample_sd": 0.0
                 },
                 "setup": {
-                  "n": 3,
+                  "n": 4,
                   "mean": 0,
-                  "median": 0,
+                  "median": 0.0,
                   "min": 0,
                   "max": 0,
                   "sample_sd": 0.0
@@ -5437,29 +5439,29 @@
             },
             "T03": {
               "status_counts": {
-                "pass": 3
+                "pass": 4
               },
               "actions_on_passed_replays": {
                 "task": {
-                  "n": 3,
+                  "n": 4,
                   "mean": 7,
-                  "median": 7,
+                  "median": 7.0,
                   "min": 7,
                   "max": 7,
                   "sample_sd": 0.0
                 },
                 "verification": {
-                  "n": 3,
-                  "mean": 4.666666666666667,
-                  "median": 5,
+                  "n": 4,
+                  "mean": 4.75,
+                  "median": 5.0,
                   "min": 4,
                   "max": 5,
-                  "sample_sd": 0.5773502691896257
+                  "sample_sd": 0.5
                 },
                 "setup": {
-                  "n": 3,
+                  "n": 4,
                   "mean": 0,
-                  "median": 0,
+                  "median": 0.0,
                   "min": 0,
                   "max": 0,
                   "sample_sd": 0.0
@@ -5468,29 +5470,29 @@
             },
             "T04": {
               "status_counts": {
-                "pass": 3
+                "pass": 4
               },
               "actions_on_passed_replays": {
                 "task": {
-                  "n": 3,
+                  "n": 4,
                   "mean": 3,
-                  "median": 3,
+                  "median": 3.0,
                   "min": 3,
                   "max": 3,
                   "sample_sd": 0.0
                 },
                 "verification": {
-                  "n": 3,
+                  "n": 4,
                   "mean": 4,
-                  "median": 4,
+                  "median": 4.0,
                   "min": 4,
                   "max": 4,
                   "sample_sd": 0.0
                 },
                 "setup": {
-                  "n": 3,
+                  "n": 4,
                   "mean": 0,
-                  "median": 0,
+                  "median": 0.0,
                   "min": 0,
                   "max": 0,
                   "sample_sd": 0.0
@@ -5499,29 +5501,29 @@
             },
             "T05": {
               "status_counts": {
-                "pass": 3
+                "pass": 4
               },
               "actions_on_passed_replays": {
                 "task": {
-                  "n": 3,
-                  "mean": 0.6666666666666666,
-                  "median": 1,
+                  "n": 4,
+                  "mean": 0.75,
+                  "median": 1.0,
                   "min": 0,
                   "max": 1,
-                  "sample_sd": 0.5773502691896257
+                  "sample_sd": 0.5
                 },
                 "verification": {
-                  "n": 3,
+                  "n": 4,
                   "mean": 0,
-                  "median": 0,
+                  "median": 0.0,
                   "min": 0,
                   "max": 0,
                   "sample_sd": 0.0
                 },
                 "setup": {
-                  "n": 3,
+                  "n": 4,
                   "mean": 0,
-                  "median": 0,
+                  "median": 0.0,
                   "min": 0,
                   "max": 0,
                   "sample_sd": 0.0
@@ -5530,29 +5532,29 @@
             },
             "T06": {
               "status_counts": {
-                "pass": 3
+                "pass": 4
               },
               "actions_on_passed_replays": {
                 "task": {
-                  "n": 3,
+                  "n": 4,
                   "mean": 1,
-                  "median": 1,
+                  "median": 1.0,
                   "min": 1,
                   "max": 1,
                   "sample_sd": 0.0
                 },
                 "verification": {
-                  "n": 3,
+                  "n": 4,
                   "mean": 1,
-                  "median": 1,
+                  "median": 1.0,
                   "min": 1,
                   "max": 1,
                   "sample_sd": 0.0
                 },
                 "setup": {
-                  "n": 3,
+                  "n": 4,
                   "mean": 1,
-                  "median": 1,
+                  "median": 1.0,
                   "min": 1,
                   "max": 1,
                   "sample_sd": 0.0
@@ -5561,29 +5563,29 @@
             },
             "T07": {
               "status_counts": {
-                "pass": 3
+                "pass": 4
               },
               "actions_on_passed_replays": {
                 "task": {
-                  "n": 3,
-                  "mean": 1.6666666666666667,
-                  "median": 2,
+                  "n": 4,
+                  "mean": 1.75,
+                  "median": 2.0,
                   "min": 1,
                   "max": 2,
-                  "sample_sd": 0.5773502691896257
+                  "sample_sd": 0.5
                 },
                 "verification": {
-                  "n": 3,
+                  "n": 4,
                   "mean": 7,
-                  "median": 7,
+                  "median": 7.0,
                   "min": 7,
                   "max": 7,
                   "sample_sd": 0.0
                 },
                 "setup": {
-                  "n": 3,
+                  "n": 4,
                   "mean": 1,
-                  "median": 1,
+                  "median": 1.0,
                   "min": 1,
                   "max": 1,
                   "sample_sd": 0.0
@@ -5595,106 +5597,106 @@
         "actions": {
           "desktop": {
             "task": {
-              "n": 3,
-              "mean": 36.333333333333336,
-              "median": 38,
+              "n": 4,
+              "mean": 36.75,
+              "median": 38.0,
               "min": 33,
               "max": 38,
-              "sample_sd": 2.8867513459481287
+              "sample_sd": 2.5
             },
             "verification": {
-              "n": 3,
-              "mean": 52.333333333333336,
-              "median": 55,
+              "n": 4,
+              "mean": 56,
+              "median": 55.0,
               "min": 47,
-              "max": 55,
-              "sample_sd": 4.618802153517006
+              "max": 67,
+              "sample_sd": 8.246211251235321
             },
             "setup": {
-              "n": 3,
-              "mean": 8,
-              "median": 8,
+              "n": 4,
+              "mean": 8.5,
+              "median": 8.0,
               "min": 8,
-              "max": 8,
-              "sample_sd": 0.0
+              "max": 10,
+              "sample_sd": 1.0
             }
           },
           "mobile": {
             "task": {
-              "n": 3,
-              "mean": 36.333333333333336,
-              "median": 38,
+              "n": 4,
+              "mean": 36.75,
+              "median": 38.0,
               "min": 33,
               "max": 38,
-              "sample_sd": 2.8867513459481287
+              "sample_sd": 2.5
             },
             "verification": {
-              "n": 3,
-              "mean": 52.333333333333336,
-              "median": 55,
+              "n": 4,
+              "mean": 56,
+              "median": 55.0,
               "min": 47,
-              "max": 55,
-              "sample_sd": 4.618802153517006
+              "max": 67,
+              "sample_sd": 8.246211251235321
             },
             "setup": {
-              "n": 3,
-              "mean": 8,
-              "median": 8,
+              "n": 4,
+              "mean": 8.5,
+              "median": 8.0,
               "min": 8,
-              "max": 8,
-              "sample_sd": 0.0
+              "max": 10,
+              "sample_sd": 1.0
             }
           }
         },
-        "screenshots": 78,
+        "screenshots": 112,
         "paired_design_dimensions": {
           "产品设计合理性": {
             "Astra": {
-              "n": 3,
+              "n": 4,
               "mean": 15,
-              "median": 15,
+              "median": 15.0,
               "min": 15,
               "max": 15,
               "sample_sd": 0.0
             },
             "Terra": {
-              "n": 3,
-              "mean": 20,
-              "median": 20,
-              "min": 20,
+              "n": 4,
+              "mean": 18.75,
+              "median": 20.0,
+              "min": 15,
               "max": 20,
-              "sample_sd": 0.0
+              "sample_sd": 2.5
             },
             "paired": {
-              "n": 3,
-              "mean": 17.5,
+              "n": 4,
+              "mean": 16.875,
               "median": 17.5,
-              "min": 17.5,
+              "min": 15.0,
               "max": 17.5,
-              "sample_sd": 0.0
+              "sample_sd": 1.25
             }
           },
           "信息层级与布局": {
             "Astra": {
-              "n": 3,
+              "n": 4,
               "mean": 15,
-              "median": 15,
+              "median": 15.0,
               "min": 15,
               "max": 15,
               "sample_sd": 0.0
             },
             "Terra": {
-              "n": 3,
-              "mean": 18.333333333333332,
-              "median": 20,
+              "n": 4,
+              "mean": 17.5,
+              "median": 17.5,
               "min": 15,
               "max": 20,
               "sample_sd": 2.8867513459481287
             },
             "paired": {
-              "n": 3,
-              "mean": 16.666666666666668,
-              "median": 17.5,
+              "n": 4,
+              "mean": 16.25,
+              "median": 16.25,
               "min": 15.0,
               "max": 17.5,
               "sample_sd": 1.4433756729740643
@@ -5702,25 +5704,25 @@
           },
           "交互一致性": {
             "Astra": {
-              "n": 3,
+              "n": 4,
               "mean": 15,
-              "median": 15,
+              "median": 15.0,
               "min": 15,
               "max": 15,
               "sample_sd": 0.0
             },
             "Terra": {
-              "n": 3,
-              "mean": 18.333333333333332,
-              "median": 20,
+              "n": 4,
+              "mean": 17.5,
+              "median": 17.5,
               "min": 15,
               "max": 20,
               "sample_sd": 2.8867513459481287
             },
             "paired": {
-              "n": 3,
-              "mean": 16.666666666666668,
-              "median": 17.5,
+              "n": 4,
+              "mean": 16.25,
+              "median": 16.25,
               "min": 15.0,
               "max": 17.5,
               "sample_sd": 1.4433756729740643
@@ -5728,25 +5730,25 @@
           },
           "视觉品质": {
             "Astra": {
-              "n": 3,
+              "n": 4,
               "mean": 15,
-              "median": 15,
+              "median": 15.0,
               "min": 15,
               "max": 15,
               "sample_sd": 0.0
             },
             "Terra": {
-              "n": 3,
-              "mean": 16.666666666666668,
-              "median": 15,
+              "n": 4,
+              "mean": 17.5,
+              "median": 17.5,
               "min": 15,
               "max": 20,
               "sample_sd": 2.8867513459481287
             },
             "paired": {
-              "n": 3,
-              "mean": 15.833333333333334,
-              "median": 15.0,
+              "n": 4,
+              "mean": 16.25,
+              "median": 16.25,
               "min": 15.0,
               "max": 17.5,
               "sample_sd": 1.4433756729740643
@@ -5754,23 +5756,23 @@
           },
           "设计表现力": {
             "Astra": {
-              "n": 3,
+              "n": 4,
               "mean": 10,
-              "median": 10,
+              "median": 10.0,
               "min": 10,
               "max": 10,
               "sample_sd": 0.0
             },
             "Terra": {
-              "n": 3,
+              "n": 4,
               "mean": 15,
-              "median": 15,
+              "median": 15.0,
               "min": 15,
               "max": 15,
               "sample_sd": 0.0
             },
             "paired": {
-              "n": 3,
+              "n": 4,
               "mean": 12.5,
               "median": 12.5,
               "min": 12.5,
@@ -5781,21 +5783,21 @@
         },
         "evaluation_cost": {
           "Astra": {
-            "native_calls": 3,
-            "observed_seconds": 134.074,
+            "native_calls": 4,
+            "observed_seconds": 175.903,
             "usage_observed": {
-              "input_tokens": 103850,
-              "cached_input_tokens": 27264,
-              "output_tokens": 3498
+              "input_tokens": 137867,
+              "cached_input_tokens": 36352,
+              "output_tokens": 4587
             }
           },
           "Terra": {
-            "native_calls": 3,
-            "observed_seconds": 103.887,
+            "native_calls": 4,
+            "observed_seconds": 135.999,
             "usage_observed": {
-              "input_tokens": 100447,
-              "cached_input_tokens": 18688,
-              "output_tokens": 3407
+              "input_tokens": 133165,
+              "cached_input_tokens": 21504,
+              "output_tokens": 4438
             }
           }
         }
@@ -5804,66 +5806,66 @@
         "requirements": {
           "desktop": {
             "R01": {
-              "pass": 2
+              "pass": 3
             },
             "R02": {
-              "pass": 2
+              "pass": 3
             },
             "R03": {
-              "pass": 2
+              "pass": 3
             },
             "R04": {
-              "pass": 2
+              "pass": 3
             },
             "R05": {
-              "pass": 2
+              "pass": 3
             },
             "R06": {
-              "pass": 2
+              "pass": 3
             },
             "R07": {
-              "pass": 2
+              "pass": 3
             },
             "R08": {
-              "pass": 2
+              "pass": 3
             },
             "R09": {
-              "pass": 2
+              "pass": 3
             },
             "R10": {
-              "pass": 2
+              "pass": 3
             }
           },
           "mobile": {
             "R01": {
-              "pass": 2
+              "pass": 3
             },
             "R02": {
-              "pass": 2
+              "pass": 3
             },
             "R03": {
-              "pass": 2
+              "pass": 3
             },
             "R04": {
-              "pass": 2
+              "pass": 3
             },
             "R05": {
-              "pass": 2
+              "pass": 3
             },
             "R06": {
-              "pass": 2
+              "pass": 3
             },
             "R07": {
-              "pass": 2
+              "pass": 3
             },
             "R08": {
-              "pass": 2
+              "pass": 3
             },
             "R09": {
-              "pass": 2
+              "pass": 3
             },
             "R10": {
-              "pass": 2
+              "pass": 3
             }
           }
         },
@@ -5871,29 +5873,29 @@
           "desktop": {
             "T01": {
               "status_counts": {
-                "pass": 2
+                "pass": 3
               },
               "actions_on_passed_replays": {
                 "task": {
-                  "n": 2,
-                  "mean": 0.5,
-                  "median": 0.5,
+                  "n": 3,
+                  "mean": 0.3333333333333333,
+                  "median": 0,
                   "min": 0,
                   "max": 1,
-                  "sample_sd": 0.7071067811865476
+                  "sample_sd": 0.5773502691896257
                 },
                 "verification": {
-                  "n": 2,
+                  "n": 3,
                   "mean": 0,
-                  "median": 0.0,
+                  "median": 0,
                   "min": 0,
                   "max": 0,
                   "sample_sd": 0.0
                 },
                 "setup": {
-                  "n": 2,
+                  "n": 3,
                   "mean": 0,
-                  "median": 0.0,
+                  "median": 0,
                   "min": 0,
                   "max": 0,
                   "sample_sd": 0.0
@@ -5902,29 +5904,29 @@
             },
             "T02": {
               "status_counts": {
-                "pass": 2
+                "pass": 3
               },
               "actions_on_passed_replays": {
                 "task": {
-                  "n": 2,
+                  "n": 3,
                   "mean": 0,
-                  "median": 0.0,
+                  "median": 0,
                   "min": 0,
                   "max": 0,
                   "sample_sd": 0.0
                 },
                 "verification": {
-                  "n": 2,
+                  "n": 3,
                   "mean": 0,
-                  "median": 0.0,
+                  "median": 0,
                   "min": 0,
                   "max": 0,
                   "sample_sd": 0.0
                 },
                 "setup": {
-                  "n": 2,
+                  "n": 3,
                   "mean": 0,
-                  "median": 0.0,
+                  "median": 0,
                   "min": 0,
                   "max": 0,
                   "sample_sd": 0.0
@@ -5933,29 +5935,29 @@
             },
             "T03": {
               "status_counts": {
-                "pass": 2
+                "pass": 3
               },
               "actions_on_passed_replays": {
                 "task": {
-                  "n": 2,
+                  "n": 3,
                   "mean": 7,
-                  "median": 7.0,
+                  "median": 7,
                   "min": 7,
                   "max": 7,
                   "sample_sd": 0.0
                 },
                 "verification": {
-                  "n": 2,
-                  "mean": 4,
-                  "median": 4.0,
+                  "n": 3,
+                  "mean": 3.6666666666666665,
+                  "median": 3,
                   "min": 3,
                   "max": 5,
-                  "sample_sd": 1.4142135623730951
+                  "sample_sd": 1.1547005383792515
                 },
                 "setup": {
-                  "n": 2,
+                  "n": 3,
                   "mean": 0,
-                  "median": 0.0,
+                  "median": 0,
                   "min": 0,
                   "max": 0,
                   "sample_sd": 0.0
@@ -5964,29 +5966,29 @@
             },
             "T04": {
               "status_counts": {
-                "pass": 2
+                "pass": 3
               },
               "actions_on_passed_replays": {
                 "task": {
-                  "n": 2,
+                  "n": 3,
                   "mean": 3,
-                  "median": 3.0,
+                  "median": 3,
                   "min": 3,
                   "max": 3,
                   "sample_sd": 0.0
                 },
                 "verification": {
-                  "n": 2,
-                  "mean": 3,
-                  "median": 3.0,
+                  "n": 3,
+                  "mean": 2.6666666666666665,
+                  "median": 2,
                   "min": 2,
                   "max": 4,
-                  "sample_sd": 1.4142135623730951
+                  "sample_sd": 1.1547005383792515
                 },
                 "setup": {
-                  "n": 2,
+                  "n": 3,
                   "mean": 0,
-                  "median": 0.0,
+                  "median": 0,
                   "min": 0,
                   "max": 0,
                   "sample_sd": 0.0
@@ -5995,29 +5997,29 @@
             },
             "T05": {
               "status_counts": {
-                "pass": 2
+                "pass": 3
               },
               "actions_on_passed_replays": {
                 "task": {
-                  "n": 2,
-                  "mean": 0.5,
-                  "median": 0.5,
+                  "n": 3,
+                  "mean": 0.3333333333333333,
+                  "median": 0,
                   "min": 0,
                   "max": 1,
-                  "sample_sd": 0.7071067811865476
+                  "sample_sd": 0.5773502691896257
                 },
                 "verification": {
-                  "n": 2,
+                  "n": 3,
                   "mean": 0,
-                  "median": 0.0,
+                  "median": 0,
                   "min": 0,
                   "max": 0,
                   "sample_sd": 0.0
                 },
                 "setup": {
-                  "n": 2,
+                  "n": 3,
                   "mean": 0,
-                  "median": 0.0,
+                  "median": 0,
                   "min": 0,
                   "max": 0,
                   "sample_sd": 0.0
@@ -6026,29 +6028,29 @@
             },
             "T06": {
               "status_counts": {
-                "pass": 2
+                "pass": 3
               },
               "actions_on_passed_replays": {
                 "task": {
-                  "n": 2,
+                  "n": 3,
                   "mean": 1,
-                  "median": 1.0,
+                  "median": 1,
                   "min": 1,
                   "max": 1,
                   "sample_sd": 0.0
                 },
                 "verification": {
-                  "n": 2,
+                  "n": 3,
                   "mean": 1,
-                  "median": 1.0,
+                  "median": 1,
                   "min": 1,
                   "max": 1,
                   "sample_sd": 0.0
                 },
                 "setup": {
-                  "n": 2,
+                  "n": 3,
                   "mean": 1,
-                  "median": 1.0,
+                  "median": 1,
                   "min": 1,
                   "max": 1,
                   "sample_sd": 0.0
@@ -6057,29 +6059,29 @@
             },
             "T07": {
               "status_counts": {
-                "pass": 2
+                "pass": 3
               },
               "actions_on_passed_replays": {
                 "task": {
-                  "n": 2,
-                  "mean": 1.5,
-                  "median": 1.5,
+                  "n": 3,
+                  "mean": 1.3333333333333333,
+                  "median": 1,
                   "min": 1,
                   "max": 2,
-                  "sample_sd": 0.7071067811865476
+                  "sample_sd": 0.5773502691896257
                 },
                 "verification": {
-                  "n": 2,
-                  "mean": 7,
-                  "median": 7.0,
+                  "n": 3,
+                  "mean": 6.666666666666667,
+                  "median": 6,
                   "min": 6,
                   "max": 8,
-                  "sample_sd": 1.4142135623730951
+                  "sample_sd": 1.1547005383792515
                 },
                 "setup": {
-                  "n": 2,
+                  "n": 3,
                   "mean": 1,
-                  "median": 1.0,
+                  "median": 1,
                   "min": 1,
                   "max": 1,
                   "sample_sd": 0.0
@@ -6090,29 +6092,29 @@
           "mobile": {
             "T01": {
               "status_counts": {
-                "pass": 2
+                "pass": 3
               },
               "actions_on_passed_replays": {
                 "task": {
-                  "n": 2,
-                  "mean": 0.5,
-                  "median": 0.5,
+                  "n": 3,
+                  "mean": 0.3333333333333333,
+                  "median": 0,
                   "min": 0,
                   "max": 1,
-                  "sample_sd": 0.7071067811865476
+                  "sample_sd": 0.5773502691896257
                 },
                 "verification": {
-                  "n": 2,
+                  "n": 3,
                   "mean": 0,
-                  "median": 0.0,
+                  "median": 0,
                   "min": 0,
                   "max": 0,
                   "sample_sd": 0.0
                 },
                 "setup": {
-                  "n": 2,
+                  "n": 3,
                   "mean": 0,
-                  "median": 0.0,
+                  "median": 0,
                   "min": 0,
                   "max": 0,
                   "sample_sd": 0.0
@@ -6121,29 +6123,29 @@
             },
             "T02": {
               "status_counts": {
-                "pass": 2
+                "pass": 3
               },
               "actions_on_passed_replays": {
                 "task": {
-                  "n": 2,
+                  "n": 3,
                   "mean": 0,
-                  "median": 0.0,
+                  "median": 0,
                   "min": 0,
                   "max": 0,
                   "sample_sd": 0.0
                 },
                 "verification": {
-                  "n": 2,
+                  "n": 3,
                   "mean": 0,
-                  "median": 0.0,
+                  "median": 0,
                   "min": 0,
                   "max": 0,
                   "sample_sd": 0.0
                 },
                 "setup": {
-                  "n": 2,
+                  "n": 3,
                   "mean": 0,
-                  "median": 0.0,
+                  "median": 0,
                   "min": 0,
                   "max": 0,
                   "sample_sd": 0.0
@@ -6152,29 +6154,29 @@
             },
             "T03": {
               "status_counts": {
-                "pass": 2
+                "pass": 3
               },
               "actions_on_passed_replays": {
                 "task": {
-                  "n": 2,
+                  "n": 3,
                   "mean": 7,
-                  "median": 7.0,
+                  "median": 7,
                   "min": 7,
                   "max": 7,
                   "sample_sd": 0.0
                 },
                 "verification": {
-                  "n": 2,
-                  "mean": 4,
-                  "median": 4.0,
+                  "n": 3,
+                  "mean": 3.6666666666666665,
+                  "median": 3,
                   "min": 3,
                   "max": 5,
-                  "sample_sd": 1.4142135623730951
+                  "sample_sd": 1.1547005383792515
                 },
                 "setup": {
-                  "n": 2,
+                  "n": 3,
                   "mean": 0,
-                  "median": 0.0,
+                  "median": 0,
                   "min": 0,
                   "max": 0,
                   "sample_sd": 0.0
@@ -6183,29 +6185,29 @@
             },
             "T04": {
               "status_counts": {
-                "pass": 2
+                "pass": 3
               },
               "actions_on_passed_replays": {
                 "task": {
-                  "n": 2,
+                  "n": 3,
                   "mean": 3,
-                  "median": 3.0,
+                  "median": 3,
                   "min": 3,
                   "max": 3,
                   "sample_sd": 0.0
                 },
                 "verification": {
-                  "n": 2,
-                  "mean": 3,
-                  "median": 3.0,
+                  "n": 3,
+                  "mean": 2.6666666666666665,
+                  "median": 2,
                   "min": 2,
                   "max": 4,
-                  "sample_sd": 1.4142135623730951
+                  "sample_sd": 1.1547005383792515
                 },
                 "setup": {
-                  "n": 2,
+                  "n": 3,
                   "mean": 0,
-                  "median": 0.0,
+                  "median": 0,
                   "min": 0,
                   "max": 0,
                   "sample_sd": 0.0
@@ -6214,29 +6216,29 @@
             },
             "T05": {
               "status_counts": {
-                "pass": 2
+                "pass": 3
               },
               "actions_on_passed_replays": {
                 "task": {
-                  "n": 2,
-                  "mean": 0.5,
-                  "median": 0.5,
+                  "n": 3,
+                  "mean": 0.3333333333333333,
+                  "median": 0,
                   "min": 0,
                   "max": 1,
-                  "sample_sd": 0.7071067811865476
+                  "sample_sd": 0.5773502691896257
                 },
                 "verification": {
-                  "n": 2,
+                  "n": 3,
                   "mean": 0,
-                  "median": 0.0,
+                  "median": 0,
                   "min": 0,
                   "max": 0,
                   "sample_sd": 0.0
                 },
                 "setup": {
-                  "n": 2,
+                  "n": 3,
                   "mean": 0,
-                  "median": 0.0,
+                  "median": 0,
                   "min": 0,
                   "max": 0,
                   "sample_sd": 0.0
@@ -6245,29 +6247,29 @@
             },
             "T06": {
               "status_counts": {
-                "pass": 2
+                "pass": 3
               },
               "actions_on_passed_replays": {
                 "task": {
-                  "n": 2,
+                  "n": 3,
                   "mean": 1,
-                  "median": 1.0,
+                  "median": 1,
                   "min": 1,
                   "max": 1,
                   "sample_sd": 0.0
                 },
                 "verification": {
-                  "n": 2,
+                  "n": 3,
                   "mean": 1,
-                  "median": 1.0,
+                  "median": 1,
                   "min": 1,
                   "max": 1,
                   "sample_sd": 0.0
                 },
                 "setup": {
-                  "n": 2,
+                  "n": 3,
                   "mean": 1,
-                  "median": 1.0,
+                  "median": 1,
                   "min": 1,
                   "max": 1,
                   "sample_sd": 0.0
@@ -6276,29 +6278,29 @@
             },
             "T07": {
               "status_counts": {
-                "pass": 2
+                "pass": 3
               },
               "actions_on_passed_replays": {
                 "task": {
-                  "n": 2,
-                  "mean": 1.5,
-                  "median": 1.5,
+                  "n": 3,
+                  "mean": 1.3333333333333333,
+                  "median": 1,
                   "min": 1,
                   "max": 2,
-                  "sample_sd": 0.7071067811865476
+                  "sample_sd": 0.5773502691896257
                 },
                 "verification": {
-                  "n": 2,
-                  "mean": 7,
-                  "median": 7.0,
+                  "n": 3,
+                  "mean": 6.666666666666667,
+                  "median": 6,
                   "min": 6,
                   "max": 8,
-                  "sample_sd": 1.4142135623730951
+                  "sample_sd": 1.1547005383792515
                 },
                 "setup": {
-                  "n": 2,
+                  "n": 3,
                   "mean": 1,
-                  "median": 1.0,
+                  "median": 1,
                   "min": 1,
                   "max": 1,
                   "sample_sd": 0.0
@@ -6310,78 +6312,78 @@
         "actions": {
           "desktop": {
             "task": {
-              "n": 2,
-              "mean": 36,
-              "median": 36.0,
+              "n": 3,
+              "mean": 35,
+              "median": 33,
               "min": 33,
               "max": 39,
-              "sample_sd": 4.242640687119285
+              "sample_sd": 3.4641016151377544
             },
             "verification": {
-              "n": 2,
-              "mean": 45.5,
-              "median": 45.5,
+              "n": 3,
+              "mean": 43.666666666666664,
+              "median": 40,
               "min": 38,
               "max": 53,
-              "sample_sd": 10.606601717798213
+              "sample_sd": 8.144527815247077
             },
             "setup": {
-              "n": 2,
-              "mean": 7,
-              "median": 7.0,
+              "n": 3,
+              "mean": 7.333333333333333,
+              "median": 7,
               "min": 7,
-              "max": 7,
-              "sample_sd": 0.0
+              "max": 8,
+              "sample_sd": 0.5773502691896257
             }
           },
           "mobile": {
             "task": {
-              "n": 2,
-              "mean": 36,
-              "median": 36.0,
+              "n": 3,
+              "mean": 35,
+              "median": 33,
               "min": 33,
               "max": 39,
-              "sample_sd": 4.242640687119285
+              "sample_sd": 3.4641016151377544
             },
             "verification": {
-              "n": 2,
-              "mean": 45.5,
-              "median": 45.5,
+              "n": 3,
+              "mean": 43.666666666666664,
+              "median": 40,
               "min": 38,
               "max": 53,
-              "sample_sd": 10.606601717798213
+              "sample_sd": 8.144527815247077
             },
             "setup": {
-              "n": 2,
-              "mean": 7,
-              "median": 7.0,
+              "n": 3,
+              "mean": 7.333333333333333,
+              "median": 7,
               "min": 7,
-              "max": 7,
-              "sample_sd": 0.0
+              "max": 8,
+              "sample_sd": 0.5773502691896257
             }
           }
         },
-        "screenshots": 50,
+        "screenshots": 76,
         "paired_design_dimensions": {
           "产品设计合理性": {
             "Astra": {
-              "n": 2,
+              "n": 3,
               "mean": 15,
-              "median": 15.0,
+              "median": 15,
               "min": 15,
               "max": 15,
               "sample_sd": 0.0
             },
             "Terra": {
-              "n": 2,
+              "n": 3,
               "mean": 20,
-              "median": 20.0,
+              "median": 20,
               "min": 20,
               "max": 20,
               "sample_sd": 0.0
             },
             "paired": {
-              "n": 2,
+              "n": 3,
               "mean": 17.5,
               "median": 17.5,
               "min": 17.5,
@@ -6391,49 +6393,49 @@
           },
           "信息层级与布局": {
             "Astra": {
-              "n": 2,
-              "mean": 15,
-              "median": 15.0,
-              "min": 15,
+              "n": 3,
+              "mean": 13.333333333333334,
+              "median": 15,
+              "min": 10,
               "max": 15,
-              "sample_sd": 0.0
+              "sample_sd": 2.8867513459481287
             },
             "Terra": {
-              "n": 2,
-              "mean": 17.5,
-              "median": 17.5,
+              "n": 3,
+              "mean": 16.666666666666668,
+              "median": 15,
               "min": 15,
               "max": 20,
-              "sample_sd": 3.5355339059327378
+              "sample_sd": 2.8867513459481287
             },
             "paired": {
-              "n": 2,
-              "mean": 16.25,
-              "median": 16.25,
-              "min": 15.0,
+              "n": 3,
+              "mean": 15.0,
+              "median": 15.0,
+              "min": 12.5,
               "max": 17.5,
-              "sample_sd": 1.7677669529663689
+              "sample_sd": 2.5
             }
           },
           "交互一致性": {
             "Astra": {
-              "n": 2,
+              "n": 3,
               "mean": 15,
-              "median": 15.0,
+              "median": 15,
               "min": 15,
               "max": 15,
               "sample_sd": 0.0
             },
             "Terra": {
-              "n": 2,
+              "n": 3,
               "mean": 20,
-              "median": 20.0,
+              "median": 20,
               "min": 20,
               "max": 20,
               "sample_sd": 0.0
             },
             "paired": {
-              "n": 2,
+              "n": 3,
               "mean": 17.5,
               "median": 17.5,
               "min": 17.5,
@@ -6443,23 +6445,23 @@
           },
           "视觉品质": {
             "Astra": {
-              "n": 2,
+              "n": 3,
               "mean": 15,
-              "median": 15.0,
+              "median": 15,
               "min": 15,
               "max": 15,
               "sample_sd": 0.0
             },
             "Terra": {
-              "n": 2,
+              "n": 3,
               "mean": 15,
-              "median": 15.0,
+              "median": 15,
               "min": 15,
               "max": 15,
               "sample_sd": 0.0
             },
             "paired": {
-              "n": 2,
+              "n": 3,
               "mean": 15.0,
               "median": 15.0,
               "min": 15.0,
@@ -6469,48 +6471,48 @@
           },
           "设计表现力": {
             "Astra": {
-              "n": 2,
-              "mean": 12.5,
-              "median": 12.5,
+              "n": 3,
+              "mean": 11.666666666666666,
+              "median": 10,
               "min": 10,
               "max": 15,
-              "sample_sd": 3.5355339059327378
+              "sample_sd": 2.8867513459481287
             },
             "Terra": {
-              "n": 2,
+              "n": 3,
               "mean": 15,
-              "median": 15.0,
+              "median": 15,
               "min": 15,
               "max": 15,
               "sample_sd": 0.0
             },
             "paired": {
-              "n": 2,
-              "mean": 13.75,
-              "median": 13.75,
+              "n": 3,
+              "mean": 13.333333333333334,
+              "median": 12.5,
               "min": 12.5,
               "max": 15.0,
-              "sample_sd": 1.7677669529663689
+              "sample_sd": 1.4433756729740643
             }
           }
         },
         "evaluation_cost": {
           "Astra": {
-            "native_calls": 2,
-            "observed_seconds": 84.261,
+            "native_calls": 3,
+            "observed_seconds": 123.67500000000001,
             "usage_observed": {
-              "input_tokens": 64995,
-              "cached_input_tokens": 18176,
-              "output_tokens": 2093
+              "input_tokens": 102576,
+              "cached_input_tokens": 27264,
+              "output_tokens": 3187
             }
           },
           "Terra": {
-            "native_calls": 2,
-            "observed_seconds": 70.196,
+            "native_calls": 3,
+            "observed_seconds": 95.44300000000001,
             "usage_observed": {
-              "input_tokens": 62627,
-              "cached_input_tokens": 15872,
-              "output_tokens": 2294
+              "input_tokens": 99080,
+              "cached_input_tokens": 23808,
+              "output_tokens": 3058
             }
           }
         }

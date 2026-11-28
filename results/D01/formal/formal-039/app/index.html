@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#5b6ef5">
+<title>家庭记账本</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-food" viewBox="0 0 24 24"><path d="M4 11h16v1a8 8 0 0 1-8 8 8 8 0 0 1-8-8v-1z"/><path d="M8 7c0-1 1-1.4 1-2.5S8 3 8 3M12 7c0-1 1-1.4 1-2.5S12 3 12 3M16 7c0-1 1-1.4 1-2.5S16 3 16 3"/></symbol>
+  <symbol id="i-daily" viewBox="0 0 24 24"><path d="M6 8h12l1 12H5L6 8z"/><path d="M9 8a3 3 0 0 1 6 0"/></symbol>
+  <symbol id="i-traffic" viewBox="0 0 24 24"><path d="M4 16v-5l2-4h12l2 4v5"/><path d="M3 16h18"/><circle cx="7.5" cy="18" r="1.6"/><circle cx="16.5" cy="18" r="1.6"/><path d="M6 11h12"/></symbol>
+  <symbol id="i-edu" viewBox="0 0 24 24"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3V4z"/><path d="M5 17a3 3 0 0 1 3-3h11"/><path d="M9 8h6"/></symbol>
+  <symbol id="i-health" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-9.4A3.9 3.9 0 0 1 12 7.6 3.9 3.9 0 0 1 19 10.6c0 5-7 9.4-7 9.4z"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11l8-6 8 6v8a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-8z"/><path d="M10 20v-5h4v5"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-list" viewBox="0 0 24 24"><path d="M8 6h12M8 12h12M8 18h12"/><circle cx="4" cy="6" r="1"/><circle cx="4" cy="12" r="1"/><circle cx="4" cy="18" r="1"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+  <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V5h6v2M6 7l1 13h10l1-13"/><path d="M10 11v6M14 11v6"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></symbol>
+</svg>
+
+<div class="app">
+  <aside class="sidebar">
+    <div class="side-brand">
+      <span class="logo"><svg class="icon"><use href="#i-home"/></svg></span>
+      <div><strong>家庭记账本</strong><small id="sideDate"></small></div>
+    </div>
+    <nav class="side-nav" id="sideNav">
+      <button class="nav-btn" data-view="add"><svg class="icon"><use href="#i-plus"/></svg>记一笔</button>
+      <button class="nav-btn" data-view="records"><svg class="icon"><use href="#i-list"/></svg>账单</button>
+      <button class="nav-btn" data-view="stats"><svg class="icon"><use href="#i-chart"/></svg>统计</button>
+    </nav>
+    <div class="side-card">
+      <span class="side-card-label" id="sideMonthLabel">本月支出</span>
+      <strong id="sideTotal">¥0.00</strong>
+      <small id="sideMeta">0 笔</small>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div class="topbar-title">
+        <h1 id="viewTitle">记一笔</h1>
+        <p id="viewSub">选金额和成员，三秒记好一笔开支</p>
+      </div>
+      <div class="topbar-month">
+        <span class="muted" id="topToday"></span>
+        <strong id="topTotal">¥0.00</strong>
+      </div>
+    </header>
+
+    <section class="view" id="view-add" data-view="add">
+      <div class="card amount-card">
+        <label class="amount-label" for="addAmount">金额</label>
+        <div class="amount-row">
+          <span class="amount-symbol">¥</span>
+          <input id="addAmount" class="amount-input" type="text" inputmode="decimal" autocomplete="off" placeholder="0.00" aria-describedby="addAmountErr">
+        </div>
+        <p class="err" id="addAmountErr" role="alert"></p>
+        <div class="quick-amounts" id="addQuick"></div>
+      </div>
+      <div class="card">
+        <div class="form-host" id="addFormHost"></div>
+      </div>
+    </section>
+
+    <section class="view" id="view-records" data-view="records" hidden>
+      <div class="card filters">
+        <div class="month-bar">
+          <button class="icon-btn" id="prevMonth" aria-label="上个月"><svg class="icon"><use href="#i-left"/></svg></button>
+          <button class="month-pick" id="monthPick"><span id="monthLabel">2026年11月</span><svg class="icon caret"><use href="#i-right"/></svg></button>
+          <button class="icon-btn" id="nextMonth" aria-label="下个月"><svg class="icon"><use href="#i-right"/></svg></button>
+        </div>
+        <div class="search">
+          <svg class="icon"><use href="#i-search"/></svg>
+          <input id="searchInput" type="search" placeholder="搜索备注、类别、成员或金额" autocomplete="off">
+          <button class="clear-btn" id="clearSearch" hidden aria-label="清空搜索"><svg class="icon"><use href="#i-close"/></svg></button>
+        </div>
+        <div class="chip-scroll" id="memberFilter"></div>
+        <div class="chip-scroll" id="categoryFilter"></div>
+      </div>
+      <div class="records-summary" id="recordsSummary"></div>
+      <div id="recordsList"></div>
+    </section>
+
+    <section class="view" id="view-stats" data-view="stats" hidden>
+      <div class="card month-nav-card">
+        <div class="month-bar">
+          <button class="icon-btn" id="statPrev" aria-label="上个月"><svg class="icon"><use href="#i-left"/></svg></button>
+          <strong class="month-strong" id="statMonth">2026年11月</strong>
+          <button class="icon-btn" id="statNext" aria-label="下个月"><svg class="icon"><use href="#i-right"/></svg></button>
+        </div>
+      </div>
+      <div class="hero" id="statHero"></div>
+      <div class="stats-grid">
+        <div class="card"><h2 class="card-title">分类占比</h2><div id="catChart"></div></div>
+        <div class="card"><h2 class="card-title">成员支出</h2><div id="memberChart"></div></div>
+      </div>
+      <div class="card"><h2 class="card-title">近 6 个月趋势</h2><div id="trendChart"></div></div>
+      <div class="card"><h2 class="card-title">本月最大一笔</h2><div id="topEntry"></div></div>
+    </section>
+  </main>
+
+  <nav class="tabbar" id="tabbar">
+    <button class="tab" data-view="add"><svg class="icon"><use href="#i-plus"/></svg><span>记一笔</span></button>
+    <button class="tab" data-view="records"><svg class="icon"><use href="#i-list"/></svg><span>账单</span></button>
+    <button class="tab" data-view="stats"><svg class="icon"><use href="#i-chart"/></svg><span>统计</span></button>
+  </nav>
+</div>
+
+<div class="backdrop" id="backdrop" hidden>
+  <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+    <div class="sheet-head">
+      <h2 id="sheetTitle">修改账单</h2>
+      <button class="icon-btn" id="sheetClose" aria-label="关闭"><svg class="icon"><use href="#i-close"/></svg></button>
+    </div>
+    <div class="sheet-body">
+      <div class="amount-block">
+        <label class="amount-label" for="editAmount">金额</label>
+        <div class="amount-row">
+          <span class="amount-symbol">¥</span>
+          <input id="editAmount" class="amount-input" type="text" inputmode="decimal" autocomplete="off" placeholder="0.00">
+        </div>
+        <p class="err" id="editAmountErr" role="alert"></p>
+      </div>
+      <div class="form-host" id="editFormHost"></div>
+      <div class="sheet-actions">
+        <button class="btn danger" id="deleteBtn"><svg class="icon"><use href="#i-trash"/></svg>删除这笔</button>
+        <button class="btn primary" id="saveEdit">保存修改</button>
+      </div>
+      <div class="confirm-row" id="confirmRow" hidden>
+        <span>确定删除这笔账单？</span>
+        <div><button class="btn ghost" id="cancelDelete">取消</button><button class="btn danger" id="confirmDelete">删除</button></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="month-menu" id="monthMenu" hidden></div>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<p class="storage-warn" id="storageWarn" hidden>浏览器存储不可用，本次修改关闭页面后不会保留。</p>
+
+<script src="core.js"></script>
+<script src="seed.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

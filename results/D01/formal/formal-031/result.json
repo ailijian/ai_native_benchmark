@@ -1,0 +1,53 @@
+{
+  "id": "formal-031",
+  "phase": "formal",
+  "config": "Q-H",
+  "workflow": "L0",
+  "agent": "Qoder CN",
+  "requested_model": "Qwen3.8-Max",
+  "client_model": "Qwen3.8-Max",
+  "client_cli": "1.1.98",
+  "requested_effort": "medium",
+  "client_effort": null,
+  "provider_model_keys": null,
+  "limit_seconds": 900,
+  "started_utc": "2026-11-28T13:51:19.340+00:00",
+  "ended_utc": "2026-11-28T14:06:19.422+00:00",
+  "seconds": 900.044,
+  "exit_code": -9,
+  "status": "budget_exceeded",
+  "usage": {
+    "message_credits_observed": 38.832151063,
+    "metered_messages": 18,
+    "credit_basis": "partial_message_subtotal"
+  },
+  "activity": {
+    "shell_calls": 17,
+    "patch_calls": 0,
+    "image_view_requests": 0
+  },
+  "workflow_evidence": {
+    "project_entry_present_at_collection": true,
+    "frozen_material_matched_at_setup": true,
+    "installer_check_passed": null,
+    "context_check": "project entry loading supported by separate blind marker probe; per-session injection not independently visible"
+  },
+  "initial_inputs": {
+    "prompt.txt": "5e752db25854f314f6e85351478975ae13e1f4949370feacd02cdbeb9ce96728",
+    "environment.txt": "9956ad94beccce46f0ccc896f0f910638a4e04dbd892741305f8a6d3ae87bf5d",
+    "fixture.json": "18cfff9a3be3963178382a29609b28615252c51ea0b48ea54dab7af9f79676b3"
+  },
+  "files": {
+    "css/style.css": "a7cc7066391a16335c77e333386cfee96c26d40f772dc29bab6bc3aae620b793",
+    "fixture.json": "18cfff9a3be3963178382a29609b28615252c51ea0b48ea54dab7af9f79676b3",
+    "index.html": "05b6b43b81ef084dba97ad674ad840a673741d623ba742b033b8bbb9c9773fd6",
+    "js/app.js": "d92924fa38b23de6020f0a1ed5d4e76f9a4a5515b3411232310a3625fe035c14",
+    "js/core.js": "efb09ec3ee26609dbaf22142290f7b4830bed2cfabb10a2230ba5cd5632c25c2",
+    "js/seed.js": "c90196582c22a356f2665beba5f104cc368a937745dc7563549bdfdf02647a69"
+  },
+  "disclosure_limits": [],
+  "evidence": "公开字段从私有原件提取。CLI 报告身份与用量，实际后端推理强度不可观察。",
+  "frozen_at": "2026-11-28T14:06:19.431718+00:00",
+  "generation_protocol": "D01-Generation/1.0",
+  "final_fixture_matches": true
+}
