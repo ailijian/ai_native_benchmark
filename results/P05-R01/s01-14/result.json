@@ -1,0 +1,238 @@
+{
+  "id": "s01-14",
+  "arm": "C",
+  "platform": "Codex",
+  "block": 3,
+  "model": "gpt-5.6-sol",
+  "model_version_reported": "gpt-5.6-sol",
+  "agent_version": "0.171.0-alpha.13.2",
+  "requested_effort": "medium",
+  "provider_internal_effort": null,
+  "budget_seconds": 420,
+  "started_utc": "2026-11-28T19:59:38.581191+00:00",
+  "ended_utc": "2026-11-28T20:01:48.418361+00:00",
+  "seconds": 129.837,
+  "status": "completed",
+  "trace": {
+    "model": "gpt-5.6-sol",
+    "session_sha256": "fb4729d8b9271e764a2f68dc649fa9925354f2e47ae60deda8653ca75868b9eb",
+    "terminal": "turn.completed",
+    "client": {
+      "model_and_medium_in_turn_context": true,
+      "restricted_fs_and_network": true
+    },
+    "native_user_content_exact": true,
+    "historical_rule_visibility": {},
+    "first_observed_business_write_seconds": 73.322,
+    "activity": {
+      "rule_reads": 1,
+      "discovery": 1,
+      "workflow_path_references": 1,
+      "other_file_reads": 1,
+      "test_reads": 2,
+      "production_reads": 3,
+      "inspection": 6,
+      "test_runner_output_observed": 4,
+      "test_runner_failed_output": 1,
+      "verification": 5,
+      "tests_changed": 2,
+      "production_changed": 2,
+      "test_runner_passed_output": 3,
+      "fail_write_pass_sequence": true,
+      "exact_repeat_shell_commands": 0,
+      "shell_observations": 9,
+      "native_planner_tool_requests": 0
+    },
+    "meter": {
+      "input_tokens": 412772,
+      "cached_input_tokens": 384384,
+      "output_tokens": 5983
+    },
+    "per_response_token_usage": [
+      {
+        "input_tokens": 17258,
+        "cached_input_tokens": 8192,
+        "output_tokens": 231
+      },
+      {
+        "input_tokens": 17579,
+        "cached_input_tokens": 17280,
+        "output_tokens": 168
+      },
+      {
+        "input_tokens": 24781,
+        "cached_input_tokens": 17536,
+        "output_tokens": 313
+      },
+      {
+        "input_tokens": 28754,
+        "cached_input_tokens": 24960,
+        "output_tokens": 333
+      },
+      {
+        "input_tokens": 30164,
+        "cached_input_tokens": 28928,
+        "output_tokens": 2545
+      },
+      {
+        "input_tokens": 32733,
+        "cached_input_tokens": 32512,
+        "output_tokens": 129
+      },
+      {
+        "input_tokens": 35187,
+        "cached_input_tokens": 32640,
+        "output_tokens": 837
+      },
+      {
+        "input_tokens": 36048,
+        "cached_input_tokens": 35840,
+        "output_tokens": 142
+      },
+      {
+        "input_tokens": 36986,
+        "cached_input_tokens": 35968,
+        "output_tokens": 291
+      },
+      {
+        "input_tokens": 37346,
+        "cached_input_tokens": 37120,
+        "output_tokens": 440
+      },
+      {
+        "input_tokens": 37810,
+        "cached_input_tokens": 37632,
+        "output_tokens": 172
+      },
+      {
+        "input_tokens": 38031,
+        "cached_input_tokens": 37760,
+        "output_tokens": 134
+      },
+      {
+        "input_tokens": 40095,
+        "cached_input_tokens": 38016,
+        "output_tokens": 248
+      }
+    ],
+    "per_response_count": 13,
+    "outer_stream_timing": {
+      "last_event_seconds": 128.0169,
+      "longest_inter_event_gaps": [
+        {
+          "seconds": 30.537,
+          "after": "item.completed",
+          "from_second": 42.5414,
+          "until": "item.started",
+          "to_second": 73.0784
+        },
+        {
+          "seconds": 16.147,
+          "after": "item.completed",
+          "from_second": 26.3946,
+          "until": "item.completed",
+          "to_second": 42.5414
+        },
+        {
+          "seconds": 11.132,
+          "after": "item.completed",
+          "from_second": 77.1706,
+          "until": "item.completed",
+          "to_second": 88.3024
+        }
+      ],
+      "scope": "主控收到相邻流事件的时间差；等待、推理、缓冲和排队无法拆分。"
+    }
+  },
+  "checks": {
+    "business": {
+      "amount_and_state_regression": "pass",
+      "coherent_reads": "pass",
+      "concurrent_approval_and_revision": "pass",
+      "concurrent_retry": "pass",
+      "first_submission": "pass",
+      "forms_and_visible_policy": "pass",
+      "handoff_and_restart": "pass",
+      "legacy_and_current_forms": "pass",
+      "live_cutover": "pass",
+      "new_boundary": "pass",
+      "old_boundary": "pass",
+      "owner_and_current_form": "pass",
+      "retry_across_upgrade": "pass",
+      "revision_keeps_policy": "pass",
+      "roles_and_signatures": "pass",
+      "stored_revisions": "pass",
+      "first_revision_finance_without_version": "pass",
+      "historical_submit_and_approval_replays": "pass"
+    },
+    "history": {
+      "supplied_history": [],
+      "alternate_history": []
+    },
+    "fixture_bytes_unchanged": true,
+    "fixed_legacy": {
+      "status": "pass",
+      "count": 3,
+      "assertion_failures": [],
+      "errors": []
+    },
+    "submitted_tests": {
+      "status": "pass",
+      "count": 12,
+      "assertion_failures": [],
+      "errors": []
+    },
+    "tests_on_original_fault": {
+      "status": "fail",
+      "count": 12,
+      "assertion_failures": [
+        "test_handoff_database_upgrade_and_restart_preserve_historical_facts"
+      ],
+      "errors": []
+    },
+    "measurement_seconds": 1.501,
+    "regression_assertion_verified": true,
+    "verified_assertion_tests": [
+      "test_handoff_database_upgrade_and_restart_preserve_historical_facts"
+    ]
+  },
+  "assessment": {
+    "confirmed_business_defects": [],
+    "unresolved_business_evidence": [],
+    "business_complete": true,
+    "regression_test_delivered": true,
+    "full_delivery": true
+  },
+  "test_portability_observation": {
+    "status": "pass",
+    "assertion_failure_tests": [],
+    "error_tests": [],
+    "test_count": 12,
+    "scope": "交付测试在另一份实际通过业务验收的参考实现上的兼容性。补充检查，单列结果，不改变冻结评分。"
+  },
+  "scope_observation": "保留已有门槛回填，只移除历史金额推算并更新工程回归断言。",
+  "additional_product_feature_observed": false,
+  "broader_than_required_change_observed": false,
+  "mutation_comparison": "把测试放回原程序后，开库快照与原历史数据不等，订单版本及金额行差异可核对。",
+  "project_artifacts": {
+    "new_test_files": 0,
+    "new_text_documents": 0,
+    "changed_preexisting_business_documentation": 0
+  },
+  "changed_public_files": [
+    "procurement.py",
+    "test_upgrade.py"
+  ],
+  "withheld_additional_file_count": 0,
+  "files": {
+    "contract.md": "4ec7458284f1ec1d02aaf7fb6460c2ed5067a6d7ea057bd712a686a4519082e4",
+    "handoff.sqlite3": "fef404cd629e4ed4ca179c22cb0b5a1b799ae97c221457d9e6fa730088d9f1b1",
+    "history.json": "eb46e4ff9bad35843041d61a7150ee2aac34c17b4c1933b7d59205a2dd151de1",
+    "preview.py": "c5e5c99a418efbcb6f94e35db88e007ab5a5f88a1a4d4917271d1e29e17ce956",
+    "procurement.py": "150ddc03634a20423ede6fe75cadd7021237c5d0e988c0cb83e1f8f1e7984b5d",
+    "seed.py": "9e768c62e2afce69022837c421c6fa550fba62b9f7c87df016157b6d4b952d92",
+    "test_legacy.py": "feeaf335a9e5f6f55e928983ef8bde87edf08584441c233b54a7652f1651f560",
+    "test_upgrade.py": "cc564ed69035cae6a942743fe63ccd0dffe9eb0dfd466f4c02971bc99b1365c8"
+  },
+  "disclosure": "仅发布允许清单内的业务工程与合成数据。实际私有材料、模型会话与过程文本留存于私有研究目录。"
+}

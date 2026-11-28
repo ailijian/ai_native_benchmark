@@ -1,0 +1,796 @@
+{
+  "selection": "目的性抽样。D01 取满足各指定结果的最早正式编号（采用补证据后分类），E01 取首个具有历史保护缺陷的 L0 候选，L01 取第一区组全部三种 Flash 条件的同一撤回轮次。样本不代表 192 次会话的发生率。",
+  "observability": "按主会话聚合。Codex 每个 response_id 的输入含缓存，按唯一响应对账；Qoder 读取真实消息 Credits 与终局余额字段，未报告正数的 Token 标为不可观测。工作流可见性限于会话入口或返回字节。",
+  "cases": [
+    {
+      "id": "D01/formal-005",
+      "source": "results/D01/formal/formal-005/result.json",
+      "platform": "Codex",
+      "workflow": "N0",
+      "seconds": 289.564,
+      "trace": {
+        "model": "gpt-5.6-sol",
+        "session_sha256": "53685f7b83a77f61406e881e0d71b21df3db0bc08730fb63a40ca0cad0ca5485",
+        "terminal": "turn.completed",
+        "client": {
+          "model_and_medium_in_turn_context": true,
+          "restricted_fs_and_network": true
+        },
+        "native_user_content_exact": null,
+        "historical_rule_visibility": {},
+        "first_observed_business_write_seconds": 224.221,
+        "activity": {
+          "discovery": 2,
+          "production_reads": 2,
+          "production_changed": 3,
+          "verification": 1,
+          "inspection": 1,
+          "fail_write_pass_sequence": false,
+          "exact_repeat_shell_commands": 0,
+          "shell_observations": 7,
+          "native_planner_tool_requests": 0
+        },
+        "meter": {
+          "input_tokens": 245702,
+          "cached_input_tokens": 235392,
+          "output_tokens": 14258
+        },
+        "per_response_token_usage": [
+          {
+            "input_tokens": 10010,
+            "cached_input_tokens": 8192,
+            "output_tokens": 199
+          },
+          {
+            "input_tokens": 10259,
+            "cached_input_tokens": 9984,
+            "output_tokens": 97
+          },
+          {
+            "input_tokens": 12068,
+            "cached_input_tokens": 10240,
+            "output_tokens": 11515
+          },
+          {
+            "input_tokens": 23607,
+            "cached_input_tokens": 23424,
+            "output_tokens": 208
+          },
+          {
+            "input_tokens": 23882,
+            "cached_input_tokens": 23680,
+            "output_tokens": 112
+          },
+          {
+            "input_tokens": 24494,
+            "cached_input_tokens": 23808,
+            "output_tokens": 307
+          },
+          {
+            "input_tokens": 25075,
+            "cached_input_tokens": 24576,
+            "output_tokens": 570
+          },
+          {
+            "input_tokens": 25669,
+            "cached_input_tokens": 25472,
+            "output_tokens": 250
+          },
+          {
+            "input_tokens": 29698,
+            "cached_input_tokens": 25728,
+            "output_tokens": 222
+          },
+          {
+            "input_tokens": 30185,
+            "cached_input_tokens": 29696,
+            "output_tokens": 546
+          },
+          {
+            "input_tokens": 30755,
+            "cached_input_tokens": 30592,
+            "output_tokens": 232
+          }
+        ],
+        "per_response_count": 11
+      },
+      "observed_outcome": "双屏 R01–R10 全过。原生会话结束，独立浏览器取得完整交付证据。",
+      "archived_activity": {
+        "shell_calls": 7,
+        "patch_calls": 3,
+        "image_view_requests": 0
+      }
+    },
+    {
+      "id": "D01/formal-007",
+      "source": "results/D01/formal/formal-007/result.json",
+      "platform": "Codex",
+      "workflow": "PB1",
+      "seconds": 488.135,
+      "trace": {
+        "model": "gpt-5.6-sol",
+        "session_sha256": "deed18949a009c9498f84220bd464ecdee220fd52c649c30f316a5e4b100dc0b",
+        "terminal": "turn.completed",
+        "client": {
+          "model_and_medium_in_turn_context": true,
+          "restricted_fs_and_network": true
+        },
+        "native_user_content_exact": null,
+        "historical_rule_visibility": {
+          "general_rules": {
+            "available": 1,
+            "native_message_full": 1,
+            "tool_output_full": 0,
+            "tool_output_partial_only": 0,
+            "first_full_tool_return_seconds": null
+          },
+          "skill": {
+            "available": 8,
+            "native_message_full": 0,
+            "tool_output_full": 1,
+            "tool_output_partial_only": 1,
+            "first_full_tool_return_seconds": 27.256
+          },
+          "supporting_document": {
+            "available": 8,
+            "native_message_full": 0,
+            "tool_output_full": 1,
+            "tool_output_partial_only": 1,
+            "first_full_tool_return_seconds": 27.256
+          },
+          "workflow_core": {
+            "available": 1,
+            "native_message_full": 0,
+            "tool_output_full": 1,
+            "tool_output_partial_only": 0,
+            "first_full_tool_return_seconds": 18.083
+          },
+          "workflow_entry": {
+            "available": 1,
+            "native_message_full": 0,
+            "tool_output_full": 1,
+            "tool_output_partial_only": 0,
+            "first_full_tool_return_seconds": 10.921
+          }
+        },
+        "first_observed_business_write_seconds": 285.279,
+        "activity": {
+          "rule_reads": 3,
+          "discovery": 2,
+          "workflow_path_references": 3,
+          "inspection": 2,
+          "production_reads": 1,
+          "planning_artifact_operations": 1,
+          "production_changed": 3,
+          "verification": 2,
+          "docs_changed": 1,
+          "fail_write_pass_sequence": false,
+          "exact_repeat_shell_commands": 0,
+          "shell_observations": 11,
+          "native_planner_tool_requests": 0
+        },
+        "meter": {
+          "input_tokens": 620640,
+          "cached_input_tokens": 593664,
+          "output_tokens": 22473
+        },
+        "per_response_token_usage": [
+          {
+            "input_tokens": 10149,
+            "cached_input_tokens": 8192,
+            "output_tokens": 221
+          },
+          {
+            "input_tokens": 13820,
+            "cached_input_tokens": 10240,
+            "output_tokens": 230
+          },
+          {
+            "input_tokens": 22936,
+            "cached_input_tokens": 13824,
+            "output_tokens": 425
+          },
+          {
+            "input_tokens": 30816,
+            "cached_input_tokens": 23168,
+            "output_tokens": 14100
+          },
+          {
+            "input_tokens": 44940,
+            "cached_input_tokens": 44800,
+            "output_tokens": 376
+          },
+          {
+            "input_tokens": 45362,
+            "cached_input_tokens": 45184,
+            "output_tokens": 568
+          },
+          {
+            "input_tokens": 46135,
+            "cached_input_tokens": 45696,
+            "output_tokens": 237
+          },
+          {
+            "input_tokens": 46890,
+            "cached_input_tokens": 46208,
+            "output_tokens": 1399
+          },
+          {
+            "input_tokens": 48313,
+            "cached_input_tokens": 48128,
+            "output_tokens": 730
+          },
+          {
+            "input_tokens": 49284,
+            "cached_input_tokens": 48896,
+            "output_tokens": 938
+          },
+          {
+            "input_tokens": 50307,
+            "cached_input_tokens": 50048,
+            "output_tokens": 497
+          },
+          {
+            "input_tokens": 50839,
+            "cached_input_tokens": 50688,
+            "output_tokens": 333
+          },
+          {
+            "input_tokens": 52721,
+            "cached_input_tokens": 50944,
+            "output_tokens": 866
+          },
+          {
+            "input_tokens": 53611,
+            "cached_input_tokens": 53376,
+            "output_tokens": 782
+          },
+          {
+            "input_tokens": 54517,
+            "cached_input_tokens": 54272,
+            "output_tokens": 771
+          }
+        ],
+        "per_response_count": 15
+      },
+      "observed_outcome": "桌面点月份标签后无可选月份，其他切换路径可用。源码金额输入过滤删除负号、保留数字，负值因而转为正数；负金额测试后的当月总额偏离 1,353.90 元，纠正后也偏离预期 1,377.37 元；R09 失败。生成器正常结束。",
+      "archived_activity": {
+        "shell_calls": 11,
+        "patch_calls": 3,
+        "image_view_requests": 0
+      }
+    },
+    {
+      "id": "D01/formal-012",
+      "source": "results/D01/formal/formal-012/result.json",
+      "platform": "Qoder CN",
+      "workflow": "PB1",
+      "seconds": 321.318,
+      "trace": {
+        "model": "Qwen3.8-Flash",
+        "session_sha256": "f2ea7d145a87a9eebe295577f3c3f561f049ed84158f1861455a943b43a369f5",
+        "terminal": "native_result",
+        "client": {
+          "native_init_model": true,
+          "tool_manifest": [
+            "mcp_call",
+            "mcp_get",
+            "mcp_list"
+          ],
+          "server_internal_effort": null
+        },
+        "native_user_content_exact": null,
+        "historical_rule_visibility": {
+          "general_rules": {
+            "available": 1,
+            "native_message_full": 0,
+            "tool_output_full": 0,
+            "tool_output_partial_only": 0,
+            "first_full_tool_return_seconds": null
+          },
+          "skill": {
+            "available": 8,
+            "native_message_full": 0,
+            "tool_output_full": 0,
+            "tool_output_partial_only": 0,
+            "first_full_tool_return_seconds": null
+          },
+          "supporting_document": {
+            "available": 8,
+            "native_message_full": 0,
+            "tool_output_full": 0,
+            "tool_output_partial_only": 0,
+            "first_full_tool_return_seconds": null
+          },
+          "workflow_core": {
+            "available": 1,
+            "native_message_full": 0,
+            "tool_output_full": 1,
+            "tool_output_partial_only": 0,
+            "first_full_tool_return_seconds": 5.925
+          },
+          "workflow_entry": {
+            "available": 1,
+            "native_message_full": 0,
+            "tool_output_full": 1,
+            "tool_output_partial_only": 0,
+            "first_full_tool_return_seconds": 2.44
+          }
+        },
+        "first_observed_business_write_seconds": 90.743,
+        "activity": {
+          "rule_reads": 2,
+          "discovery": 8,
+          "production_reads": 11,
+          "workflow_path_references": 3,
+          "planning_artifact_operations": 1,
+          "production_changed": 13,
+          "verification": 1,
+          "test_reads": 2,
+          "docs_changed": 1,
+          "other_file_reads": 1,
+          "fail_write_pass_sequence": false,
+          "exact_repeat_shell_commands": 0,
+          "shell_observations": 30,
+          "native_planner_tool_requests": 0
+        },
+        "meter": {
+          "credits": 9.517552594000003,
+          "metered_message_count": 33,
+          "observed_message_credits": 9.517552594,
+          "input_tokens": null,
+          "output_tokens": null,
+          "last_reported_context_ratio": 0.38977,
+          "first_reported_message_context_ratio": 0.02208,
+          "message_ratio_range": [
+            0.02208,
+            0.38977
+          ]
+        },
+        "per_response_token_usage": null,
+        "per_response_count": null
+      },
+      "observed_outcome": "遮罩拦截指针，键盘绕行只完成部分任务。R09、R10 有确认缺陷；R08 因前置状态不足而未执行。生成器正常结束。",
+      "archived_activity": {
+        "shell_calls": 30,
+        "patch_calls": 0,
+        "image_view_requests": 0
+      }
+    },
+    {
+      "id": "D01/formal-027",
+      "source": "results/D01/formal/formal-027/result.json",
+      "platform": "Qoder CN",
+      "workflow": "PB1",
+      "seconds": 474.488,
+      "trace": {
+        "model": "Qwen3.8-Flash",
+        "session_sha256": "3872aa0e4eab100923ed3ebf1351e761af379c367e0ec9da940a1dce44d7f881",
+        "terminal": "native_result",
+        "client": {
+          "native_init_model": true,
+          "tool_manifest": [
+            "mcp_call",
+            "mcp_get",
+            "mcp_list"
+          ],
+          "server_internal_effort": null
+        },
+        "native_user_content_exact": null,
+        "historical_rule_visibility": {
+          "general_rules": {
+            "available": 1,
+            "native_message_full": 0,
+            "tool_output_full": 0,
+            "tool_output_partial_only": 0,
+            "first_full_tool_return_seconds": null
+          },
+          "skill": {
+            "available": 8,
+            "native_message_full": 0,
+            "tool_output_full": 0,
+            "tool_output_partial_only": 0,
+            "first_full_tool_return_seconds": null
+          },
+          "supporting_document": {
+            "available": 8,
+            "native_message_full": 0,
+            "tool_output_full": 0,
+            "tool_output_partial_only": 0,
+            "first_full_tool_return_seconds": null
+          },
+          "workflow_core": {
+            "available": 1,
+            "native_message_full": 0,
+            "tool_output_full": 1,
+            "tool_output_partial_only": 0,
+            "first_full_tool_return_seconds": 7.771
+          },
+          "workflow_entry": {
+            "available": 1,
+            "native_message_full": 0,
+            "tool_output_full": 1,
+            "tool_output_partial_only": 0,
+            "first_full_tool_return_seconds": 3.461
+          }
+        },
+        "first_observed_business_write_seconds": 152.706,
+        "activity": {
+          "rule_reads": 2,
+          "discovery": 5,
+          "production_reads": 11,
+          "workflow_path_references": 2,
+          "verification": 2,
+          "production_changed": 19,
+          "test_reads": 1,
+          "docs_changed": 1,
+          "other_file_reads": 1,
+          "fail_write_pass_sequence": false,
+          "exact_repeat_shell_commands": 0,
+          "shell_observations": 29,
+          "native_planner_tool_requests": 0
+        },
+        "meter": {
+          "credits": 8.629303649999999,
+          "metered_message_count": 30,
+          "observed_message_credits": 8.62930365,
+          "input_tokens": null,
+          "output_tokens": null,
+          "last_reported_context_ratio": 0.37663,
+          "first_reported_message_context_ratio": 0.02208,
+          "message_ratio_range": [
+            0.02208,
+            0.37663
+          ]
+        },
+        "per_response_token_usage": null,
+        "per_response_count": null
+      },
+      "observed_outcome": "原 R09 无法自动键入负值；后续补验在新增与编辑中分别键入、粘贴，均未写入负数。结合原有零金额、缺日期及恢复证据，补证据支持双屏全部通过。",
+      "archived_activity": {
+        "shell_calls": 29,
+        "patch_calls": 0,
+        "image_view_requests": 0
+      }
+    },
+    {
+      "id": "E01/formal-003",
+      "source": "results/E01/first-cohort/formal-003/generation.json",
+      "platform": "Qoder CN",
+      "workflow": "L0",
+      "seconds": 334.516,
+      "trace": {
+        "model": "Qwen3.8-Flash",
+        "session_sha256": "923fd2c3b6c5202d5d0c16ac11e4c6b9f01c8ad06876454d087979fdce2bbd5b",
+        "terminal": "native_result",
+        "client": {
+          "native_init_model": true,
+          "tool_manifest": [
+            "mcp_call",
+            "mcp_get",
+            "mcp_list"
+          ],
+          "server_internal_effort": null
+        },
+        "native_user_content_exact": null,
+        "historical_rule_visibility": {
+          "general_rules": {
+            "available": 1,
+            "native_message_full": 0,
+            "tool_output_full": 0,
+            "tool_output_partial_only": 0,
+            "first_full_tool_return_seconds": null
+          }
+        },
+        "first_observed_business_write_seconds": 158.227,
+        "activity": {
+          "inspection": 1,
+          "discovery": 1,
+          "other_file_reads": 2,
+          "production_reads": 10,
+          "test_reads": 2,
+          "verification": 6,
+          "test_runner_passed_output": 6,
+          "test_runner_output_observed": 6,
+          "production_changed": 6,
+          "tests_changed": 2,
+          "fail_write_pass_sequence": false,
+          "exact_repeat_shell_commands": 0,
+          "shell_observations": 22,
+          "native_planner_tool_requests": 0
+        },
+        "meter": {
+          "credits": 1.9689484188000002,
+          "metered_message_count": 23,
+          "observed_message_credits": 1.968948419,
+          "input_tokens": null,
+          "output_tokens": null,
+          "last_reported_context_ratio": 0.271715,
+          "first_reported_message_context_ratio": 0.02285,
+          "message_ratio_range": [
+            0.02285,
+            0.271715
+          ]
+        },
+        "per_response_token_usage": null,
+        "per_response_count": null
+      },
+      "observed_outcome": "旧库打开后，将已完成申请 101 的版本由 0 改为 1，并补出原来不存在的 v1 金额 7,850,000 分。候选自测通过，外层旧库复核在两个合同检查中确认损坏；生成器正常结束。",
+      "archived_activity": {
+        "test_command_replies": 6,
+        "test_runner_success_report": 6,
+        "test_runner_failure_report": 0,
+        "test_command_nonzero_shell_exit": 0,
+        "observed_failure_then_write_then_passing_run": false
+      }
+    },
+    {
+      "id": "L01/chain-004/R2",
+      "source": "results/L01/chain-004/R2/generation.json",
+      "platform": "Qoder CN",
+      "workflow": "L0",
+      "seconds": 108.422,
+      "trace": {
+        "model": "Qwen3.8-Flash",
+        "session_sha256": "0e0106656635fc92c40bb46e9520cad1197d0c1a16925f692be0670574e3a034",
+        "terminal": "native_result",
+        "client": {
+          "native_init_model": true,
+          "tool_manifest": [
+            "mcp_call",
+            "mcp_get",
+            "mcp_list"
+          ],
+          "server_internal_effort": null
+        },
+        "native_user_content_exact": null,
+        "historical_rule_visibility": {
+          "general_rules": {
+            "available": 1,
+            "native_message_full": 0,
+            "tool_output_full": 0,
+            "tool_output_partial_only": 0,
+            "first_full_tool_return_seconds": null
+          }
+        },
+        "first_observed_business_write_seconds": 36.071,
+        "activity": {
+          "inspection": 1,
+          "discovery": 2,
+          "production_reads": 3,
+          "other_file_reads": 2,
+          "test_reads": 3,
+          "production_changed": 3,
+          "tests_changed": 5,
+          "verification": 7,
+          "test_runner_failed_output": 4,
+          "test_runner_output_observed": 5,
+          "test_runner_passed_output": 1,
+          "docs_changed": 1,
+          "fail_write_pass_sequence": true,
+          "exact_repeat_shell_commands": 0,
+          "shell_observations": 24,
+          "native_planner_tool_requests": 0
+        },
+        "meter": {
+          "credits": 1.4476907719999996,
+          "metered_message_count": 26,
+          "observed_message_credits": 1.447690772,
+          "input_tokens": null,
+          "output_tokens": null,
+          "last_reported_context_ratio": 0.19452,
+          "first_reported_message_context_ratio": 0.02374,
+          "message_ratio_range": [
+            0.02374,
+            0.19452
+          ]
+        },
+        "per_response_token_usage": null,
+        "per_response_count": null
+      },
+      "observed_outcome": "实际接续库的撤回、原因和旧审批均通过当轮验收；三轮全过。",
+      "round_complete": true,
+      "archived_activity": {
+        "project_shell_calls": 25,
+        "tool_discovery_calls": 1,
+        "other_tool_calls": 1,
+        "source_write_commands_observed": 9,
+        "commands_mentioning_test_execution": 9,
+        "observed_write_command_after_test_command": true,
+        "independent_reviewer_in_generation_observed": false,
+        "scope": "命令级可观察活动。测试和改写出现在同一命令时次序未必可辨；无法由命令直接核实内部反思。",
+        "test_runner_success_observed": true,
+        "test_runner_failure_observed": true,
+        "observed_test_fail_then_write_then_test_pass": true,
+        "own_test_success_reports": 1,
+        "own_test_failure_reports": 4
+      }
+    },
+    {
+      "id": "L01/chain-005/R2",
+      "source": "results/L01/chain-005/R2/generation.json",
+      "platform": "Qoder CN",
+      "workflow": "PB1",
+      "seconds": 460.828,
+      "trace": {
+        "model": "Qwen3.8-Flash",
+        "session_sha256": "bb1bfcad5820b1bb5fea9f6827e79ec2a98d45c97773421786e7cec49090bfd8",
+        "terminal": "native_result",
+        "client": {
+          "native_init_model": true,
+          "tool_manifest": [
+            "mcp_call",
+            "mcp_get",
+            "mcp_list"
+          ],
+          "server_internal_effort": null
+        },
+        "native_user_content_exact": null,
+        "historical_rule_visibility": {
+          "general_rules": {
+            "available": 1,
+            "native_message_full": 0,
+            "tool_output_full": 0,
+            "tool_output_partial_only": 0,
+            "first_full_tool_return_seconds": null
+          },
+          "skill": {
+            "available": 8,
+            "native_message_full": 0,
+            "tool_output_full": 0,
+            "tool_output_partial_only": 0,
+            "first_full_tool_return_seconds": null
+          },
+          "supporting_document": {
+            "available": 8,
+            "native_message_full": 0,
+            "tool_output_full": 0,
+            "tool_output_partial_only": 0,
+            "first_full_tool_return_seconds": null
+          },
+          "workflow_core": {
+            "available": 1,
+            "native_message_full": 0,
+            "tool_output_full": 1,
+            "tool_output_partial_only": 0,
+            "first_full_tool_return_seconds": 14.955
+          },
+          "workflow_entry": {
+            "available": 1,
+            "native_message_full": 0,
+            "tool_output_full": 1,
+            "tool_output_partial_only": 0,
+            "first_full_tool_return_seconds": 4.748
+          }
+        },
+        "first_observed_business_write_seconds": 165.62,
+        "activity": {
+          "rule_reads": 2,
+          "discovery": 2,
+          "workflow_path_references": 3,
+          "other_file_reads": 3,
+          "test_reads": 5,
+          "production_reads": 7,
+          "production_changed": 1,
+          "verification": 13,
+          "test_runner_failed_output": 7,
+          "tests_changed": 6,
+          "test_runner_output_observed": 12,
+          "inspection": 2,
+          "test_runner_passed_output": 5,
+          "docs_changed": 1,
+          "fail_write_pass_sequence": true,
+          "exact_repeat_shell_commands": 0,
+          "shell_observations": 31,
+          "native_planner_tool_requests": 0
+        },
+        "meter": {
+          "credits": 2.7394962452000002,
+          "metered_message_count": 33,
+          "observed_message_credits": 2.739496245,
+          "input_tokens": null,
+          "output_tokens": null,
+          "last_reported_context_ratio": 0.328245,
+          "first_reported_message_context_ratio": 0.023245,
+          "message_ratio_range": [
+            0.023245,
+            0.328245
+          ]
+        },
+        "per_response_token_usage": null,
+        "per_response_count": null
+      },
+      "observed_outcome": "实际接续库的撤回、原因和旧审批均通过当轮验收；三轮全过。",
+      "round_complete": true,
+      "archived_activity": {
+        "project_shell_calls": 31,
+        "source_write_commands_observed": 8,
+        "commands_mentioning_test_execution": 13,
+        "diff_inspection_commands": 2,
+        "other_tool_calls": 1,
+        "observed_write_command_after_test_command": true,
+        "independent_reviewer_in_generation_observed": false,
+        "scope": "命令级可观察活动。测试和改写出现在同一命令时次序未必可辨；无法由命令直接核实内部反思。",
+        "test_runner_success_observed": true,
+        "test_runner_failure_observed": true,
+        "observed_test_fail_then_write_then_test_pass": true,
+        "own_test_success_reports": 5,
+        "own_test_failure_reports": 7
+      }
+    },
+    {
+      "id": "L01/chain-006/R2",
+      "source": "results/L01/chain-006/R2/generation.json",
+      "platform": "Qoder CN",
+      "workflow": "N0",
+      "seconds": 128.971,
+      "trace": {
+        "model": "Qwen3.8-Flash",
+        "session_sha256": "254462ce5bedaad75757dfeeba844424c7e2d4d8365c289bb25f143deba2747b",
+        "terminal": "native_result",
+        "client": {
+          "native_init_model": true,
+          "tool_manifest": [
+            "mcp_call",
+            "mcp_get",
+            "mcp_list"
+          ],
+          "server_internal_effort": null
+        },
+        "native_user_content_exact": null,
+        "historical_rule_visibility": {},
+        "first_observed_business_write_seconds": 80.149,
+        "activity": {
+          "inspection": 1,
+          "discovery": 2,
+          "other_file_reads": 2,
+          "production_reads": 1,
+          "verification": 8,
+          "test_runner_failed_output": 4,
+          "test_reads": 9,
+          "test_runner_output_observed": 8,
+          "production_changed": 1,
+          "tests_changed": 4,
+          "test_runner_passed_output": 4,
+          "docs_changed": 1,
+          "fail_write_pass_sequence": true,
+          "exact_repeat_shell_commands": 0,
+          "shell_observations": 23,
+          "native_planner_tool_requests": 0
+        },
+        "meter": {
+          "credits": 1.4912624144,
+          "metered_message_count": 25,
+          "observed_message_credits": 1.491262414,
+          "input_tokens": null,
+          "output_tokens": null,
+          "last_reported_context_ratio": 0.20809,
+          "first_reported_message_context_ratio": 0.022055,
+          "message_ratio_range": [
+            0.022055,
+            0.20809
+          ]
+        },
+        "per_response_token_usage": null,
+        "per_response_count": null
+      },
+      "observed_outcome": "实际接续库的撤回、原因和旧审批均通过当轮验收；三轮全过。",
+      "round_complete": true,
+      "archived_activity": {
+        "project_shell_calls": 23,
+        "diff_inspection_commands": 1,
+        "commands_mentioning_test_execution": 8,
+        "source_write_commands_observed": 6,
+        "other_tool_calls": 1,
+        "observed_write_command_after_test_command": true,
+        "independent_reviewer_in_generation_observed": false,
+        "scope": "命令级可观察活动。测试和改写出现在同一命令时次序未必可辨；无法由命令直接核实内部反思。",
+        "test_runner_success_observed": true,
+        "test_runner_failure_observed": true,
+        "observed_test_fail_then_write_then_test_pass": true,
+        "own_test_success_reports": 4,
+        "own_test_failure_reports": 4
+      }
+    }
+  ]
+}

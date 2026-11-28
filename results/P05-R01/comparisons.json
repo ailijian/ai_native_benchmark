@@ -1,0 +1,2999 @@
+{
+  "Codex": {
+    "arms": {
+      "A": {
+        "full": {
+          "n": 3,
+          "mean": 1,
+          "median": 1,
+          "range": [
+            1,
+            1
+          ]
+        },
+        "business": {
+          "n": 3,
+          "mean": 1,
+          "median": 1,
+          "range": [
+            1,
+            1
+          ]
+        },
+        "seconds": {
+          "n": 3,
+          "mean": 134.464,
+          "median": 117.703,
+          "range": [
+            104.604,
+            181.085
+          ]
+        },
+        "first_business_write_seconds": {
+          "n": 3,
+          "mean": 76.041667,
+          "median": 76.691,
+          "range": [
+            57.723,
+            93.711
+          ]
+        },
+        "input_tokens": {
+          "n": 3,
+          "mean": 268892.666667,
+          "median": 226912,
+          "range": [
+            222279,
+            357487
+          ]
+        },
+        "cached_input_tokens": {
+          "n": 3,
+          "mean": 243413.333333,
+          "median": 208128,
+          "range": [
+            188416,
+            333696
+          ]
+        },
+        "output_tokens": {
+          "n": 3,
+          "mean": 6382,
+          "median": 5505,
+          "range": [
+            4777,
+            8864
+          ]
+        },
+        "credits": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "range": null
+        },
+        "observed_credits": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "range": null
+        },
+        "first_input_tokens": {
+          "n": 3,
+          "mean": 10095,
+          "median": 10100,
+          "range": [
+            10084,
+            10101
+          ]
+        },
+        "peak_input_tokens": {
+          "n": 3,
+          "mean": 32687.333333,
+          "median": 30583,
+          "range": [
+            29383,
+            38096
+          ]
+        },
+        "metered_calls": {
+          "n": 3,
+          "mean": 11.333333,
+          "median": 10,
+          "range": [
+            10,
+            14
+          ]
+        },
+        "qoder_metered_messages": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "range": null
+        },
+        "first_context_ratio": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "range": null
+        },
+        "terminal_context_ratio": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "range": null
+        },
+        "shell_observations": {
+          "n": 3,
+          "mean": 7,
+          "median": 7,
+          "range": [
+            6,
+            8
+          ]
+        },
+        "verification_commands": {
+          "n": 3,
+          "mean": 3.666667,
+          "median": 4,
+          "range": [
+            3,
+            4
+          ]
+        },
+        "repeat_shell_commands": {
+          "n": 3,
+          "mean": 0,
+          "median": 0,
+          "range": [
+            0,
+            0
+          ]
+        },
+        "native_planner_requests": {
+          "n": 3,
+          "mean": 0,
+          "median": 0,
+          "range": [
+            0,
+            0
+          ]
+        },
+        "workflow_path_references": {
+          "n": 3,
+          "mean": 0.666667,
+          "median": 1,
+          "range": [
+            0,
+            1
+          ]
+        },
+        "missing_workflow_path_observations": {
+          "n": 3,
+          "mean": 0,
+          "median": 0,
+          "range": [
+            0,
+            0
+          ]
+        },
+        "test_fail_write_pass": {
+          "n": 3,
+          "mean": 1,
+          "median": 1,
+          "range": [
+            1,
+            1
+          ]
+        },
+        "production_read_commands": {
+          "n": 3,
+          "mean": 2.666667,
+          "median": 2,
+          "range": [
+            2,
+            4
+          ]
+        },
+        "test_read_commands": {
+          "n": 3,
+          "mean": 1.333333,
+          "median": 1,
+          "range": [
+            1,
+            2
+          ]
+        },
+        "other_file_read_commands": {
+          "n": 3,
+          "mean": 1.333333,
+          "median": 1,
+          "range": [
+            1,
+            2
+          ]
+        },
+        "rule_read_commands": {
+          "n": 3,
+          "mean": 0.666667,
+          "median": 1,
+          "range": [
+            0,
+            1
+          ]
+        },
+        "observed_test_changes": {
+          "n": 3,
+          "mean": 1.666667,
+          "median": 2,
+          "range": [
+            1,
+            2
+          ]
+        },
+        "plan_or_handoff_path_commands": {
+          "n": 3,
+          "mean": 0,
+          "median": 0,
+          "range": [
+            0,
+            0
+          ]
+        },
+        "new_documents": {
+          "n": 3,
+          "mean": 0,
+          "median": 0,
+          "range": [
+            0,
+            0
+          ]
+        },
+        "scope_broader": {
+          "n": 3,
+          "mean": 0.333333,
+          "median": 0,
+          "range": [
+            0,
+            1
+          ]
+        }
+      },
+      "B": {
+        "full": {
+          "n": 3,
+          "mean": 1,
+          "median": 1,
+          "range": [
+            1,
+            1
+          ]
+        },
+        "business": {
+          "n": 3,
+          "mean": 1,
+          "median": 1,
+          "range": [
+            1,
+            1
+          ]
+        },
+        "seconds": {
+          "n": 3,
+          "mean": 116.288667,
+          "median": 116.475,
+          "range": [
+            113.336,
+            119.055
+          ]
+        },
+        "first_business_write_seconds": {
+          "n": 3,
+          "mean": 79.455333,
+          "median": 74.975,
+          "range": [
+            72.419,
+            90.972
+          ]
+        },
+        "input_tokens": {
+          "n": 3,
+          "mean": 285204,
+          "median": 301101,
+          "range": [
+            229289,
+            325222
+          ]
+        },
+        "cached_input_tokens": {
+          "n": 3,
+          "mean": 258474.666667,
+          "median": 274944,
+          "range": [
+            201472,
+            299008
+          ]
+        },
+        "output_tokens": {
+          "n": 3,
+          "mean": 5422,
+          "median": 5510,
+          "range": [
+            5154,
+            5602
+          ]
+        },
+        "credits": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "range": null
+        },
+        "observed_credits": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "range": null
+        },
+        "first_input_tokens": {
+          "n": 3,
+          "mean": 17250.333333,
+          "median": 17253,
+          "range": [
+            17245,
+            17253
+          ]
+        },
+        "peak_input_tokens": {
+          "n": 3,
+          "mean": 38586,
+          "median": 38165,
+          "range": [
+            37593,
+            40000
+          ]
+        },
+        "metered_calls": {
+          "n": 3,
+          "mean": 9.666667,
+          "median": 10,
+          "range": [
+            8,
+            11
+          ]
+        },
+        "qoder_metered_messages": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "range": null
+        },
+        "first_context_ratio": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "range": null
+        },
+        "terminal_context_ratio": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "range": null
+        },
+        "shell_observations": {
+          "n": 3,
+          "mean": 7,
+          "median": 7,
+          "range": [
+            6,
+            8
+          ]
+        },
+        "verification_commands": {
+          "n": 3,
+          "mean": 3,
+          "median": 3,
+          "range": [
+            2,
+            4
+          ]
+        },
+        "repeat_shell_commands": {
+          "n": 3,
+          "mean": 0,
+          "median": 0,
+          "range": [
+            0,
+            0
+          ]
+        },
+        "native_planner_requests": {
+          "n": 3,
+          "mean": 0,
+          "median": 0,
+          "range": [
+            0,
+            0
+          ]
+        },
+        "workflow_path_references": {
+          "n": 3,
+          "mean": 0.333333,
+          "median": 0,
+          "range": [
+            0,
+            1
+          ]
+        },
+        "missing_workflow_path_observations": {
+          "n": 3,
+          "mean": 0,
+          "median": 0,
+          "range": [
+            0,
+            0
+          ]
+        },
+        "test_fail_write_pass": {
+          "n": 3,
+          "mean": 1,
+          "median": 1,
+          "range": [
+            1,
+            1
+          ]
+        },
+        "production_read_commands": {
+          "n": 3,
+          "mean": 3,
+          "median": 3,
+          "range": [
+            2,
+            4
+          ]
+        },
+        "test_read_commands": {
+          "n": 3,
+          "mean": 1.666667,
+          "median": 2,
+          "range": [
+            1,
+            2
+          ]
+        },
+        "other_file_read_commands": {
+          "n": 3,
+          "mean": 1.333333,
+          "median": 1,
+          "range": [
+            1,
+            2
+          ]
+        },
+        "rule_read_commands": {
+          "n": 3,
+          "mean": 0.333333,
+          "median": 0,
+          "range": [
+            0,
+            1
+          ]
+        },
+        "observed_test_changes": {
+          "n": 3,
+          "mean": 1.666667,
+          "median": 2,
+          "range": [
+            1,
+            2
+          ]
+        },
+        "plan_or_handoff_path_commands": {
+          "n": 3,
+          "mean": 0,
+          "median": 0,
+          "range": [
+            0,
+            0
+          ]
+        },
+        "new_documents": {
+          "n": 3,
+          "mean": 0,
+          "median": 0,
+          "range": [
+            0,
+            0
+          ]
+        },
+        "scope_broader": {
+          "n": 3,
+          "mean": 0,
+          "median": 0,
+          "range": [
+            0,
+            0
+          ]
+        }
+      },
+      "C": {
+        "full": {
+          "n": 3,
+          "mean": 1,
+          "median": 1,
+          "range": [
+            1,
+            1
+          ]
+        },
+        "business": {
+          "n": 3,
+          "mean": 1,
+          "median": 1,
+          "range": [
+            1,
+            1
+          ]
+        },
+        "seconds": {
+          "n": 3,
+          "mean": 139.729333,
+          "median": 129.837,
+          "range": [
+            114.163,
+            175.188
+          ]
+        },
+        "first_business_write_seconds": {
+          "n": 3,
+          "mean": 78.592,
+          "median": 80.256,
+          "range": [
+            73.322,
+            82.198
+          ]
+        },
+        "input_tokens": {
+          "n": 3,
+          "mean": 408612.333333,
+          "median": 412772,
+          "range": [
+            323148,
+            489917
+          ]
+        },
+        "cached_input_tokens": {
+          "n": 3,
+          "mean": 370261.333333,
+          "median": 384384,
+          "range": [
+            274048,
+            452352
+          ]
+        },
+        "output_tokens": {
+          "n": 3,
+          "mean": 6598.666667,
+          "median": 5983,
+          "range": [
+            5204,
+            8609
+          ]
+        },
+        "credits": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "range": null
+        },
+        "observed_credits": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "range": null
+        },
+        "first_input_tokens": {
+          "n": 3,
+          "mean": 17247,
+          "median": 17249,
+          "range": [
+            17234,
+            17258
+          ]
+        },
+        "peak_input_tokens": {
+          "n": 3,
+          "mean": 43148.666667,
+          "median": 40095,
+          "range": [
+            37554,
+            51797
+          ]
+        },
+        "metered_calls": {
+          "n": 3,
+          "mean": 12.666667,
+          "median": 13,
+          "range": [
+            11,
+            14
+          ]
+        },
+        "qoder_metered_messages": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "range": null
+        },
+        "first_context_ratio": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "range": null
+        },
+        "terminal_context_ratio": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "range": null
+        },
+        "shell_observations": {
+          "n": 3,
+          "mean": 8.666667,
+          "median": 9,
+          "range": [
+            8,
+            9
+          ]
+        },
+        "verification_commands": {
+          "n": 3,
+          "mean": 4.333333,
+          "median": 4,
+          "range": [
+            4,
+            5
+          ]
+        },
+        "repeat_shell_commands": {
+          "n": 3,
+          "mean": 0.333333,
+          "median": 0,
+          "range": [
+            0,
+            1
+          ]
+        },
+        "native_planner_requests": {
+          "n": 3,
+          "mean": 0,
+          "median": 0,
+          "range": [
+            0,
+            0
+          ]
+        },
+        "workflow_path_references": {
+          "n": 3,
+          "mean": 0.333333,
+          "median": 0,
+          "range": [
+            0,
+            1
+          ]
+        },
+        "missing_workflow_path_observations": {
+          "n": 3,
+          "mean": 0,
+          "median": 0,
+          "range": [
+            0,
+            0
+          ]
+        },
+        "test_fail_write_pass": {
+          "n": 3,
+          "mean": 1,
+          "median": 1,
+          "range": [
+            1,
+            1
+          ]
+        },
+        "production_read_commands": {
+          "n": 3,
+          "mean": 3.333333,
+          "median": 3,
+          "range": [
+            3,
+            4
+          ]
+        },
+        "test_read_commands": {
+          "n": 3,
+          "mean": 2,
+          "median": 2,
+          "range": [
+            2,
+            2
+          ]
+        },
+        "other_file_read_commands": {
+          "n": 3,
+          "mean": 1.333333,
+          "median": 1,
+          "range": [
+            1,
+            2
+          ]
+        },
+        "rule_read_commands": {
+          "n": 3,
+          "mean": 0.333333,
+          "median": 0,
+          "range": [
+            0,
+            1
+          ]
+        },
+        "observed_test_changes": {
+          "n": 3,
+          "mean": 1.666667,
+          "median": 2,
+          "range": [
+            1,
+            2
+          ]
+        },
+        "plan_or_handoff_path_commands": {
+          "n": 3,
+          "mean": 0,
+          "median": 0,
+          "range": [
+            0,
+            0
+          ]
+        },
+        "new_documents": {
+          "n": 3,
+          "mean": 0,
+          "median": 0,
+          "range": [
+            0,
+            0
+          ]
+        },
+        "scope_broader": {
+          "n": 3,
+          "mean": 0.333333,
+          "median": 0,
+          "range": [
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "differences": {
+      "B minus A": {
+        "full": {
+          "block_differences": [
+            0,
+            0,
+            0
+          ],
+          "paired_mean": 0
+        },
+        "business": {
+          "block_differences": [
+            0,
+            0,
+            0
+          ],
+          "paired_mean": 0
+        },
+        "seconds": {
+          "block_differences": [
+            -1.228,
+            -62.03,
+            8.732
+          ],
+          "paired_mean": -18.175333
+        },
+        "first_business_write_seconds": {
+          "block_differences": [
+            14.281,
+            -21.292,
+            17.252
+          ],
+          "paired_mean": 3.413667
+        },
+        "input_tokens": {
+          "block_differences": [
+            2377,
+            -56386,
+            102943
+          ],
+          "paired_mean": 16311.333333
+        },
+        "cached_input_tokens": {
+          "block_differences": [
+            -6656,
+            -58752,
+            110592
+          ],
+          "paired_mean": 15061.333333
+        },
+        "output_tokens": {
+          "block_differences": [
+            5,
+            -3262,
+            377
+          ],
+          "paired_mean": -960
+        },
+        "credits": {
+          "block_differences": [
+            null,
+            null,
+            null
+          ],
+          "paired_mean": null
+        },
+        "observed_credits": {
+          "block_differences": [
+            null,
+            null,
+            null
+          ],
+          "paired_mean": null
+        },
+        "first_input_tokens": {
+          "block_differences": [
+            7169,
+            7145,
+            7152
+          ],
+          "paired_mean": 7155.333333
+        },
+        "peak_input_tokens": {
+          "block_differences": [
+            9417,
+            69,
+            8210
+          ],
+          "paired_mean": 5898.666667
+        },
+        "metered_calls": {
+          "block_differences": [
+            -2,
+            -4,
+            1
+          ],
+          "paired_mean": -1.666667
+        },
+        "qoder_metered_messages": {
+          "block_differences": [
+            null,
+            null,
+            null
+          ],
+          "paired_mean": null
+        },
+        "first_context_ratio": {
+          "block_differences": [
+            null,
+            null,
+            null
+          ],
+          "paired_mean": null
+        },
+        "terminal_context_ratio": {
+          "block_differences": [
+            null,
+            null,
+            null
+          ],
+          "paired_mean": null
+        },
+        "shell_observations": {
+          "block_differences": [
+            -1,
+            -1,
+            2
+          ],
+          "paired_mean": 0
+        },
+        "verification_commands": {
+          "block_differences": [
+            -2,
+            0,
+            0
+          ],
+          "paired_mean": -0.666667
+        },
+        "repeat_shell_commands": {
+          "block_differences": [
+            0,
+            0,
+            0
+          ],
+          "paired_mean": 0
+        },
+        "native_planner_requests": {
+          "block_differences": [
+            0,
+            0,
+            0
+          ],
+          "paired_mean": 0
+        },
+        "workflow_path_references": {
+          "block_differences": [
+            1,
+            -1,
+            -1
+          ],
+          "paired_mean": -0.333333
+        },
+        "missing_workflow_path_observations": {
+          "block_differences": [
+            0,
+            0,
+            0
+          ],
+          "paired_mean": 0
+        },
+        "test_fail_write_pass": {
+          "block_differences": [
+            0,
+            0,
+            0
+          ],
+          "paired_mean": 0
+        },
+        "production_read_commands": {
+          "block_differences": [
+            2,
+            -2,
+            1
+          ],
+          "paired_mean": 0.333333
+        },
+        "test_read_commands": {
+          "block_differences": [
+            1,
+            -1,
+            1
+          ],
+          "paired_mean": 0.333333
+        },
+        "other_file_read_commands": {
+          "block_differences": [
+            1,
+            -1,
+            0
+          ],
+          "paired_mean": 0
+        },
+        "rule_read_commands": {
+          "block_differences": [
+            1,
+            -1,
+            -1
+          ],
+          "paired_mean": -0.333333
+        },
+        "observed_test_changes": {
+          "block_differences": [
+            -1,
+            1,
+            0
+          ],
+          "paired_mean": 0
+        },
+        "plan_or_handoff_path_commands": {
+          "block_differences": [
+            0,
+            0,
+            0
+          ],
+          "paired_mean": 0
+        },
+        "new_documents": {
+          "block_differences": [
+            0,
+            0,
+            0
+          ],
+          "paired_mean": 0
+        },
+        "scope_broader": {
+          "block_differences": [
+            0,
+            -1,
+            0
+          ],
+          "paired_mean": -0.333333
+        }
+      },
+      "C minus B": {
+        "full": {
+          "block_differences": [
+            0,
+            0,
+            0
+          ],
+          "paired_mean": 0
+        },
+        "business": {
+          "block_differences": [
+            0,
+            0,
+            0
+          ],
+          "paired_mean": 0
+        },
+        "seconds": {
+          "block_differences": [
+            58.713,
+            -4.892,
+            16.501
+          ],
+          "paired_mean": 23.440667
+        },
+        "first_business_write_seconds": {
+          "block_differences": [
+            -8.774,
+            7.837,
+            -1.653
+          ],
+          "paired_mean": -0.863333
+        },
+        "input_tokens": {
+          "block_differences": [
+            260628,
+            22047,
+            87550
+          ],
+          "paired_mean": 123408.333333
+        },
+        "cached_input_tokens": {
+          "block_differences": [
+            250880,
+            -896,
+            85376
+          ],
+          "paired_mean": 111786.666667
+        },
+        "output_tokens": {
+          "block_differences": [
+            3099,
+            -398,
+            829
+          ],
+          "paired_mean": 1176.666667
+        },
+        "credits": {
+          "block_differences": [
+            null,
+            null,
+            null
+          ],
+          "paired_mean": null
+        },
+        "observed_credits": {
+          "block_differences": [
+            null,
+            null,
+            null
+          ],
+          "paired_mean": null
+        },
+        "first_input_tokens": {
+          "block_differences": [
+            -4,
+            -11,
+            5
+          ],
+          "paired_mean": -3.333333
+        },
+        "peak_input_tokens": {
+          "block_differences": [
+            11797,
+            -611,
+            2502
+          ],
+          "paired_mean": 4562.666667
+        },
+        "metered_calls": {
+          "block_differences": [
+            6,
+            1,
+            2
+          ],
+          "paired_mean": 3
+        },
+        "qoder_metered_messages": {
+          "block_differences": [
+            null,
+            null,
+            null
+          ],
+          "paired_mean": null
+        },
+        "first_context_ratio": {
+          "block_differences": [
+            null,
+            null,
+            null
+          ],
+          "paired_mean": null
+        },
+        "terminal_context_ratio": {
+          "block_differences": [
+            null,
+            null,
+            null
+          ],
+          "paired_mean": null
+        },
+        "shell_observations": {
+          "block_differences": [
+            3,
+            1,
+            1
+          ],
+          "paired_mean": 1.666667
+        },
+        "verification_commands": {
+          "block_differences": [
+            2,
+            0,
+            2
+          ],
+          "paired_mean": 1.333333
+        },
+        "repeat_shell_commands": {
+          "block_differences": [
+            1,
+            0,
+            0
+          ],
+          "paired_mean": 0.333333
+        },
+        "native_planner_requests": {
+          "block_differences": [
+            0,
+            0,
+            0
+          ],
+          "paired_mean": 0
+        },
+        "workflow_path_references": {
+          "block_differences": [
+            -1,
+            0,
+            1
+          ],
+          "paired_mean": 0
+        },
+        "missing_workflow_path_observations": {
+          "block_differences": [
+            0,
+            0,
+            0
+          ],
+          "paired_mean": 0
+        },
+        "test_fail_write_pass": {
+          "block_differences": [
+            0,
+            0,
+            0
+          ],
+          "paired_mean": 0
+        },
+        "production_read_commands": {
+          "block_differences": [
+            0,
+            1,
+            0
+          ],
+          "paired_mean": 0.333333
+        },
+        "test_read_commands": {
+          "block_differences": [
+            0,
+            1,
+            0
+          ],
+          "paired_mean": 0.333333
+        },
+        "other_file_read_commands": {
+          "block_differences": [
+            0,
+            0,
+            0
+          ],
+          "paired_mean": 0
+        },
+        "rule_read_commands": {
+          "block_differences": [
+            -1,
+            0,
+            1
+          ],
+          "paired_mean": 0
+        },
+        "observed_test_changes": {
+          "block_differences": [
+            1,
+            -1,
+            0
+          ],
+          "paired_mean": 0
+        },
+        "plan_or_handoff_path_commands": {
+          "block_differences": [
+            0,
+            0,
+            0
+          ],
+          "paired_mean": 0
+        },
+        "new_documents": {
+          "block_differences": [
+            0,
+            0,
+            0
+          ],
+          "paired_mean": 0
+        },
+        "scope_broader": {
+          "block_differences": [
+            1,
+            0,
+            0
+          ],
+          "paired_mean": 0.333333
+        }
+      },
+      "C minus A": {
+        "full": {
+          "block_differences": [
+            0,
+            0,
+            0
+          ],
+          "paired_mean": 0
+        },
+        "business": {
+          "block_differences": [
+            0,
+            0,
+            0
+          ],
+          "paired_mean": 0
+        },
+        "seconds": {
+          "block_differences": [
+            57.485,
+            -66.922,
+            25.233
+          ],
+          "paired_mean": 5.265333
+        },
+        "first_business_write_seconds": {
+          "block_differences": [
+            5.507,
+            -13.455,
+            15.599
+          ],
+          "paired_mean": 2.550333
+        },
+        "input_tokens": {
+          "block_differences": [
+            263005,
+            -34339,
+            190493
+          ],
+          "paired_mean": 139719.666667
+        },
+        "cached_input_tokens": {
+          "block_differences": [
+            244224,
+            -59648,
+            195968
+          ],
+          "paired_mean": 126848
+        },
+        "output_tokens": {
+          "block_differences": [
+            3104,
+            -3660,
+            1206
+          ],
+          "paired_mean": 216.666667
+        },
+        "credits": {
+          "block_differences": [
+            null,
+            null,
+            null
+          ],
+          "paired_mean": null
+        },
+        "observed_credits": {
+          "block_differences": [
+            null,
+            null,
+            null
+          ],
+          "paired_mean": null
+        },
+        "first_input_tokens": {
+          "block_differences": [
+            7165,
+            7134,
+            7157
+          ],
+          "paired_mean": 7152
+        },
+        "peak_input_tokens": {
+          "block_differences": [
+            21214,
+            -542,
+            10712
+          ],
+          "paired_mean": 10461.333333
+        },
+        "metered_calls": {
+          "block_differences": [
+            4,
+            -3,
+            3
+          ],
+          "paired_mean": 1.333333
+        },
+        "qoder_metered_messages": {
+          "block_differences": [
+            null,
+            null,
+            null
+          ],
+          "paired_mean": null
+        },
+        "first_context_ratio": {
+          "block_differences": [
+            null,
+            null,
+            null
+          ],
+          "paired_mean": null
+        },
+        "terminal_context_ratio": {
+          "block_differences": [
+            null,
+            null,
+            null
+          ],
+          "paired_mean": null
+        },
+        "shell_observations": {
+          "block_differences": [
+            2,
+            0,
+            3
+          ],
+          "paired_mean": 1.666667
+        },
+        "verification_commands": {
+          "block_differences": [
+            0,
+            0,
+            2
+          ],
+          "paired_mean": 0.666667
+        },
+        "repeat_shell_commands": {
+          "block_differences": [
+            1,
+            0,
+            0
+          ],
+          "paired_mean": 0.333333
+        },
+        "native_planner_requests": {
+          "block_differences": [
+            0,
+            0,
+            0
+          ],
+          "paired_mean": 0
+        },
+        "workflow_path_references": {
+          "block_differences": [
+            0,
+            -1,
+            0
+          ],
+          "paired_mean": -0.333333
+        },
+        "missing_workflow_path_observations": {
+          "block_differences": [
+            0,
+            0,
+            0
+          ],
+          "paired_mean": 0
+        },
+        "test_fail_write_pass": {
+          "block_differences": [
+            0,
+            0,
+            0
+          ],
+          "paired_mean": 0
+        },
+        "production_read_commands": {
+          "block_differences": [
+            2,
+            -1,
+            1
+          ],
+          "paired_mean": 0.666667
+        },
+        "test_read_commands": {
+          "block_differences": [
+            1,
+            0,
+            1
+          ],
+          "paired_mean": 0.666667
+        },
+        "other_file_read_commands": {
+          "block_differences": [
+            1,
+            -1,
+            0
+          ],
+          "paired_mean": 0
+        },
+        "rule_read_commands": {
+          "block_differences": [
+            0,
+            -1,
+            0
+          ],
+          "paired_mean": -0.333333
+        },
+        "observed_test_changes": {
+          "block_differences": [
+            0,
+            0,
+            0
+          ],
+          "paired_mean": 0
+        },
+        "plan_or_handoff_path_commands": {
+          "block_differences": [
+            0,
+            0,
+            0
+          ],
+          "paired_mean": 0
+        },
+        "new_documents": {
+          "block_differences": [
+            0,
+            0,
+            0
+          ],
+          "paired_mean": 0
+        },
+        "scope_broader": {
+          "block_differences": [
+            1,
+            -1,
+            0
+          ],
+          "paired_mean": 0
+        }
+      }
+    }
+  },
+  "Qoder CN": {
+    "arms": {
+      "A": {
+        "full": {
+          "n": 3,
+          "mean": 1,
+          "median": 1,
+          "range": [
+            1,
+            1
+          ]
+        },
+        "business": {
+          "n": 3,
+          "mean": 1,
+          "median": 1,
+          "range": [
+            1,
+            1
+          ]
+        },
+        "seconds": {
+          "n": 3,
+          "mean": 209.358667,
+          "median": 200.901,
+          "range": [
+            150.905,
+            276.27
+          ]
+        },
+        "first_business_write_seconds": {
+          "n": 3,
+          "mean": 96.836333,
+          "median": 86.784,
+          "range": [
+            74.578,
+            129.147
+          ]
+        },
+        "input_tokens": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "range": null
+        },
+        "cached_input_tokens": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "range": null
+        },
+        "output_tokens": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "range": null
+        },
+        "credits": {
+          "n": 3,
+          "mean": 1.867349,
+          "median": 1.952213,
+          "range": [
+            1.3444415423999998,
+            2.3053912155999994
+          ]
+        },
+        "observed_credits": {
+          "n": 3,
+          "mean": 1.867349,
+          "median": 1.952213,
+          "range": [
+            1.3444415423999998,
+            2.3053912155999994
+          ]
+        },
+        "first_input_tokens": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "range": null
+        },
+        "peak_input_tokens": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "range": null
+        },
+        "metered_calls": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "range": null
+        },
+        "qoder_metered_messages": {
+          "n": 3,
+          "mean": 27.333333,
+          "median": 28,
+          "range": [
+            20,
+            34
+          ]
+        },
+        "first_context_ratio": {
+          "n": 3,
+          "mean": 0.021358,
+          "median": 0.021355,
+          "range": [
+            0.02135,
+            0.02137
+          ]
+        },
+        "terminal_context_ratio": {
+          "n": 3,
+          "mean": 0.240607,
+          "median": 0.255455,
+          "range": [
+            0.19601,
+            0.270355
+          ]
+        },
+        "shell_observations": {
+          "n": 3,
+          "mean": 24.666667,
+          "median": 26,
+          "range": [
+            17,
+            31
+          ]
+        },
+        "verification_commands": {
+          "n": 3,
+          "mean": 8,
+          "median": 8,
+          "range": [
+            6,
+            10
+          ]
+        },
+        "repeat_shell_commands": {
+          "n": 3,
+          "mean": 0,
+          "median": 0,
+          "range": [
+            0,
+            0
+          ]
+        },
+        "native_planner_requests": {
+          "n": 3,
+          "mean": 0,
+          "median": 0,
+          "range": [
+            0,
+            0
+          ]
+        },
+        "workflow_path_references": {
+          "n": 3,
+          "mean": 0,
+          "median": 0,
+          "range": [
+            0,
+            0
+          ]
+        },
+        "missing_workflow_path_observations": {
+          "n": 3,
+          "mean": 0,
+          "median": 0,
+          "range": [
+            0,
+            0
+          ]
+        },
+        "test_fail_write_pass": {
+          "n": 3,
+          "mean": 0.666667,
+          "median": 1,
+          "range": [
+            0,
+            1
+          ]
+        },
+        "production_read_commands": {
+          "n": 3,
+          "mean": 7,
+          "median": 7,
+          "range": [
+            5,
+            9
+          ]
+        },
+        "test_read_commands": {
+          "n": 3,
+          "mean": 6,
+          "median": 6,
+          "range": [
+            3,
+            9
+          ]
+        },
+        "other_file_read_commands": {
+          "n": 3,
+          "mean": 1,
+          "median": 1,
+          "range": [
+            1,
+            1
+          ]
+        },
+        "rule_read_commands": {
+          "n": 3,
+          "mean": 0,
+          "median": 0,
+          "range": [
+            0,
+            0
+          ]
+        },
+        "observed_test_changes": {
+          "n": 3,
+          "mean": 4.666667,
+          "median": 5,
+          "range": [
+            3,
+            6
+          ]
+        },
+        "plan_or_handoff_path_commands": {
+          "n": 3,
+          "mean": 0,
+          "median": 0,
+          "range": [
+            0,
+            0
+          ]
+        },
+        "new_documents": {
+          "n": 3,
+          "mean": 0,
+          "median": 0,
+          "range": [
+            0,
+            0
+          ]
+        },
+        "scope_broader": {
+          "n": 3,
+          "mean": 0.333333,
+          "median": 0,
+          "range": [
+            0,
+            1
+          ]
+        }
+      },
+      "B": {
+        "full": {
+          "n": 3,
+          "mean": 1,
+          "median": 1,
+          "range": [
+            1,
+            1
+          ]
+        },
+        "business": {
+          "n": 3,
+          "mean": 1,
+          "median": 1,
+          "range": [
+            1,
+            1
+          ]
+        },
+        "seconds": {
+          "n": 3,
+          "mean": 95.33,
+          "median": 105.172,
+          "range": [
+            59.022,
+            121.796
+          ]
+        },
+        "first_business_write_seconds": {
+          "n": 3,
+          "mean": 49.891333,
+          "median": 46.027,
+          "range": [
+            30.348,
+            73.299
+          ]
+        },
+        "input_tokens": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "range": null
+        },
+        "cached_input_tokens": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "range": null
+        },
+        "output_tokens": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "range": null
+        },
+        "credits": {
+          "n": 3,
+          "mean": 1.124473,
+          "median": 0.946511,
+          "range": [
+            0.5771502792000001,
+            1.8497585612
+          ]
+        },
+        "observed_credits": {
+          "n": 3,
+          "mean": 1.124473,
+          "median": 0.946511,
+          "range": [
+            0.5771502792000001,
+            1.8497585612
+          ]
+        },
+        "first_input_tokens": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "range": null
+        },
+        "peak_input_tokens": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "range": null
+        },
+        "metered_calls": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "range": null
+        },
+        "qoder_metered_messages": {
+          "n": 3,
+          "mean": 16.333333,
+          "median": 16,
+          "range": [
+            9,
+            24
+          ]
+        },
+        "first_context_ratio": {
+          "n": 3,
+          "mean": 0.052933,
+          "median": 0.052925,
+          "range": [
+            0.052915,
+            0.05296
+          ]
+        },
+        "terminal_context_ratio": {
+          "n": 3,
+          "mean": 0.19143,
+          "median": 0.170255,
+          "range": [
+            0.13623,
+            0.267805
+          ]
+        },
+        "shell_observations": {
+          "n": 3,
+          "mean": 15,
+          "median": 15,
+          "range": [
+            8,
+            22
+          ]
+        },
+        "verification_commands": {
+          "n": 3,
+          "mean": 6,
+          "median": 6,
+          "range": [
+            1,
+            11
+          ]
+        },
+        "repeat_shell_commands": {
+          "n": 3,
+          "mean": 0,
+          "median": 0,
+          "range": [
+            0,
+            0
+          ]
+        },
+        "native_planner_requests": {
+          "n": 3,
+          "mean": 0,
+          "median": 0,
+          "range": [
+            0,
+            0
+          ]
+        },
+        "workflow_path_references": {
+          "n": 3,
+          "mean": 0,
+          "median": 0,
+          "range": [
+            0,
+            0
+          ]
+        },
+        "missing_workflow_path_observations": {
+          "n": 3,
+          "mean": 0,
+          "median": 0,
+          "range": [
+            0,
+            0
+          ]
+        },
+        "test_fail_write_pass": {
+          "n": 3,
+          "mean": 0.666667,
+          "median": 1,
+          "range": [
+            0,
+            1
+          ]
+        },
+        "production_read_commands": {
+          "n": 3,
+          "mean": 3.666667,
+          "median": 4,
+          "range": [
+            3,
+            4
+          ]
+        },
+        "test_read_commands": {
+          "n": 3,
+          "mean": 2,
+          "median": 2,
+          "range": [
+            1,
+            3
+          ]
+        },
+        "other_file_read_commands": {
+          "n": 3,
+          "mean": 1,
+          "median": 1,
+          "range": [
+            1,
+            1
+          ]
+        },
+        "rule_read_commands": {
+          "n": 3,
+          "mean": 0,
+          "median": 0,
+          "range": [
+            0,
+            0
+          ]
+        },
+        "observed_test_changes": {
+          "n": 3,
+          "mean": 3.333333,
+          "median": 3,
+          "range": [
+            1,
+            6
+          ]
+        },
+        "plan_or_handoff_path_commands": {
+          "n": 3,
+          "mean": 0,
+          "median": 0,
+          "range": [
+            0,
+            0
+          ]
+        },
+        "new_documents": {
+          "n": 3,
+          "mean": 0,
+          "median": 0,
+          "range": [
+            0,
+            0
+          ]
+        },
+        "scope_broader": {
+          "n": 3,
+          "mean": 0.333333,
+          "median": 0,
+          "range": [
+            0,
+            1
+          ]
+        }
+      },
+      "C": {
+        "full": {
+          "n": 3,
+          "mean": 0.666667,
+          "median": 1,
+          "range": [
+            0,
+            1
+          ]
+        },
+        "business": {
+          "n": 3,
+          "mean": 1,
+          "median": 1,
+          "range": [
+            1,
+            1
+          ]
+        },
+        "seconds": {
+          "n": 3,
+          "mean": 230.941,
+          "median": 157.604,
+          "range": [
+            115.161,
+            420.058
+          ]
+        },
+        "first_business_write_seconds": {
+          "n": 3,
+          "mean": 116.171333,
+          "median": 96.734,
+          "range": [
+            69.097,
+            182.683
+          ]
+        },
+        "input_tokens": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "range": null
+        },
+        "cached_input_tokens": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "range": null
+        },
+        "output_tokens": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "range": null
+        },
+        "credits": {
+          "n": 2,
+          "mean": 1.821307,
+          "median": 1.821307,
+          "range": [
+            1.6035000784,
+            2.0391138460000002
+          ]
+        },
+        "observed_credits": {
+          "n": 3,
+          "mean": 1.781484,
+          "median": 1.701837,
+          "range": [
+            1.6035000784,
+            2.0391138460000002
+          ]
+        },
+        "first_input_tokens": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "range": null
+        },
+        "peak_input_tokens": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "range": null
+        },
+        "metered_calls": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "range": null
+        },
+        "qoder_metered_messages": {
+          "n": 3,
+          "mean": 19.666667,
+          "median": 19,
+          "range": [
+            19,
+            21
+          ]
+        },
+        "first_context_ratio": {
+          "n": 3,
+          "mean": 0.051893,
+          "median": 0.0519,
+          "range": [
+            0.051875,
+            0.051905
+          ]
+        },
+        "terminal_context_ratio": {
+          "n": 2,
+          "mean": 0.269078,
+          "median": 0.269078,
+          "range": [
+            0.24636,
+            0.291795
+          ]
+        },
+        "shell_observations": {
+          "n": 3,
+          "mean": 19,
+          "median": 18,
+          "range": [
+            18,
+            21
+          ]
+        },
+        "verification_commands": {
+          "n": 3,
+          "mean": 6.666667,
+          "median": 7,
+          "range": [
+            5,
+            8
+          ]
+        },
+        "repeat_shell_commands": {
+          "n": 3,
+          "mean": 0,
+          "median": 0,
+          "range": [
+            0,
+            0
+          ]
+        },
+        "native_planner_requests": {
+          "n": 3,
+          "mean": 0,
+          "median": 0,
+          "range": [
+            0,
+            0
+          ]
+        },
+        "workflow_path_references": {
+          "n": 3,
+          "mean": 0,
+          "median": 0,
+          "range": [
+            0,
+            0
+          ]
+        },
+        "missing_workflow_path_observations": {
+          "n": 3,
+          "mean": 0,
+          "median": 0,
+          "range": [
+            0,
+            0
+          ]
+        },
+        "test_fail_write_pass": {
+          "n": 3,
+          "mean": 0.666667,
+          "median": 1,
+          "range": [
+            0,
+            1
+          ]
+        },
+        "production_read_commands": {
+          "n": 3,
+          "mean": 6.666667,
+          "median": 6,
+          "range": [
+            5,
+            9
+          ]
+        },
+        "test_read_commands": {
+          "n": 3,
+          "mean": 3.333333,
+          "median": 2,
+          "range": [
+            2,
+            6
+          ]
+        },
+        "other_file_read_commands": {
+          "n": 3,
+          "mean": 1,
+          "median": 1,
+          "range": [
+            1,
+            1
+          ]
+        },
+        "rule_read_commands": {
+          "n": 3,
+          "mean": 0,
+          "median": 0,
+          "range": [
+            0,
+            0
+          ]
+        },
+        "observed_test_changes": {
+          "n": 3,
+          "mean": 1.333333,
+          "median": 1,
+          "range": [
+            1,
+            2
+          ]
+        },
+        "plan_or_handoff_path_commands": {
+          "n": 3,
+          "mean": 0,
+          "median": 0,
+          "range": [
+            0,
+            0
+          ]
+        },
+        "new_documents": {
+          "n": 3,
+          "mean": 0,
+          "median": 0,
+          "range": [
+            0,
+            0
+          ]
+        },
+        "scope_broader": {
+          "n": 3,
+          "mean": 0.666667,
+          "median": 1,
+          "range": [
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "differences": {
+      "B minus A": {
+        "full": {
+          "block_differences": [
+            0,
+            0,
+            0
+          ],
+          "paired_mean": 0
+        },
+        "business": {
+          "block_differences": [
+            0,
+            0,
+            0
+          ],
+          "paired_mean": 0
+        },
+        "seconds": {
+          "block_differences": [
+            -171.098,
+            -79.105,
+            -91.883
+          ],
+          "paired_mean": -114.028667
+        },
+        "first_business_write_seconds": {
+          "block_differences": [
+            -55.848,
+            -40.757,
+            -44.23
+          ],
+          "paired_mean": -46.945
+        },
+        "input_tokens": {
+          "block_differences": [
+            null,
+            null,
+            null
+          ],
+          "paired_mean": null
+        },
+        "cached_input_tokens": {
+          "block_differences": [
+            null,
+            null,
+            null
+          ],
+          "paired_mean": null
+        },
+        "output_tokens": {
+          "block_differences": [
+            null,
+            null,
+            null
+          ],
+          "paired_mean": null
+        },
+        "credits": {
+          "block_differences": [
+            -1.375063,
+            0.505317,
+            -1.35888
+          ],
+          "paired_mean": -0.742875
+        },
+        "observed_credits": {
+          "block_differences": [
+            -1.375063,
+            0.505317,
+            -1.35888
+          ],
+          "paired_mean": -0.742875
+        },
+        "first_input_tokens": {
+          "block_differences": [
+            null,
+            null,
+            null
+          ],
+          "paired_mean": null
+        },
+        "peak_input_tokens": {
+          "block_differences": [
+            null,
+            null,
+            null
+          ],
+          "paired_mean": null
+        },
+        "metered_calls": {
+          "block_differences": [
+            null,
+            null,
+            null
+          ],
+          "paired_mean": null
+        },
+        "qoder_metered_messages": {
+          "block_differences": [
+            -19,
+            4,
+            -18
+          ],
+          "paired_mean": -11
+        },
+        "first_context_ratio": {
+          "block_differences": [
+            0.031575,
+            0.03156,
+            0.03159
+          ],
+          "paired_mean": 0.031575
+        },
+        "terminal_context_ratio": {
+          "block_differences": [
+            -0.119225,
+            0.071795,
+            -0.1001
+          ],
+          "paired_mean": -0.049177
+        },
+        "shell_observations": {
+          "block_differences": [
+            -18,
+            5,
+            -16
+          ],
+          "paired_mean": -9.666667
+        },
+        "verification_commands": {
+          "block_differences": [
+            -9,
+            5,
+            -2
+          ],
+          "paired_mean": -2
+        },
+        "repeat_shell_commands": {
+          "block_differences": [
+            0,
+            0,
+            0
+          ],
+          "paired_mean": 0
+        },
+        "native_planner_requests": {
+          "block_differences": [
+            0,
+            0,
+            0
+          ],
+          "paired_mean": 0
+        },
+        "workflow_path_references": {
+          "block_differences": [
+            0,
+            0,
+            0
+          ],
+          "paired_mean": 0
+        },
+        "missing_workflow_path_observations": {
+          "block_differences": [
+            0,
+            0,
+            0
+          ],
+          "paired_mean": 0
+        },
+        "test_fail_write_pass": {
+          "block_differences": [
+            -1,
+            1,
+            0
+          ],
+          "paired_mean": 0
+        },
+        "production_read_commands": {
+          "block_differences": [
+            -1,
+            -4,
+            -5
+          ],
+          "paired_mean": -3.333333
+        },
+        "test_read_commands": {
+          "block_differences": [
+            -5,
+            0,
+            -7
+          ],
+          "paired_mean": -4
+        },
+        "other_file_read_commands": {
+          "block_differences": [
+            0,
+            0,
+            0
+          ],
+          "paired_mean": 0
+        },
+        "rule_read_commands": {
+          "block_differences": [
+            0,
+            0,
+            0
+          ],
+          "paired_mean": 0
+        },
+        "observed_test_changes": {
+          "block_differences": [
+            -5,
+            3,
+            -2
+          ],
+          "paired_mean": -1.333333
+        },
+        "plan_or_handoff_path_commands": {
+          "block_differences": [
+            0,
+            0,
+            0
+          ],
+          "paired_mean": 0
+        },
+        "new_documents": {
+          "block_differences": [
+            0,
+            0,
+            0
+          ],
+          "paired_mean": 0
+        },
+        "scope_broader": {
+          "block_differences": [
+            0,
+            1,
+            -1
+          ],
+          "paired_mean": 0
+        }
+      },
+      "C minus B": {
+        "full": {
+          "block_differences": [
+            0,
+            0,
+            -1
+          ],
+          "paired_mean": -0.333333
+        },
+        "business": {
+          "block_differences": [
+            0,
+            0,
+            0
+          ],
+          "paired_mean": 0
+        },
+        "seconds": {
+          "block_differences": [
+            52.432,
+            -6.635,
+            361.036
+          ],
+          "paired_mean": 135.611
+        },
+        "first_business_write_seconds": {
+          "block_differences": [
+            23.435,
+            23.07,
+            152.335
+          ],
+          "paired_mean": 66.28
+        },
+        "input_tokens": {
+          "block_differences": [
+            null,
+            null,
+            null
+          ],
+          "paired_mean": null
+        },
+        "cached_input_tokens": {
+          "block_differences": [
+            null,
+            null,
+            null
+          ],
+          "paired_mean": null
+        },
+        "output_tokens": {
+          "block_differences": [
+            null,
+            null,
+            null
+          ],
+          "paired_mean": null
+        },
+        "credits": {
+          "block_differences": [
+            1.461964,
+            -0.246258,
+            null
+          ],
+          "paired_mean": 0.607853
+        },
+        "observed_credits": {
+          "block_differences": [
+            1.461964,
+            -0.246258,
+            0.755326
+          ],
+          "paired_mean": 0.657011
+        },
+        "first_input_tokens": {
+          "block_differences": [
+            null,
+            null,
+            null
+          ],
+          "paired_mean": null
+        },
+        "peak_input_tokens": {
+          "block_differences": [
+            null,
+            null,
+            null
+          ],
+          "paired_mean": null
+        },
+        "metered_calls": {
+          "block_differences": [
+            null,
+            null,
+            null
+          ],
+          "paired_mean": null
+        },
+        "qoder_metered_messages": {
+          "block_differences": [
+            12,
+            -5,
+            3
+          ],
+          "paired_mean": 3.333333
+        },
+        "first_context_ratio": {
+          "block_differences": [
+            -0.001025,
+            -0.00104,
+            -0.001055
+          ],
+          "paired_mean": -0.00104
+        },
+        "terminal_context_ratio": {
+          "block_differences": [
+            0.155565,
+            -0.021445,
+            null
+          ],
+          "paired_mean": 0.06706
+        },
+        "shell_observations": {
+          "block_differences": [
+            13,
+            -4,
+            3
+          ],
+          "paired_mean": 4
+        },
+        "verification_commands": {
+          "block_differences": [
+            6,
+            -3,
+            -1
+          ],
+          "paired_mean": 0.666667
+        },
+        "repeat_shell_commands": {
+          "block_differences": [
+            0,
+            0,
+            0
+          ],
+          "paired_mean": 0
+        },
+        "native_planner_requests": {
+          "block_differences": [
+            0,
+            0,
+            0
+          ],
+          "paired_mean": 0
+        },
+        "workflow_path_references": {
+          "block_differences": [
+            0,
+            0,
+            0
+          ],
+          "paired_mean": 0
+        },
+        "missing_workflow_path_observations": {
+          "block_differences": [
+            0,
+            0,
+            0
+          ],
+          "paired_mean": 0
+        },
+        "test_fail_write_pass": {
+          "block_differences": [
+            1,
+            0,
+            -1
+          ],
+          "paired_mean": 0
+        },
+        "production_read_commands": {
+          "block_differences": [
+            5,
+            2,
+            2
+          ],
+          "paired_mean": 3
+        },
+        "test_read_commands": {
+          "block_differences": [
+            5,
+            -1,
+            0
+          ],
+          "paired_mean": 1.333333
+        },
+        "other_file_read_commands": {
+          "block_differences": [
+            0,
+            0,
+            0
+          ],
+          "paired_mean": 0
+        },
+        "rule_read_commands": {
+          "block_differences": [
+            0,
+            0,
+            0
+          ],
+          "paired_mean": 0
+        },
+        "observed_test_changes": {
+          "block_differences": [
+            0,
+            -4,
+            -2
+          ],
+          "paired_mean": -2
+        },
+        "plan_or_handoff_path_commands": {
+          "block_differences": [
+            0,
+            0,
+            0
+          ],
+          "paired_mean": 0
+        },
+        "new_documents": {
+          "block_differences": [
+            0,
+            0,
+            0
+          ],
+          "paired_mean": 0
+        },
+        "scope_broader": {
+          "block_differences": [
+            1,
+            0,
+            0
+          ],
+          "paired_mean": 0.333333
+        }
+      },
+      "C minus A": {
+        "full": {
+          "block_differences": [
+            0,
+            0,
+            -1
+          ],
+          "paired_mean": -0.333333
+        },
+        "business": {
+          "block_differences": [
+            0,
+            0,
+            0
+          ],
+          "paired_mean": 0
+        },
+        "seconds": {
+          "block_differences": [
+            -118.666,
+            -85.74,
+            269.153
+          ],
+          "paired_mean": 21.582333
+        },
+        "first_business_write_seconds": {
+          "block_differences": [
+            -32.413,
+            -17.687,
+            108.105
+          ],
+          "paired_mean": 19.335
+        },
+        "input_tokens": {
+          "block_differences": [
+            null,
+            null,
+            null
+          ],
+          "paired_mean": null
+        },
+        "cached_input_tokens": {
+          "block_differences": [
+            null,
+            null,
+            null
+          ],
+          "paired_mean": null
+        },
+        "output_tokens": {
+          "block_differences": [
+            null,
+            null,
+            null
+          ],
+          "paired_mean": null
+        },
+        "credits": {
+          "block_differences": [
+            0.086901,
+            0.259059,
+            null
+          ],
+          "paired_mean": 0.17298
+        },
+        "observed_credits": {
+          "block_differences": [
+            0.086901,
+            0.259059,
+            -0.603554
+          ],
+          "paired_mean": -0.085865
+        },
+        "first_input_tokens": {
+          "block_differences": [
+            null,
+            null,
+            null
+          ],
+          "paired_mean": null
+        },
+        "peak_input_tokens": {
+          "block_differences": [
+            null,
+            null,
+            null
+          ],
+          "paired_mean": null
+        },
+        "metered_calls": {
+          "block_differences": [
+            null,
+            null,
+            null
+          ],
+          "paired_mean": null
+        },
+        "qoder_metered_messages": {
+          "block_differences": [
+            -7,
+            -1,
+            -15
+          ],
+          "paired_mean": -7.666667
+        },
+        "first_context_ratio": {
+          "block_differences": [
+            0.03055,
+            0.03052,
+            0.030535
+          ],
+          "paired_mean": 0.030535
+        },
+        "terminal_context_ratio": {
+          "block_differences": [
+            0.03634,
+            0.05035,
+            null
+          ],
+          "paired_mean": 0.043345
+        },
+        "shell_observations": {
+          "block_differences": [
+            -5,
+            1,
+            -13
+          ],
+          "paired_mean": -5.666667
+        },
+        "verification_commands": {
+          "block_differences": [
+            -3,
+            2,
+            -3
+          ],
+          "paired_mean": -1.333333
+        },
+        "repeat_shell_commands": {
+          "block_differences": [
+            0,
+            0,
+            0
+          ],
+          "paired_mean": 0
+        },
+        "native_planner_requests": {
+          "block_differences": [
+            0,
+            0,
+            0
+          ],
+          "paired_mean": 0
+        },
+        "workflow_path_references": {
+          "block_differences": [
+            0,
+            0,
+            0
+          ],
+          "paired_mean": 0
+        },
+        "missing_workflow_path_observations": {
+          "block_differences": [
+            0,
+            0,
+            0
+          ],
+          "paired_mean": 0
+        },
+        "test_fail_write_pass": {
+          "block_differences": [
+            0,
+            1,
+            -1
+          ],
+          "paired_mean": 0
+        },
+        "production_read_commands": {
+          "block_differences": [
+            4,
+            -2,
+            -3
+          ],
+          "paired_mean": -0.333333
+        },
+        "test_read_commands": {
+          "block_differences": [
+            0,
+            -1,
+            -7
+          ],
+          "paired_mean": -2.666667
+        },
+        "other_file_read_commands": {
+          "block_differences": [
+            0,
+            0,
+            0
+          ],
+          "paired_mean": 0
+        },
+        "rule_read_commands": {
+          "block_differences": [
+            0,
+            0,
+            0
+          ],
+          "paired_mean": 0
+        },
+        "observed_test_changes": {
+          "block_differences": [
+            -5,
+            -1,
+            -4
+          ],
+          "paired_mean": -3.333333
+        },
+        "plan_or_handoff_path_commands": {
+          "block_differences": [
+            0,
+            0,
+            0
+          ],
+          "paired_mean": 0
+        },
+        "new_documents": {
+          "block_differences": [
+            0,
+            0,
+            0
+          ],
+          "paired_mean": 0
+        },
+        "scope_broader": {
+          "block_differences": [
+            1,
+            1,
+            -1
+          ],
+          "paired_mean": 0.333333
+        }
+      }
+    }
+  }
+}

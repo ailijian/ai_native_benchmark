@@ -1,0 +1,96 @@
+{
+  "Codex": {
+    "A": {
+      "planned": 3,
+      "started": 3,
+      "normal": 3,
+      "business": 3,
+      "complete": 3,
+      "seconds_median": 117.703,
+      "seconds_range": [
+        104.604,
+        181.085
+      ],
+      "resource_unit": "input_tokens",
+      "mean_resource": 268892.666667,
+      "output_tokens_total": 19146
+    },
+    "B": {
+      "planned": 3,
+      "started": 3,
+      "normal": 3,
+      "business": 3,
+      "complete": 3,
+      "seconds_median": 116.475,
+      "seconds_range": [
+        113.336,
+        119.055
+      ],
+      "resource_unit": "input_tokens",
+      "mean_resource": 285204,
+      "output_tokens_total": 16266
+    },
+    "C": {
+      "planned": 3,
+      "started": 3,
+      "normal": 3,
+      "business": 3,
+      "complete": 3,
+      "seconds_median": 129.837,
+      "seconds_range": [
+        114.163,
+        175.188
+      ],
+      "resource_unit": "input_tokens",
+      "mean_resource": 408612.333333,
+      "output_tokens_total": 19796
+    }
+  },
+  "Qoder CN": {
+    "A": {
+      "planned": 3,
+      "started": 3,
+      "normal": 3,
+      "business": 3,
+      "complete": 3,
+      "seconds_median": 200.901,
+      "seconds_range": [
+        150.905,
+        276.27
+      ],
+      "resource_unit": "credits",
+      "mean_resource": 1.867349,
+      "output_tokens_total": null
+    },
+    "B": {
+      "planned": 3,
+      "started": 3,
+      "normal": 3,
+      "business": 3,
+      "complete": 3,
+      "seconds_median": 105.172,
+      "seconds_range": [
+        59.022,
+        121.796
+      ],
+      "resource_unit": "credits",
+      "mean_resource": 1.124473,
+      "output_tokens_total": null
+    },
+    "C": {
+      "planned": 3,
+      "started": 3,
+      "normal": 2,
+      "business": 3,
+      "complete": 2,
+      "seconds_median": 157.604,
+      "seconds_range": [
+        115.161,
+        420.058
+      ],
+      "resource_unit": "credits",
+      "mean_resource": null,
+      "output_tokens_total": null
+    }
+  }
+}

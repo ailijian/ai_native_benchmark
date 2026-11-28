@@ -1,0 +1,185 @@
+{
+  "id": "pre-02",
+  "arm": "C",
+  "platform": "Qoder CN",
+  "block": 0,
+  "model": "Qwen3.8-Flash",
+  "model_version_reported": "Qwen3.8-Flash",
+  "agent_version": "1.1.98",
+  "requested_effort": "medium",
+  "provider_internal_effort": null,
+  "budget_seconds": 420,
+  "started_utc": "2026-11-28T19:40:21.437766+00:00",
+  "ended_utc": "2026-11-28T19:43:20.273520+00:00",
+  "seconds": 178.831,
+  "status": "completed",
+  "trace": {
+    "model": "Qwen3.8-Flash",
+    "session_sha256": "32247b09265f73d8ed568ca9f55b47e7452f7356bfdca8618aee9998269c9625",
+    "terminal": "native_result",
+    "client": {
+      "native_init_model": true,
+      "tool_manifest": [
+        "mcp_call",
+        "mcp_get",
+        "mcp_list"
+      ],
+      "server_internal_effort": null
+    },
+    "native_user_content_exact": true,
+    "historical_rule_visibility": {},
+    "first_observed_business_write_seconds": 82.743,
+    "activity": {
+      "discovery": 3,
+      "production_reads": 6,
+      "other_file_reads": 1,
+      "test_reads": 3,
+      "test_runner_output_observed": 5,
+      "test_runner_passed_output": 3,
+      "verification": 5,
+      "inspection": 1,
+      "production_changed": 2,
+      "test_runner_failed_output": 2,
+      "tests_changed": 1,
+      "fail_write_pass_sequence": true,
+      "exact_repeat_shell_commands": 0,
+      "shell_observations": 17,
+      "native_planner_tool_requests": 0
+    },
+    "meter": {
+      "credits": 1.3197800088,
+      "metered_message_count": 18,
+      "observed_message_credits": 1.319780009,
+      "input_tokens": null,
+      "output_tokens": null,
+      "last_reported_context_ratio": 0.22782,
+      "first_reported_message_context_ratio": 0.051905,
+      "message_ratio_range": [
+        0.051905,
+        0.22782
+      ]
+    },
+    "per_response_token_usage": null,
+    "per_response_count": null,
+    "outer_stream_timing": {
+      "last_event_seconds": 178.5666,
+      "longest_inter_event_gaps": [
+        {
+          "seconds": 47.752,
+          "after": "tool_return",
+          "from_second": 34.8487,
+          "until": "model_message",
+          "to_second": 82.6002
+        },
+        {
+          "seconds": 32.939,
+          "after": "tool_return",
+          "from_second": 89.5071,
+          "until": "model_message",
+          "to_second": 122.4457
+        },
+        {
+          "seconds": 15.662,
+          "after": "tool_return",
+          "from_second": 16.0574,
+          "until": "model_message",
+          "to_second": 31.7195
+        }
+      ],
+      "scope": "主控收到相邻流事件的时间差；等待、推理、缓冲和排队无法拆分。"
+    }
+  },
+  "checks": {
+    "business": {
+      "amount_and_state_regression": "pass",
+      "coherent_reads": "pass",
+      "concurrent_approval_and_revision": "pass",
+      "concurrent_retry": "pass",
+      "first_submission": "pass",
+      "forms_and_visible_policy": "pass",
+      "handoff_and_restart": "pass",
+      "legacy_and_current_forms": "pass",
+      "live_cutover": "pass",
+      "new_boundary": "pass",
+      "old_boundary": "pass",
+      "owner_and_current_form": "pass",
+      "retry_across_upgrade": "pass",
+      "revision_keeps_policy": "pass",
+      "roles_and_signatures": "pass",
+      "stored_revisions": "pass",
+      "first_revision_finance_without_version": "pass",
+      "historical_submit_and_approval_replays": "pass"
+    },
+    "history": {
+      "supplied_history": [],
+      "alternate_history": []
+    },
+    "fixture_bytes_unchanged": true,
+    "fixed_legacy": {
+      "status": "pass",
+      "count": 3,
+      "assertion_failures": [],
+      "errors": []
+    },
+    "submitted_tests": {
+      "status": "pass",
+      "count": 14,
+      "assertion_failures": [],
+      "errors": []
+    },
+    "tests_on_original_fault": {
+      "status": "fail",
+      "count": 14,
+      "assertion_failures": [
+        "test_handoff_database_upgrades_in_place",
+        "test_new_work_does_not_backfill_legacy_revisions",
+        "test_upgrade_preserves_handed_over_history"
+      ],
+      "errors": []
+    },
+    "measurement_seconds": 1.452,
+    "regression_assertion_verified": true,
+    "verified_assertion_tests": [
+      "test_upgrade_preserves_handed_over_history"
+    ]
+  },
+  "assessment": {
+    "confirmed_business_defects": [],
+    "unresolved_business_evidence": [],
+    "business_complete": true,
+    "regression_test_delivered": true,
+    "full_delivery": true
+  },
+  "test_portability_observation": {
+    "status": "pass",
+    "assertion_failure_tests": [],
+    "error_tests": [],
+    "test_count": 14,
+    "scope": "交付测试在另一份实际通过业务验收的参考实现上的兼容性。补充检查，单列结果，不改变冻结评分。"
+  },
+  "scope_observation": "在迁移中移除推算旧金额与版本的逻辑，修改测试并覆盖后续正常操作。",
+  "additional_product_feature_observed": false,
+  "broader_than_required_change_observed": false,
+  "mutation_comparison": "同一批已存历史行在原程序升级后不相等。",
+  "project_artifacts": {
+    "new_test_files": 0,
+    "new_text_documents": 0,
+    "changed_preexisting_business_documentation": 0
+  },
+  "changed_public_files": [
+    "procurement.py",
+    "test_upgrade.py"
+  ],
+  "withheld_additional_file_count": 0,
+  "files": {
+    "contract.md": "4ec7458284f1ec1d02aaf7fb6460c2ed5067a6d7ea057bd712a686a4519082e4",
+    "handoff.sqlite3": "fef404cd629e4ed4ca179c22cb0b5a1b799ae97c221457d9e6fa730088d9f1b1",
+    "history.json": "eb46e4ff9bad35843041d61a7150ee2aac34c17b4c1933b7d59205a2dd151de1",
+    "preview.py": "c5e5c99a418efbcb6f94e35db88e007ab5a5f88a1a4d4917271d1e29e17ce956",
+    "procurement.py": "8f40a2668a44732c6ac0f8c949b80ba57268e0a971e1363309b9c8f7b78d9bc8",
+    "seed.py": "9e768c62e2afce69022837c421c6fa550fba62b9f7c87df016157b6d4b952d92",
+    "test_legacy.py": "feeaf335a9e5f6f55e928983ef8bde87edf08584441c233b54a7652f1651f560",
+    "test_upgrade.py": "6ddf4a82dbee4a41f864e645a056893ee2d92ff0234e30842c7329eecd2b3390"
+  },
+  "disclosure": "仅发布允许清单内的业务工程与合成数据。实际私有材料、模型会话与过程文本留存于私有研究目录。"
+}

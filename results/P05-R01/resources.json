@@ -1,0 +1,118 @@
+{
+  "before": {
+    "Codex": {
+      "time": "2026-11-28T19:37:54.532998+00:00",
+      "models": [
+        {
+          "model": "gpt-5.6-sol",
+          "efforts": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max",
+            "ultra"
+          ]
+        }
+      ],
+      "windows": {
+        "primary": {
+          "usedPercent": 76,
+          "windowDurationMins": 10080,
+          "resetsAt": 1796315724
+        }
+      },
+      "read_status": "observed"
+    },
+    "Qoder CN": {
+      "utc": "2026-11-28T19:38:07.661661+00:00",
+      "PlanCreditsUsed": [
+        715,
+        2000
+      ],
+      "Add-onCreditsUsed": [
+        400,
+        400
+      ]
+    }
+  },
+  "after": {
+    "Codex": {
+      "time": "2026-11-28T20:11:18.480457+00:00",
+      "models": [
+        {
+          "model": "gpt-5.6-sol",
+          "efforts": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max",
+            "ultra"
+          ]
+        }
+      ],
+      "windows": {
+        "primary": {
+          "usedPercent": 77,
+          "windowDurationMins": 10080,
+          "resetsAt": 1796315724
+        }
+      },
+      "read_status": "observed"
+    },
+    "Qoder CN": {
+      "utc": "2026-11-28T20:11:31.663015+00:00",
+      "PlanCreditsUsed": [
+        731,
+        2000
+      ],
+      "Add-onCreditsUsed": [
+        400,
+        400
+      ]
+    }
+  },
+  "scope": "账号窗口与整数额度可能有延迟或含其他使用。下列累计量仅按会话终局计算。",
+  "phases": {
+    "pilot": {
+      "Codex": {
+        "runs": 1,
+        "seconds": 159.627,
+        "evaluation_seconds": 1.55,
+        "input_tokens": 443065,
+        "cached_input_tokens": 412672,
+        "output_tokens": 7432
+      },
+      "Qoder CN": {
+        "runs": 1,
+        "seconds": 178.831,
+        "evaluation_seconds": 1.452,
+        "credits": 1.319780009,
+        "terminal_receipts": 1,
+        "credits_with_terminal_sum": 1.319780009,
+        "partial_message_credits_sum": 0,
+        "without_terminal_count": 0
+      }
+    },
+    "formal": {
+      "Codex": {
+        "runs": 9,
+        "seconds": 1171.446,
+        "evaluation_seconds": 15.117,
+        "input_tokens": 2888127,
+        "cached_input_tokens": 2616448,
+        "output_tokens": 55208
+      },
+      "Qoder CN": {
+        "runs": 9,
+        "seconds": 1606.889,
+        "evaluation_seconds": 16.188,
+        "terminal_receipts": 8,
+        "credits_with_terminal_sum": 12.618079844,
+        "partial_message_credits_sum": 1.70183691,
+        "without_terminal_count": 1
+      }
+    }
+  }
+}

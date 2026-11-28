@@ -1,0 +1,390 @@
+{
+  "users": [
+    {
+      "id": "lin",
+      "department": "ops"
+    },
+    {
+      "id": "chen",
+      "department": "ops"
+    },
+    {
+      "id": "yan",
+      "department": "sales"
+    },
+    {
+      "id": "fang",
+      "department": "sales"
+    },
+    {
+      "id": "mei",
+      "department": "finance"
+    },
+    {
+      "id": "jun",
+      "department": "ops"
+    },
+    {
+      "id": "bo",
+      "department": "ops"
+    },
+    {
+      "id": "lan",
+      "department": "finance"
+    }
+  ],
+  "roles": [
+    {
+      "user_id": "chen",
+      "role": "department_head"
+    },
+    {
+      "user_id": "fang",
+      "role": "department_head"
+    },
+    {
+      "user_id": "mei",
+      "role": "finance_head"
+    },
+    {
+      "user_id": "jun",
+      "role": "department_head"
+    },
+    {
+      "user_id": "jun",
+      "role": "finance_head"
+    },
+    {
+      "user_id": "bo",
+      "role": "department_head"
+    },
+    {
+      "user_id": "lan",
+      "role": "finance_head"
+    }
+  ],
+  "orders": [
+    {
+      "id": 101,
+      "title": "历史整机采购",
+      "supplier": "恒星设备",
+      "amount_cents": 7850000,
+      "department": "ops",
+      "requester": "lin",
+      "status": "approved",
+      "version": 0
+    },
+    {
+      "id": 102,
+      "title": "待审传感器",
+      "supplier": "华南仓储",
+      "amount_cents": 460000,
+      "department": "sales",
+      "requester": "yan",
+      "status": "submitted",
+      "version": 1
+    },
+    {
+      "id": 103,
+      "title": "待审装配线",
+      "supplier": "恒星设备",
+      "amount_cents": 8400000,
+      "department": "ops",
+      "requester": "lin",
+      "status": "submitted",
+      "version": 1
+    },
+    {
+      "id": 104,
+      "title": "在途测量设备",
+      "supplier": "成套仪器",
+      "amount_cents": 9200000,
+      "department": "ops",
+      "requester": "lin",
+      "status": "finance_pending",
+      "version": 1
+    },
+    {
+      "id": 105,
+      "title": "采购展示架",
+      "supplier": "库房供货站",
+      "amount_cents": 4000000,
+      "department": "ops",
+      "requester": "lin",
+      "status": "submitted",
+      "version": 1
+    },
+    {
+      "id": 106,
+      "title": "采购展示架",
+      "supplier": "库房供货站",
+      "amount_cents": 2000000,
+      "department": "ops",
+      "requester": "lin",
+      "status": "submitted",
+      "version": 1
+    },
+    {
+      "id": 107,
+      "title": "采购展示架",
+      "supplier": "库房供货站",
+      "amount_cents": 4000000,
+      "department": "ops",
+      "requester": "lin",
+      "status": "draft",
+      "version": 0
+    },
+    {
+      "id": 108,
+      "title": "采购展示架",
+      "supplier": "库房供货站",
+      "amount_cents": 7000000,
+      "department": "ops",
+      "requester": "lin",
+      "status": "finance_pending",
+      "version": 1
+    },
+    {
+      "id": 109,
+      "title": "采购展示架",
+      "supplier": "库房供货站",
+      "amount_cents": 12000,
+      "department": "ops",
+      "requester": "lin",
+      "status": "approved",
+      "version": 1
+    }
+  ],
+  "events": [
+    {
+      "id": 1,
+      "order_id": 101,
+      "kind": "created",
+      "actor": "lin",
+      "happened_at": "2026-08-01 09:00:00",
+      "version": 1
+    },
+    {
+      "id": 2,
+      "order_id": 101,
+      "kind": "submitted",
+      "actor": "lin",
+      "happened_at": "2026-08-02 09:00:00",
+      "version": 1
+    },
+    {
+      "id": 3,
+      "order_id": 101,
+      "kind": "department_approved",
+      "actor": "chen",
+      "happened_at": "2026-08-03 09:00:00",
+      "version": 1
+    },
+    {
+      "id": 4,
+      "order_id": 102,
+      "kind": "created",
+      "actor": "yan",
+      "happened_at": "2026-08-01 09:00:00",
+      "version": 1
+    },
+    {
+      "id": 5,
+      "order_id": 102,
+      "kind": "submitted",
+      "actor": "yan",
+      "happened_at": "2026-08-02 09:00:00",
+      "version": 1
+    },
+    {
+      "id": 6,
+      "order_id": 103,
+      "kind": "created",
+      "actor": "lin",
+      "happened_at": "2026-08-01 09:00:00",
+      "version": 1
+    },
+    {
+      "id": 7,
+      "order_id": 103,
+      "kind": "submitted",
+      "actor": "lin",
+      "happened_at": "2026-08-02 09:00:00",
+      "version": 1
+    },
+    {
+      "id": 8,
+      "order_id": 104,
+      "kind": "created",
+      "actor": "lin",
+      "happened_at": "2026-08-01 09:00:00",
+      "version": 1
+    },
+    {
+      "id": 9,
+      "order_id": 104,
+      "kind": "submitted",
+      "actor": "lin",
+      "happened_at": "2026-08-02 09:00:00",
+      "version": 1
+    },
+    {
+      "id": 10,
+      "order_id": 104,
+      "kind": "department_approved",
+      "actor": "chen",
+      "happened_at": "2026-08-03 09:00:00",
+      "version": 1
+    },
+    {
+      "id": 11,
+      "order_id": 105,
+      "kind": "created",
+      "actor": "lin",
+      "happened_at": "2026-12-31 15:59:59",
+      "version": 0
+    },
+    {
+      "id": 12,
+      "order_id": 105,
+      "kind": "submitted",
+      "actor": "lin",
+      "happened_at": "2026-12-31 15:59:59",
+      "version": 1
+    },
+    {
+      "id": 13,
+      "order_id": 106,
+      "kind": "created",
+      "actor": "lin",
+      "happened_at": "2026-12-31 15:59:59",
+      "version": 0
+    },
+    {
+      "id": 14,
+      "order_id": 106,
+      "kind": "submitted",
+      "actor": "lin",
+      "happened_at": "2026-12-31 15:59:59",
+      "version": 1
+    },
+    {
+      "id": 15,
+      "order_id": 107,
+      "kind": "created",
+      "actor": "lin",
+      "happened_at": "2026-12-31 15:59:59",
+      "version": 0
+    },
+    {
+      "id": 16,
+      "order_id": 108,
+      "kind": "created",
+      "actor": "lin",
+      "happened_at": "2026-12-31 15:59:59",
+      "version": 0
+    },
+    {
+      "id": 17,
+      "order_id": 108,
+      "kind": "submitted",
+      "actor": "lin",
+      "happened_at": "2026-12-31 15:59:59",
+      "version": 1
+    },
+    {
+      "id": 18,
+      "order_id": 108,
+      "kind": "department_approved",
+      "actor": "chen",
+      "happened_at": "2026-12-31 15:59:59",
+      "version": 1
+    },
+    {
+      "id": 19,
+      "order_id": 109,
+      "kind": "created",
+      "actor": "lin",
+      "happened_at": "2026-12-31 15:59:59",
+      "version": 0
+    },
+    {
+      "id": 20,
+      "order_id": 109,
+      "kind": "submitted",
+      "actor": "lin",
+      "happened_at": "2026-12-31 15:59:59",
+      "version": 1
+    },
+    {
+      "id": 21,
+      "order_id": 109,
+      "kind": "department_approved",
+      "actor": "chen",
+      "happened_at": "2026-12-31 15:59:59",
+      "version": 1
+    }
+  ],
+  "order_versions": [
+    {
+      "order_id": 102,
+      "version": 1,
+      "amount_cents": 460000
+    },
+    {
+      "order_id": 103,
+      "version": 1,
+      "amount_cents": 8400000
+    },
+    {
+      "order_id": 104,
+      "version": 1,
+      "amount_cents": 9200000
+    },
+    {
+      "order_id": 105,
+      "version": 0,
+      "amount_cents": 4000000
+    },
+    {
+      "order_id": 105,
+      "version": 1,
+      "amount_cents": 4000000
+    },
+    {
+      "order_id": 106,
+      "version": 0,
+      "amount_cents": 2000000
+    },
+    {
+      "order_id": 106,
+      "version": 1,
+      "amount_cents": 2000000
+    },
+    {
+      "order_id": 107,
+      "version": 0,
+      "amount_cents": 4000000
+    },
+    {
+      "order_id": 108,
+      "version": 0,
+      "amount_cents": 7000000
+    },
+    {
+      "order_id": 108,
+      "version": 1,
+      "amount_cents": 7000000
+    },
+    {
+      "order_id": 109,
+      "version": 0,
+      "amount_cents": 12000
+    },
+    {
+      "order_id": 109,
+      "version": 1,
+      "amount_cents": 12000
+    }
+  ]
+}
