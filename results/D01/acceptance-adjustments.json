@@ -1,0 +1,67 @@
+{
+  "phase": "browser method calibration",
+  "source": "私有调试回执允许字段摘录。开发验收重放没有产生新的模型作品。",
+  "observations": [
+    {
+      "issue": "currency-and-percent",
+      "case": "cal-002",
+      "viewport": "desktop",
+      "task": "T02",
+      "pilot_status": {
+        "status": "fail",
+        "reason": "交通金额与预期 106.00 不符",
+        "actions": 0
+      },
+      "pilot_observations": [
+        "日用 · 日用\n¥131.3010%",
+        "餐饮 · 餐饮\n¥347.7026%",
+        "交通 · 交通\n¥106.008%",
+        "交通金额与预期 106.00 不符"
+      ],
+      "change": "相邻金额和百分比的文本边界混合；核对可见文本节点后通过。",
+      "final_status": {
+        "status": "pass",
+        "actions": 0
+      }
+    },
+    {
+      "issue": "origin",
+      "case": "cal-003",
+      "viewport": "desktop",
+      "task": "T03",
+      "pilot_status": {
+        "status": "fail",
+        "reason": "11月总额金额与预期 1377.37 不符",
+        "actions": 7
+      },
+      "pilot_observations": [
+        "11月总额 · ¥ 1,353.90",
+        "11月总额金额与预期 1377.37 不符"
+      ],
+      "change": "非安全合成 HTTP 源使新增失败；回环源上的同一交互通过。",
+      "final_status": {
+        "status": "pass",
+        "actions": 10
+      }
+    },
+    {
+      "issue": "native-month",
+      "case": "cal-006",
+      "viewport": "mobile",
+      "task": "T06",
+      "pilot_status": {
+        "status": "locator_unresolved",
+        "reason": "当前操作路径未能定位唯一可见控件",
+        "actions": 0
+      },
+      "pilot_observations": [
+        "当前操作路径未能定位唯一可见控件"
+      ],
+      "change": "窄屏未提供桌面月份箭头。改从可见月份标签打开原生选择器后通过。",
+      "final_status": {
+        "status": "pass",
+        "actions": 4
+      }
+    }
+  ]
+}

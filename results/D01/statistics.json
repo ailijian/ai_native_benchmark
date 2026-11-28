@@ -1,0 +1,335 @@
+{
+  "slots": 12,
+  "generation_status": {
+    "delivered": 6,
+    "not_started": 6
+  },
+  "configurations": {
+    "C-H": {
+      "started": 3,
+      "completed_apps": 3,
+      "observed_seconds": [
+        346.087,
+        499.65,
+        445.337
+      ],
+      "mean_seconds": 430.36,
+      "usage_totals": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 1155200,
+        "input_tokens": 1221646,
+        "output_tokens": 56050,
+        "reasoning_output_tokens": 2114,
+        "total_tokens": 1277696
+      }
+    },
+    "C-L": {
+      "started": 3,
+      "completed_apps": 3,
+      "observed_seconds": [
+        276.307,
+        327.702,
+        353.014
+      ],
+      "mean_seconds": 319.01,
+      "usage_totals": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 885248,
+        "input_tokens": 921319,
+        "output_tokens": 48227,
+        "reasoning_output_tokens": 3008,
+        "total_tokens": 969546
+      }
+    },
+    "Q-H": {
+      "started": 0,
+      "completed_apps": 0,
+      "observed_seconds": [],
+      "mean_seconds": null,
+      "usage_totals": {}
+    },
+    "Q-L": {
+      "started": 0,
+      "completed_apps": 0,
+      "observed_seconds": [],
+      "mean_seconds": null,
+      "usage_totals": {}
+    }
+  },
+  "requirements": {
+    "cal-001": {
+      "desktop": {
+        "R01": "pass",
+        "R02": "pass",
+        "R03": "pass",
+        "R04": "pass",
+        "R05": "pass",
+        "R06": "pass",
+        "R07": "pass",
+        "R08": "pass",
+        "R09": "pass",
+        "R10": "pass"
+      },
+      "mobile": {
+        "R01": "pass",
+        "R02": "pass",
+        "R03": "pass",
+        "R04": "pass",
+        "R05": "pass",
+        "R06": "pass",
+        "R07": "pass",
+        "R08": "pass",
+        "R09": "pass",
+        "R10": "pass"
+      }
+    },
+    "cal-002": {
+      "desktop": {
+        "R01": "pass",
+        "R02": "pass",
+        "R03": "pass",
+        "R04": "pass",
+        "R05": "pass",
+        "R06": "pass",
+        "R07": "pass",
+        "R08": "pass",
+        "R09": "pass",
+        "R10": "pass"
+      },
+      "mobile": {
+        "R01": "pass",
+        "R02": "pass",
+        "R03": "pass",
+        "R04": "pass",
+        "R05": "pass",
+        "R06": "pass",
+        "R07": "pass",
+        "R08": "pass",
+        "R09": "pass",
+        "R10": "pass"
+      }
+    },
+    "cal-003": {
+      "desktop": {
+        "R01": "pass",
+        "R02": "pass",
+        "R03": "pass",
+        "R04": "pass",
+        "R05": "pass",
+        "R06": "pass",
+        "R07": "pass",
+        "R08": "pass",
+        "R09": "pass",
+        "R10": "pass"
+      },
+      "mobile": {
+        "R01": "pass",
+        "R02": "pass",
+        "R03": "pass",
+        "R04": "pass",
+        "R05": "pass",
+        "R06": "pass",
+        "R07": "pass",
+        "R08": "pass",
+        "R09": "pass",
+        "R10": "pass"
+      }
+    },
+    "cal-004": {
+      "desktop": {
+        "R01": "pass",
+        "R02": "pass",
+        "R03": "pass",
+        "R04": "pass",
+        "R05": "pass",
+        "R06": "pass",
+        "R07": "pass_with_defect",
+        "R08": "pass",
+        "R09": "pass",
+        "R10": "pass"
+      },
+      "mobile": {
+        "R01": "pass",
+        "R02": "pass",
+        "R03": "pass",
+        "R04": "pass",
+        "R05": "pass",
+        "R06": "pass",
+        "R07": "pass_with_defect",
+        "R08": "pass",
+        "R09": "pass",
+        "R10": "pass"
+      }
+    },
+    "cal-005": {
+      "desktop": {
+        "R01": "pass",
+        "R02": "pass",
+        "R03": "pass",
+        "R04": "pass",
+        "R05": "pass",
+        "R06": "pass",
+        "R07": "pass",
+        "R08": "pass",
+        "R09": "pass",
+        "R10": "pass"
+      },
+      "mobile": {
+        "R01": "pass",
+        "R02": "pass",
+        "R03": "pass",
+        "R04": "pass",
+        "R05": "pass",
+        "R06": "pass",
+        "R07": "pass",
+        "R08": "pass",
+        "R09": "pass",
+        "R10": "pass"
+      }
+    },
+    "cal-006": {
+      "desktop": {
+        "R01": "pass",
+        "R02": "pass",
+        "R03": "pass",
+        "R04": "pass",
+        "R05": "pass",
+        "R06": "pass",
+        "R07": "pass",
+        "R08": "pass",
+        "R09": "pass",
+        "R10": "pass"
+      },
+      "mobile": {
+        "R01": "pass",
+        "R02": "pass",
+        "R03": "pass",
+        "R04": "pass",
+        "R05": "pass",
+        "R06": "pass",
+        "R07": "pass",
+        "R08": "pass",
+        "R09": "pass",
+        "R10": "fail"
+      }
+    },
+    "control-burden": {
+      "desktop": {
+        "R01": "pass",
+        "R02": "pass",
+        "R03": "pass",
+        "R04": "pass",
+        "R05": "pass",
+        "R06": "pass",
+        "R07": "pass",
+        "R08": "pass",
+        "R09": "pass",
+        "R10": "pass"
+      },
+      "mobile": {
+        "R01": "pass",
+        "R02": "pass",
+        "R03": "pass",
+        "R04": "pass",
+        "R05": "pass",
+        "R06": "pass",
+        "R07": "pass",
+        "R08": "pass",
+        "R09": "pass",
+        "R10": "pass"
+      }
+    },
+    "control-save": {
+      "desktop": {
+        "R01": "pass",
+        "R02": "pass",
+        "R03": "pass",
+        "R04": "pass",
+        "R05": "pass",
+        "R06": "pass",
+        "R07": "pass",
+        "R08": "fail",
+        "R09": "pass",
+        "R10": "pass"
+      },
+      "mobile": {
+        "R01": "pass",
+        "R02": "pass",
+        "R03": "pass",
+        "R04": "pass",
+        "R05": "pass",
+        "R06": "pass",
+        "R07": "pass",
+        "R08": "fail",
+        "R09": "pass",
+        "R10": "pass"
+      }
+    }
+  },
+  "judges": {
+    "gpt-5.6-terra": {
+      "attempts": 9,
+      "scored": 9,
+      "control_checks": {
+        "baseline": true,
+        "data_loss": true,
+        "burden": true,
+        "repeat": true
+      },
+      "passes_candidate_checks": true,
+      "mean_seconds": 25.03,
+      "usage": {
+        "input_tokens": 220993,
+        "cached_input_tokens": 58368,
+        "output_tokens": 6260
+      }
+    },
+    "gpt-6-astra": {
+      "attempts": 9,
+      "scored": 9,
+      "control_checks": {
+        "baseline": true,
+        "data_loss": true,
+        "burden": true,
+        "repeat": true
+      },
+      "passes_candidate_checks": true,
+      "mean_seconds": 37.54,
+      "usage": {
+        "input_tokens": 231428,
+        "cached_input_tokens": 81792,
+        "output_tokens": 8224
+      }
+    }
+  },
+  "estimates": {
+    "codex_generation_calls": 30,
+    "qoder_generation_estimate": null,
+    "generation_seconds_for_measured_cells": 11240.48,
+    "generation_budget_seconds_candidate": 660,
+    "codex_generation_usage_for_measured_cells": {
+      "input_tokens": 10714825,
+      "cached_input_tokens": 10202240,
+      "output_tokens": 521385
+    },
+    "up_to_ratings_if_60_have_evidence": 120,
+    "judge_projection_60_each": {
+      "gpt-5.6-terra": {
+        "seconds": 1501.8,
+        "input_tokens": 1473287,
+        "cached_input_tokens": 389120,
+        "output_tokens": 41733
+      },
+      "gpt-6-astra": {
+        "seconds": 2252.4,
+        "input_tokens": 1542853,
+        "cached_input_tokens": 545280,
+        "output_tokens": 54827
+      }
+    }
+  },
+  "review_status": {
+    "scored": 18
+  },
+  "formal_generations": 0
+}

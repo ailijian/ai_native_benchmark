@@ -1,6 +1,8 @@
 # AI Native Benchmark
 
-让 AI 编程助手画一只骑自行车的鹈鹕。你可以直接看画，再看同一个模型采用不同工作方法时，画得怎样、花了多久。
+AI Native Benchmark 用实际交付物比较 AI 编程助手、模型和工作流。你可以直接看作品，也可以查看它完成了哪些任务、花了多少时间。
+
+**D01 家庭记账本 · 首轮校准**　[看六件可操作的账本与手机截图](results/D01/README.md) · [看匿名界面](results/D01/human/README.md) · [用自己的 Agent 运行同一道题](benchmarks/D01-ledger/README.md)
 
 **V1.0 首轮实验 · ANB_B1_V01_PARTIAL**　59 件正式作品可看，31 件有效交付已有两份评分。第二位裁判的既有服务访问受限。
 

@@ -1,0 +1,44 @@
+{
+  "id": "cal-006",
+  "phase": "calibration",
+  "config": "C-L",
+  "agent": "Codex",
+  "cli": "0.171.0-alpha.13.2",
+  "requested_model": "gpt-5.6-sol",
+  "client_model": "gpt-5.6-sol",
+  "workflow": "PB1",
+  "requested_effort": "medium",
+  "client_effort": "medium",
+  "limit_seconds": 900,
+  "started_utc": "2026-11-28T05:27:37.510+00:00",
+  "ended_utc": "2026-11-28T05:33:30.554+00:00",
+  "seconds": 353.014,
+  "status": "delivered",
+  "exit_code": 0,
+  "usage": {
+    "input_tokens": 380522,
+    "cached_input_tokens": 357632,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 17602,
+    "reasoning_output_tokens": 1082,
+    "total_tokens": 398124
+  },
+  "activity": {
+    "shell_calls": 8,
+    "patch_calls": 2,
+    "image_view_requests": 0
+  },
+  "prompt_sha256": "5e752db25854f314f6e85351478975ae13e1f4949370feacd02cdbeb9ce96728",
+  "files": {
+    "index.html": "ed65e29004a2b72fb570ccc6831c88a68f8ca4f4460a18442f89b436ac3e97ce",
+    "styles.css": "82bd3893f4002c45898e788804bcfd45fe6def7aa5d8b835d1348d28e9476eb4",
+    "app.js": "d21eb5da0261bf1b49a52b1a0a8b0ad3abef1a7034b81449d526493434d85fc4",
+    "fixture.json": "18cfff9a3be3963178382a29609b28615252c51ea0b48ea54dab7af9f79676b3"
+  },
+  "initial_inputs": {
+    "fixture.json": "18cfff9a3be3963178382a29609b28615252c51ea0b48ea54dab7af9f79676b3",
+    "environment.txt": "9956ad94beccce46f0ccc896f0f910638a4e04dbd892741305f8a6d3ae87bf5d"
+  },
+  "final_fixture_matches": true,
+  "disclosure": "仅列入经检查的运行资产及提取字段。原始会话、环境路径和条件实现保存在私有证据中。"
+}

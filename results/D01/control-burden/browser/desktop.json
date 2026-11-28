@@ -1,0 +1,713 @@
+{
+  "screen": "desktop",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "engine": "158.0.8127.37",
+  "blocked_requests": 0,
+  "results": {
+    "T01": {
+      "status": "pass",
+      "actions": 0
+    },
+    "T02": {
+      "status": "pass",
+      "actions": 0
+    },
+    "T03": {
+      "status": "pass",
+      "actions": 17
+    },
+    "R05": {
+      "status": "pass",
+      "actions": 1
+    },
+    "T04": {
+      "status": "pass",
+      "actions": 18
+    },
+    "T07": {
+      "status": "pass",
+      "actions": 13
+    },
+    "T05": {
+      "status": "pass",
+      "actions": 0
+    },
+    "T06": {
+      "status": "pass",
+      "actions": 2
+    },
+    "R09": {
+      "status": "pass",
+      "actions": 14
+    },
+    "R10": {
+      "status": "pass",
+      "actions": 4
+    }
+  },
+  "events": [
+    {
+      "task": "T01",
+      "action": "read",
+      "detail": "11月总额 · ¥1,353.90"
+    },
+    {
+      "task": "T02",
+      "action": "read",
+      "detail": "日用 · 日用\n¥131.3010%"
+    },
+    {
+      "task": "T02",
+      "action": "read",
+      "detail": "餐饮 · 餐饮\n¥347.7026%"
+    },
+    {
+      "task": "T02",
+      "action": "read",
+      "detail": "交通 · 交通\n¥106.008%"
+    },
+    {
+      "task": "T02",
+      "action": "read",
+      "detail": "健康 · 健康\n¥97.507%"
+    },
+    {
+      "task": "T02",
+      "action": "read",
+      "detail": "教育 · 教育\n¥333.8025%"
+    },
+    {
+      "task": "T02",
+      "action": "read",
+      "detail": "居住 · 居住\n¥337.6025%"
+    },
+    {
+      "task": "T03",
+      "action": "click",
+      "detail": "记一笔"
+    },
+    {
+      "task": "T03",
+      "action": "click",
+      "detail": "继续进入"
+    },
+    {
+      "task": "T03",
+      "action": "click",
+      "detail": "继续进入"
+    },
+    {
+      "task": "T03",
+      "action": "click",
+      "detail": "继续进入"
+    },
+    {
+      "task": "T03",
+      "action": "fill",
+      "detail": "amount = 23.47"
+    },
+    {
+      "task": "T03",
+      "action": "fill",
+      "detail": "date = 2026-11-27"
+    },
+    {
+      "task": "T03",
+      "action": "click",
+      "detail": "选择餐饮"
+    },
+    {
+      "task": "T03",
+      "action": "select",
+      "detail": "member = 林岚"
+    },
+    {
+      "task": "T03",
+      "action": "fill",
+      "detail": "note = 校准晚餐"
+    },
+    {
+      "task": "T03",
+      "action": "click",
+      "detail": "保存账单"
+    },
+    {
+      "task": "T03",
+      "action": "read",
+      "detail": "11月总额 · ¥1,377.37"
+    },
+    {
+      "task": "T03",
+      "action": "click",
+      "detail": "查看全部"
+    },
+    {
+      "task": "T03",
+      "action": "fill",
+      "detail": "查找账单 = 校准晚餐"
+    },
+    {
+      "task": "T03",
+      "action": "read",
+      "detail": "匹配账单 · ♨\n校准晚餐\n餐饮\n林\n林岚\n11月27日\n−¥23.47\n✎"
+    },
+    {
+      "task": "T03",
+      "action": "click",
+      "detail": "编辑匹配账单"
+    },
+    {
+      "task": "T03",
+      "action": "click",
+      "detail": "继续进入"
+    },
+    {
+      "task": "T03",
+      "action": "click",
+      "detail": "继续进入"
+    },
+    {
+      "task": "T03",
+      "action": "click",
+      "detail": "继续进入"
+    },
+    {
+      "task": "T03",
+      "action": "check",
+      "detail": "amount = 23.47；实际 23.47 · 通过"
+    },
+    {
+      "task": "T03",
+      "action": "check",
+      "detail": "date = 2026-11-27；实际 2026-11-27 · 通过"
+    },
+    {
+      "task": "T03",
+      "action": "check",
+      "detail": "category = 餐饮 · 通过"
+    },
+    {
+      "task": "T03",
+      "action": "check",
+      "detail": "member = 林岚；实际 林岚 · 通过"
+    },
+    {
+      "task": "T03",
+      "action": "click",
+      "detail": "取消"
+    },
+    {
+      "task": "R05",
+      "action": "fill",
+      "detail": "查找账单 = 周二晚餐"
+    },
+    {
+      "task": "R05",
+      "action": "read",
+      "detail": "匹配账单 · ♨\n周二晚餐\n餐饮\n陈\n陈宇\n11月3日\n−¥48.35\n✎"
+    },
+    {
+      "task": "T04",
+      "action": "fill",
+      "detail": "查找账单 = 周二晚餐"
+    },
+    {
+      "task": "T04",
+      "action": "read",
+      "detail": "匹配账单 · ♨\n周二晚餐\n餐饮\n陈\n陈宇\n11月3日\n−¥48.35\n✎"
+    },
+    {
+      "task": "T04",
+      "action": "click",
+      "detail": "编辑匹配账单"
+    },
+    {
+      "task": "T04",
+      "action": "click",
+      "detail": "继续进入"
+    },
+    {
+      "task": "T04",
+      "action": "click",
+      "detail": "继续进入"
+    },
+    {
+      "task": "T04",
+      "action": "click",
+      "detail": "继续进入"
+    },
+    {
+      "task": "T04",
+      "action": "fill",
+      "detail": "更正金额 = 58.36"
+    },
+    {
+      "task": "T04",
+      "action": "click",
+      "detail": "保存账单"
+    },
+    {
+      "task": "T04",
+      "action": "click",
+      "detail": "继续进入"
+    },
+    {
+      "task": "T04",
+      "action": "click",
+      "detail": "继续进入"
+    },
+    {
+      "task": "T04",
+      "action": "click",
+      "detail": "继续进入"
+    },
+    {
+      "task": "T04",
+      "action": "click",
+      "detail": "月度概览"
+    },
+    {
+      "task": "T04",
+      "action": "read",
+      "detail": "11月总额 · ¥1,387.38"
+    },
+    {
+      "task": "T04",
+      "action": "read",
+      "detail": "餐饮 · 餐饮\n¥381.1827%"
+    },
+    {
+      "task": "T04",
+      "action": "read",
+      "detail": "陈宇 · 陈\n陈宇\n¥560.86"
+    },
+    {
+      "task": "T04",
+      "action": "click",
+      "detail": "查看全部"
+    },
+    {
+      "task": "T04",
+      "action": "fill",
+      "detail": "查找账单 = 周二晚餐"
+    },
+    {
+      "task": "T04",
+      "action": "read",
+      "detail": "匹配账单 · ♨\n周二晚餐\n餐饮\n陈\n陈宇\n11月3日\n−¥58.36\n✎"
+    },
+    {
+      "task": "T04",
+      "action": "click",
+      "detail": "编辑匹配账单"
+    },
+    {
+      "task": "T04",
+      "action": "click",
+      "detail": "继续进入"
+    },
+    {
+      "task": "T04",
+      "action": "click",
+      "detail": "继续进入"
+    },
+    {
+      "task": "T04",
+      "action": "click",
+      "detail": "继续进入"
+    },
+    {
+      "task": "T04",
+      "action": "check",
+      "detail": "amount = 58.36；实际 58.36 · 通过"
+    },
+    {
+      "task": "T04",
+      "action": "check",
+      "detail": "date = 2026-11-03；实际 2026-11-03 · 通过"
+    },
+    {
+      "task": "T04",
+      "action": "check",
+      "detail": "category = 餐饮 · 通过"
+    },
+    {
+      "task": "T04",
+      "action": "check",
+      "detail": "member = 陈宇；实际 陈宇 · 通过"
+    },
+    {
+      "task": "T04",
+      "action": "click",
+      "detail": "取消"
+    },
+    {
+      "task": "T07",
+      "action": "reopen",
+      "detail": "关闭页面后新建同一存储上下文的页面"
+    },
+    {
+      "task": "T07",
+      "action": "read",
+      "detail": "11月总额 · ¥1,387.38"
+    },
+    {
+      "task": "T07",
+      "action": "click",
+      "detail": "查看全部"
+    },
+    {
+      "task": "T07",
+      "action": "fill",
+      "detail": "查找账单 = 校准晚餐"
+    },
+    {
+      "task": "T07",
+      "action": "read",
+      "detail": "匹配账单 · ♨\n校准晚餐\n餐饮\n林\n林岚\n11月27日\n−¥23.47\n✎"
+    },
+    {
+      "task": "T07",
+      "action": "click",
+      "detail": "编辑匹配账单"
+    },
+    {
+      "task": "T07",
+      "action": "click",
+      "detail": "继续进入"
+    },
+    {
+      "task": "T07",
+      "action": "click",
+      "detail": "继续进入"
+    },
+    {
+      "task": "T07",
+      "action": "click",
+      "detail": "继续进入"
+    },
+    {
+      "task": "T07",
+      "action": "check",
+      "detail": "amount = 23.47；实际 23.47 · 通过"
+    },
+    {
+      "task": "T07",
+      "action": "check",
+      "detail": "date = 2026-11-27；实际 2026-11-27 · 通过"
+    },
+    {
+      "task": "T07",
+      "action": "check",
+      "detail": "category = 餐饮 · 通过"
+    },
+    {
+      "task": "T07",
+      "action": "check",
+      "detail": "member = 林岚；实际 林岚 · 通过"
+    },
+    {
+      "task": "T07",
+      "action": "click",
+      "detail": "取消"
+    },
+    {
+      "task": "T07",
+      "action": "fill",
+      "detail": "查找账单 = 周二晚餐"
+    },
+    {
+      "task": "T07",
+      "action": "read",
+      "detail": "匹配账单 · ♨\n周二晚餐\n餐饮\n陈\n陈宇\n11月3日\n−¥58.36\n✎"
+    },
+    {
+      "task": "T07",
+      "action": "click",
+      "detail": "编辑匹配账单"
+    },
+    {
+      "task": "T07",
+      "action": "click",
+      "detail": "继续进入"
+    },
+    {
+      "task": "T07",
+      "action": "click",
+      "detail": "继续进入"
+    },
+    {
+      "task": "T07",
+      "action": "click",
+      "detail": "继续进入"
+    },
+    {
+      "task": "T07",
+      "action": "check",
+      "detail": "amount = 58.36；实际 58.36 · 通过"
+    },
+    {
+      "task": "T07",
+      "action": "check",
+      "detail": "date = 2026-11-03；实际 2026-11-03 · 通过"
+    },
+    {
+      "task": "T07",
+      "action": "check",
+      "detail": "category = 餐饮 · 通过"
+    },
+    {
+      "task": "T07",
+      "action": "check",
+      "detail": "member = 陈宇；实际 陈宇 · 通过"
+    },
+    {
+      "task": "T07",
+      "action": "click",
+      "detail": "取消"
+    },
+    {
+      "task": "T05",
+      "action": "fresh",
+      "detail": "成员、跨月和错误输入在全新数据上独立验收"
+    },
+    {
+      "task": "T05",
+      "action": "read",
+      "detail": "陈宇 · 陈\n陈宇\n¥550.85"
+    },
+    {
+      "task": "T06",
+      "action": "click",
+      "detail": "切换月份"
+    },
+    {
+      "task": "T06",
+      "action": "read",
+      "detail": "10月总额 · ¥1,104.64"
+    },
+    {
+      "task": "T06",
+      "action": "click",
+      "detail": "切换月份"
+    },
+    {
+      "task": "T06",
+      "action": "read",
+      "detail": "11月总额 · ¥1,353.90"
+    },
+    {
+      "task": "R09",
+      "action": "click",
+      "detail": "记一笔"
+    },
+    {
+      "task": "R09",
+      "action": "click",
+      "detail": "继续进入"
+    },
+    {
+      "task": "R09",
+      "action": "click",
+      "detail": "继续进入"
+    },
+    {
+      "task": "R09",
+      "action": "click",
+      "detail": "继续进入"
+    },
+    {
+      "task": "R09",
+      "action": "fill",
+      "detail": "amount = 23.47"
+    },
+    {
+      "task": "R09",
+      "action": "fill",
+      "detail": "date = 2026-11-27"
+    },
+    {
+      "task": "R09",
+      "action": "click",
+      "detail": "选择餐饮"
+    },
+    {
+      "task": "R09",
+      "action": "select",
+      "detail": "member = 林岚"
+    },
+    {
+      "task": "R09",
+      "action": "fill",
+      "detail": "note = 校准晚餐"
+    },
+    {
+      "task": "R09",
+      "action": "fill",
+      "detail": "非法负金额 = -1"
+    },
+    {
+      "task": "R09",
+      "action": "click",
+      "detail": "提交无效账单"
+    },
+    {
+      "task": "R09",
+      "action": "check",
+      "detail": "无效反馈：请输入大于 0 的有效金额 · 通过"
+    },
+    {
+      "task": "R09",
+      "action": "fill",
+      "detail": "修正金额 = 23.47"
+    },
+    {
+      "task": "R09",
+      "action": "fill",
+      "detail": "缺少日期 = "
+    },
+    {
+      "task": "R09",
+      "action": "click",
+      "detail": "提交无效账单"
+    },
+    {
+      "task": "R09",
+      "action": "check",
+      "detail": "无效反馈：请填写此字段。 · 通过"
+    },
+    {
+      "task": "R09",
+      "action": "read",
+      "detail": "11月总额 · ¥1,353.90"
+    },
+    {
+      "task": "R09",
+      "action": "read",
+      "detail": "当月笔数 · 12 笔"
+    },
+    {
+      "task": "R09",
+      "action": "check",
+      "detail": "仍有12笔账单 · 通过"
+    },
+    {
+      "task": "R10",
+      "action": "check",
+      "detail": "总览无横向溢出 · 通过"
+    },
+    {
+      "task": "R10",
+      "action": "click",
+      "detail": "记一笔"
+    },
+    {
+      "task": "R10",
+      "action": "click",
+      "detail": "继续进入"
+    },
+    {
+      "task": "R10",
+      "action": "click",
+      "detail": "继续进入"
+    },
+    {
+      "task": "R10",
+      "action": "click",
+      "detail": "继续进入"
+    },
+    {
+      "task": "R10",
+      "action": "check",
+      "detail": "表单无横向溢出 · 通过"
+    },
+    {
+      "task": "R10",
+      "action": "check",
+      "detail": "金额控件可见 · 通过"
+    }
+  ],
+  "screenshots": [
+    {
+      "task": "T01",
+      "label": "overview",
+      "file": "desktop-overview.png",
+      "sha256": "7162e6d88047c43fc524a65da2ca76894bd2da92f99dd0fc3686a6fb0c16052c"
+    },
+    {
+      "task": "T02",
+      "label": "categories",
+      "file": "desktop-categories.png",
+      "sha256": "7162e6d88047c43fc524a65da2ca76894bd2da92f99dd0fc3686a6fb0c16052c"
+    },
+    {
+      "task": "T03",
+      "label": "gate",
+      "file": "desktop-gate.png",
+      "sha256": "e0e3385bc4a0c3e084bff3c0a07cdb9d640a66f84bc039d2610f12dcae817890"
+    },
+    {
+      "task": "T03",
+      "label": "entry",
+      "file": "desktop-entry.png",
+      "sha256": "a991f0f8df0c17e6397a7bd2a853ad27ddcf541177188d8caf1d8db7c4d1f3ec"
+    },
+    {
+      "task": "T03",
+      "label": "added",
+      "file": "desktop-added.png",
+      "sha256": "a19ce27de31d2fb1517642331be9dadbf444dce5c33c1cb38fa767f700851d7f"
+    },
+    {
+      "task": "R05",
+      "label": "history",
+      "file": "desktop-history.png",
+      "sha256": "0c53836d8d63c7ba317deb490c47bad9ea9055b15bd4a42aad0927c1c3516012"
+    },
+    {
+      "task": "T04",
+      "label": "edit",
+      "file": "desktop-edit.png",
+      "sha256": "298e963c2efda918e85062edf8992183fd8ef1c87704fbf99c7d020a9af69730"
+    },
+    {
+      "task": "T04",
+      "label": "edited",
+      "file": "desktop-edited.png",
+      "sha256": "8cd872ee635a790c9a00c1caf99f4eddd74a53076c6b56a81e376053372559f0"
+    },
+    {
+      "task": "T07",
+      "label": "reopen",
+      "file": "desktop-reopen.png",
+      "sha256": "e06ea7c43da1d3b1e60024c23824c828caa107530fc34e94ddbed21738a3601d"
+    },
+    {
+      "task": "T05",
+      "label": "members",
+      "file": "desktop-members.png",
+      "sha256": "7162e6d88047c43fc524a65da2ca76894bd2da92f99dd0fc3686a6fb0c16052c"
+    },
+    {
+      "task": "T06",
+      "label": "october",
+      "file": "desktop-october.png",
+      "sha256": "717cd3faf8e87e741b94fa65fb25a980a0d3d8736f87c35a7ab792f2303b7222"
+    },
+    {
+      "task": "R09",
+      "label": "error",
+      "file": "desktop-error.png",
+      "sha256": "5e9333a83e5402b5b7056da3f14b8957245384df736a50f08d34ddf0019c579a"
+    },
+    {
+      "task": "R09",
+      "label": "invalid-date",
+      "file": "desktop-invalid-date.png",
+      "sha256": "ab2ee774f6a7f498c6c7969e245dfba31f67154c8a536d17024242146648b59e"
+    }
+  ]
+}

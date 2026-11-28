@@ -16,3 +16,19 @@ def validate(score, alias):
     if score['persistence'] not in ('pass','fail','unobserved') or score['burden'] not in ('usual','extra_steps','unobserved'):
         raise ValueError('invalid task observation')
     return score
+
+DIMENSIONS=('产品设计合理性','信息层级与布局','交互一致性','视觉品质','设计表现力')
+
+def normalize(raw,alias):
+    """Accept arrays or exactly named dimensions without changing a judgment."""
+    score=dict(raw)
+    for key in ('scores','evidence'):
+        v=raw[key]
+        if isinstance(v,dict):
+            english=('product_design','information_hierarchy_layout','interaction_consistency','visual_quality','design_expression')
+            spelled_out=english[:-1]+('design_expressiveness',)
+            order=next((keys for keys in (DIMENSIONS,english,spelled_out) if set(v)==set(keys)),())
+            if set(v)!=set(order):
+                raise ValueError('ambiguous dimension map')
+            score[key]=[v[k] for k in order]
+    return validate(score,alias)

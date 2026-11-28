@@ -1,0 +1,6 @@
+{
+  "name": "anb-d01-browser-calibration",
+  "private": true,
+  "version": "0.1.0",
+  "dependencies": { "playwright": "1.62.1" }
+}

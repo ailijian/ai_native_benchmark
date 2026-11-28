@@ -1,0 +1,17 @@
+{
+  "id": "cal-008",
+  "phase": "calibration",
+  "config": "Q-H",
+  "agent": "Qoder CN",
+  "cli": "1.1.98",
+  "requested_model": "Qwen3.8-Max",
+  "client_model": null,
+  "requested_effort": "medium",
+  "client_effort": null,
+  "workflow": "L0",
+  "status": "not_started",
+  "seconds": null,
+  "usage": null,
+  "files": {},
+  "reason": "同一 Qoder CN 账户的 Max 预检遭遇资源限制，停止该服务后续请求；此位置没有启动。"
+}

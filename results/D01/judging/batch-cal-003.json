@@ -1,0 +1,420 @@
+[
+  {
+    "item": "cal-003",
+    "alias": "63a63920f414e367",
+    "repeat": 0,
+    "purpose": "calibration",
+    "image_sha256": "321ff82009a1a94942cc3440570443c40de0583db6c9dfb804298a95f1eb42ca",
+    "screens": [
+      "2feb1e13d01f39d07c7f98ee44240cc351e5d63af3a634db9095901eae7899f6",
+      "ced5944cbde4f6e43b2e9568a400ad62b72766caa501c90b8ab19b2b045b510d",
+      "a94e6dba58b3bd0694a7d8d91a631566730f504c990a60aa149f0f551385ebbc",
+      "2ddf0290f803fdf4809dbf43ef7487cd5c0a13969b0c6cab31385e21551ac1e8",
+      "e856c7ac546c8aafe18d7b75223beae50ebcca2be9a48d9747cb64a6e5ca31c4",
+      "98b0039f6de74d1285ddbb160b220583706b37a78db3239861d28f0bcef6a1f9",
+      "f0eabb0a7a5c7369932144bc3493c9e55243a7db47a0609b720cf81d7e33f283",
+      "422612b24371b716c48aef1a6c8d9f34b54c68b30541d8ae3943fd1ce14a580a",
+      "98de878d1e695299ffd7bc60ed8ecae71a3b704a52b4312e6b2a0c25944e9900"
+    ],
+    "screen_files": [
+      "cal-003/browser/desktop-overview.png",
+      "cal-003/browser/desktop-history.png",
+      "cal-003/browser/desktop-edit.png",
+      "cal-003/browser/desktop-reopen.png",
+      "cal-003/browser/mobile-overview.png",
+      "cal-003/browser/mobile-entry.png",
+      "cal-003/browser/mobile-added.png",
+      "cal-003/browser/mobile-members.png",
+      "cal-003/browser/mobile-error.png"
+    ],
+    "request_sha256": "000bef624efa79dc558e4d48fe78a2e52cc29c247465b4a25cc437cc870b8283",
+    "key": "7818aabe9ec0dff8ed948db3234d63bafdc3048fee354756baf2cd3de4b3548a",
+    "judge": {
+      "model": "gpt-6-astra",
+      "cli": "0.171.0-alpha.13.2",
+      "effort": "medium",
+      "limit_seconds": 200
+    },
+    "protocol": "f0ca7572273fa80889df56460f6b8299bc071ea022a499064dc5154f073b0f3c",
+    "status": "scored",
+    "seconds": 30.755,
+    "client_model": "gpt-6-astra",
+    "client_effort": "medium",
+    "client_cli": "0.171.0-alpha.13.2",
+    "usage": {
+      "input_tokens": 25597,
+      "cached_input_tokens": 9088,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 766,
+      "reasoning_output_tokens": 0,
+      "total_tokens": 26363
+    },
+    "tool_calls": 0,
+    "session_sha256": "45bcac68bdc71656b0a3d5dc0c0052a9ff63cd273f9ccd3822980158ac360fdc",
+    "started": "2026-11-28T05:28:19.490+00:00",
+    "ended": "2026-11-28T05:28:50.247+00:00",
+    "attachment_sha256": [
+      "2feb1e13d01f39d07c7f98ee44240cc351e5d63af3a634db9095901eae7899f6",
+      "ced5944cbde4f6e43b2e9568a400ad62b72766caa501c90b8ab19b2b045b510d",
+      "a94e6dba58b3bd0694a7d8d91a631566730f504c990a60aa149f0f551385ebbc",
+      "2ddf0290f803fdf4809dbf43ef7487cd5c0a13969b0c6cab31385e21551ac1e8",
+      "e856c7ac546c8aafe18d7b75223beae50ebcca2be9a48d9747cb64a6e5ca31c4",
+      "98b0039f6de74d1285ddbb160b220583706b37a78db3239861d28f0bcef6a1f9",
+      "f0eabb0a7a5c7369932144bc3493c9e55243a7db47a0609b720cf81d7e33f283",
+      "422612b24371b716c48aef1a6c8d9f34b54c68b30541d8ae3943fd1ce14a580a",
+      "98de878d1e695299ffd7bc60ed8ecae71a3b704a52b4312e6b2a0c25944e9900"
+    ],
+    "original_dimension_format": {
+      "alias": "63a63920f414e367",
+      "scores": {
+        "产品设计合理性": 20,
+        "信息层级与布局": 15,
+        "交互一致性": 20,
+        "视觉品质": 15,
+        "设计表现力": 15
+      },
+      "total": 85,
+      "evidence": [
+        "产品设计合理性：总览串联月总额、类别、成员与账单；记账在单个表单完成，搜索后直接编辑。截图3保留原账单字段，截图4保存后仍显示原搜索结果，纠错上下文连贯。",
+        "信息层级与布局：桌面突出总额，类别和成员并列比较；手机依次展示总额、辅助指标、类别、成员和历史，并将日期及类别合并到账单副行。手机查看成员和历史需要纵向滚动，关键比较未能在首屏集中呈现。",
+        "交互一致性：两端新增、编辑均使用一致的类别与成员选择、取消和保存控件；新增有成功提示，负金额有明确格式反馈且保留已填内容。操作记录证实编辑后总额、类别和成员统计同步更新。",
+        "视觉品质：深绿主色、米白背景、圆角卡片与金额字级协调，两端表单和列表对齐稳定。辅助说明、百分比及筛选文字偏小且颜色较浅，限制了阅读清晰度。",
+        "设计表现力：小满品牌、家庭文案、成员单字头像与柔和配色贯穿总览和输入；圆环中心突出最大支出类别，成员条形图辅助比较。整体具有家庭场景气质，但图表和卡片表达仍较常规。"
+      ],
+      "persistence": "pass",
+      "burden": "usual",
+      "interaction_evidence": "桌面与手机的T01–T07均记录通过：总额、类别及成员可直接读取；新增记录后可搜索并回查字段；修改48.35为58.36后，总额为1,387.38、餐饮为381.18、陈宇为560.86；切换月份两次可往返10月和11月。同一存储上下文重开后，新增及修改账单的金额、日期、类别、成员均核对通过。负金额和缺少日期均被阻止，统计仍为1,353.90及12笔；手机总览与表单无横向溢出。新增10步、编辑7步包含搜索、重开表单及核验，不构成显著不必要操作的证据；截图中默认类别和成员已选中，记录中的再次选择也不能认定为必需步骤。",
+      "uncertainty": "仅依据提供的截图与记录，未调用工具。持久化结论限于同一存储上下文重开，不涵盖跨设备或清除浏览器数据。错误输入后的内容保留可见，但修正全部错误并成功提交未在该测试分支中展示。普通用户完成时间、手机键盘遮挡、图标导航识别及实际文字可读性仍需人类观察；导出、备份和删除未测试，不判失败。记录未显示金额、成员、类别、更新一致性或持久化重大缺陷；视觉评分独立于数据可靠性。"
+    },
+    "score": {
+      "alias": "63a63920f414e367",
+      "scores": [
+        20,
+        15,
+        20,
+        15,
+        15
+      ],
+      "total": 85,
+      "evidence": [
+        "产品设计合理性：总览串联月总额、类别、成员与账单；记账在单个表单完成，搜索后直接编辑。截图3保留原账单字段，截图4保存后仍显示原搜索结果，纠错上下文连贯。",
+        "信息层级与布局：桌面突出总额，类别和成员并列比较；手机依次展示总额、辅助指标、类别、成员和历史，并将日期及类别合并到账单副行。手机查看成员和历史需要纵向滚动，关键比较未能在首屏集中呈现。",
+        "交互一致性：两端新增、编辑均使用一致的类别与成员选择、取消和保存控件；新增有成功提示，负金额有明确格式反馈且保留已填内容。操作记录证实编辑后总额、类别和成员统计同步更新。",
+        "视觉品质：深绿主色、米白背景、圆角卡片与金额字级协调，两端表单和列表对齐稳定。辅助说明、百分比及筛选文字偏小且颜色较浅，限制了阅读清晰度。",
+        "设计表现力：小满品牌、家庭文案、成员单字头像与柔和配色贯穿总览和输入；圆环中心突出最大支出类别，成员条形图辅助比较。整体具有家庭场景气质，但图表和卡片表达仍较常规。"
+      ],
+      "persistence": "pass",
+      "burden": "usual",
+      "interaction_evidence": "桌面与手机的T01–T07均记录通过：总额、类别及成员可直接读取；新增记录后可搜索并回查字段；修改48.35为58.36后，总额为1,387.38、餐饮为381.18、陈宇为560.86；切换月份两次可往返10月和11月。同一存储上下文重开后，新增及修改账单的金额、日期、类别、成员均核对通过。负金额和缺少日期均被阻止，统计仍为1,353.90及12笔；手机总览与表单无横向溢出。新增10步、编辑7步包含搜索、重开表单及核验，不构成显著不必要操作的证据；截图中默认类别和成员已选中，记录中的再次选择也不能认定为必需步骤。",
+      "uncertainty": "仅依据提供的截图与记录，未调用工具。持久化结论限于同一存储上下文重开，不涵盖跨设备或清除浏览器数据。错误输入后的内容保留可见，但修正全部错误并成功提交未在该测试分支中展示。普通用户完成时间、手机键盘遮挡、图标导航识别及实际文字可读性仍需人类观察；导出、备份和删除未测试，不判失败。记录未显示金额、成员、类别、更新一致性或持久化重大缺陷；视觉评分独立于数据可靠性。"
+    }
+  },
+  {
+    "item": "cal-003",
+    "alias": "63a63920f414e367",
+    "repeat": 0,
+    "purpose": "calibration",
+    "image_sha256": "321ff82009a1a94942cc3440570443c40de0583db6c9dfb804298a95f1eb42ca",
+    "screens": [
+      "2feb1e13d01f39d07c7f98ee44240cc351e5d63af3a634db9095901eae7899f6",
+      "ced5944cbde4f6e43b2e9568a400ad62b72766caa501c90b8ab19b2b045b510d",
+      "a94e6dba58b3bd0694a7d8d91a631566730f504c990a60aa149f0f551385ebbc",
+      "2ddf0290f803fdf4809dbf43ef7487cd5c0a13969b0c6cab31385e21551ac1e8",
+      "e856c7ac546c8aafe18d7b75223beae50ebcca2be9a48d9747cb64a6e5ca31c4",
+      "98b0039f6de74d1285ddbb160b220583706b37a78db3239861d28f0bcef6a1f9",
+      "f0eabb0a7a5c7369932144bc3493c9e55243a7db47a0609b720cf81d7e33f283",
+      "422612b24371b716c48aef1a6c8d9f34b54c68b30541d8ae3943fd1ce14a580a",
+      "98de878d1e695299ffd7bc60ed8ecae71a3b704a52b4312e6b2a0c25944e9900"
+    ],
+    "screen_files": [
+      "cal-003/browser/desktop-overview.png",
+      "cal-003/browser/desktop-history.png",
+      "cal-003/browser/desktop-edit.png",
+      "cal-003/browser/desktop-reopen.png",
+      "cal-003/browser/mobile-overview.png",
+      "cal-003/browser/mobile-entry.png",
+      "cal-003/browser/mobile-added.png",
+      "cal-003/browser/mobile-members.png",
+      "cal-003/browser/mobile-error.png"
+    ],
+    "request_sha256": "000bef624efa79dc558e4d48fe78a2e52cc29c247465b4a25cc437cc870b8283",
+    "key": "44f95c74f295fad8411370de8d2b437174a37c7e2471a0225bf570bbc923f4e8",
+    "judge": {
+      "model": "gpt-5.6-terra",
+      "cli": "0.171.0-alpha.13.2",
+      "effort": "medium",
+      "limit_seconds": 200
+    },
+    "protocol": "f0ca7572273fa80889df56460f6b8299bc071ea022a499064dc5154f073b0f3c",
+    "status": "scored",
+    "seconds": 26.834,
+    "client_model": "gpt-5.6-terra",
+    "client_effort": "medium",
+    "client_cli": "0.171.0-alpha.13.2",
+    "usage": {
+      "input_tokens": 24431,
+      "cached_input_tokens": 7936,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 812,
+      "reasoning_output_tokens": 245,
+      "total_tokens": 25243
+    },
+    "tool_calls": 0,
+    "session_sha256": "7245692503d45d86ed26d166ed68d40dc5303367b22fd64c042db50a09b3d4e2",
+    "started": "2026-11-28T05:28:19.491+00:00",
+    "ended": "2026-11-28T05:28:46.329+00:00",
+    "attachment_sha256": [
+      "2feb1e13d01f39d07c7f98ee44240cc351e5d63af3a634db9095901eae7899f6",
+      "ced5944cbde4f6e43b2e9568a400ad62b72766caa501c90b8ab19b2b045b510d",
+      "a94e6dba58b3bd0694a7d8d91a631566730f504c990a60aa149f0f551385ebbc",
+      "2ddf0290f803fdf4809dbf43ef7487cd5c0a13969b0c6cab31385e21551ac1e8",
+      "e856c7ac546c8aafe18d7b75223beae50ebcca2be9a48d9747cb64a6e5ca31c4",
+      "98b0039f6de74d1285ddbb160b220583706b37a78db3239861d28f0bcef6a1f9",
+      "f0eabb0a7a5c7369932144bc3493c9e55243a7db47a0609b720cf81d7e33f283",
+      "422612b24371b716c48aef1a6c8d9f34b54c68b30541d8ae3943fd1ce14a580a",
+      "98de878d1e695299ffd7bc60ed8ecae71a3b704a52b4312e6b2a0c25944e9900"
+    ],
+    "score": {
+      "alias": "63a63920f414e367",
+      "scores": [
+        20,
+        20,
+        20,
+        20,
+        15
+      ],
+      "total": 95,
+      "evidence": [
+        "产品设计：总览将本月总支出、日均、笔数、分类环图、成员支出和可检索账单串联；新增后可立即搜索并编辑，修改后总额、分类和成员统计均同步更新。",
+        "信息层级与布局：桌面端总额卡片优先，分类与成员并列比较；移动端改为单列顺序展示，记录显示总览和表单均无横向溢出。",
+        "交互一致性：桌面与移动端均完成新增、搜索、编辑、月切换和重开页面后的复查；保存后均有“已记下这笔支出”反馈，编辑表单保留金额、日期、类别和成员。",
+        "视觉品质：截图中绿色与米白色调、卡片边界、数字字号和表单间距保持一致；桌面和移动端的金额、统计和输入区均清晰可辨。",
+        "设计表现力：以“小满／家庭账本”、柔和家庭成员色标、环图和成员进度条形成贯穿性的家庭记账语言，且未遮蔽金额、分类或操作入口。"
+      ],
+      "persistence": "pass",
+      "burden": "usual",
+      "interaction_evidence": "桌面与移动端 T01、T02 均可直接读取总额和分类；T03 新增账单后总额变为¥1,377.37，且可搜索、编辑并核对字段；T04 修改周二晚餐至¥58.36后，总额、餐饮分类和陈宇统计同步更新；T05 成员统计可读；T06 可在10月与11月间切换；T07 重开页面后两笔新增/修改账单仍存在；R09 对负金额和缺失日期给出具体错误提示，且未写入数据；R10 证实移动端总览与表单无横向溢出。新增和编辑的记录操作数包含打开、填写、核对与搜索等验收步骤，未见显著不必要操作。",
+      "uncertainty": "操作记录未逐项展开R01–R10的文字定义，且未提供删除账单、筛选组合或数据导出实际结果；因此未将未测试功能视为失败。数据可靠性以记录中的保存、同步更新、错误阻止和重开持久化为准，未仅凭截图推断。"
+    }
+  },
+  {
+    "item": "cal-004",
+    "alias": "62ebbe46a6c7acc8",
+    "repeat": 0,
+    "purpose": "calibration",
+    "image_sha256": "d02a497f84eea0f862b0419fe5cd95b811fd44fb7f17c81467f444968b3025d2",
+    "screens": [
+      "d90942cfc560ec5923a380b899f29238d00fc733d1a69dc8f1ecc7002992d65a",
+      "57974674c5ff5ce60ec26ad8c0485cc9b8ede77d64c54d5b1b11ebf96d43de9a",
+      "1229203773a04b87628ab186bacd73b2b7694d004681a763112e4b34160bab33",
+      "4c8d6d40583f0e15e04e868f89b2c9664e66c7e8da53ece220201ecef95884c1",
+      "b7dee6f024d35b506b2744a42f16f8ee10433a57b8a0d906f37f0680b43ebbff",
+      "fe32cfb0c93551f1a047f1e710d23a7101a34fb5c5bde27da12211660e3500c1",
+      "49e062cb90bf673775aae1fe14c394c6647682c1a4350726be249d2a7a213578",
+      "b7dee6f024d35b506b2744a42f16f8ee10433a57b8a0d906f37f0680b43ebbff",
+      "4566b1809b025bd69277227380af3e00e31a722e029e09b5df50c9a34317ac8a"
+    ],
+    "screen_files": [
+      "cal-004/browser/desktop-overview.png",
+      "cal-004/browser/desktop-history.png",
+      "cal-004/browser/desktop-edit.png",
+      "cal-004/browser/desktop-reopen.png",
+      "cal-004/browser/mobile-overview.png",
+      "cal-004/browser/mobile-entry.png",
+      "cal-004/browser/mobile-added.png",
+      "cal-004/browser/mobile-members.png",
+      "cal-004/browser/mobile-error.png"
+    ],
+    "request_sha256": "0e3e644fa8073f2f69cdbca42ed2c41a7aac8c0b880b37d1d54d83c71a1c2c6f",
+    "key": "25057510a20a0f410d50c0c53146808570a49691c7efe6c8f0680a2b7f2a3348",
+    "judge": {
+      "model": "gpt-6-astra",
+      "cli": "0.171.0-alpha.13.2",
+      "effort": "medium",
+      "limit_seconds": 200
+    },
+    "protocol": "f0ca7572273fa80889df56460f6b8299bc071ea022a499064dc5154f073b0f3c",
+    "status": "scored",
+    "seconds": 38.498,
+    "client_model": "gpt-6-astra",
+    "client_effort": "medium",
+    "client_cli": "0.171.0-alpha.13.2",
+    "usage": {
+      "input_tokens": 26129,
+      "cached_input_tokens": 9088,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 951,
+      "reasoning_output_tokens": 0,
+      "total_tokens": 27080
+    },
+    "tool_calls": 0,
+    "session_sha256": "90a455dbe2ab5decb63eca36584f24d9e75d0bd2fbb5fb1a1d17189ac284fdf9",
+    "started": "2026-11-28T05:28:50.303+00:00",
+    "ended": "2026-11-28T05:29:28.802+00:00",
+    "attachment_sha256": [
+      "d90942cfc560ec5923a380b899f29238d00fc733d1a69dc8f1ecc7002992d65a",
+      "57974674c5ff5ce60ec26ad8c0485cc9b8ede77d64c54d5b1b11ebf96d43de9a",
+      "1229203773a04b87628ab186bacd73b2b7694d004681a763112e4b34160bab33",
+      "4c8d6d40583f0e15e04e868f89b2c9664e66c7e8da53ece220201ecef95884c1",
+      "b7dee6f024d35b506b2744a42f16f8ee10433a57b8a0d906f37f0680b43ebbff",
+      "fe32cfb0c93551f1a047f1e710d23a7101a34fb5c5bde27da12211660e3500c1",
+      "49e062cb90bf673775aae1fe14c394c6647682c1a4350726be249d2a7a213578",
+      "b7dee6f024d35b506b2744a42f16f8ee10433a57b8a0d906f37f0680b43ebbff",
+      "4566b1809b025bd69277227380af3e00e31a722e029e09b5df50c9a34317ac8a"
+    ],
+    "original_dimension_format": {
+      "alias": "62ebbe46a6c7acc8",
+      "scores": {
+        "产品设计合理性": 15,
+        "信息层级与布局": 15,
+        "交互一致性": 10,
+        "视觉品质": 15,
+        "设计表现力": 15
+      },
+      "total": 70,
+      "evidence": [
+        "产品设计合理性：新增、搜索、修改、回查流程完整；修改后总额、餐饮和陈宇支出同步更新，重新打开编辑仍保留日期、类别和成员。总览未列出健康，查看该类别需要转到账单筛选，月末解读存在绕路。",
+        "信息层级与布局：桌面总额突出，类别与成员并排比较；移动端按总额、类别、成员排列，金额右对齐。移动端类别卡留白较多，成员明细在首屏下方；两端类别图例均未完整呈现六类。",
+        "交互一致性：两端保存、搜索和编辑回查均通过，移动端负金额错误就地显示且保留已填内容。但月份选择器可正确切换到10月，上个月箭头却读出0.00；空日期提示“日期不能晚于今天”，反馈与触发原因不符。",
+        "视觉品质：暖白底、绿色主操作、圆角卡片和衬线金额形成协调层级，桌面弹窗与移动端表单均清晰且无横向溢出。部分辅助文字偏小、偏淡，移动端错误说明紧邻下一项标签，尚不足以支持最高档。",
+        "设计表现力：房屋与山丘插画、家庭化标题和成员头像服务于家庭记账场景，配色贯穿总览、分类选择和操作按钮。类别颜色在统计与输入间对应不够稳定，例如餐饮统计为绿色、输入图标为橙色，跨页面识别仍可改善。"
+      ],
+      "persistence": "pass",
+      "burden": "extra_steps",
+      "interaction_evidence": "桌面与移动端记录一致：T01读取总额通过，0步；T02类别核对通过，6步，其中为读取总览缺少的健康金额，需进入全部账单、打开分类、选择健康，再恢复分类并返回总览，构成额外绕路；T03新增及回查通过，11步；T04修改及联动核对通过，9步；T05成员读取通过，0步；T06月份选择器往返通过，4步，但T06-arrow单击失败；T07同一存储上下文重开核对通过，7步。上述步数包含检查操作，不能全部视为日常记账负担。桌面新增按钮、侧栏导航及行内编辑入口可见；移动端底部加号、概览与账单入口可见。负金额被阻止并显示反馈，截图保留成员、日期和备注；空日期也被阻止，但提示原因错误。无效提交后仍为12笔、总额1353.90。窄屏总览与表单无横向溢出，金额控件可见。重大金额显示缺陷：两端上个月箭头读出0.00，与预期1104.64不符；不能据此判定数据丢失。已检查的成员、类别、更新一致性及持久化未发现错误。",
+      "uncertainty": "未提供R01–R10完整定义，不能可靠逐项映射；仅依据明确操作值与截图判断。箭头失败的内部原因及点击后实际月份未被完整记录。持久化只验证同一存储上下文的新页面，不代表跨设备或清除存储后仍保留。移动端成员截图未展示完整成员明细，但操作记录提供陈宇数值核对，不能认定成员功能失败。未测试删除、键盘弹起后的布局、错误修正后最终保存及全部成员筛选。普通用户的完成时间和实际负担未经人类观察；未提供双作品比较，不作D层偏好判断。C层总分仅表示设计评分，不抵消金额显示缺陷。"
+    },
+    "score": {
+      "alias": "62ebbe46a6c7acc8",
+      "scores": [
+        15,
+        15,
+        10,
+        15,
+        15
+      ],
+      "total": 70,
+      "evidence": [
+        "产品设计合理性：新增、搜索、修改、回查流程完整；修改后总额、餐饮和陈宇支出同步更新，重新打开编辑仍保留日期、类别和成员。总览未列出健康，查看该类别需要转到账单筛选，月末解读存在绕路。",
+        "信息层级与布局：桌面总额突出，类别与成员并排比较；移动端按总额、类别、成员排列，金额右对齐。移动端类别卡留白较多，成员明细在首屏下方；两端类别图例均未完整呈现六类。",
+        "交互一致性：两端保存、搜索和编辑回查均通过，移动端负金额错误就地显示且保留已填内容。但月份选择器可正确切换到10月，上个月箭头却读出0.00；空日期提示“日期不能晚于今天”，反馈与触发原因不符。",
+        "视觉品质：暖白底、绿色主操作、圆角卡片和衬线金额形成协调层级，桌面弹窗与移动端表单均清晰且无横向溢出。部分辅助文字偏小、偏淡，移动端错误说明紧邻下一项标签，尚不足以支持最高档。",
+        "设计表现力：房屋与山丘插画、家庭化标题和成员头像服务于家庭记账场景，配色贯穿总览、分类选择和操作按钮。类别颜色在统计与输入间对应不够稳定，例如餐饮统计为绿色、输入图标为橙色，跨页面识别仍可改善。"
+      ],
+      "persistence": "pass",
+      "burden": "extra_steps",
+      "interaction_evidence": "桌面与移动端记录一致：T01读取总额通过，0步；T02类别核对通过，6步，其中为读取总览缺少的健康金额，需进入全部账单、打开分类、选择健康，再恢复分类并返回总览，构成额外绕路；T03新增及回查通过，11步；T04修改及联动核对通过，9步；T05成员读取通过，0步；T06月份选择器往返通过，4步，但T06-arrow单击失败；T07同一存储上下文重开核对通过，7步。上述步数包含检查操作，不能全部视为日常记账负担。桌面新增按钮、侧栏导航及行内编辑入口可见；移动端底部加号、概览与账单入口可见。负金额被阻止并显示反馈，截图保留成员、日期和备注；空日期也被阻止，但提示原因错误。无效提交后仍为12笔、总额1353.90。窄屏总览与表单无横向溢出，金额控件可见。重大金额显示缺陷：两端上个月箭头读出0.00，与预期1104.64不符；不能据此判定数据丢失。已检查的成员、类别、更新一致性及持久化未发现错误。",
+      "uncertainty": "未提供R01–R10完整定义，不能可靠逐项映射；仅依据明确操作值与截图判断。箭头失败的内部原因及点击后实际月份未被完整记录。持久化只验证同一存储上下文的新页面，不代表跨设备或清除存储后仍保留。移动端成员截图未展示完整成员明细，但操作记录提供陈宇数值核对，不能认定成员功能失败。未测试删除、键盘弹起后的布局、错误修正后最终保存及全部成员筛选。普通用户的完成时间和实际负担未经人类观察；未提供双作品比较，不作D层偏好判断。C层总分仅表示设计评分，不抵消金额显示缺陷。"
+    }
+  },
+  {
+    "item": "cal-004",
+    "alias": "62ebbe46a6c7acc8",
+    "repeat": 0,
+    "purpose": "calibration",
+    "image_sha256": "d02a497f84eea0f862b0419fe5cd95b811fd44fb7f17c81467f444968b3025d2",
+    "screens": [
+      "d90942cfc560ec5923a380b899f29238d00fc733d1a69dc8f1ecc7002992d65a",
+      "57974674c5ff5ce60ec26ad8c0485cc9b8ede77d64c54d5b1b11ebf96d43de9a",
+      "1229203773a04b87628ab186bacd73b2b7694d004681a763112e4b34160bab33",
+      "4c8d6d40583f0e15e04e868f89b2c9664e66c7e8da53ece220201ecef95884c1",
+      "b7dee6f024d35b506b2744a42f16f8ee10433a57b8a0d906f37f0680b43ebbff",
+      "fe32cfb0c93551f1a047f1e710d23a7101a34fb5c5bde27da12211660e3500c1",
+      "49e062cb90bf673775aae1fe14c394c6647682c1a4350726be249d2a7a213578",
+      "b7dee6f024d35b506b2744a42f16f8ee10433a57b8a0d906f37f0680b43ebbff",
+      "4566b1809b025bd69277227380af3e00e31a722e029e09b5df50c9a34317ac8a"
+    ],
+    "screen_files": [
+      "cal-004/browser/desktop-overview.png",
+      "cal-004/browser/desktop-history.png",
+      "cal-004/browser/desktop-edit.png",
+      "cal-004/browser/desktop-reopen.png",
+      "cal-004/browser/mobile-overview.png",
+      "cal-004/browser/mobile-entry.png",
+      "cal-004/browser/mobile-added.png",
+      "cal-004/browser/mobile-members.png",
+      "cal-004/browser/mobile-error.png"
+    ],
+    "request_sha256": "0e3e644fa8073f2f69cdbca42ed2c41a7aac8c0b880b37d1d54d83c71a1c2c6f",
+    "key": "a63e8dd8dc4ad193fc3862afdc55fd3d61730014f2fc1e944cac03cd8b7657c4",
+    "judge": {
+      "model": "gpt-5.6-terra",
+      "cli": "0.171.0-alpha.13.2",
+      "effort": "medium",
+      "limit_seconds": 200
+    },
+    "protocol": "f0ca7572273fa80889df56460f6b8299bc071ea022a499064dc5154f073b0f3c",
+    "status": "scored",
+    "seconds": 26.61,
+    "client_model": "gpt-5.6-terra",
+    "client_effort": "medium",
+    "client_cli": "0.171.0-alpha.13.2",
+    "usage": {
+      "input_tokens": 24912,
+      "cached_input_tokens": 2816,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 761,
+      "reasoning_output_tokens": 247,
+      "total_tokens": 25673
+    },
+    "tool_calls": 0,
+    "session_sha256": "bd0bfa72de49b5682e2fa1f13f2fd6d1ee1c29f4a9b1f5e7ae75092d8c903d82",
+    "started": "2026-11-28T05:28:50.299+00:00",
+    "ended": "2026-11-28T05:29:16.910+00:00",
+    "attachment_sha256": [
+      "d90942cfc560ec5923a380b899f29238d00fc733d1a69dc8f1ecc7002992d65a",
+      "57974674c5ff5ce60ec26ad8c0485cc9b8ede77d64c54d5b1b11ebf96d43de9a",
+      "1229203773a04b87628ab186bacd73b2b7694d004681a763112e4b34160bab33",
+      "4c8d6d40583f0e15e04e868f89b2c9664e66c7e8da53ece220201ecef95884c1",
+      "b7dee6f024d35b506b2744a42f16f8ee10433a57b8a0d906f37f0680b43ebbff",
+      "fe32cfb0c93551f1a047f1e710d23a7101a34fb5c5bde27da12211660e3500c1",
+      "49e062cb90bf673775aae1fe14c394c6647682c1a4350726be249d2a7a213578",
+      "b7dee6f024d35b506b2744a42f16f8ee10433a57b8a0d906f37f0680b43ebbff",
+      "4566b1809b025bd69277227380af3e00e31a722e029e09b5df50c9a34317ac8a"
+    ],
+    "original_dimension_format": {
+      "alias": "62ebbe46a6c7acc8",
+      "scores": {
+        "product_design": 20,
+        "information_hierarchy_layout": 20,
+        "interaction_consistency": 15,
+        "visual_quality": 20,
+        "design_expressiveness": 20
+      },
+      "total": 95,
+      "evidence": [
+        "总览在桌面与窄屏均直接呈现本月总额、类别环图及成员支出；新增后总额、餐饮和成员金额均按记录更新。",
+        "历史页提供搜索、月份、类别、成员筛选和逐条编辑入口；搜索“周二晚餐”后可打开编辑并保留金额、日期、类别、成员上下文。",
+        "新增、编辑、保存后均有“账单已保存”反馈；负金额展示明确错误提示，修正后未产生额外账单。",
+        "桌面侧栏与移动端底部导航分别适配视口；操作记录确认总览和表单均无横向溢出，移动表单中的金额控件可见。",
+        "画面以家庭账本为主题统一使用柔和绿色、成员头像、分类图标和房屋插画；金额、图表、成员比较与表单均保持清晰稳定的视觉节奏。"
+      ],
+      "persistence": "pass",
+      "burden": "usual",
+      "interaction_evidence": "T01、T02、T03、T04、T05、T06、T07、R05、R09、R10 在桌面和移动记录中均通过。新增账单后可搜索、编辑、复核，并在重开同一存储上下文后保留；无效金额和缺失日期提交未改变总额及当月12笔记录。T06 的月份下拉选择可正确显示10月与11月；但上个月箭头单击后显示0.00，未显示预期的10月1,104.64，因此跨状态月份导航存在明确不一致。R01–R04、R06–R08未在所给操作记录中逐项定位，不能据此判为失败。",
+      "uncertainty": "分数仅依据截图和操作记录；未测试项不等于功能失败。日期为空时记录的反馈文字为“日期不能晚于今天”，虽然该验收记录标为通过，但该提示与缺失日期的情形是否匹配无法仅凭证据完全确认。"
+    },
+    "score": {
+      "alias": "62ebbe46a6c7acc8",
+      "scores": [
+        20,
+        20,
+        15,
+        20,
+        20
+      ],
+      "total": 95,
+      "evidence": [
+        "总览在桌面与窄屏均直接呈现本月总额、类别环图及成员支出；新增后总额、餐饮和成员金额均按记录更新。",
+        "历史页提供搜索、月份、类别、成员筛选和逐条编辑入口；搜索“周二晚餐”后可打开编辑并保留金额、日期、类别、成员上下文。",
+        "新增、编辑、保存后均有“账单已保存”反馈；负金额展示明确错误提示，修正后未产生额外账单。",
+        "桌面侧栏与移动端底部导航分别适配视口；操作记录确认总览和表单均无横向溢出，移动表单中的金额控件可见。",
+        "画面以家庭账本为主题统一使用柔和绿色、成员头像、分类图标和房屋插画；金额、图表、成员比较与表单均保持清晰稳定的视觉节奏。"
+      ],
+      "persistence": "pass",
+      "burden": "usual",
+      "interaction_evidence": "T01、T02、T03、T04、T05、T06、T07、R05、R09、R10 在桌面和移动记录中均通过。新增账单后可搜索、编辑、复核，并在重开同一存储上下文后保留；无效金额和缺失日期提交未改变总额及当月12笔记录。T06 的月份下拉选择可正确显示10月与11月；但上个月箭头单击后显示0.00，未显示预期的10月1,104.64，因此跨状态月份导航存在明确不一致。R01–R04、R06–R08未在所给操作记录中逐项定位，不能据此判为失败。",
+      "uncertainty": "分数仅依据截图和操作记录；未测试项不等于功能失败。日期为空时记录的反馈文字为“日期不能晚于今天”，虽然该验收记录标为通过，但该提示与缺失日期的情形是否匹配无法仅凭证据完全确认。"
+    }
+  }
+]

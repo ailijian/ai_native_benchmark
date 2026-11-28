@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f6f4ee" />
+    <title>小满账本｜家庭记账</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <a class="brand" href="#" aria-label="小满账本首页">
+          <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span><strong>小满账本</strong><small>把日子过得明白</small></span>
+        </a>
+
+        <nav class="main-nav" aria-label="主导航">
+          <button class="nav-item active" data-view="overview">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13h6V4H4v9Zm0 7h6v-4H4v4Zm10 0h6v-9h-6v9Zm0-16v4h6V4h-6Z"/></svg>
+            月度总览
+          </button>
+          <button class="nav-item" data-view="records">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12M6 9h12M6 14h8M6 19h5"/></svg>
+            全部账单
+          </button>
+        </nav>
+
+        <div class="sidebar-tip">
+          <span>💡</span>
+          <p><strong>记账小贴士</strong>随手记下每一笔，月底回看更轻松。</p>
+        </div>
+        <p class="local-note"><span></span> 数据仅保存在此设备</p>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div class="mobile-brand"><span class="brand-mark"><i></i><i></i><i></i></span><strong>小满账本</strong></div>
+          <div class="month-switcher" aria-label="选择月份">
+            <button id="prevMonth" class="icon-btn" aria-label="上个月">‹</button>
+            <button id="monthLabel" class="month-label" aria-label="选择月份"></button>
+            <input id="monthPicker" type="month" aria-label="月份" />
+            <button id="nextMonth" class="icon-btn" aria-label="下个月">›</button>
+          </div>
+          <button class="primary-btn add-expense" type="button">
+            <span>＋</span> 记一笔
+          </button>
+        </header>
+
+        <section id="overviewView" class="view active" aria-labelledby="overviewTitle">
+          <div class="page-intro">
+            <div><p class="eyebrow" id="greeting"></p><h1 id="overviewTitle">这个月，钱花在哪儿了？</h1></div>
+            <p class="intro-copy">把每笔生活支出变成清晰的家庭答案。</p>
+          </div>
+
+          <div class="hero-grid">
+            <article class="total-card">
+              <div class="card-topline"><span>本月总支出</span><span class="soft-badge" id="recordCount"></span></div>
+              <div class="total-amount" id="totalAmount"></div>
+              <div class="compare" id="monthCompare"></div>
+              <div class="sparkline" id="sparkline" aria-label="本月每日支出趋势"></div>
+            </article>
+            <article class="insight-card" id="insightCard"></article>
+          </div>
+
+          <div class="analytics-grid">
+            <article class="panel category-panel">
+              <div class="panel-heading"><div><p class="section-kicker">支出去向</p><h2>分类占比</h2></div><span class="muted">按金额排序</span></div>
+              <div class="category-content">
+                <div class="donut-wrap"><div class="donut" id="categoryDonut"><div><strong id="donutPercent"></strong><small id="donutLabel"></small></div></div></div>
+                <div class="category-list" id="categoryList"></div>
+              </div>
+            </article>
+
+            <article class="panel member-panel">
+              <div class="panel-heading"><div><p class="section-kicker">家庭成员</p><h2>谁花了多少</h2></div><span class="muted">共 <b id="memberCount"></b> 人</span></div>
+              <div class="member-list" id="memberList"></div>
+            </article>
+          </div>
+
+          <article class="panel recent-panel">
+            <div class="panel-heading"><div><p class="section-kicker">最近记录</p><h2>本月账单</h2></div><button class="text-btn" id="viewAll">查看全部 <span>→</span></button></div>
+            <div id="recentList" class="transaction-list"></div>
+          </article>
+        </section>
+
+        <section id="recordsView" class="view" aria-labelledby="recordsTitle">
+          <div class="page-intro records-intro">
+            <div><p class="eyebrow">每一笔都有迹可循</p><h1 id="recordsTitle">全部账单</h1></div>
+            <p class="intro-copy" id="filteredSummary"></p>
+          </div>
+          <div class="filter-bar">
+            <label class="search-box">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m16 16 4 4"/></svg>
+              <input id="searchInput" type="search" placeholder="搜索备注，如“买菜”" />
+            </label>
+            <label class="select-wrap"><span>成员</span><select id="memberFilter"><option value="">全部成员</option></select></label>
+            <label class="select-wrap"><span>分类</span><select id="categoryFilter"><option value="">全部分类</option></select></label>
+            <button class="ghost-btn" id="clearFilters">清除筛选</button>
+          </div>
+          <div id="allTransactions" class="grouped-transactions"></div>
+        </section>
+      </main>
+
+      <nav class="mobile-nav" aria-label="移动端导航">
+        <button class="mobile-nav-item active" data-view="overview"><span>⌂</span>总览</button>
+        <button class="mobile-add add-expense" aria-label="记一笔">＋</button>
+        <button class="mobile-nav-item" data-view="records"><span>☷</span>账单</button>
+      </nav>
+    </div>
+
+    <dialog id="expenseDialog">
+      <form id="expenseForm" novalidate>
+        <div class="dialog-head">
+          <div><p class="section-kicker" id="dialogKicker">快速记账</p><h2 id="dialogTitle">记一笔支出</h2></div>
+          <button class="close-btn" type="button" id="closeDialog" aria-label="关闭">×</button>
+        </div>
+        <input type="hidden" id="expenseId" />
+        <label class="amount-field"><span>金额</span><div><b>¥</b><input id="amountInput" inputmode="decimal" autocomplete="off" placeholder="0.00" aria-describedby="amountError" /></div><small class="field-error" id="amountError"></small></label>
+        <fieldset><legend>花在了哪里？</legend><div class="category-options" id="categoryOptions"></div><small class="field-error" id="categoryError"></small></fieldset>
+        <div class="form-row">
+          <label><span>谁花的</span><select id="memberInput"></select></label>
+          <label><span>日期</span><input id="dateInput" type="date" /></label>
+        </div>
+        <label><span>备注 <i>选填</i></span><input id="noteInput" maxlength="30" placeholder="例如：周末家庭聚餐" /></label>
+        <div class="form-error" id="formError" role="alert"></div>
+        <div class="dialog-actions">
+          <button class="danger-btn" type="button" id="deleteExpense">删除这笔</button>
+          <span></span>
+          <button class="ghost-btn" type="button" id="cancelDialog">取消</button>
+          <button class="primary-btn" type="submit" id="saveExpense">保存账单</button>
+        </div>
+      </form>
+    </dialog>
+
+    <dialog id="confirmDialog" class="confirm-dialog">
+      <div class="confirm-icon">!</div><h2>删除这笔账单？</h2><p>删除后无法恢复，请确认是否继续。</p>
+      <div class="confirm-actions"><button class="ghost-btn" id="cancelDelete">再想想</button><button class="danger-solid" id="confirmDelete">确认删除</button></div>
+    </dialog>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script src="app.js"></script>
+  </body>
+</html>

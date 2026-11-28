@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#f7f8f3">
+  <title>小满账本</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="小满账本首页">
+        <span class="brand-mark" aria-hidden="true"><span>¥</span></span>
+        <span><strong>小满账本</strong><small>一家人的生活账单</small></span>
+      </a>
+      <nav class="main-nav" aria-label="主导航">
+        <button class="nav-item active" data-page="overview"><span class="nav-icon" data-icon="home"></span><span>本月概览</span></button>
+        <button class="nav-item" data-page="ledger"><span class="nav-icon" data-icon="receipt"></span><span>全部账单</span></button>
+      </nav>
+      <div class="sidebar-tip">
+        <span class="tip-spark">✦</span>
+        <strong>记账小提示</strong>
+        <p>随手记下每一笔，月底的生活就会变得清晰。</p>
+      </div>
+      <div class="family-mini">
+        <div class="avatar-stack" id="avatarStack"></div>
+        <span><strong>我的家</strong><small id="familyCount">3 位成员</small></span>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow" id="greeting">晚上好</p>
+          <h1 id="pageTitle">这个月，家里花了多少？</h1>
+        </div>
+        <button class="primary-button desktop-add" data-open-entry>
+          <span class="plus">＋</span> 记一笔
+        </button>
+      </header>
+
+      <section id="overviewPage" class="page active" aria-label="本月概览">
+        <div class="month-toolbar">
+          <button class="icon-button" id="prevMonth" aria-label="上个月"><span data-icon="chevron-left"></span></button>
+          <button class="month-label" id="monthLabel" aria-label="选择月份">2026年11月 <span data-icon="chevron-down"></span></button>
+          <button class="icon-button" id="nextMonth" aria-label="下个月"><span data-icon="chevron-right"></span></button>
+        </div>
+
+        <section class="hero-card">
+          <div class="hero-copy">
+            <span class="muted-label">本月家庭总支出</span>
+            <div class="total-amount"><span>¥</span><strong id="monthTotal">0.00</strong></div>
+            <div class="compare-pill" id="monthCompare"><span>—</span> 暂无环比数据</div>
+          </div>
+          <div class="hero-visual" aria-hidden="true">
+            <div class="sun"></div><div class="cloud c1"></div><div class="cloud c2"></div>
+            <div class="hill h1"></div><div class="hill h2"></div>
+            <div class="house"><div class="roof"></div><div class="chimney"></div><div class="house-body"><i></i><b></b></div></div>
+            <div class="tree t1"><i></i><b></b></div><div class="tree t2"><i></i><b></b></div>
+          </div>
+        </section>
+
+        <div class="dashboard-grid">
+          <section class="card category-card">
+            <div class="card-heading"><div><h2>钱都花在哪了</h2><p>按支出类别统计</p></div></div>
+            <div class="category-body">
+              <div class="donut-wrap">
+                <div class="donut" id="categoryDonut"><div><strong id="donutPercent">0%</strong><span>最高占比</span></div></div>
+              </div>
+              <div class="category-list" id="categoryList"></div>
+            </div>
+          </section>
+
+          <section class="card member-card">
+            <div class="card-heading"><div><h2>谁花了多少</h2><p>家庭成员支出</p></div></div>
+            <div class="member-list" id="memberList"></div>
+          </section>
+        </div>
+
+        <section class="card recent-card">
+          <div class="card-heading">
+            <div><h2>最近账单</h2><p>本月最新记录</p></div>
+            <button class="text-button" data-go-ledger>查看全部 <span data-icon="arrow-right"></span></button>
+          </div>
+          <div class="transaction-list" id="recentList"></div>
+        </section>
+      </section>
+
+      <section id="ledgerPage" class="page" aria-label="全部账单">
+        <div class="ledger-tools card">
+          <label class="search-box"><span data-icon="search"></span><input id="searchInput" type="search" placeholder="搜索备注、分类或家庭成员"></label>
+          <div class="filter-row">
+            <button class="filter-button" id="filterMonth"><span data-icon="calendar"></span><span id="filterMonthText">2026年11月</span><span data-icon="chevron-down"></span></button>
+            <button class="filter-button" id="filterCategory"><span data-icon="tag"></span><span id="filterCategoryText">全部分类</span><span data-icon="chevron-down"></span></button>
+            <button class="filter-button" id="filterMember"><span data-icon="user"></span><span id="filterMemberText">全部成员</span><span data-icon="chevron-down"></span></button>
+          </div>
+        </div>
+        <div class="ledger-summary">
+          <div><span>共 <b id="resultCount">0</b> 笔支出</span><strong id="resultTotal">¥0.00</strong></div>
+          <button class="clear-filter hidden" id="clearFilters">清除筛选</button>
+        </div>
+        <section class="card ledger-card"><div id="ledgerList"></div></section>
+      </section>
+    </main>
+
+    <nav class="mobile-nav" aria-label="移动端导航">
+      <button class="active" data-page="overview"><span data-icon="home"></span><small>概览</small></button>
+      <button class="mobile-add" data-open-entry aria-label="记一笔"><span>＋</span></button>
+      <button data-page="ledger"><span data-icon="receipt"></span><small>账单</small></button>
+    </nav>
+  </div>
+
+  <div class="modal-backdrop" id="entryModal" role="dialog" aria-modal="true" aria-labelledby="entryTitle" hidden>
+    <div class="modal entry-modal">
+      <div class="modal-header"><div><p class="eyebrow" id="entryEyebrow">记录家庭支出</p><h2 id="entryTitle">记一笔</h2></div><button class="close-button" data-close-modal aria-label="关闭">×</button></div>
+      <form id="entryForm" novalidate>
+        <input type="hidden" id="entryId">
+        <div class="amount-field"><span>¥</span><input id="amountInput" inputmode="decimal" autocomplete="off" placeholder="0.00" aria-label="支出金额"><small id="amountError"></small></div>
+        <fieldset><legend>花在哪里</legend><div class="category-picker" id="categoryPicker"></div></fieldset>
+        <div class="form-grid">
+          <label><span>谁支付的</span><select id="memberInput"></select></label>
+          <label><span>哪一天</span><input id="dateInput" type="date"></label>
+        </div>
+        <label class="note-field"><span>备注 <small>选填</small></span><input id="noteInput" maxlength="30" placeholder="例如：周末买菜"></label>
+        <div class="form-actions"><button type="button" class="danger-button hidden" id="deleteEntry">删除这笔</button><button type="button" class="secondary-button" data-close-modal>取消</button><button type="submit" class="primary-button" id="saveEntry">保存账单</button></div>
+      </form>
+    </div>
+  </div>
+
+  <div class="popover" id="filterPopover" hidden></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"><span>✓</span><b>账单已保存</b></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

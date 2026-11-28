@@ -1,0 +1,74 @@
+{
+  "generation": {
+    "cal-001": {
+      "shell_events": 12,
+      "observed_tool_names": {
+        "exec": 11,
+        "exec_command": 12
+      },
+      "extra_tool_types": [],
+      "shell_pattern_hits": 0
+    },
+    "cal-002": {
+      "shell_events": 8,
+      "observed_tool_names": {
+        "exec": 9,
+        "exec_command": 8,
+        "apply_patch": 1
+      },
+      "extra_tool_types": [],
+      "shell_pattern_hits": 0
+    },
+    "cal-003": {
+      "shell_events": 17,
+      "observed_tool_names": {
+        "exec": 17,
+        "exec_command": 17,
+        "apply_patch": 5,
+        "write_stdin": 1
+      },
+      "extra_tool_types": [],
+      "shell_pattern_hits": 0
+    },
+    "cal-004": {
+      "shell_events": 9,
+      "observed_tool_names": {
+        "exec": 13,
+        "exec_command": 9,
+        "apply_patch": 3
+      },
+      "extra_tool_types": [],
+      "shell_pattern_hits": 0
+    },
+    "cal-005": {
+      "shell_events": 11,
+      "observed_tool_names": {
+        "exec": 11,
+        "exec_command": 11
+      },
+      "extra_tool_types": [],
+      "shell_pattern_hits": 0
+    },
+    "cal-006": {
+      "shell_events": 8,
+      "observed_tool_names": {
+        "exec": 11,
+        "exec_command": 8,
+        "apply_patch": 2
+      },
+      "extra_tool_types": [],
+      "shell_pattern_hits": 0
+    }
+  },
+  "quota_window_observations": [
+    [
+      10080,
+      42.0
+    ],
+    [
+      10080,
+      43.0
+    ]
+  ],
+  "boundary": "工具调用与客户端用量来自私有回执的允许字段。命令模式计数仅为复读线索。"
+}

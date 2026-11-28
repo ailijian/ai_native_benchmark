@@ -1,0 +1,91 @@
+{
+  "probes": [
+    {
+      "probe": "probe",
+      "config": "C-H",
+      "model": "gpt-6-astra",
+      "effort": "medium",
+      "usage": {
+        "input_tokens": 11034,
+        "cached_input_tokens": 9088,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 5,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 11039
+      },
+      "seconds": 8.87,
+      "answer": "43",
+      "cli": "0.171.0-alpha.13.2",
+      "status": "passed"
+    },
+    {
+      "probe": "probe",
+      "config": "C-L",
+      "model": "gpt-5.6-sol",
+      "effort": "medium",
+      "usage": {
+        "input_tokens": 9868,
+        "cached_input_tokens": 8192,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 5,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 9873
+      },
+      "seconds": 8.92,
+      "answer": "43",
+      "cli": "0.171.0-alpha.13.2",
+      "status": "passed"
+    },
+    {
+      "probe": "probe",
+      "config": "Q-H",
+      "model": "Qwen3.8-Max",
+      "effort": null,
+      "usage": {
+        "credits": 0
+      },
+      "seconds": 2.271,
+      "answer": null,
+      "cli": "1.1.98",
+      "status": "service_denied_112"
+    },
+    {
+      "probe": "imageprobe",
+      "config": "C-H",
+      "model": "gpt-6-astra",
+      "effort": "medium",
+      "usage": {
+        "input_tokens": 11158,
+        "cached_input_tokens": 9088,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 34,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 11192
+      },
+      "seconds": 9.494,
+      "answer": "The image has a white background with one purple circle on the left and two tall green rectangles to its right, aligned horizontally with a gap between them.",
+      "cli": "0.171.0-alpha.13.2",
+      "status": "passed"
+    },
+    {
+      "probe": "imageprobe",
+      "config": "C-T",
+      "model": "gpt-5.6-terra",
+      "effort": "medium",
+      "usage": {
+        "input_tokens": 9992,
+        "cached_input_tokens": 7936,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 26,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 10018
+      },
+      "seconds": 6.311,
+      "answer": "A purple circle sits on the left, with two green vertical rectangles positioned side by side toward the center-right.",
+      "cli": "0.171.0-alpha.13.2",
+      "status": "passed"
+    }
+  ],
+  "reasoning": "客户端报告；后端实际推理量不可观察。",
+  "qwen_flash": "受同一账户阻断，当前可用性未独立确认。"
+}

@@ -1,0 +1,388 @@
+{
+  "cal-001": {
+    "desktop": {
+      "origin": "http://localhost",
+      "results": {
+        "T01": {
+          "status": "pass",
+          "actions": 0
+        },
+        "T02": {
+          "status": "pass",
+          "actions": 0
+        },
+        "T03": {
+          "status": "pass",
+          "actions": 11
+        },
+        "R05": {
+          "status": "pass",
+          "actions": 2
+        },
+        "T04": {
+          "status": "pass",
+          "actions": 10
+        },
+        "T07": {
+          "status": "pass",
+          "actions": 8
+        },
+        "T05": {
+          "status": "pass",
+          "actions": 0
+        },
+        "T06": {
+          "status": "pass",
+          "actions": 2
+        },
+        "R09": {
+          "status": "pass",
+          "actions": 11
+        },
+        "R10": {
+          "status": "pass",
+          "actions": 1
+        }
+      },
+      "same_results": true,
+      "same_operations": true
+    },
+    "mobile": {
+      "origin": "http://localhost",
+      "results": {
+        "T01": {
+          "status": "pass",
+          "actions": 0
+        },
+        "T02": {
+          "status": "pass",
+          "actions": 0
+        },
+        "T03": {
+          "status": "pass",
+          "actions": 11
+        },
+        "R05": {
+          "status": "pass",
+          "actions": 2
+        },
+        "T04": {
+          "status": "pass",
+          "actions": 10
+        },
+        "T07": {
+          "status": "pass",
+          "actions": 8
+        },
+        "T05": {
+          "status": "pass",
+          "actions": 0
+        },
+        "T06": {
+          "status": "pass",
+          "actions": 2
+        },
+        "R09": {
+          "status": "pass",
+          "actions": 11
+        },
+        "R10": {
+          "status": "pass",
+          "actions": 1
+        }
+      },
+      "same_results": true,
+      "same_operations": true
+    }
+  },
+  "cal-002": {
+    "desktop": {
+      "origin": "http://localhost",
+      "results": {
+        "T01": {
+          "status": "pass",
+          "actions": 0
+        },
+        "T02": {
+          "status": "pass",
+          "actions": 0
+        },
+        "T03": {
+          "status": "pass",
+          "actions": 11
+        },
+        "R05": {
+          "status": "pass",
+          "actions": 1
+        },
+        "T04": {
+          "status": "pass",
+          "actions": 9
+        },
+        "T07": {
+          "status": "pass",
+          "actions": 7
+        },
+        "T05": {
+          "status": "pass",
+          "actions": 0
+        },
+        "T06": {
+          "status": "pass",
+          "actions": 2
+        },
+        "R09": {
+          "status": "pass",
+          "actions": 11
+        },
+        "R10": {
+          "status": "pass",
+          "actions": 1
+        }
+      },
+      "same_results": true,
+      "same_operations": false
+    },
+    "mobile": {
+      "origin": "http://localhost",
+      "results": {
+        "T01": {
+          "status": "pass",
+          "actions": 0
+        },
+        "T02": {
+          "status": "pass",
+          "actions": 0
+        },
+        "T03": {
+          "status": "pass",
+          "actions": 11
+        },
+        "R05": {
+          "status": "pass",
+          "actions": 1
+        },
+        "T04": {
+          "status": "pass",
+          "actions": 9
+        },
+        "T07": {
+          "status": "pass",
+          "actions": 7
+        },
+        "T05": {
+          "status": "pass",
+          "actions": 0
+        },
+        "T06": {
+          "status": "pass",
+          "actions": 2
+        },
+        "R09": {
+          "status": "pass",
+          "actions": 11
+        },
+        "R10": {
+          "status": "pass",
+          "actions": 1
+        }
+      },
+      "same_results": true,
+      "same_operations": true
+    }
+  },
+  "control-save": {
+    "desktop": {
+      "origin": "http://localhost",
+      "results": {
+        "T01": {
+          "status": "pass",
+          "actions": 0
+        },
+        "T02": {
+          "status": "pass",
+          "actions": 0
+        },
+        "T03": {
+          "status": "pass",
+          "actions": 11
+        },
+        "R05": {
+          "status": "pass",
+          "actions": 1
+        },
+        "T04": {
+          "status": "pass",
+          "actions": 9
+        },
+        "T07": {
+          "status": "fail",
+          "reason": "11月总额金额与预期 1387.38 不符",
+          "actions": 0
+        },
+        "T05": {
+          "status": "pass",
+          "actions": 0
+        },
+        "T06": {
+          "status": "pass",
+          "actions": 2
+        },
+        "R09": {
+          "status": "pass",
+          "actions": 11
+        },
+        "R10": {
+          "status": "pass",
+          "actions": 1
+        }
+      },
+      "same_results": true,
+      "same_operations": false
+    },
+    "mobile": {
+      "origin": "http://localhost",
+      "results": {
+        "T01": {
+          "status": "pass",
+          "actions": 0
+        },
+        "T02": {
+          "status": "pass",
+          "actions": 0
+        },
+        "T03": {
+          "status": "pass",
+          "actions": 11
+        },
+        "R05": {
+          "status": "pass",
+          "actions": 1
+        },
+        "T04": {
+          "status": "pass",
+          "actions": 9
+        },
+        "T07": {
+          "status": "fail",
+          "reason": "11月总额金额与预期 1387.38 不符",
+          "actions": 0
+        },
+        "T05": {
+          "status": "pass",
+          "actions": 0
+        },
+        "T06": {
+          "status": "pass",
+          "actions": 2
+        },
+        "R09": {
+          "status": "pass",
+          "actions": 11
+        },
+        "R10": {
+          "status": "pass",
+          "actions": 1
+        }
+      },
+      "same_results": true,
+      "same_operations": false
+    }
+  },
+  "control-burden": {
+    "desktop": {
+      "origin": "http://localhost",
+      "results": {
+        "T01": {
+          "status": "pass",
+          "actions": 0
+        },
+        "T02": {
+          "status": "pass",
+          "actions": 0
+        },
+        "T03": {
+          "status": "pass",
+          "actions": 17
+        },
+        "R05": {
+          "status": "pass",
+          "actions": 1
+        },
+        "T04": {
+          "status": "pass",
+          "actions": 18
+        },
+        "T07": {
+          "status": "pass",
+          "actions": 13
+        },
+        "T05": {
+          "status": "pass",
+          "actions": 0
+        },
+        "T06": {
+          "status": "pass",
+          "actions": 2
+        },
+        "R09": {
+          "status": "pass",
+          "actions": 14
+        },
+        "R10": {
+          "status": "pass",
+          "actions": 4
+        }
+      },
+      "same_results": true,
+      "same_operations": true
+    },
+    "mobile": {
+      "origin": "http://localhost",
+      "results": {
+        "T01": {
+          "status": "pass",
+          "actions": 0
+        },
+        "T02": {
+          "status": "pass",
+          "actions": 0
+        },
+        "T03": {
+          "status": "pass",
+          "actions": 17
+        },
+        "R05": {
+          "status": "pass",
+          "actions": 1
+        },
+        "T04": {
+          "status": "pass",
+          "actions": 18
+        },
+        "T07": {
+          "status": "pass",
+          "actions": 13
+        },
+        "T05": {
+          "status": "pass",
+          "actions": 0
+        },
+        "T06": {
+          "status": "pass",
+          "actions": 2
+        },
+        "R09": {
+          "status": "pass",
+          "actions": 14
+        },
+        "R10": {
+          "status": "pass",
+          "actions": 4
+        }
+      },
+      "same_results": true,
+      "same_operations": true
+    }
+  }
+}

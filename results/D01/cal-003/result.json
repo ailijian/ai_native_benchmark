@@ -1,0 +1,46 @@
+{
+  "id": "cal-003",
+  "phase": "calibration",
+  "config": "C-H",
+  "agent": "Codex",
+  "cli": "0.171.0-alpha.13.2",
+  "requested_model": "gpt-6-astra",
+  "client_model": "gpt-6-astra",
+  "workflow": "PB1",
+  "requested_effort": "medium",
+  "client_effort": "medium",
+  "limit_seconds": 900,
+  "started_utc": "2026-11-28T05:19:17.242+00:00",
+  "ended_utc": "2026-11-28T05:27:36.894+00:00",
+  "seconds": 499.65,
+  "status": "delivered",
+  "exit_code": 0,
+  "usage": {
+    "input_tokens": 671767,
+    "cached_input_tokens": 647296,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 21228,
+    "reasoning_output_tokens": 666,
+    "total_tokens": 692995
+  },
+  "activity": {
+    "shell_calls": 17,
+    "patch_calls": 5,
+    "image_view_requests": 0
+  },
+  "prompt_sha256": "5e752db25854f314f6e85351478975ae13e1f4949370feacd02cdbeb9ce96728",
+  "files": {
+    "index.html": "4af1531a5bce9077707ab643f493798d8ceafcd613782d72f521c57b062d3909",
+    "styles.css": "fe7727f324087b34389c9adf80ec1295aa39cf6e2ad9b24d3280d5ae13e72c3c",
+    "seed.js": "1f6fce0c9bba62a514fb8547ec5f6a52853099475673137638f5a4dd14454cde",
+    "ledger.js": "4fb597e32180566901eb40867cdfe1901998271e4b934799cd7bd5528d9f2d18",
+    "app.js": "0b872ac51fb74ef7d43f830d87756079118135548e0ff41bdbe35d5c9bcea0a7",
+    "fixture.json": "18cfff9a3be3963178382a29609b28615252c51ea0b48ea54dab7af9f79676b3"
+  },
+  "initial_inputs": {
+    "fixture.json": "18cfff9a3be3963178382a29609b28615252c51ea0b48ea54dab7af9f79676b3",
+    "environment.txt": "9956ad94beccce46f0ccc896f0f910638a4e04dbd892741305f8a6d3ae87bf5d"
+  },
+  "final_fixture_matches": true,
+  "disclosure": "仅列入经检查的运行资产及提取字段。原始会话、环境路径和条件实现保存在私有证据中。"
+}
