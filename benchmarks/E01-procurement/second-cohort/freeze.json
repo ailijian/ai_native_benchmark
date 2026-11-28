@@ -1,0 +1,103 @@
+{
+  "frozen_utc": "2026-11-28T16:17:18.238618+00:00",
+  "accepted_first_cohort": "72288f6a55f70b9f4f946f93f10a55dfe50ba7e8",
+  "initial_git_tree": "e034902050a5d09ee337edb65ad7d0cb91e019ef",
+  "generation": "E01-Generation/1.0",
+  "acceptance": "E01-Acceptance/1.0",
+  "review": "E01-Review/1.0",
+  "generation_cli": "Codex 0.171.0-alpha.13.2",
+  "generation_model": "gpt-6-astra",
+  "effort_requested": "medium",
+  "seconds_per_generation": 1200,
+  "generation_concurrency_limit": 2,
+  "reviewer": "Qoder CN 1.1.98 / Qwen3.8-Flash / medium",
+  "review_seconds": 300,
+  "calibration_measurements": {
+    "N0": {
+      "seconds": 110.669,
+      "tokens": {
+        "input_tokens": 132687,
+        "cached_input_tokens": 118528,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 4217,
+        "reasoning_output_tokens": 156,
+        "total_tokens": 136904
+      }
+    },
+    "L0": {
+      "seconds": 133.995,
+      "tokens": {
+        "input_tokens": 177565,
+        "cached_input_tokens": 163840,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 5395,
+        "reasoning_output_tokens": 213,
+        "total_tokens": 182960
+      }
+    },
+    "PB1": {
+      "seconds": 126.162,
+      "tokens": {
+        "input_tokens": 234205,
+        "cached_input_tokens": 204800,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 4814,
+        "reasoning_output_tokens": 92,
+        "total_tokens": 239019
+      }
+    }
+  },
+  "formal_estimate": {
+    "basis": "Three calibration runs, multiplied by three, with 30% planning margin. Subscription remaining percent is not convertible to tokens.",
+    "generation_seconds_cumulative": 1446,
+    "generation_tokens": {
+      "input_tokens": 2123382,
+      "cached_input_tokens": 1899955,
+      "output_tokens": 56261,
+      "reasoning_output_tokens": 1798
+    },
+    "codex_quota": {
+      "time": "2026-11-28T16:17:05.048373+00:00",
+      "models": [
+        {
+          "model": "gpt-6-astra",
+          "efforts": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max",
+            "ultra"
+          ]
+        }
+      ],
+      "windows": {
+        "primary": {
+          "usedPercent": 70,
+          "windowDurationMins": 10080,
+          "resetsAt": 1796315724
+        }
+      },
+      "read_status": "observed"
+    },
+    "qoder_prepaid_before_calibration": {
+      "utc": "2026-11-28T16:12:50.235818+00:00",
+      "PlanCreditsUsed": [
+        645,
+        2000
+      ],
+      "Add-onCreditsUsed": [
+        400,
+        400
+      ]
+    },
+    "flash_review_credits_basis": "Accepted first-cohort 9 formal reviews: 5.967 observed including one partial message subtotal. Planning reserve 12 credits for nine reviews; not a billing guarantee."
+  },
+  "files": {
+    "benchmarks/E01-procurement/first-cohort/freeze.json": "cc03ddab0c1814f69506eafa8c5f1d314fef9797852f025e11ddb254d7ce95e4",
+    "benchmarks/E01-procurement/second-cohort/protocol.md": "1582ab67a1bc2ecd39812f7eb4a0fb0de8c213f6b53f6ce33ad3ae4e0c9c4653",
+    "benchmarks/E01-procurement/second-cohort/order.json": "66e094ae7a50c2509e7e5efff4c114f87757c036210c6b1c1d3f24fedf1d7df2",
+    "runners/e01/review_handoff.py": "ab0e3cd159c95ebd5b862fdd145ec3d10da1bf2e52736da73e31f084b806e469",
+    "results/E01/second-cohort/preflight.json": "b65dc879e396dd6b5dbb777d35a2cc1295fafaf8c666d4a4b487a638005823e5"
+  }
+}

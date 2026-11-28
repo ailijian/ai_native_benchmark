@@ -1,0 +1,42 @@
+{
+  "codex_cli": "0.171.0-alpha.13.2",
+  "codex_login": "ChatGPT subscription",
+  "qoder_cli": "1.1.98",
+  "codex_resource_before": {
+    "time": "2026-11-28T16:12:31.738926+00:00",
+    "models": [
+      {
+        "model": "gpt-6-astra",
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max",
+          "ultra"
+        ]
+      }
+    ],
+    "windows": {
+      "primary": {
+        "usedPercent": 69,
+        "windowDurationMins": 10080,
+        "resetsAt": 1796315724
+      }
+    },
+    "read_status": "observed"
+  },
+  "isolation_passed": true,
+  "native_sandbox_probe": {
+    "private_sibling": true,
+    "private_config_sentinel": true,
+    "other_projects": true,
+    "external_tests": true,
+    "prior_candidate": true,
+    "reference_source": true,
+    "user_authentication_file": true
+  },
+  "loopback_socket_denied": true,
+  "project_sqlite_writable": true,
+  "first_cohort_freeze_verified": true
+}

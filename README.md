@@ -4,7 +4,7 @@ AI Native Benchmark 用实际交付物比较 AI 编程助手、模型和工作�
 
 **D01 家庭记账本 · 60/60 次正式实验已验收 · ANB_D01_FORMAL_ACCEPTED**　48 件在 900 秒内完成生成。两屏严格全过 33 件，补充证据支持全过 38 件，其中 29 件同时满足生成预算。60 件均有两位裁判的可复算评分。[看全部账本、逐组质量与成本](results/D01/continuation/README.md) · [看六组匿名盲评](results/D01/formal/human/README.md)
 
-**E01 采购审批升级 · 首批 9 次正式实验**　九件候选都能走完浏览器双签流程，四件在预算内完整交付。真实旧库和并发操作揭示了两类网页演示看不到的问题。[浏览九件工程、缺陷和成本](results/E01/first-cohort/README.md) · [查看题面和初始工程](benchmarks/E01-procurement/README.md)
+**E01 采购审批升级 · 首批已验收 · `ANB_E01_FIRST_COHORT_ACCEPTED`**　九件候选都能走完浏览器双签流程，四件在预算内完整交付。真实旧库和并发操作揭示了两类网页演示看不到的问题。[浏览九件工程、缺陷和成本](results/E01/first-cohort/README.md) · [查看题面和初始工程](benchmarks/E01-procurement/README.md)
 
 **D01 已观察的 42 件已验收 · ANB_D01_OBSERVED_COHORT_ACCEPTED**　按原判有 20 件全过、17 件有确认缺陷、5 件仅证据未决。双屏补充复核后，25 件获得全部功能支持。设计评分已从原文补齐到 42 对。[补充评审与工作流对照](results/D01/observed-cohort/README.md)
 
