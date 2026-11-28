@@ -29,10 +29,10 @@
     "total_tokens": 75219
   },
   "activity": {
+    "image_view_requests": 0,
     "shell_calls": 3,
     "patch_calls": 1,
     "preview_command_mentions": 0,
-    "image_view_requests": 0,
     "svg_versions_observed": 1
   },
   "retry_of": null,
@@ -82,11 +82,46 @@
           "夸张长喙、翅膀操控车把及弯曲鸟腿赋予角色趣味，辐条、羽毛线和起伏地景丰富画面。"
         ],
         "uncertainty": "仅凭渲染图无法确认 SVG 的静态、自包含及制作方式要求，鞍座和部分传动结构也因遮挡难以判断。"
+      },
+      {
+        "judge": "Qwen3.8-Max",
+        "agent": "Qoder CN",
+        "cli_version": "1.1.98",
+        "requested_effort": "medium",
+        "client_reported_effort": null,
+        "anonymous_id": "8998b1b85fd5",
+        "attempt": 1,
+        "elapsed_seconds": 262.761,
+        "wall_limit_seconds": 360,
+        "tool_calls": 0,
+        "status": "scored",
+        "scores": [
+          20,
+          20,
+          20,
+          20,
+          15
+        ],
+        "total": 95,
+        "evidence": [
+          "白色鸟身配巨大的橙色长喙与下侧喉囊，头顶还有羽冠，不借助文字即可一眼认出鹈鹕物种特征。",
+          "侧视下前后两个辐条车轮、青色车架、前把手与中部曲柄踏板组连接连贯，鞍座虽被骑者遮挡但整车功能仍清晰。",
+          "翅尖搭在车把握把上、双脚落在曲柄踏板处、身体坐于车架上方，配合身体遮挡车架与背景水平速度线，共同表达向前骑行。",
+          "主体居中完整，天空、丘带、沙地三层背景加太阳、飞鸟与轮下阴影形成层次，青绿与橙的限色配色与扁平风格高度统一。",
+          "羽冠、翅面羽线、轮辐、速度线与地面阴影等细节强化了角色与动作，但侧视构图与场景布置较为常规，视觉构思稳妥而不突出。"
+        ],
+        "uncertainty": "曲柄处的橙色形体既可读作踏板也可读作蹼足，且鞍座与链条被遮挡或点线简化，故接触点与传动细节的判定留有余地。"
       }
     ],
-    "paired_dimensions": null,
-    "paired_total": null,
-    "disagreement": null
+    "paired_dimensions": [
+      20.0,
+      17.5,
+      17.5,
+      20.0,
+      15.0
+    ],
+    "paired_total": 90.0,
+    "disagreement": false
   },
   "human_art_edits": 0,
   "evidence": "删节的允许字段摘要。完整事件、命令及私有工作流材料保存在研究目录。服务内部路由和实际推理强度不可独立观察。",

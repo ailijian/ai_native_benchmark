@@ -29,10 +29,10 @@
     "total_tokens": 115453
   },
   "activity": {
+    "image_view_requests": 1,
     "shell_calls": 4,
     "patch_calls": 1,
     "preview_command_mentions": 1,
-    "image_view_requests": 0,
     "svg_versions_observed": null
   },
   "retry_of": "cal-005",
@@ -82,11 +82,46 @@
           "大喙与小自行车形成有趣比例，头顶羽冠、车轮辐条和路旁小花丰富角色与场景。"
         ],
         "uncertainty": "仅凭渲染图无法核实 SVG 文件及自包含要求，且遮挡使鞍座和脚踏连接关系难以确认。"
+      },
+      {
+        "judge": "Qwen3.8-Max",
+        "agent": "Qoder CN",
+        "cli_version": "1.1.98",
+        "requested_effort": "medium",
+        "client_reported_effort": null,
+        "anonymous_id": "1a5cb7a82987",
+        "attempt": 1,
+        "elapsed_seconds": 274.609,
+        "wall_limit_seconds": 360,
+        "tool_calls": 0,
+        "status": "scored",
+        "scores": [
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        "total": 100,
+        "evidence": [
+          "巨大的橙色长喙与喉囊、头顶冠羽和白色鸟身组合鲜明，骑行姿态下不借助文字即可一眼认出鹈鹕。",
+          "侧视图中两个辐条车轮、红色菱形车架、前叉、带握把的车把与曲柄踏板齐备，鞍座虽被鸟身遮挡但乘坐位置成立，功能清晰。",
+          "翼尖搭在车把上、两只蹼足分踩不同曲柄角度的踏板、身体坐于鞍位，鸟身遮挡车架、腿部遮挡曲柄，整体朝右，接触点与遮挡共同表达骑行。",
+          "主体居中突出，天空、丘陵、地面三层背景辅以太阳与飞鸟，限定配色统一、线条干净，留白与视觉层次协调。",
+          "冠羽、眉线、喉囊高光、踩踏姿态、握把、虚线小径、风线与路旁植物等多处细节共同强化角色性格与骑行情境，构思明确且恰当。"
+        ],
+        "uncertainty": "鞍座完全被鸟身遮挡、曲柄附近橙色环状部件的归属（链盘或腿部）略含糊，但均不影响画面整体判读。"
       }
     ],
-    "paired_dimensions": null,
-    "paired_total": null,
-    "disagreement": null
+    "paired_dimensions": [
+      20.0,
+      17.5,
+      17.5,
+      20.0,
+      17.5
+    ],
+    "paired_total": 92.5,
+    "disagreement": false
   },
   "human_art_edits": 0,
   "evidence": "删节的允许字段摘要。完整事件、命令及私有工作流材料保存在研究目录。服务内部路由和实际推理强度不可独立观察。",

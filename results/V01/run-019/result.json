@@ -8,25 +8,35 @@
   "agent": "Qoder CN",
   "cli_version": "1.1.98",
   "requested_model": "Qwen3.8-Flash",
-  "client_reported_model": null,
-  "provider_model_keys": null,
+  "client_reported_model": "Qwen3.8-Flash",
+  "provider_model_keys": [
+    "qfmodel"
+  ],
   "requested_effort": "medium",
   "client_reported_effort": null,
   "workflow": "PB1",
   "task_input": "../../../benchmarks/V01-pelican/prompt.txt",
   "task_input_sha256": "b7a1fb52d58e95f2fd9abd28ecf0b043181ab51e88ce22a99c73f6d89dbb716a",
   "budget_seconds": 600,
-  "started_utc": null,
-  "ended_utc": null,
-  "elapsed_seconds": null,
-  "exit_code": null,
-  "usage": {},
-  "activity": {},
+  "started_utc": "2026-11-28T03:50:25.404+00:00",
+  "ended_utc": "2026-11-28T03:51:18.625+00:00",
+  "elapsed_seconds": 53.22,
+  "exit_code": 0,
+  "usage": {
+    "credits": 0.34908730999999993
+  },
+  "activity": {
+    "preview_command_mentions": 0,
+    "shell_calls": 0,
+    "patch_calls": 0,
+    "image_view_requests": 0,
+    "svg_versions_observed": 0
+  },
   "retry_of": null,
-  "reason": "截至本次快照未完成。",
-  "status": "not_started",
+  "reason": "缺少最终 SVG。",
+  "status": "technically_invalid",
   "technical": {
-    "status": "not_run"
+    "status": "missing_artwork"
   },
   "assets": {},
   "visual": {
@@ -36,5 +46,6 @@
     "disagreement": null
   },
   "human_art_edits": 0,
-  "evidence": "删节的允许字段摘要。完整事件、命令及私有工作流材料保存在研究目录。服务内部路由和实际推理强度不可独立观察。"
+  "evidence": "删节的允许字段摘要。完整事件、命令及私有工作流材料保存在研究目录。服务内部路由和实际推理强度不可独立观察。",
+  "tool_constraints": "已核对公开配置、隔离探针和会话工具记录。服务侧行为和素材来源仅可部分核实。"
 }

@@ -1,0 +1,14 @@
+{
+  "phase": "calibration",
+  "ballot": "blind-calibration/README.md",
+  "evaluator": "H01",
+  "recorded_utc": "2026-11-28T03:53:15.398+00:00",
+  "left_anonymous_id": "05b1d0ff90",
+  "right_anonymous_id": "09ed8f0eb6",
+  "preference": "left",
+  "response_verbatim": "更喜欢左图",
+  "left_task_clear": null,
+  "right_task_clear": null,
+  "visible_issue": null,
+  "combined_with_ai_score": false
+}

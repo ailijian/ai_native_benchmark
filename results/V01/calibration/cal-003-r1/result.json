@@ -92,11 +92,46 @@
         "wall_limit_seconds": 150,
         "tool_calls": 0,
         "status": "budget_exceeded"
+      },
+      {
+        "judge": "Qwen3.8-Max",
+        "agent": "Qoder CN",
+        "cli_version": "1.1.98",
+        "requested_effort": "medium",
+        "client_reported_effort": null,
+        "anonymous_id": "0ddccf73f859",
+        "attempt": 2,
+        "elapsed_seconds": 145.724,
+        "wall_limit_seconds": 360,
+        "tool_calls": 0,
+        "status": "scored",
+        "scores": [
+          20,
+          20,
+          20,
+          20,
+          15
+        ],
+        "total": 95,
+        "evidence": [
+          "头部长而尖的橙色喙下方绘有弧形喉囊，配合白色鸟身、尾羽与翼，骑行姿态下仍能一眼认出鹈鹕",
+          "侧视红色菱形车架连接两个带辐条车轮，把手、鞍座、链轮与前后踏板位置连贯，被骑者腿部遮挡后功能仍清晰",
+          "鸟身坐于鞍座之上，两条橙腿分别踩在相位相反的两个踏板上，翼尖搭在车把端部，朝向与前后遮挡共同表达骑行",
+          "主体居中完整无截断，浅蓝天空、绿色地面与右上太阳形成均衡留白，扁平配色与描边线条风格统一",
+          "反相位曲柄的踩踏姿态、翼扶车把、翼面羽毛线与太阳草地场景强化了角色与动作，但整体仍为常规侧视卡通构思"
+        ],
+        "uncertainty": "鞍座造型简化、翼尖与车把端部仅小幅重叠，操控与乘坐接触点是否完全成立需依赖整体姿态推断。"
       }
     ],
-    "paired_dimensions": null,
-    "paired_total": null,
-    "disagreement": null
+    "paired_dimensions": [
+      20.0,
+      17.5,
+      15.0,
+      20.0,
+      15.0
+    ],
+    "paired_total": 87.5,
+    "disagreement": true
   },
   "human_art_edits": 0,
   "evidence": "删节的允许字段摘要。完整事件、命令及私有工作流材料保存在研究目录。服务内部路由和实际推理强度不可独立观察。",

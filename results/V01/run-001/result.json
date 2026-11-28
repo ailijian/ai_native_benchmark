@@ -50,10 +50,75 @@
     "render.png": "render.png"
   },
   "visual": {
-    "reviews": [],
-    "paired_dimensions": null,
-    "paired_total": null,
-    "disagreement": null
+    "reviews": [
+      {
+        "judge": "gpt-6-astra",
+        "agent": "Codex",
+        "cli_version": "0.171.0-alpha.13.2",
+        "requested_effort": "medium",
+        "client_reported_effort": "medium",
+        "anonymous_id": "18254f14b45e",
+        "attempt": 1,
+        "elapsed_seconds": 13.721,
+        "wall_limit_seconds": 360,
+        "tool_calls": 0,
+        "status": "scored",
+        "scores": [
+          20,
+          15,
+          15,
+          20,
+          15
+        ],
+        "total": 85,
+        "evidence": [
+          "长橙色喙、下垂喉囊、长颈和白色鸟身组合鲜明，可直接辨认为鹈鹕。",
+          "双轮、三角车架、辐条、曲柄与踏板清楚，把手和鞍座局部被鸟身遮挡，连接略含糊。",
+          "鸟身位于鞍座上方，双腿伸向踏板，前伸翅膀靠近把手，基本呈现骑行动作。",
+          "浅蓝背景与白色鸟身、红色车架和橙色喙腿协调，主体完整，留白与底部投影平衡。",
+          "弧形长颈、夸张喉囊、翅羽线条及弯折踩踏的长腿共同强化了角色趣味。"
+        ],
+        "uncertainty": "仅凭渲染图难以确认翅膀是否实际握住把手，以及被遮挡的鞍座接触关系。"
+      },
+      {
+        "judge": "Qwen3.8-Max",
+        "agent": "Qoder CN",
+        "cli_version": "1.1.98",
+        "requested_effort": "medium",
+        "client_reported_effort": null,
+        "anonymous_id": "18254f14b45e",
+        "attempt": 1,
+        "elapsed_seconds": 219.751,
+        "wall_limit_seconds": 360,
+        "tool_calls": 0,
+        "status": "scored",
+        "scores": [
+          15,
+          20,
+          15,
+          20,
+          15
+        ],
+        "total": 85,
+        "evidence": [
+          "白色鸟身配圆头、细长弯颈与橙色长喙，喙下有喉囊状弧形，头、长喙、喉囊与鸟身组合清楚指向鹈鹕",
+          "侧视下前后两个辐条车轮、红色车架与前叉、灰色车把、曲柄链轮及前后两个踏板位置可信，鞍座被骑乘者身体遮挡但结构连贯、功能清晰",
+          "鸟身压于鞍座区域、两条橙色腿分别踩在上下踏板上、翼尖伸至车把处形成操控暗示，身体遮挡部分车架且朝向画面右侧，骑乘关系大体可信",
+          "主体居中完整无截断，红车架、橙喙橙腿、白鸟与浅蓝背景的扁平配色协调，地面椭圆阴影稳定重心，留白与层次统一",
+          "翼面羽线、车轮辐条、链条线、双脚踩踏板与地面阴影等多处细节强化角色与骑行动作，但整体构思为直述式表现"
+        ],
+        "uncertainty": "喙下弧形亦可读作张开的下颌而非喉囊，且翼尖与车把的接触是否算握持操控不完全明确，相关维度档位留有斟酌空间。"
+      }
+    ],
+    "paired_dimensions": [
+      17.5,
+      17.5,
+      15.0,
+      20.0,
+      15.0
+    ],
+    "paired_total": 85.0,
+    "disagreement": false
   },
   "human_art_edits": 0,
   "evidence": "删节的允许字段摘要。完整事件、命令及私有工作流材料保存在研究目录。服务内部路由和实际推理强度不可独立观察。",

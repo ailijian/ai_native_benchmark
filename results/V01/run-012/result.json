@@ -8,8 +8,10 @@
   "agent": "Qoder CN",
   "cli_version": "1.1.98",
   "requested_model": "Qwen3.8-Max",
-  "client_reported_model": null,
-  "provider_model_keys": null,
+  "client_reported_model": "Qwen3.8-Max",
+  "provider_model_keys": [
+    "qmodel_38max"
+  ],
   "requested_effort": "medium",
   "client_reported_effort": null,
   "workflow": "L0",
@@ -17,18 +19,36 @@
   "task_input_sha256": "b7a1fb52d58e95f2fd9abd28ecf0b043181ab51e88ce22a99c73f6d89dbb716a",
   "budget_seconds": 600,
   "started_utc": "2026-11-28T03:47:08.349+00:00",
-  "ended_utc": null,
-  "elapsed_seconds": null,
-  "exit_code": null,
-  "usage": {},
-  "activity": {},
-  "retry_of": null,
-  "reason": "截至本次快照未完成。",
-  "status": "in_progress",
-  "technical": {
-    "status": "not_run"
+  "ended_utc": "2026-11-28T03:51:38.706+00:00",
+  "elapsed_seconds": 270.352,
+  "exit_code": 0,
+  "usage": {
+    "credits": 21.05862726
   },
-  "assets": {},
+  "activity": {
+    "shell_calls": 4,
+    "image_view_requests": 2,
+    "preview_command_mentions": 3,
+    "patch_calls": 0,
+    "svg_versions_observed": 2
+  },
+  "retry_of": null,
+  "reason": null,
+  "status": "valid_delivery",
+  "technical": {
+    "status": "passed",
+    "svg_sha256": "9ab2765156527d2cd346efa16eb0ad65758587404facf0092c8f05f7eb5cba7b",
+    "png_sha256": "f566db55773b50aa38155c1877d5671753bc02d291d613cd4e10e6c6d1d68f33",
+    "font_sha256": "525979822591a3447cfc49d943d6f7683508e25543407871c0ed8fed05fd2bd9",
+    "canvas": [
+      960,
+      720
+    ]
+  },
+  "assets": {
+    "pelican.svg": "pelican.svg",
+    "render.png": "render.png"
+  },
   "visual": {
     "reviews": [],
     "paired_dimensions": null,
@@ -36,5 +56,6 @@
     "disagreement": null
   },
   "human_art_edits": 0,
-  "evidence": "删节的允许字段摘要。完整事件、命令及私有工作流材料保存在研究目录。服务内部路由和实际推理强度不可独立观察。"
+  "evidence": "删节的允许字段摘要。完整事件、命令及私有工作流材料保存在研究目录。服务内部路由和实际推理强度不可独立观察。",
+  "tool_constraints": "已核对公开配置、隔离探针和会话工具记录。服务侧行为和素材来源仅可部分核实。"
 }

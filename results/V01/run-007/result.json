@@ -29,10 +29,10 @@
     "total_tokens": 40204
   },
   "activity": {
+    "image_view_requests": 0,
     "patch_calls": 1,
     "shell_calls": 1,
     "preview_command_mentions": 0,
-    "image_view_requests": 0,
     "svg_versions_observed": 1
   },
   "retry_of": null,
@@ -53,10 +53,75 @@
     "render.png": "render.png"
   },
   "visual": {
-    "reviews": [],
-    "paired_dimensions": null,
-    "paired_total": null,
-    "disagreement": null
+    "reviews": [
+      {
+        "judge": "gpt-6-astra",
+        "agent": "Codex",
+        "cli_version": "0.171.0-alpha.13.2",
+        "requested_effort": "medium",
+        "client_reported_effort": "medium",
+        "anonymous_id": "a7782e66863e",
+        "attempt": 1,
+        "elapsed_seconds": 15.03,
+        "wall_limit_seconds": 360,
+        "tool_calls": 0,
+        "status": "scored",
+        "scores": [
+          20,
+          15,
+          15,
+          20,
+          15
+        ],
+        "total": 85,
+        "evidence": [
+          "头部、巨大长喙和明显下垂的喉囊组合鲜明，白色鸟身清楚呈现鹈鹕特征。",
+          "两轮、辐条、车架、前叉、把手及曲柄踏板可辨，但鞍座被鸟身遮住，传动关系较简略。",
+          "身体位于车架上方，翅膀前伸接近把手，弯曲双腿朝向踏板，骑行成立但脚与踏板的接触略含糊。",
+          "主体完整居中，浅蓝与浅绿背景衬托橙黄鸟喙和深蓝车架，粗描边、留白与层次统一。",
+          "夸张喉囊、弯腿骑车姿态及池畔香蒲相互呼应，眼部高光和水面线条增添角色与环境细节。"
+        ],
+        "uncertainty": "仅凭可见渲染图无法确认SVG文件的静态、自包含及制作方式，鞍座与部分踩踏接触也因遮挡难以判断。"
+      },
+      {
+        "judge": "Qwen3.8-Max",
+        "agent": "Qoder CN",
+        "cli_version": "1.1.98",
+        "requested_effort": "medium",
+        "client_reported_effort": null,
+        "anonymous_id": "a7782e66863e",
+        "attempt": 1,
+        "elapsed_seconds": 161.519,
+        "wall_limit_seconds": 360,
+        "tool_calls": 0,
+        "status": "scored",
+        "scores": [
+          20,
+          20,
+          20,
+          20,
+          15
+        ],
+        "total": 95,
+        "evidence": [
+          "奶白色鸟身配橙色长喙，喙下喉囊以弧线清楚勾出，骑行姿态下物种特征依然鲜明",
+          "前后辐条轮、青色车架、前叉连带握把的车把、中轴曲柄与两侧踏板齐备，鞍座被鸟身遮挡后功能仍清晰",
+          "鸟身坐于座位置、翼尖搭在车把握把上、橙色腿脚伸向脚踏，面向右且身后有速度线，遮挡与朝向共同表达骑行",
+          "主体居中完整无截断，天空渐变、太阳、海鸥与两侧香蒲衬托角落，扁平矢量风格与配色高度统一",
+          "湿地香蒲、海鸥、速度线与喉囊高光等多处细节强化角色与动作，但整体构思仍属常规可爱插画路线"
+        ],
+        "uncertainty": "鞍座与链条被鸟身遮挡或省略，脚踏接触点依赖橙色色块推断，个别接触细节略显含糊。"
+      }
+    ],
+    "paired_dimensions": [
+      20.0,
+      17.5,
+      17.5,
+      20.0,
+      15.0
+    ],
+    "paired_total": 90.0,
+    "disagreement": false
   },
   "human_art_edits": 0,
   "evidence": "删节的允许字段摘要。完整事件、命令及私有工作流材料保存在研究目录。服务内部路由和实际推理强度不可独立观察。",

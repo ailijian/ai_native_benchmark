@@ -29,10 +29,10 @@
     "total_tokens": 148106
   },
   "activity": {
+    "image_view_requests": 0,
     "shell_calls": 7,
     "patch_calls": 1,
     "preview_command_mentions": 0,
-    "image_view_requests": 0,
     "svg_versions_observed": null
   },
   "retry_of": null,
@@ -95,11 +95,46 @@
         "wall_limit_seconds": 150,
         "tool_calls": 0,
         "status": "budget_exceeded"
+      },
+      {
+        "judge": "Qwen3.8-Max",
+        "agent": "Qoder CN",
+        "cli_version": "1.1.98",
+        "requested_effort": "medium",
+        "client_reported_effort": null,
+        "anonymous_id": "477192ad0ad2",
+        "attempt": 2,
+        "elapsed_seconds": 235.571,
+        "wall_limit_seconds": 360,
+        "tool_calls": 0,
+        "status": "scored",
+        "scores": [
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        "total": 100,
+        "evidence": [
+          "头侧巨大的橙色长喙带下垂喉囊，配白色羽体、头顶冠羽与长颈，骑行姿态下物种特征依然鲜明",
+          "两个带辐条车轮、车架、鞍座、曲柄链轮与踏板齐全，前叉上伸至握持点，被鸟身遮挡后结构功能仍清晰",
+          "臀部压鞍、翅膀前伸握把、双脚分踩前后踏板，身体遮挡车架中部并形成前后层次，整体朝右表达行进方向",
+          "天空、海面、沙滩三层背景加太阳与远处飞鸟平衡画面，主体居中、留白得当，扁平配色与线条风格高度统一",
+          "海滨骑行场景构思完整，羽毛纹理、喉囊高光、链轮辐条、车下投影等细节均服务于角色与动作"
+        ],
+        "uncertainty": "车把本体被翅膀遮挡而未直接画出，转向连接需凭前叉走向与握持位置推断。"
       }
     ],
-    "paired_dimensions": null,
-    "paired_total": null,
-    "disagreement": null
+    "paired_dimensions": [
+      20.0,
+      17.5,
+      15.0,
+      20.0,
+      17.5
+    ],
+    "paired_total": 90.0,
+    "disagreement": true
   },
   "human_art_edits": 0,
   "evidence": "删节的允许字段摘要。完整事件、命令及私有工作流材料保存在研究目录。服务内部路由和实际推理强度不可独立观察。",

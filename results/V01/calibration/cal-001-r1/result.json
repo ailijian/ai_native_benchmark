@@ -29,10 +29,10 @@
     "total_tokens": 39563
   },
   "activity": {
+    "image_view_requests": 0,
     "shell_calls": 2,
     "patch_calls": 1,
     "preview_command_mentions": 0,
-    "image_view_requests": 0,
     "svg_versions_observed": null
   },
   "retry_of": "cal-001",

@@ -29,10 +29,10 @@
     "total_tokens": 107753
   },
   "activity": {
+    "image_view_requests": 0,
     "shell_calls": 6,
     "patch_calls": 1,
     "preview_command_mentions": 0,
-    "image_view_requests": 0,
     "svg_versions_observed": null
   },
   "retry_of": null,
@@ -95,11 +95,46 @@
         "wall_limit_seconds": 150,
         "tool_calls": 0,
         "status": "budget_exceeded"
+      },
+      {
+        "judge": "Qwen3.8-Max",
+        "agent": "Qoder CN",
+        "cli_version": "1.1.98",
+        "requested_effort": "medium",
+        "client_reported_effort": null,
+        "anonymous_id": "6f36ba9ea396",
+        "attempt": 2,
+        "elapsed_seconds": 96.715,
+        "wall_limit_seconds": 360,
+        "tool_calls": 0,
+        "status": "scored",
+        "scores": [
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        "total": 100,
+        "evidence": [
+          "橙色巨喙带喉囊弧线、白头白身与尾羽组合鲜明，骑行姿态下仍一眼可辨为鹈鹕",
+          "前后轮均带轮圈与辐条，红色车架连接前后轴与曲柄，把手、曲柄踏板位置可信，鞍座虽被身体遮挡但功能仍清晰",
+          "蹼足踩在踏板上、翼尖搭在把手上、身体坐于车架上方，前后遮挡与朝左方向共同表达骑行动作",
+          "天空、海面、沙滩三层背景加太阳与飞鸟衬托主体，扁平矢量风格与配色、描边高度统一，焦点清楚留白得当",
+          "海滨出游场景、蹼足踩踏、翅膀扶把、羽毛与辐条等细节服务题意，构思鲜明且克制恰当"
+        ],
+        "uncertainty": "鞍座与链条被骑者身体完全遮挡、把手仅作简化横杆表现，结构完整性部分依赖遮挡推理而非直接可见。"
       }
     ],
-    "paired_dimensions": null,
-    "paired_total": null,
-    "disagreement": null
+    "paired_dimensions": [
+      20.0,
+      17.5,
+      17.5,
+      20.0,
+      20.0
+    ],
+    "paired_total": 95.0,
+    "disagreement": false
   },
   "human_art_edits": 0,
   "evidence": "删节的允许字段摘要。完整事件、命令及私有工作流材料保存在研究目录。服务内部路由和实际推理强度不可独立观察。",

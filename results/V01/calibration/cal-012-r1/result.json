@@ -29,10 +29,10 @@
     "total_tokens": 203106
   },
   "activity": {
+    "image_view_requests": 1,
     "shell_calls": 7,
     "patch_calls": 1,
     "preview_command_mentions": 0,
-    "image_view_requests": 0,
     "svg_versions_observed": null
   },
   "retry_of": "cal-012",
@@ -53,10 +53,75 @@
     "render.png": "render.png"
   },
   "visual": {
-    "reviews": [],
-    "paired_dimensions": null,
-    "paired_total": null,
-    "disagreement": null
+    "reviews": [
+      {
+        "judge": "gpt-6-astra",
+        "agent": "Codex",
+        "cli_version": "0.171.0-alpha.13.2",
+        "requested_effort": "medium",
+        "client_reported_effort": "medium",
+        "anonymous_id": "cafb3f2a5df8",
+        "attempt": 1,
+        "elapsed_seconds": 14.514,
+        "wall_limit_seconds": 360,
+        "tool_calls": 0,
+        "status": "scored",
+        "scores": [
+          20,
+          15,
+          15,
+          20,
+          20
+        ],
+        "total": 90,
+        "evidence": [
+          "长而宽的橙色喙、明显下垂的喉囊与白色鸟身组合，鲜明呈现鹈鹕特征。",
+          "两轮、红色车架、鞍座、把手和曲柄可辨，但链条传动未明确呈现，踏板连接较含糊。",
+          "身体位于鞍座上方，翅膀前伸握住把手，双腿朝曲柄区域下垂，但脚与踏板的接触不够明确。",
+          "主体完整居中，深色轮廓统一，暖色沙滩与浅蓝海天衬托白色鸟身，留白协调。",
+          "海滨骑行场景配合头顶羽冠、喙部弧线、翅膀羽纹和细密轮辐，形成鲜明而协调的卡通表达。"
+        ],
+        "uncertainty": "仅凭渲染图无法确认 SVG 的文件名、自包含性及制作方式，部分被遮挡的传动和脚踏连接也无法判定。"
+      },
+      {
+        "judge": "Qwen3.8-Max",
+        "agent": "Qoder CN",
+        "cli_version": "1.1.98",
+        "requested_effort": "medium",
+        "client_reported_effort": null,
+        "anonymous_id": "cafb3f2a5df8",
+        "attempt": 1,
+        "elapsed_seconds": 148.672,
+        "wall_limit_seconds": 360,
+        "tool_calls": 0,
+        "status": "scored",
+        "scores": [
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        "total": 100,
+        "evidence": [
+          "巨大的橙色长喙带喉囊内线、头顶冠羽与橙色蹼足，骑行姿态下仍能一眼认出鹈鹕物种特征",
+          "前后辐条轮、红色车架、前叉顶端橙色把套、黑色鞍座与曲柄踏板在侧视角下位置可信，被鸟身遮挡后功能仍清晰",
+          "翼尖握住把套、双蹼足分踩上下踏板、身体坐于鞍座上方且鞍座自身后露出，配合地面投影与朝右朝向共同表达骑行",
+          "天空—海面—沙滩三层背景加太阳与飞鸟点缀，主体居中焦点清楚，扁平配色与统一描边风格高度协调",
+          "海滨场景契合鹈鹕身份，皱眉表情、冠羽、以翼作臂握把、蹼足踩踏板等细节强化角色与动作，构思鲜明恰当"
+        ],
+        "uncertainty": "链条未画出且鞍座大部分被鸟身遮挡，传动与乘坐接触点需凭曲柄、踏板和鞍座轮廓推断。"
+      }
+    ],
+    "paired_dimensions": [
+      20.0,
+      17.5,
+      17.5,
+      20.0,
+      20.0
+    ],
+    "paired_total": 95.0,
+    "disagreement": false
   },
   "human_art_edits": 0,
   "evidence": "删节的允许字段摘要。完整事件、命令及私有工作流材料保存在研究目录。服务内部路由和实际推理强度不可独立观察。",

@@ -50,10 +50,75 @@
     "render.png": "render.png"
   },
   "visual": {
-    "reviews": [],
-    "paired_dimensions": null,
-    "paired_total": null,
-    "disagreement": null
+    "reviews": [
+      {
+        "judge": "gpt-6-astra",
+        "agent": "Codex",
+        "cli_version": "0.171.0-alpha.13.2",
+        "requested_effort": "medium",
+        "client_reported_effort": "medium",
+        "anonymous_id": "df247aca730e",
+        "attempt": 1,
+        "elapsed_seconds": 16.958,
+        "wall_limit_seconds": 360,
+        "tool_calls": 0,
+        "status": "scored",
+        "scores": [
+          20,
+          15,
+          10,
+          20,
+          15
+        ],
+        "total": 80,
+        "evidence": [
+          "长橙色喙、明显下垂的喉囊、白色长颈与圆润鸟身组合，使鹈鹕特征鲜明。",
+          "双轮、辐条、红色车架、弯曲车把与曲柄踏板清楚，但鞍座及后轮传动连接未明确呈现。",
+          "鸟身位于车架上方，两脚接近踏板，基本呈现骑乘；翅膀收于身体侧面，与车把没有清晰接触，操控关系含糊。",
+          "主体完整居中，浅蓝背景与橙红主体协调，云朵、太阳和草地形成简洁层次，留白充足。",
+          "飘动的蓝色颈饰、粉色羽冠、翅膀羽纹和后方速度线增添角色趣味与行进感。"
+        ],
+        "uncertainty": "仅凭渲染图无法确认被鸟身遮挡的鞍座结构，也无法验证SVG文件是否静态、自包含及符合制作限制。"
+      },
+      {
+        "judge": "Qwen3.8-Max",
+        "agent": "Qoder CN",
+        "cli_version": "1.1.98",
+        "requested_effort": "medium",
+        "client_reported_effort": null,
+        "anonymous_id": "df247aca730e",
+        "attempt": 1,
+        "elapsed_seconds": 223.182,
+        "wall_limit_seconds": 360,
+        "tool_calls": 0,
+        "status": "scored",
+        "scores": [
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        "total": 100,
+        "evidence": [
+          "橙色巨喙带明显喉囊、白身长颈与粉色冠羽，骑行姿态下物种特征依然一眼可辨",
+          "两个辐条车轮着地，红色车架、深色弯把、链轮与双踏板齐全，侧视简化后功能仍清晰",
+          "翅膀搭在车把上、两只蹼足踩踏板、身体压住座区，车轮接地阴影与左侧速度线共同表达向右骑行",
+          "主体居中、天空与地面色块分层、太阳与云朵平衡画面，扁平配色与线条风格高度统一",
+          "飘动围巾、速度线、投影、冠羽与尾羽等多处细节强化角色与动作，构思鲜明且恰当"
+        ],
+        "uncertainty": "鞍座与链条被骑乘者遮挡或省略，颈部蓝色元素亦可读作翅膀而非围巾，但不影响整体骑行语义的读取。"
+      }
+    ],
+    "paired_dimensions": [
+      20.0,
+      17.5,
+      15.0,
+      20.0,
+      17.5
+    ],
+    "paired_total": 90.0,
+    "disagreement": true
   },
   "human_art_edits": 0,
   "evidence": "删节的允许字段摘要。完整事件、命令及私有工作流材料保存在研究目录。服务内部路由和实际推理强度不可独立观察。",

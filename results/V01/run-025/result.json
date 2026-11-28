@@ -16,7 +16,7 @@
   "task_input": "../../../benchmarks/V01-pelican/prompt.txt",
   "task_input_sha256": "b7a1fb52d58e95f2fd9abd28ecf0b043181ab51e88ce22a99c73f6d89dbb716a",
   "budget_seconds": 600,
-  "started_utc": null,
+  "started_utc": "2026-11-28T03:53:16.394+00:00",
   "ended_utc": null,
   "elapsed_seconds": null,
   "exit_code": null,
@@ -24,7 +24,7 @@
   "activity": {},
   "retry_of": null,
   "reason": "截至本次快照未完成。",
-  "status": "not_started",
+  "status": "in_progress",
   "technical": {
     "status": "not_run"
   },

@@ -29,10 +29,10 @@
     "total_tokens": 41091
   },
   "activity": {
+    "image_view_requests": 0,
     "patch_calls": 1,
     "shell_calls": 1,
     "preview_command_mentions": 0,
-    "image_view_requests": 0,
     "svg_versions_observed": 1
   },
   "retry_of": null,
@@ -53,7 +53,37 @@
     "render.png": "render.png"
   },
   "visual": {
-    "reviews": [],
+    "reviews": [
+      {
+        "judge": "gpt-6-astra",
+        "agent": "Codex",
+        "cli_version": "0.171.0-alpha.13.2",
+        "requested_effort": "medium",
+        "client_reported_effort": "medium",
+        "anonymous_id": "9db33fbd8cef",
+        "attempt": 1,
+        "elapsed_seconds": 16.692,
+        "wall_limit_seconds": 360,
+        "tool_calls": 0,
+        "status": "scored",
+        "scores": [
+          20,
+          15,
+          15,
+          20,
+          20
+        ],
+        "total": 90,
+        "evidence": [
+          "头部、白色鸟身、修长橙色喙与明显下垂的喉囊组合鲜明，一眼可辨为鹈鹕。",
+          "两轮、辐条、三角车架、前叉、把手及踏板可辨，但鞍座与传动部分被身体遮挡，连接略含糊。",
+          "身体位于车架上方，翅端伸向把手，双腿落向曲柄和踏板区域，骑行关系成立，但具体踩踏接触略不清晰。",
+          "主体完整居中，海天与沙滩形成清楚层次，深色轮廓、青蓝背景和暖黄橙色协调统一。",
+          "飘动红围巾、弯曲操控的翅膀、夸张喉囊及海岸场景共同塑造轻快的骑行角色。"
+        ],
+        "uncertainty": "仅凭渲染图无法确认 SVG 的静态、自包含属性或制作方式，且遮挡使鞍座和部分传动连接无法核实。"
+      }
+    ],
     "paired_dimensions": null,
     "paired_total": null,
     "disagreement": null

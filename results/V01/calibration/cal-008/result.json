@@ -29,10 +29,10 @@
     "total_tokens": 101321
   },
   "activity": {
+    "image_view_requests": 0,
     "shell_calls": 4,
     "patch_calls": 2,
     "preview_command_mentions": 0,
-    "image_view_requests": 0,
     "svg_versions_observed": null
   },
   "retry_of": null,
@@ -95,11 +95,46 @@
         "wall_limit_seconds": 150,
         "tool_calls": 0,
         "status": "budget_exceeded"
+      },
+      {
+        "judge": "Qwen3.8-Max",
+        "agent": "Qoder CN",
+        "cli_version": "1.1.98",
+        "requested_effort": "medium",
+        "client_reported_effort": null,
+        "anonymous_id": "6669f2a8fe7a",
+        "attempt": 2,
+        "elapsed_seconds": 92.767,
+        "wall_limit_seconds": 360,
+        "tool_calls": 0,
+        "status": "scored",
+        "scores": [
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        "total": 100,
+        "evidence": [
+          "头部黄色超长喙与下方膨大的喉囊组合清楚，白色鸟身与尾羽完整，不借助文字即可一眼认出鹈鹕。",
+          "前后两轮带辐条且大小一致，青色车架、把手、鞍座、曲柄与踏板在侧视下连接连贯，遮挡后功能仍清晰。",
+          "身体压住鞍座、翼尖搭在把手上、双脚分别踩上下踏板，身后速度线与朝右姿态共同表达骑行方向与重心。",
+          "主体居中，浅绿圆形背景、留白、地面投影与奶油底色使比例、层次和配色高度统一。",
+          "飘动的红围巾、脸颊红晕、羽毛线条与轮圈黄色弧饰等多处细节强化角色性格与骑行动感。"
+        ],
+        "uncertainty": "鞍座大部分被身体遮挡且未画链条，传动与乘坐接触点的判断部分依赖可见曲柄和踏板的推断。"
       }
     ],
-    "paired_dimensions": null,
-    "paired_total": null,
-    "disagreement": null
+    "paired_dimensions": [
+      20.0,
+      17.5,
+      17.5,
+      20.0,
+      20.0
+    ],
+    "paired_total": 95.0,
+    "disagreement": false
   },
   "human_art_edits": 0,
   "evidence": "删节的允许字段摘要。完整事件、命令及私有工作流材料保存在研究目录。服务内部路由和实际推理强度不可独立观察。",

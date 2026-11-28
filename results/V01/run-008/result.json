@@ -29,10 +29,10 @@
     "total_tokens": 53187
   },
   "activity": {
+    "image_view_requests": 0,
     "shell_calls": 3,
     "patch_calls": 1,
     "preview_command_mentions": 0,
-    "image_view_requests": 0,
     "svg_versions_observed": 1
   },
   "retry_of": null,
@@ -53,10 +53,75 @@
     "render.png": "render.png"
   },
   "visual": {
-    "reviews": [],
-    "paired_dimensions": null,
-    "paired_total": null,
-    "disagreement": null
+    "reviews": [
+      {
+        "judge": "gpt-6-astra",
+        "agent": "Codex",
+        "cli_version": "0.171.0-alpha.13.2",
+        "requested_effort": "medium",
+        "client_reported_effort": "medium",
+        "anonymous_id": "ccf14b5e36e2",
+        "attempt": 1,
+        "elapsed_seconds": 16.032,
+        "wall_limit_seconds": 360,
+        "tool_calls": 0,
+        "status": "scored",
+        "scores": [
+          20,
+          15,
+          20,
+          20,
+          20
+        ],
+        "total": 95,
+        "evidence": [
+          "头部、极长的宽喙、明显下垂的黄色喉囊与白色鸟身组合鲜明，一眼可辨鹈鹕。",
+          "两轮、三角车架、前叉、把手与踏板连接基本可信，但鞍座被身体遮住，传动关系较简略。",
+          "身体位于车架上方，翅膀前伸搭住把手，双腿弯曲且脚掌落在踏板区域，遮挡关系共同表达骑行。",
+          "主体完整居中，圆形背景衬托轮廓，奶油色、浅绿与暖黄协调，深色描边和留白统一。",
+          "飘动围巾、迎风姿态、弯曲鸟腿及宽大脚掌增强角色趣味，轮辐、羽翼线条和简洁远景丰富画面。"
+        ],
+        "uncertainty": "仅凭渲染图无法确认 SVG 文件的静态、自包含及制作方式，鞍座与部分传动结构也因遮挡难以核实。"
+      },
+      {
+        "judge": "Qwen3.8-Max",
+        "agent": "Qoder CN",
+        "cli_version": "1.1.98",
+        "requested_effort": "medium",
+        "client_reported_effort": null,
+        "anonymous_id": "ccf14b5e36e2",
+        "attempt": 1,
+        "elapsed_seconds": 141.741,
+        "wall_limit_seconds": 360,
+        "tool_calls": 0,
+        "status": "scored",
+        "scores": [
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        "total": 100,
+        "evidence": [
+          "头侧伸出带巨大橙黄喉囊的长喙，配白色鸟身、头顶羽簇与圆眼，不借助文字即可一眼认出鹈鹕。",
+          "前后两个带辐条车轮、红色钻石形车架、带握把与刹车线的车把、曲柄与上下双踏板在侧视下位置连贯，被鸟身遮挡后功能仍清晰。",
+          "鸟身压于鞍座位置、翼尖搭在车把握把上、黄色双足分别踩住上下踏板，围巾后飘与双轮触地共同表达向前骑行。",
+          "主体居于淡蓝圆形背景中央，米色留白充足，地平线、投影与太阳稳定画面，扁平色块与统一描边使风格高度一致。",
+          "飘动围巾、坚定眉线、太阳、飞鸟剪影与草丛等细节强化角色性格与前进动势，构思鲜明且未干扰识别。"
+        ],
+        "uncertainty": "鞍座与链条被鸟身完全遮挡而不可见，骑行坐姿与传动关系需由接触点和车架线条推断。"
+      }
+    ],
+    "paired_dimensions": [
+      20.0,
+      17.5,
+      20.0,
+      20.0,
+      20.0
+    ],
+    "paired_total": 97.5,
+    "disagreement": false
   },
   "human_art_edits": 0,
   "evidence": "删节的允许字段摘要。完整事件、命令及私有工作流材料保存在研究目录。服务内部路由和实际推理强度不可独立观察。",

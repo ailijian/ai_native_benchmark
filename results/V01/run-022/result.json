@@ -8,27 +8,50 @@
   "agent": "Codex",
   "cli_version": "0.171.0-alpha.13.2",
   "requested_model": "gpt-5.6-sol",
-  "client_reported_model": null,
+  "client_reported_model": "gpt-5.6-sol",
   "provider_model_keys": null,
   "requested_effort": "medium",
-  "client_reported_effort": null,
+  "client_reported_effort": "medium",
   "workflow": "PB1",
   "task_input": "../../../benchmarks/V01-pelican/prompt.txt",
   "task_input_sha256": "b7a1fb52d58e95f2fd9abd28ecf0b043181ab51e88ce22a99c73f6d89dbb716a",
   "budget_seconds": 600,
-  "started_utc": null,
-  "ended_utc": null,
-  "elapsed_seconds": null,
-  "exit_code": null,
-  "usage": {},
-  "activity": {},
-  "retry_of": null,
-  "reason": "截至本次快照未完成。",
-  "status": "not_started",
-  "technical": {
-    "status": "not_run"
+  "started_utc": "2026-11-28T03:51:49.331+00:00",
+  "ended_utc": "2026-11-28T03:53:34.428+00:00",
+  "elapsed_seconds": 105.119,
+  "exit_code": 0,
+  "usage": {
+    "input_tokens": 123950,
+    "cached_input_tokens": 116352,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 4636,
+    "reasoning_output_tokens": 316,
+    "total_tokens": 128586
   },
-  "assets": {},
+  "activity": {
+    "image_view_requests": 1,
+    "shell_calls": 6,
+    "patch_calls": 1,
+    "preview_command_mentions": 2,
+    "svg_versions_observed": 1
+  },
+  "retry_of": null,
+  "reason": null,
+  "status": "valid_delivery",
+  "technical": {
+    "status": "passed",
+    "svg_sha256": "bd6fd77f7de39e88e39142deaf771f9c56ead1657233ccb019c4a692f95538f0",
+    "png_sha256": "02742f2552fdf0bdcf94dc049eb0111efb15d1d2437bf560526470def41fbe97",
+    "font_sha256": "525979822591a3447cfc49d943d6f7683508e25543407871c0ed8fed05fd2bd9",
+    "canvas": [
+      960,
+      720
+    ]
+  },
+  "assets": {
+    "pelican.svg": "pelican.svg",
+    "render.png": "render.png"
+  },
   "visual": {
     "reviews": [],
     "paired_dimensions": null,
@@ -36,5 +59,6 @@
     "disagreement": null
   },
   "human_art_edits": 0,
-  "evidence": "删节的允许字段摘要。完整事件、命令及私有工作流材料保存在研究目录。服务内部路由和实际推理强度不可独立观察。"
+  "evidence": "删节的允许字段摘要。完整事件、命令及私有工作流材料保存在研究目录。服务内部路由和实际推理强度不可独立观察。",
+  "tool_constraints": "已核对公开配置、隔离探针和会话工具记录。服务侧行为和素材来源仅可部分核实。"
 }

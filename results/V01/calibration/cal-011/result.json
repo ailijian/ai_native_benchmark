@@ -79,11 +79,46 @@
           "喉囊内的小蓝鱼增添角色趣味，轮辐、轮下阴影及伸向车把的翅膀强化场景与动作。"
         ],
         "uncertainty": "仅凭渲染图无法确认 SVG 的静态、自包含及文件保存要求，部分脚与踏板的接触关系也略含糊。"
+      },
+      {
+        "judge": "Qwen3.8-Max",
+        "agent": "Qoder CN",
+        "cli_version": "1.1.98",
+        "requested_effort": "medium",
+        "client_reported_effort": null,
+        "anonymous_id": "cc779527ebf9",
+        "attempt": 1,
+        "elapsed_seconds": 179.328,
+        "wall_limit_seconds": 360,
+        "tool_calls": 0,
+        "status": "scored",
+        "scores": [
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        "total": 100,
+        "evidence": [
+          "头部长而尖的橙色喙下有明显下垂的喉囊，囊内还画了一条蓝色小鱼，不借助文字即可认出鹈鹕",
+          "前后两个带辐条车轮、红色菱形车架与前叉、黑色车把、鞍座、灰色牙盘和橙色曲柄踏板齐备，侧视结构连贯",
+          "鸟身压在鞍座上、翼尖搭到车把、两条橙色腿分别踩在上下两个踏板上，面朝右且车轮着地带投影，骑行关系完整",
+          "主体居中完整，天空、太阳、云、草地与轮下阴影构成层次，扁平配色与线条风格统一",
+          "喉囊含鱼的细节呼应物种习性，双腿一屈一伸的踩踏姿态与环境元素共同强化角色与动作"
+        ],
+        "uncertainty": "翼尖与车把接触处略有重叠，抓握还是搭靠稍显含糊，但不影响整体骑行解读。"
       }
     ],
-    "paired_dimensions": null,
-    "paired_total": null,
-    "disagreement": null
+    "paired_dimensions": [
+      20.0,
+      17.5,
+      17.5,
+      20.0,
+      17.5
+    ],
+    "paired_total": 92.5,
+    "disagreement": false
   },
   "human_art_edits": 0,
   "evidence": "删节的允许字段摘要。完整事件、命令及私有工作流材料保存在研究目录。服务内部路由和实际推理强度不可独立观察。",

@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <radialGradient id="sky" cx="50%" cy="40%" r="75%">
+      <stop offset="0%" stop-color="#dff1fb"/>
+      <stop offset="100%" stop-color="#a8d4ee"/>
+    </radialGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9ccc8a"/>
+      <stop offset="100%" stop-color="#6fae62"/>
+    </linearGradient>
+  </defs>
+
+  <!-- background -->
+  <rect width="800" height="600" fill="url(#sky)"/>
+  <circle cx="690" cy="90" r="46" fill="#ffd97a"/>
+  <ellipse cx="140" cy="100" rx="70" ry="22" fill="#ffffff" opacity="0.85"/>
+  <ellipse cx="200" cy="85" rx="50" ry="18" fill="#ffffff" opacity="0.75"/>
+  <ellipse cx="480" cy="60" rx="60" ry="18" fill="#ffffff" opacity="0.7"/>
+  <rect y="520" width="800" height="80" fill="url(#ground)"/>
+  <rect y="520" width="800" height="10" fill="#5d9950"/>
+
+  <!-- ===== BICYCLE ===== -->
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <!-- rear wheel -->
+    <g>
+      <circle cx="250" cy="435" r="88" fill="none" stroke="#2b2b2b" stroke-width="9"/>
+      <circle cx="250" cy="435" r="78" fill="none" stroke="#c0c8d0" stroke-width="3"/>
+      <g stroke="#8a97a3" stroke-width="3">
+        <line x1="250" y1="357" x2="250" y2="513"/>
+        <line x1="172" y1="435" x2="328" y2="435"/>
+        <line x1="195" y1="380" x2="305" y2="490"/>
+        <line x1="195" y1="490" x2="305" y2="380"/>
+      </g>
+      <circle cx="250" cy="435" r="10" fill="#5a6470" stroke="#2b2b2b" stroke-width="3"/>
+    </g>
+    <!-- front wheel -->
+    <g>
+      <circle cx="580" cy="435" r="88" fill="none" stroke="#2b2b2b" stroke-width="9"/>
+      <circle cx="580" cy="435" r="78" fill="none" stroke="#c0c8d0" stroke-width="3"/>
+      <g stroke="#8a97a3" stroke-width="3">
+        <line x1="580" y1="357" x2="580" y2="513"/>
+        <line x1="502" y1="435" x2="658" y2="435"/>
+        <line x1="525" y1="380" x2="635" y2="490"/>
+        <line x1="525" y1="490" x2="635" y2="380"/>
+      </g>
+      <circle cx="580" cy="435" r="10" fill="#5a6470" stroke="#2b2b2b" stroke-width="3"/>
+    </g>
+
+    <!-- frame -->
+    <g stroke="#d94f30" stroke-width="11" fill="none">
+      <line x1="250" y1="435" x2="415" y2="450"/>
+      <line x1="250" y1="435" x2="360" y2="330"/>
+      <line x1="415" y1="450" x2="360" y2="330"/>
+      <line x1="415" y1="450" x2="545" y2="345"/>
+      <line x1="360" y1="330" x2="545" y2="345"/>
+      <line x1="545" y1="345" x2="580" y2="435"/>
+      <line x1="545" y1="345" x2="535" y2="305"/>
+    </g>
+    <!-- handlebar -->
+    <path d="M 500 300 Q 535 290 560 305" fill="none" stroke="#2b2b2b" stroke-width="9"/>
+    <!-- crank + pedals -->
+    <circle cx="415" cy="450" r="16" fill="none" stroke="#2b2b2b" stroke-width="6"/>
+    <line x1="415" y1="450" x2="455" y2="488" stroke="#2b2b2b" stroke-width="7"/>
+    <line x1="415" y1="450" x2="378" y2="412" stroke="#2b2b2b" stroke-width="7"/>
+    <line x1="440" y1="494" x2="472" y2="494" stroke="#444444" stroke-width="9"/>
+    <line x1="362" y1="406" x2="394" y2="406" stroke="#444444" stroke-width="9"/>
+    <!-- chain hint -->
+    <path d="M 250 428 L 405 442 M 250 442 L 405 458" stroke="#6b7280" stroke-width="3" fill="none"/>
+  </g>
+
+  <!-- ===== PELICAN ===== -->
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <!-- tail feathers -->
+    <path d="M 272 266 Q 228 246 214 266 Q 238 274 228 292 Q 258 292 280 286 Z" fill="#dfe6ec" stroke="#b8c4cf" stroke-width="3"/>
+
+    <!-- body -->
+    <ellipse cx="352" cy="272" rx="92" ry="62" fill="#f5f8fa" stroke="#c8d2da" stroke-width="4"/>
+    <path d="M 275 295 Q 352 335 432 288 Q 420 322 352 332 Q 290 328 275 295 Z" fill="#e3eaf0"/>
+
+    <!-- saddle (drawn over body so pelican sits in it) -->
+    <path d="M 314 330 Q 358 314 402 330 Q 358 350 314 330 Z" fill="#2b2b2b"/>
+
+    <!-- legs -->
+    <path d="M 368 320 L 390 398" stroke="#f2a03d" stroke-width="14" fill="none"/>
+    <path d="M 386 314 L 448 470" stroke="#e8912d" stroke-width="14" fill="none"/>
+    <!-- webbed feet on pedals -->
+    <path d="M 372 396 L 404 400 L 398 412 Q 384 414 372 406 Z" fill="#f2a03d"/>
+    <path d="M 442 482 L 480 490 L 462 502 Q 448 498 442 490 Z" fill="#e8912d"/>
+
+    <!-- neck -->
+    <path d="M 408 240 Q 440 210 452 168 Q 458 142 476 128" fill="none" stroke="#f5f8fa" stroke-width="34"/>
+    <path d="M 394 252 Q 428 220 438 172 Q 444 142 462 122" fill="none" stroke="#dfe8ee" stroke-width="6"/>
+
+    <!-- head -->
+    <ellipse cx="492" cy="118" rx="34" ry="28" fill="#f5f8fa" stroke="#c8d2da" stroke-width="4"/>
+    <circle cx="502" cy="108" r="6" fill="#2b2b2b"/>
+    <circle cx="504" cy="106" r="2" fill="#ffffff"/>
+
+    <!-- upper beak -->
+    <path d="M 518 112 Q 580 110 636 124 Q 640 130 632 134 Q 576 130 520 130 Z" fill="#f7b733" stroke="#d99a1f" stroke-width="3"/>
+    <path d="M 632 124 Q 644 128 638 138 Q 630 136 628 130 Z" fill="#e8912d"/>
+    <!-- pouch -->
+    <path d="M 516 130 Q 566 192 628 134 Q 578 172 516 130 Z" fill="#f9c74f" stroke="#d99a1f" stroke-width="3"/>
+    <path d="M 520 134 Q 566 178 618 140" fill="none" stroke="#eab33a" stroke-width="3"/>
+    <!-- little fish in pouch -->
+    <g>
+      <path d="M 552 156 Q 564 150 576 156 Q 564 164 552 156 Z" fill="#6aa9d9"/>
+      <path d="M 576 156 L 586 150 L 584 162 Z" fill="#6aa9d9"/>
+      <circle cx="558" cy="155" r="1.8" fill="#1f3a52"/>
+    </g>
+
+    <!-- wing gripping handlebar -->
+    <path d="M 350 250 Q 430 240 500 290 Q 520 302 534 298 Q 520 316 496 312 Q 420 300 360 286 Q 338 274 350 250 Z" fill="#e8eef3" stroke="#b8c4cf" stroke-width="4"/>
+    <path d="M 380 262 Q 440 262 492 296" fill="none" stroke="#c8d2da" stroke-width="4"/>
+    <path d="M 386 276 Q 440 280 484 304" fill="none" stroke="#c8d2da" stroke-width="4"/>
+  </g>
+
+  <!-- motion lines -->
+  <g stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity="0.8">
+    <line x1="60" y1="380" x2="140" y2="380"/>
+    <line x1="40" y1="420" x2="110" y2="420"/>
+    <line x1="70" y1="460" x2="150" y2="460"/>
+  </g>
+</svg>

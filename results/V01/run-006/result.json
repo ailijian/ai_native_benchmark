@@ -79,11 +79,46 @@
           "夸张长喙与喉囊、翅端握把和长腿踩踏等造型强化了角色及骑行趣味。"
         ],
         "uncertainty": "仅凭渲染图无法确认被遮挡的鞍座及传动连接，也无法验证文件格式、自包含性或制作方式。"
+      },
+      {
+        "judge": "Qwen3.8-Max",
+        "agent": "Qoder CN",
+        "cli_version": "1.1.98",
+        "requested_effort": "medium",
+        "client_reported_effort": null,
+        "anonymous_id": "bd6858738c70",
+        "attempt": 1,
+        "elapsed_seconds": 216.1,
+        "wall_limit_seconds": 360,
+        "tool_calls": 0,
+        "status": "scored",
+        "scores": [
+          20,
+          20,
+          15,
+          20,
+          15
+        ],
+        "total": 90,
+        "evidence": [
+          "奶白色鸟身配超长橙色大喙，喙下有明显的橙色喉囊，不借助文字即可一眼认出鹈鹕。",
+          "前后两个辐条车轮、红色菱形车架、前叉、把手与两个踏板齐全，侧视结构连贯，鞍座虽被骑者遮挡但骑行功能仍清晰。",
+          "鸟身坐于座管上方、翼尖握住车把、橙色肢体伸向踏板，骑乘与操控关系成立，但脚与踏板的接触交代不够明确。",
+          "主体居中完整，天空、太阳、云朵与草地色带衬托层次清楚，扁平配色与线条风格高度统一。",
+          "太阳、云、草地营造场景，辐条、错开的踏板位置、喉囊、尾羽及翼化为手臂握把等多处细节强化角色与骑行动作。"
+        ],
+        "uncertainty": "画面中部的橙色长条既可读作踩踏板的腿也可读作曲柄，且鞍座完全被鸟身遮挡，故踩踏与乘坐接触点的判定存在一定不确定。"
       }
     ],
-    "paired_dimensions": null,
-    "paired_total": null,
-    "disagreement": null
+    "paired_dimensions": [
+      20.0,
+      17.5,
+      15.0,
+      20.0,
+      15.0
+    ],
+    "paired_total": 87.5,
+    "disagreement": false
   },
   "human_art_edits": 0,
   "evidence": "删节的允许字段摘要。完整事件、命令及私有工作流材料保存在研究目录。服务内部路由和实际推理强度不可独立观察。",

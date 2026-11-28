@@ -29,10 +29,10 @@
     "total_tokens": 59346
   },
   "activity": {
+    "image_view_requests": 0,
     "shell_calls": 3,
     "patch_calls": 1,
     "preview_command_mentions": 0,
-    "image_view_requests": 0,
     "svg_versions_observed": 1
   },
   "retry_of": null,
@@ -53,7 +53,37 @@
     "render.png": "render.png"
   },
   "visual": {
-    "reviews": [],
+    "reviews": [
+      {
+        "judge": "gpt-6-astra",
+        "agent": "Codex",
+        "cli_version": "0.171.0-alpha.13.2",
+        "requested_effort": "medium",
+        "client_reported_effort": "medium",
+        "anonymous_id": "71fdb6884f19",
+        "attempt": 1,
+        "elapsed_seconds": 16.067,
+        "wall_limit_seconds": 360,
+        "tool_calls": 0,
+        "status": "scored",
+        "scores": [
+          20,
+          15,
+          15,
+          20,
+          20
+        ],
+        "total": 90,
+        "evidence": [
+          "长而宽的黄色鸟喙、明显下垂的喉囊与白色长颈鸟身组合，鹈鹕特征鲜明。",
+          "双轮、辐条、三角车架、前叉、车把和曲柄清楚，鞍座与身体交叠处较难辨认。",
+          "身体位于车架上方，翅膀前伸搭向车把，腿脚朝向踏板，骑乘关系成立，但脚与踏板的接触略含糊。",
+          "主体完整居中，米色背景与青绿车架、橙黄鸟喙协调，圆形背景和地面投影形成统一层次。",
+          "迎风飘动的红围巾、弯曲翼羽、蹼足及路旁小花共同营造轻快的骑行情境。"
+        ],
+        "uncertainty": "仅凭渲染图无法核实SVG文件及自包含要求，身体和腿脚的遮挡也使鞍座与踏板连接细节不完全确定。"
+      }
+    ],
     "paired_dimensions": null,
     "paired_total": null,
     "disagreement": null
