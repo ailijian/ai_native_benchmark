@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>家庭记账本</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+
+  <!-- ============ 概览 ============ -->
+  <section id="view-home" class="view">
+    <header class="topbar">
+      <div class="brand">
+        <svg viewBox="0 0 24 24" class="brand-icon" aria-hidden="true"><path d="M12 3 3 10v11h6v-6h6v6h6V10z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+        <span>家庭记账本</span>
+      </div>
+      <div class="month-nav">
+        <button id="month-prev" class="icon-btn" aria-label="上一月">
+          <svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <span id="month-label" class="month-label"></span>
+        <button id="month-next" class="icon-btn" aria-label="下一月">
+          <svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+    </header>
+    <div class="home-grid">
+      <div class="card total-card">
+        <div class="total-label"><span id="total-month"></span>总支出</div>
+        <div class="total-amount" id="total-amount"></div>
+        <div class="total-sub" id="total-sub"></div>
+        <div class="overview-figures">
+          <div class="figure"><span id="fig-count"></span><small>笔</small></div>
+          <div class="figure"><span id="fig-daily"></span><small>日均</small></div>
+          <div class="figure"><span id="fig-top"></span><small>最大类别</small></div>
+        </div>
+      </div>
+      <div class="card">
+        <h2 class="card-title">钱花在哪了</h2>
+        <div class="donut-wrap">
+          <svg id="donut" viewBox="0 0 140 140" role="img" aria-label="类别占比"></svg>
+          <div id="cat-legend" class="legend"></div>
+        </div>
+      </div>
+      <div class="card">
+        <h2 class="card-title">谁花得多</h2>
+        <div id="member-bars" class="member-bars"></div>
+      </div>
+      <div class="card">
+        <h2 class="card-title">最近账单</h2>
+        <div id="recent-list" class="list"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 账单 ============ -->
+  <section id="view-ledger" class="view hidden">
+    <header class="topbar">
+      <div class="brand"><span>账单</span></div>
+    </header>
+    <div class="ledger-tools">
+      <div class="search-box">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m16.5 16.5 4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <input id="search-input" type="search" placeholder="搜索备注、成员或类别" autocomplete="off">
+      </div>
+      <div class="filter-row" id="filter-cats"></div>
+      <div class="filter-row" id="filter-members"></div>
+    </div>
+    <div class="ledger-count" id="ledger-count"></div>
+    <div id="ledger-lists"></div>
+  </section>
+
+  <!-- ============ 底部导航 ============ -->
+  <nav class="tabbar">
+    <button class="tab active" data-view="home">
+      <svg viewBox="0 0 24 24"><path d="M4 13h6V4H4zm10 7h6v-9h-6zM4 20h6v-4H4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <span>概览</span>
+    </button>
+    <button id="fab" class="tab fab" aria-label="记一笔">
+      <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+    </button>
+    <button class="tab" data-view="ledger">
+      <svg viewBox="0 0 24 24"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>账单</span>
+    </button>
+  </nav>
+
+  <!-- ============ 记一笔 / 编辑 弹层 ============ -->
+  <div id="sheet-mask" class="sheet-mask hidden">
+    <div class="sheet" role="dialog" aria-modal="true" aria-label="记账">
+      <div class="sheet-head">
+        <h2 id="sheet-title">记一笔</h2>
+        <button id="sheet-close" class="icon-btn" aria-label="关闭">
+          <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <div class="amount-display">
+        <span class="yen">¥</span><span id="amount-text">0</span>
+      </div>
+      <div class="field-label">类别</div>
+      <div class="chip-row" id="cat-chips"></div>
+      <div class="field-label">家庭成员</div>
+      <div class="chip-row" id="member-chips"></div>
+      <div class="field-label">日期与备注</div>
+      <div class="meta-row">
+        <input id="entry-date" type="date" aria-label="日期">
+        <input id="entry-note" type="text" maxlength="30" placeholder="备注（可选）" aria-label="备注">
+      </div>
+      <div class="sheet-error" id="sheet-error" role="alert"></div>
+      <div class="keypad" id="keypad">
+        <button data-key="7">7</button><button data-key="8">8</button><button data-key="9">9</button>
+        <button data-key="4">4</button><button data-key="5">5</button><button data-key="6">6</button>
+        <button data-key="1">1</button><button data-key="2">2</button><button data-key="3">3</button>
+        <button data-key=".">.</button><button data-key="0">0</button>
+        <button data-key="del" class="key-del" aria-label="退格">
+          <svg viewBox="0 0 24 24"><path d="M8 5h13v14H8L2 12zM15 9l-5 6m0-6l5 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+      <div class="sheet-actions">
+        <button id="delete-btn" class="btn danger hidden">删除</button>
+        <button id="save-btn" class="btn primary">保存</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"><span id="toast-msg"></span><button id="toast-undo" class="toast-undo hidden">撤销</button></div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

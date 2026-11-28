@@ -1,0 +1,77 @@
+{
+  "account_boundary": "Founder 确认两个具名模型的使用权限。CLI 显示个人 Pro。逐位置核对预付资源；订阅可扣减程度须以实际读数和服务结果说明。",
+  "generation_concurrency": 1,
+  "position_order": "Flash 第五区组后按 Max 登记顺序。每次 900 秒、medium。",
+  "purchase_or_top_up": false,
+  "meters": "字段为已用量和栏位总量；消息小计与取整的账户栏位独立记录。",
+  "events": [
+    {
+      "kind": "before",
+      "id": "formal-051",
+      "single_position_estimate": 42.586,
+      "admitted": true,
+      "prepaid_only": true,
+      "account_meter": {
+        "utc": "2026-11-28T12:14:49.926200+00:00",
+        "PlanCreditsUsed": [
+          0,
+          2000
+        ],
+        "Add-onCreditsUsed": [
+          355,
+          400
+        ]
+      }
+    },
+    {
+      "kind": "after",
+      "id": "formal-051",
+      "status": "generated",
+      "denial": false,
+      "observed_message_credits": 4.461300492
+    },
+    {
+      "kind": "before",
+      "id": "formal-058",
+      "single_position_estimate": 42.586,
+      "admitted": true,
+      "prepaid_only": true,
+      "account_meter": {
+        "utc": "2026-11-28T12:18:14.129649+00:00",
+        "PlanCreditsUsed": [
+          0,
+          2000
+        ],
+        "Add-onCreditsUsed": [
+          360,
+          400
+        ]
+      }
+    },
+    {
+      "kind": "after",
+      "id": "formal-058",
+      "status": "generated",
+      "denial": false,
+      "observed_message_credits": 5.928958156
+    },
+    {
+      "kind": "before",
+      "id": "formal-059",
+      "single_position_estimate": 42.586,
+      "admitted": true,
+      "prepaid_only": true,
+      "account_meter": {
+        "utc": "2026-11-28T12:25:59.025653+00:00",
+        "PlanCreditsUsed": [
+          0,
+          2000
+        ],
+        "Add-onCreditsUsed": [
+          366,
+          400
+        ]
+      }
+    }
+  ]
+}

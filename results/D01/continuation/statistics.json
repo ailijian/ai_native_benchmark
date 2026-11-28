@@ -1,0 +1,2397 @@
+{
+  "overall": {
+    "planned": 60,
+    "status": {
+      "generated": 44,
+      "not_started": 15,
+      "running": 1
+    },
+    "started": 45,
+    "with_interface": 44,
+    "strict": {
+      "evidence_only": 5,
+      "all_pass": 21,
+      "confirmed_defect": 18
+    },
+    "supplement": {
+      "all_pass": 26,
+      "confirmed_defect": 18
+    },
+    "within_budget_all_pass": 26,
+    "original_pairs": 39,
+    "available_pairs": 44,
+    "flagged_pairs": 12,
+    "design": {
+      "Astra": {
+        "n": 44,
+        "mean": 72.27272727272727,
+        "median": 75.0,
+        "min": 40,
+        "max": 80,
+        "sample_sd": 9.850896869483122
+      },
+      "Terra": {
+        "n": 44,
+        "mean": 86.70454545454545,
+        "median": 90.0,
+        "min": 50,
+        "max": 100,
+        "sample_sd": 12.572727119859238
+      }
+    },
+    "paired_total": {
+      "n": 44,
+      "mean": 79.48863636363636,
+      "median": 82.5,
+      "min": 45.0,
+      "max": 90.0,
+      "sample_sd": 11.004485679666987
+    },
+    "seconds": {
+      "n": 44,
+      "mean": 431.1320909090909,
+      "median": 411.336,
+      "min": 186.884,
+      "max": 771.543,
+      "sample_sd": 139.20853548924833
+    },
+    "generation_usage": {
+      "credits": {
+        "n": 14,
+        "sum": 148.444939577
+      },
+      "message_credits_observed": {
+        "n": 14,
+        "sum": 148.444939577
+      },
+      "input_tokens": {
+        "n": 30,
+        "sum": 12580931
+      },
+      "cached_input_tokens": {
+        "n": 30,
+        "sum": 12023552
+      },
+      "output_tokens": {
+        "n": 30,
+        "sum": 543125
+      }
+    }
+  },
+  "new": {
+    "planned": 18,
+    "status": {
+      "not_started": 15,
+      "generated": 2,
+      "running": 1
+    },
+    "started": 3,
+    "with_interface": 2,
+    "strict": {
+      "all_pass": 1,
+      "confirmed_defect": 1
+    },
+    "supplement": {
+      "all_pass": 1,
+      "confirmed_defect": 1
+    },
+    "within_budget_all_pass": 1,
+    "original_pairs": 1,
+    "available_pairs": 2,
+    "flagged_pairs": 0,
+    "design": {
+      "Astra": {
+        "n": 2,
+        "mean": 65,
+        "median": 65.0,
+        "min": 65,
+        "max": 65,
+        "sample_sd": 0.0
+      },
+      "Terra": {
+        "n": 2,
+        "mean": 77.5,
+        "median": 77.5,
+        "min": 75,
+        "max": 80,
+        "sample_sd": 3.5355339059327378
+      }
+    },
+    "paired_total": {
+      "n": 2,
+      "mean": 71.25,
+      "median": 71.25,
+      "min": 70.0,
+      "max": 72.5,
+      "sample_sd": 1.7677669529663689
+    },
+    "seconds": {
+      "n": 2,
+      "mean": 316.9895,
+      "median": 316.9895,
+      "min": 186.884,
+      "max": 447.095,
+      "sample_sd": 183.99696263933274
+    },
+    "generation_usage": {
+      "credits": {
+        "n": 2,
+        "sum": 10.390258648000003
+      },
+      "message_credits_observed": {
+        "n": 2,
+        "sum": 10.390258648
+      }
+    }
+  },
+  "groups": {
+    "C-H": {
+      "N0": {
+        "planned": 5,
+        "status": {
+          "generated": 5
+        },
+        "started": 5,
+        "with_interface": 5,
+        "strict": {
+          "all_pass": 3,
+          "confirmed_defect": 2
+        },
+        "supplement": {
+          "all_pass": 3,
+          "confirmed_defect": 2
+        },
+        "within_budget_all_pass": 3,
+        "original_pairs": 5,
+        "available_pairs": 5,
+        "flagged_pairs": 1,
+        "design": {
+          "Astra": {
+            "n": 5,
+            "mean": 77,
+            "median": 80,
+            "min": 70,
+            "max": 80,
+            "sample_sd": 4.47213595499958
+          },
+          "Terra": {
+            "n": 5,
+            "mean": 91,
+            "median": 95,
+            "min": 75,
+            "max": 100,
+            "sample_sd": 9.617692030835672
+          }
+        },
+        "paired_total": {
+          "n": 5,
+          "mean": 84.0,
+          "median": 87.5,
+          "min": 72.5,
+          "max": 90.0,
+          "sample_sd": 6.98212002188447
+        },
+        "seconds": {
+          "n": 5,
+          "mean": 412.2708,
+          "median": 408.718,
+          "min": 329.675,
+          "max": 504.091,
+          "sample_sd": 62.38867147728023
+        },
+        "generation_usage": {
+          "input_tokens": {
+            "n": 5,
+            "sum": 1418401
+          },
+          "cached_input_tokens": {
+            "n": 5,
+            "sum": 1358720
+          },
+          "output_tokens": {
+            "n": 5,
+            "sum": 89513
+          }
+        }
+      },
+      "L0": {
+        "planned": 5,
+        "status": {
+          "generated": 5
+        },
+        "started": 5,
+        "with_interface": 5,
+        "strict": {
+          "all_pass": 5
+        },
+        "supplement": {
+          "all_pass": 5
+        },
+        "within_budget_all_pass": 5,
+        "original_pairs": 4,
+        "available_pairs": 5,
+        "flagged_pairs": 4,
+        "design": {
+          "Astra": {
+            "n": 5,
+            "mean": 79,
+            "median": 80,
+            "min": 75,
+            "max": 80,
+            "sample_sd": 2.23606797749979
+          },
+          "Terra": {
+            "n": 5,
+            "mean": 99,
+            "median": 100,
+            "min": 95,
+            "max": 100,
+            "sample_sd": 2.23606797749979
+          }
+        },
+        "paired_total": {
+          "n": 5,
+          "mean": 89.0,
+          "median": 90.0,
+          "min": 87.5,
+          "max": 90.0,
+          "sample_sd": 1.3693063937629153
+        },
+        "seconds": {
+          "n": 5,
+          "mean": 388.6502,
+          "median": 354.215,
+          "min": 343.974,
+          "max": 458.908,
+          "sample_sd": 56.49094047898302
+        },
+        "generation_usage": {
+          "input_tokens": {
+            "n": 5,
+            "sum": 1439575
+          },
+          "cached_input_tokens": {
+            "n": 5,
+            "sum": 1373568
+          },
+          "output_tokens": {
+            "n": 5,
+            "sum": 84123
+          }
+        }
+      },
+      "PB1": {
+        "planned": 5,
+        "status": {
+          "generated": 5
+        },
+        "started": 5,
+        "with_interface": 5,
+        "strict": {
+          "all_pass": 5
+        },
+        "supplement": {
+          "all_pass": 5
+        },
+        "within_budget_all_pass": 5,
+        "original_pairs": 4,
+        "available_pairs": 5,
+        "flagged_pairs": 3,
+        "design": {
+          "Astra": {
+            "n": 5,
+            "mean": 80,
+            "median": 80,
+            "min": 80,
+            "max": 80,
+            "sample_sd": 0.0
+          },
+          "Terra": {
+            "n": 5,
+            "mean": 98,
+            "median": 100,
+            "min": 95,
+            "max": 100,
+            "sample_sd": 2.7386127875258306
+          }
+        },
+        "paired_total": {
+          "n": 5,
+          "mean": 89.0,
+          "median": 90.0,
+          "min": 87.5,
+          "max": 90.0,
+          "sample_sd": 1.3693063937629153
+        },
+        "seconds": {
+          "n": 5,
+          "mean": 411.8216,
+          "median": 390.614,
+          "min": 341.049,
+          "max": 514.574,
+          "sample_sd": 69.92639670610805
+        },
+        "generation_usage": {
+          "input_tokens": {
+            "n": 5,
+            "sum": 2011881
+          },
+          "cached_input_tokens": {
+            "n": 5,
+            "sum": 1883648
+          },
+          "output_tokens": {
+            "n": 5,
+            "sum": 88179
+          }
+        }
+      }
+    },
+    "C-L": {
+      "N0": {
+        "planned": 5,
+        "status": {
+          "generated": 5
+        },
+        "started": 5,
+        "with_interface": 5,
+        "strict": {
+          "all_pass": 3,
+          "confirmed_defect": 2
+        },
+        "supplement": {
+          "all_pass": 3,
+          "confirmed_defect": 2
+        },
+        "within_budget_all_pass": 3,
+        "original_pairs": 5,
+        "available_pairs": 5,
+        "flagged_pairs": 1,
+        "design": {
+          "Astra": {
+            "n": 5,
+            "mean": 75,
+            "median": 75,
+            "min": 70,
+            "max": 80,
+            "sample_sd": 3.5355339059327378
+          },
+          "Terra": {
+            "n": 5,
+            "mean": 90,
+            "median": 90,
+            "min": 80,
+            "max": 95,
+            "sample_sd": 6.123724356957945
+          }
+        },
+        "paired_total": {
+          "n": 5,
+          "mean": 82.5,
+          "median": 82.5,
+          "min": 75.0,
+          "max": 87.5,
+          "sample_sd": 4.677071733467427
+        },
+        "seconds": {
+          "n": 5,
+          "mean": 311.7394,
+          "median": 299.923,
+          "min": 270.906,
+          "max": 352.234,
+          "sample_sd": 35.76711113299478
+        },
+        "generation_usage": {
+          "input_tokens": {
+            "n": 5,
+            "sum": 1506832
+          },
+          "cached_input_tokens": {
+            "n": 5,
+            "sum": 1433472
+          },
+          "output_tokens": {
+            "n": 5,
+            "sum": 78230
+          }
+        }
+      },
+      "L0": {
+        "planned": 5,
+        "status": {
+          "generated": 5
+        },
+        "started": 5,
+        "with_interface": 5,
+        "strict": {
+          "all_pass": 2,
+          "confirmed_defect": 3
+        },
+        "supplement": {
+          "all_pass": 2,
+          "confirmed_defect": 3
+        },
+        "within_budget_all_pass": 2,
+        "original_pairs": 5,
+        "available_pairs": 5,
+        "flagged_pairs": 1,
+        "design": {
+          "Astra": {
+            "n": 5,
+            "mean": 74,
+            "median": 70,
+            "min": 70,
+            "max": 80,
+            "sample_sd": 5.477225575051661
+          },
+          "Terra": {
+            "n": 5,
+            "mean": 87,
+            "median": 85,
+            "min": 75,
+            "max": 100,
+            "sample_sd": 10.36822067666386
+          }
+        },
+        "paired_total": {
+          "n": 5,
+          "mean": 80.5,
+          "median": 77.5,
+          "min": 72.5,
+          "max": 90.0,
+          "sample_sd": 7.786205751198718
+        },
+        "seconds": {
+          "n": 5,
+          "mean": 352.2142,
+          "median": 348.117,
+          "min": 299.073,
+          "max": 441.203,
+          "sample_sd": 57.05272569912851
+        },
+        "generation_usage": {
+          "input_tokens": {
+            "n": 5,
+            "sum": 1757692
+          },
+          "cached_input_tokens": {
+            "n": 5,
+            "sum": 1698176
+          },
+          "output_tokens": {
+            "n": 5,
+            "sum": 86950
+          }
+        }
+      },
+      "PB1": {
+        "planned": 5,
+        "status": {
+          "generated": 5
+        },
+        "started": 5,
+        "with_interface": 5,
+        "strict": {
+          "confirmed_defect": 3,
+          "evidence_only": 2
+        },
+        "supplement": {
+          "confirmed_defect": 3,
+          "all_pass": 2
+        },
+        "within_budget_all_pass": 2,
+        "original_pairs": 3,
+        "available_pairs": 5,
+        "flagged_pairs": 1,
+        "design": {
+          "Astra": {
+            "n": 5,
+            "mean": 73,
+            "median": 70,
+            "min": 70,
+            "max": 80,
+            "sample_sd": 4.47213595499958
+          },
+          "Terra": {
+            "n": 5,
+            "mean": 86,
+            "median": 85,
+            "min": 75,
+            "max": 95,
+            "sample_sd": 8.94427190999916
+          }
+        },
+        "paired_total": {
+          "n": 5,
+          "mean": 79.5,
+          "median": 77.5,
+          "min": 72.5,
+          "max": 87.5,
+          "sample_sd": 6.471089552772392
+        },
+        "seconds": {
+          "n": 5,
+          "mean": 498.895,
+          "median": 498.107,
+          "min": 413.954,
+          "max": 591.226,
+          "sample_sd": 62.99538584293297
+        },
+        "generation_usage": {
+          "input_tokens": {
+            "n": 5,
+            "sum": 4446550
+          },
+          "cached_input_tokens": {
+            "n": 5,
+            "sum": 4275968
+          },
+          "output_tokens": {
+            "n": 5,
+            "sum": 116130
+          }
+        }
+      }
+    },
+    "Q-H": {
+      "N0": {
+        "planned": 5,
+        "status": {
+          "not_started": 5
+        },
+        "started": 0,
+        "with_interface": 0,
+        "strict": {},
+        "supplement": {},
+        "within_budget_all_pass": 0,
+        "original_pairs": 0,
+        "available_pairs": 0,
+        "flagged_pairs": 0,
+        "design": {
+          "Astra": {
+            "n": 0
+          },
+          "Terra": {
+            "n": 0
+          }
+        },
+        "paired_total": {
+          "n": 0
+        },
+        "seconds": {
+          "n": 0
+        },
+        "generation_usage": {}
+      },
+      "L0": {
+        "planned": 5,
+        "status": {
+          "not_started": 5
+        },
+        "started": 0,
+        "with_interface": 0,
+        "strict": {},
+        "supplement": {},
+        "within_budget_all_pass": 0,
+        "original_pairs": 0,
+        "available_pairs": 0,
+        "flagged_pairs": 0,
+        "design": {
+          "Astra": {
+            "n": 0
+          },
+          "Terra": {
+            "n": 0
+          }
+        },
+        "paired_total": {
+          "n": 0
+        },
+        "seconds": {
+          "n": 0
+        },
+        "generation_usage": {}
+      },
+      "PB1": {
+        "planned": 5,
+        "status": {
+          "not_started": 5
+        },
+        "started": 0,
+        "with_interface": 0,
+        "strict": {},
+        "supplement": {},
+        "within_budget_all_pass": 0,
+        "original_pairs": 0,
+        "available_pairs": 0,
+        "flagged_pairs": 0,
+        "design": {
+          "Astra": {
+            "n": 0
+          },
+          "Terra": {
+            "n": 0
+          }
+        },
+        "paired_total": {
+          "n": 0
+        },
+        "seconds": {
+          "n": 0
+        },
+        "generation_usage": {}
+      }
+    },
+    "Q-L": {
+      "N0": {
+        "planned": 5,
+        "status": {
+          "generated": 4,
+          "running": 1
+        },
+        "started": 5,
+        "with_interface": 4,
+        "strict": {
+          "evidence_only": 2,
+          "all_pass": 1,
+          "confirmed_defect": 1
+        },
+        "supplement": {
+          "all_pass": 3,
+          "confirmed_defect": 1
+        },
+        "within_budget_all_pass": 3,
+        "original_pairs": 4,
+        "available_pairs": 4,
+        "flagged_pairs": 1,
+        "design": {
+          "Astra": {
+            "n": 4,
+            "mean": 66.25,
+            "median": 70.0,
+            "min": 45,
+            "max": 80,
+            "sample_sd": 14.930394055974098
+          },
+          "Terra": {
+            "n": 4,
+            "mean": 82.5,
+            "median": 87.5,
+            "min": 60,
+            "max": 95,
+            "sample_sd": 15.545631755148024
+          }
+        },
+        "paired_total": {
+          "n": 4,
+          "mean": 74.375,
+          "median": 78.75,
+          "min": 52.5,
+          "max": 87.5,
+          "sample_sd": 15.189771777965154
+        },
+        "seconds": {
+          "n": 4,
+          "mean": 487.11475,
+          "median": 460.44849999999997,
+          "min": 264.85,
+          "max": 762.712,
+          "sample_sd": 207.19557694663754
+        },
+        "generation_usage": {
+          "credits": {
+            "n": 4,
+            "sum": 32.63150318999999
+          },
+          "message_credits_observed": {
+            "n": 4,
+            "sum": 32.63150319
+          }
+        }
+      },
+      "L0": {
+        "planned": 5,
+        "status": {
+          "generated": 5
+        },
+        "started": 5,
+        "with_interface": 5,
+        "strict": {
+          "confirmed_defect": 4,
+          "all_pass": 1
+        },
+        "supplement": {
+          "confirmed_defect": 4,
+          "all_pass": 1
+        },
+        "within_budget_all_pass": 1,
+        "original_pairs": 4,
+        "available_pairs": 5,
+        "flagged_pairs": 0,
+        "design": {
+          "Astra": {
+            "n": 5,
+            "mean": 67,
+            "median": 65,
+            "min": 65,
+            "max": 70,
+            "sample_sd": 2.7386127875258306
+          },
+          "Terra": {
+            "n": 5,
+            "mean": 75,
+            "median": 75,
+            "min": 70,
+            "max": 80,
+            "sample_sd": 3.5355339059327378
+          }
+        },
+        "paired_total": {
+          "n": 5,
+          "mean": 71.0,
+          "median": 72.5,
+          "min": 67.5,
+          "max": 72.5,
+          "sample_sd": 2.23606797749979
+        },
+        "seconds": {
+          "n": 5,
+          "mean": 578.3524,
+          "median": 667.274,
+          "min": 186.884,
+          "max": 728.353,
+          "sample_sd": 221.34412944169085
+        },
+        "generation_usage": {
+          "credits": {
+            "n": 5,
+            "sum": 69.84204176400002
+          },
+          "message_credits_observed": {
+            "n": 5,
+            "sum": 69.842041764
+          }
+        }
+      },
+      "PB1": {
+        "planned": 5,
+        "status": {
+          "generated": 5
+        },
+        "started": 5,
+        "with_interface": 5,
+        "strict": {
+          "confirmed_defect": 3,
+          "evidence_only": 1,
+          "all_pass": 1
+        },
+        "supplement": {
+          "confirmed_defect": 3,
+          "all_pass": 2
+        },
+        "within_budget_all_pass": 2,
+        "original_pairs": 5,
+        "available_pairs": 5,
+        "flagged_pairs": 0,
+        "design": {
+          "Astra": {
+            "n": 5,
+            "mean": 58,
+            "median": 65,
+            "min": 40,
+            "max": 75,
+            "sample_sd": 16.80773631397161
+          },
+          "Terra": {
+            "n": 5,
+            "mean": 71,
+            "median": 80,
+            "min": 50,
+            "max": 85,
+            "sample_sd": 17.10263137648707
+          }
+        },
+        "paired_total": {
+          "n": 5,
+          "mean": 64.5,
+          "median": 72.5,
+          "min": 45.0,
+          "max": 80.0,
+          "sample_sd": 16.90044378115557
+        },
+        "seconds": {
+          "n": 5,
+          "mean": 450.327,
+          "median": 447.095,
+          "min": 237.191,
+          "max": 771.543,
+          "sample_sd": 203.61986333484265
+        },
+        "generation_usage": {
+          "credits": {
+            "n": 5,
+            "sum": 45.971394623
+          },
+          "message_credits_observed": {
+            "n": 5,
+            "sum": 45.971394623
+          }
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "formal-001",
+      "block": 1,
+      "config": "Q-L",
+      "workflow": "N0",
+      "status": "generated",
+      "reason": null,
+      "historical": true,
+      "seconds": 492.169,
+      "usage": {
+        "credits": 7.792779532999999,
+        "message_credits_observed": 7.792779533,
+        "metered_messages": 39,
+        "credit_basis": "final_receipt"
+      },
+      "browser_evidence": true,
+      "strict": "evidence_only",
+      "supplement": "all_pass",
+      "findings": [],
+      "paired_original": true,
+      "scores": {
+        "Astra": 70,
+        "Terra": 85
+      },
+      "design_mean": 77.5,
+      "score_gap_flag": false
+    },
+    {
+      "id": "formal-002",
+      "block": 1,
+      "config": "Q-H",
+      "workflow": "N0",
+      "status": "not_started",
+      "reason": "waiting_registered_order",
+      "historical": false,
+      "seconds": null,
+      "usage": {},
+      "browser_evidence": false,
+      "strict": null,
+      "supplement": null,
+      "findings": [],
+      "paired_original": false,
+      "scores": {},
+      "design_mean": null,
+      "score_gap_flag": null
+    },
+    {
+      "id": "formal-003",
+      "block": 1,
+      "config": "C-L",
+      "workflow": "L0",
+      "status": "generated",
+      "reason": null,
+      "historical": true,
+      "seconds": 299.073,
+      "usage": {
+        "input_tokens": 224210,
+        "cached_input_tokens": 211456,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 15289,
+        "reasoning_output_tokens": 1091,
+        "total_tokens": 239499
+      },
+      "browser_evidence": true,
+      "strict": "all_pass",
+      "supplement": "all_pass",
+      "findings": [],
+      "paired_original": true,
+      "scores": {
+        "Astra": 80,
+        "Terra": 100
+      },
+      "design_mean": 90.0,
+      "score_gap_flag": true
+    },
+    {
+      "id": "formal-004",
+      "block": 1,
+      "config": "C-H",
+      "workflow": "N0",
+      "status": "generated",
+      "reason": null,
+      "historical": true,
+      "seconds": 397.442,
+      "usage": {
+        "input_tokens": 210226,
+        "cached_input_tokens": 199936,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 17202,
+        "reasoning_output_tokens": 651,
+        "total_tokens": 227428
+      },
+      "browser_evidence": true,
+      "strict": "all_pass",
+      "supplement": "all_pass",
+      "findings": [],
+      "paired_original": true,
+      "scores": {
+        "Astra": 80,
+        "Terra": 95
+      },
+      "design_mean": 87.5,
+      "score_gap_flag": false
+    },
+    {
+      "id": "formal-005",
+      "block": 1,
+      "config": "C-L",
+      "workflow": "N0",
+      "status": "generated",
+      "reason": null,
+      "historical": true,
+      "seconds": 289.564,
+      "usage": {
+        "input_tokens": 245702,
+        "cached_input_tokens": 235392,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 14258,
+        "reasoning_output_tokens": 1023,
+        "total_tokens": 259960
+      },
+      "browser_evidence": true,
+      "strict": "all_pass",
+      "supplement": "all_pass",
+      "findings": [],
+      "paired_original": true,
+      "scores": {
+        "Astra": 75,
+        "Terra": 90
+      },
+      "design_mean": 82.5,
+      "score_gap_flag": false
+    },
+    {
+      "id": "formal-006",
+      "block": 1,
+      "config": "Q-L",
+      "workflow": "L0",
+      "status": "generated",
+      "reason": null,
+      "historical": true,
+      "seconds": 673.105,
+      "usage": {
+        "credits": 10.843455546000001,
+        "message_credits_observed": 10.843455546,
+        "metered_messages": 56,
+        "credit_basis": "final_receipt"
+      },
+      "browser_evidence": true,
+      "strict": "confirmed_defect",
+      "supplement": "confirmed_defect",
+      "findings": [],
+      "paired_original": true,
+      "scores": {
+        "Astra": 70,
+        "Terra": 75
+      },
+      "design_mean": 72.5,
+      "score_gap_flag": false
+    },
+    {
+      "id": "formal-007",
+      "block": 1,
+      "config": "C-L",
+      "workflow": "PB1",
+      "status": "generated",
+      "reason": null,
+      "historical": true,
+      "seconds": 488.135,
+      "usage": {
+        "input_tokens": 620640,
+        "cached_input_tokens": 593664,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 22473,
+        "reasoning_output_tokens": 3189,
+        "total_tokens": 643113
+      },
+      "browser_evidence": true,
+      "strict": "confirmed_defect",
+      "supplement": "confirmed_defect",
+      "findings": [],
+      "paired_original": false,
+      "scores": {
+        "Astra": 70,
+        "Terra": 80
+      },
+      "design_mean": 75.0,
+      "score_gap_flag": false
+    },
+    {
+      "id": "formal-008",
+      "block": 1,
+      "config": "Q-H",
+      "workflow": "L0",
+      "status": "not_started",
+      "reason": "waiting_registered_order",
+      "historical": false,
+      "seconds": null,
+      "usage": {},
+      "browser_evidence": false,
+      "strict": null,
+      "supplement": null,
+      "findings": [],
+      "paired_original": false,
+      "scores": {},
+      "design_mean": null,
+      "score_gap_flag": null
+    },
+    {
+      "id": "formal-009",
+      "block": 1,
+      "config": "C-H",
+      "workflow": "PB1",
+      "status": "generated",
+      "reason": null,
+      "historical": true,
+      "seconds": 448.174,
+      "usage": {
+        "input_tokens": 385322,
+        "cached_input_tokens": 353280,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 18453,
+        "reasoning_output_tokens": 824,
+        "total_tokens": 403775
+      },
+      "browser_evidence": true,
+      "strict": "all_pass",
+      "supplement": "all_pass",
+      "findings": [],
+      "paired_original": false,
+      "scores": {
+        "Astra": 80,
+        "Terra": 100
+      },
+      "design_mean": 90.0,
+      "score_gap_flag": true
+    },
+    {
+      "id": "formal-010",
+      "block": 1,
+      "config": "Q-H",
+      "workflow": "PB1",
+      "status": "not_started",
+      "reason": "waiting_registered_order",
+      "historical": false,
+      "seconds": null,
+      "usage": {},
+      "browser_evidence": false,
+      "strict": null,
+      "supplement": null,
+      "findings": [],
+      "paired_original": false,
+      "scores": {},
+      "design_mean": null,
+      "score_gap_flag": null
+    },
+    {
+      "id": "formal-011",
+      "block": 1,
+      "config": "C-H",
+      "workflow": "L0",
+      "status": "generated",
+      "reason": null,
+      "historical": true,
+      "seconds": 343.974,
+      "usage": {
+        "input_tokens": 190446,
+        "cached_input_tokens": 180224,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 15547,
+        "reasoning_output_tokens": 426,
+        "total_tokens": 205993
+      },
+      "browser_evidence": true,
+      "strict": "all_pass",
+      "supplement": "all_pass",
+      "findings": [],
+      "paired_original": false,
+      "scores": {
+        "Astra": 80,
+        "Terra": 100
+      },
+      "design_mean": 90.0,
+      "score_gap_flag": true
+    },
+    {
+      "id": "formal-012",
+      "block": 1,
+      "config": "Q-L",
+      "workflow": "PB1",
+      "status": "generated",
+      "reason": null,
+      "historical": true,
+      "seconds": 321.318,
+      "usage": {
+        "credits": 9.517552594000003,
+        "message_credits_observed": 9.517552594,
+        "metered_messages": 33,
+        "credit_basis": "final_receipt"
+      },
+      "browser_evidence": true,
+      "strict": "confirmed_defect",
+      "supplement": "confirmed_defect",
+      "findings": [],
+      "paired_original": true,
+      "scores": {
+        "Astra": 40,
+        "Terra": 55
+      },
+      "design_mean": 47.5,
+      "score_gap_flag": false
+    },
+    {
+      "id": "formal-013",
+      "block": 2,
+      "config": "C-L",
+      "workflow": "PB1",
+      "status": "generated",
+      "reason": null,
+      "historical": true,
+      "seconds": 413.954,
+      "usage": {
+        "input_tokens": 547235,
+        "cached_input_tokens": 520704,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 19561,
+        "reasoning_output_tokens": 2308,
+        "total_tokens": 566796
+      },
+      "browser_evidence": true,
+      "strict": "confirmed_defect",
+      "supplement": "confirmed_defect",
+      "findings": [],
+      "paired_original": false,
+      "scores": {
+        "Astra": 70,
+        "Terra": 75
+      },
+      "design_mean": 72.5,
+      "score_gap_flag": false
+    },
+    {
+      "id": "formal-014",
+      "block": 2,
+      "config": "Q-L",
+      "workflow": "PB1",
+      "status": "generated",
+      "reason": null,
+      "historical": true,
+      "seconds": 771.543,
+      "usage": {
+        "credits": 13.884423640999996,
+        "message_credits_observed": 13.884423641,
+        "metered_messages": 45,
+        "credit_basis": "final_receipt"
+      },
+      "browser_evidence": true,
+      "strict": "confirmed_defect",
+      "supplement": "confirmed_defect",
+      "findings": [],
+      "paired_original": true,
+      "scores": {
+        "Astra": 40,
+        "Terra": 50
+      },
+      "design_mean": 45.0,
+      "score_gap_flag": false
+    },
+    {
+      "id": "formal-015",
+      "block": 2,
+      "config": "Q-H",
+      "workflow": "L0",
+      "status": "not_started",
+      "reason": "waiting_registered_order",
+      "historical": false,
+      "seconds": null,
+      "usage": {},
+      "browser_evidence": false,
+      "strict": null,
+      "supplement": null,
+      "findings": [],
+      "paired_original": false,
+      "scores": {},
+      "design_mean": null,
+      "score_gap_flag": null
+    },
+    {
+      "id": "formal-016",
+      "block": 2,
+      "config": "C-L",
+      "workflow": "N0",
+      "status": "generated",
+      "reason": null,
+      "historical": true,
+      "seconds": 352.234,
+      "usage": {
+        "input_tokens": 403570,
+        "cached_input_tokens": 394240,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 17542,
+        "reasoning_output_tokens": 1435,
+        "total_tokens": 421112
+      },
+      "browser_evidence": true,
+      "strict": "confirmed_defect",
+      "supplement": "confirmed_defect",
+      "findings": [],
+      "paired_original": true,
+      "scores": {
+        "Astra": 75,
+        "Terra": 95
+      },
+      "design_mean": 85.0,
+      "score_gap_flag": true
+    },
+    {
+      "id": "formal-017",
+      "block": 2,
+      "config": "Q-H",
+      "workflow": "PB1",
+      "status": "not_started",
+      "reason": "waiting_registered_order",
+      "historical": false,
+      "seconds": null,
+      "usage": {},
+      "browser_evidence": false,
+      "strict": null,
+      "supplement": null,
+      "findings": [],
+      "paired_original": false,
+      "scores": {},
+      "design_mean": null,
+      "score_gap_flag": null
+    },
+    {
+      "id": "formal-018",
+      "block": 2,
+      "config": "Q-L",
+      "workflow": "L0",
+      "status": "generated",
+      "reason": null,
+      "historical": true,
+      "seconds": 667.274,
+      "usage": {
+        "credits": 32.758636031000016,
+        "message_credits_observed": 32.758636031,
+        "metered_messages": 107,
+        "credit_basis": "final_receipt"
+      },
+      "browser_evidence": true,
+      "strict": "confirmed_defect",
+      "supplement": "confirmed_defect",
+      "findings": [],
+      "paired_original": true,
+      "scores": {
+        "Astra": 65,
+        "Terra": 80
+      },
+      "design_mean": 72.5,
+      "score_gap_flag": false
+    },
+    {
+      "id": "formal-019",
+      "block": 2,
+      "config": "C-L",
+      "workflow": "L0",
+      "status": "generated",
+      "reason": null,
+      "historical": true,
+      "seconds": 441.203,
+      "usage": {
+        "input_tokens": 446583,
+        "cached_input_tokens": 435200,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 20934,
+        "reasoning_output_tokens": 1590,
+        "total_tokens": 467517
+      },
+      "browser_evidence": true,
+      "strict": "confirmed_defect",
+      "supplement": "confirmed_defect",
+      "findings": [],
+      "paired_original": true,
+      "scores": {
+        "Astra": 70,
+        "Terra": 85
+      },
+      "design_mean": 77.5,
+      "score_gap_flag": false
+    },
+    {
+      "id": "formal-020",
+      "block": 2,
+      "config": "C-H",
+      "workflow": "PB1",
+      "status": "generated",
+      "reason": null,
+      "historical": true,
+      "seconds": 390.614,
+      "usage": {
+        "input_tokens": 493554,
+        "cached_input_tokens": 471168,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 16406,
+        "reasoning_output_tokens": 544,
+        "total_tokens": 509960
+      },
+      "browser_evidence": true,
+      "strict": "all_pass",
+      "supplement": "all_pass",
+      "findings": [],
+      "paired_original": true,
+      "scores": {
+        "Astra": 80,
+        "Terra": 100
+      },
+      "design_mean": 90.0,
+      "score_gap_flag": true
+    },
+    {
+      "id": "formal-021",
+      "block": 2,
+      "config": "Q-L",
+      "workflow": "N0",
+      "status": "generated",
+      "reason": null,
+      "historical": true,
+      "seconds": 428.728,
+      "usage": {
+        "credits": 13.169454033999996,
+        "message_credits_observed": 13.169454034,
+        "metered_messages": 44,
+        "credit_basis": "final_receipt"
+      },
+      "browser_evidence": true,
+      "strict": "all_pass",
+      "supplement": "all_pass",
+      "findings": [],
+      "paired_original": true,
+      "scores": {
+        "Astra": 80,
+        "Terra": 95
+      },
+      "design_mean": 87.5,
+      "score_gap_flag": false
+    },
+    {
+      "id": "formal-022",
+      "block": 2,
+      "config": "C-H",
+      "workflow": "L0",
+      "status": "generated",
+      "reason": null,
+      "historical": true,
+      "seconds": 354.215,
+      "usage": {
+        "input_tokens": 224865,
+        "cached_input_tokens": 213888,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 13927,
+        "reasoning_output_tokens": 376,
+        "total_tokens": 238792
+      },
+      "browser_evidence": true,
+      "strict": "all_pass",
+      "supplement": "all_pass",
+      "findings": [],
+      "paired_original": true,
+      "scores": {
+        "Astra": 75,
+        "Terra": 100
+      },
+      "design_mean": 87.5,
+      "score_gap_flag": true
+    },
+    {
+      "id": "formal-023",
+      "block": 2,
+      "config": "Q-H",
+      "workflow": "N0",
+      "status": "not_started",
+      "reason": "waiting_registered_order",
+      "historical": false,
+      "seconds": null,
+      "usage": {},
+      "browser_evidence": false,
+      "strict": null,
+      "supplement": null,
+      "findings": [],
+      "paired_original": false,
+      "scores": {},
+      "design_mean": null,
+      "score_gap_flag": null
+    },
+    {
+      "id": "formal-024",
+      "block": 2,
+      "config": "C-H",
+      "workflow": "N0",
+      "status": "generated",
+      "reason": null,
+      "historical": true,
+      "seconds": 408.718,
+      "usage": {
+        "input_tokens": 236199,
+        "cached_input_tokens": 225920,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 18287,
+        "reasoning_output_tokens": 650,
+        "total_tokens": 254486
+      },
+      "browser_evidence": true,
+      "strict": "all_pass",
+      "supplement": "all_pass",
+      "findings": [],
+      "paired_original": true,
+      "scores": {
+        "Astra": 80,
+        "Terra": 95
+      },
+      "design_mean": 87.5,
+      "score_gap_flag": false
+    },
+    {
+      "id": "formal-025",
+      "block": 3,
+      "config": "Q-H",
+      "workflow": "PB1",
+      "status": "not_started",
+      "reason": "waiting_registered_order",
+      "historical": false,
+      "seconds": null,
+      "usage": {},
+      "browser_evidence": false,
+      "strict": null,
+      "supplement": null,
+      "findings": [],
+      "paired_original": false,
+      "scores": {},
+      "design_mean": null,
+      "score_gap_flag": null
+    },
+    {
+      "id": "formal-026",
+      "block": 3,
+      "config": "Q-H",
+      "workflow": "N0",
+      "status": "not_started",
+      "reason": "waiting_registered_order",
+      "historical": false,
+      "seconds": null,
+      "usage": {},
+      "browser_evidence": false,
+      "strict": null,
+      "supplement": null,
+      "findings": [],
+      "paired_original": false,
+      "scores": {},
+      "design_mean": null,
+      "score_gap_flag": null
+    },
+    {
+      "id": "formal-027",
+      "block": 3,
+      "config": "Q-L",
+      "workflow": "PB1",
+      "status": "generated",
+      "reason": null,
+      "historical": true,
+      "seconds": 474.488,
+      "usage": {
+        "credits": 8.629303649999999,
+        "message_credits_observed": 8.62930365,
+        "metered_messages": 30,
+        "credit_basis": "final_receipt"
+      },
+      "browser_evidence": true,
+      "strict": "evidence_only",
+      "supplement": "all_pass",
+      "findings": [],
+      "paired_original": true,
+      "scores": {
+        "Astra": 75,
+        "Terra": 85
+      },
+      "design_mean": 80.0,
+      "score_gap_flag": false
+    },
+    {
+      "id": "formal-028",
+      "block": 3,
+      "config": "C-H",
+      "workflow": "PB1",
+      "status": "generated",
+      "reason": null,
+      "historical": true,
+      "seconds": 341.049,
+      "usage": {
+        "input_tokens": 297826,
+        "cached_input_tokens": 271616,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 14833,
+        "reasoning_output_tokens": 247,
+        "total_tokens": 312659
+      },
+      "browser_evidence": true,
+      "strict": "all_pass",
+      "supplement": "all_pass",
+      "findings": [],
+      "paired_original": true,
+      "scores": {
+        "Astra": 80,
+        "Terra": 100
+      },
+      "design_mean": 90.0,
+      "score_gap_flag": true
+    },
+    {
+      "id": "formal-029",
+      "block": 3,
+      "config": "Q-L",
+      "workflow": "N0",
+      "status": "generated",
+      "reason": null,
+      "historical": true,
+      "seconds": 264.85,
+      "usage": {
+        "credits": 4.451114843999999,
+        "message_credits_observed": 4.451114844,
+        "metered_messages": 22,
+        "credit_basis": "final_receipt"
+      },
+      "browser_evidence": true,
+      "strict": "confirmed_defect",
+      "supplement": "confirmed_defect",
+      "findings": [],
+      "paired_original": true,
+      "scores": {
+        "Astra": 45,
+        "Terra": 60
+      },
+      "design_mean": 52.5,
+      "score_gap_flag": false
+    },
+    {
+      "id": "formal-030",
+      "block": 3,
+      "config": "C-L",
+      "workflow": "PB1",
+      "status": "generated",
+      "reason": null,
+      "historical": true,
+      "seconds": 503.053,
+      "usage": {
+        "input_tokens": 1362380,
+        "cached_input_tokens": 1309568,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 23630,
+        "reasoning_output_tokens": 2947,
+        "total_tokens": 1386010
+      },
+      "browser_evidence": true,
+      "strict": "evidence_only",
+      "supplement": "all_pass",
+      "findings": [],
+      "paired_original": true,
+      "scores": {
+        "Astra": 75,
+        "Terra": 95
+      },
+      "design_mean": 85.0,
+      "score_gap_flag": true
+    },
+    {
+      "id": "formal-031",
+      "block": 3,
+      "config": "Q-H",
+      "workflow": "L0",
+      "status": "not_started",
+      "reason": "waiting_registered_order",
+      "historical": false,
+      "seconds": null,
+      "usage": {},
+      "browser_evidence": false,
+      "strict": null,
+      "supplement": null,
+      "findings": [],
+      "paired_original": false,
+      "scores": {},
+      "design_mean": null,
+      "score_gap_flag": null
+    },
+    {
+      "id": "formal-032",
+      "block": 3,
+      "config": "C-H",
+      "workflow": "L0",
+      "status": "generated",
+      "reason": null,
+      "historical": true,
+      "seconds": 345.078,
+      "usage": {
+        "input_tokens": 284517,
+        "cached_input_tokens": 268672,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 15002,
+        "reasoning_output_tokens": 341,
+        "total_tokens": 299519
+      },
+      "browser_evidence": true,
+      "strict": "all_pass",
+      "supplement": "all_pass",
+      "findings": [],
+      "paired_original": true,
+      "scores": {
+        "Astra": 80,
+        "Terra": 100
+      },
+      "design_mean": 90.0,
+      "score_gap_flag": true
+    },
+    {
+      "id": "formal-033",
+      "block": 3,
+      "config": "C-L",
+      "workflow": "L0",
+      "status": "generated",
+      "reason": null,
+      "historical": true,
+      "seconds": 348.117,
+      "usage": {
+        "input_tokens": 318097,
+        "cached_input_tokens": 310144,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 17518,
+        "reasoning_output_tokens": 1057,
+        "total_tokens": 335615
+      },
+      "browser_evidence": true,
+      "strict": "confirmed_defect",
+      "supplement": "confirmed_defect",
+      "findings": [],
+      "paired_original": true,
+      "scores": {
+        "Astra": 70,
+        "Terra": 80
+      },
+      "design_mean": 75.0,
+      "score_gap_flag": false
+    },
+    {
+      "id": "formal-034",
+      "block": 3,
+      "config": "C-L",
+      "workflow": "N0",
+      "status": "generated",
+      "reason": null,
+      "historical": true,
+      "seconds": 346.07,
+      "usage": {
+        "input_tokens": 405954,
+        "cached_input_tokens": 394368,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 17323,
+        "reasoning_output_tokens": 928,
+        "total_tokens": 423277
+      },
+      "browser_evidence": true,
+      "strict": "confirmed_defect",
+      "supplement": "confirmed_defect",
+      "findings": [],
+      "paired_original": true,
+      "scores": {
+        "Astra": 70,
+        "Terra": 80
+      },
+      "design_mean": 75.0,
+      "score_gap_flag": false
+    },
+    {
+      "id": "formal-035",
+      "block": 3,
+      "config": "Q-L",
+      "workflow": "L0",
+      "status": "generated",
+      "reason": null,
+      "historical": true,
+      "seconds": 636.146,
+      "usage": {
+        "credits": 9.356350937999999,
+        "message_credits_observed": 9.356350938,
+        "metered_messages": 46,
+        "credit_basis": "final_receipt"
+      },
+      "browser_evidence": true,
+      "strict": "confirmed_defect",
+      "supplement": "confirmed_defect",
+      "findings": [],
+      "paired_original": true,
+      "scores": {
+        "Astra": 65,
+        "Terra": 70
+      },
+      "design_mean": 67.5,
+      "score_gap_flag": false
+    },
+    {
+      "id": "formal-036",
+      "block": 3,
+      "config": "C-H",
+      "workflow": "N0",
+      "status": "generated",
+      "reason": null,
+      "historical": true,
+      "seconds": 421.428,
+      "usage": {
+        "input_tokens": 372657,
+        "cached_input_tokens": 358400,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 18117,
+        "reasoning_output_tokens": 499,
+        "total_tokens": 390774
+      },
+      "browser_evidence": true,
+      "strict": "all_pass",
+      "supplement": "all_pass",
+      "findings": [],
+      "paired_original": true,
+      "scores": {
+        "Astra": 80,
+        "Terra": 100
+      },
+      "design_mean": 90.0,
+      "score_gap_flag": true
+    },
+    {
+      "id": "formal-037",
+      "block": 4,
+      "config": "Q-L",
+      "workflow": "N0",
+      "status": "generated",
+      "reason": null,
+      "historical": true,
+      "seconds": 762.712,
+      "usage": {
+        "credits": 7.218154778999998,
+        "message_credits_observed": 7.218154779,
+        "metered_messages": 35,
+        "credit_basis": "final_receipt"
+      },
+      "browser_evidence": true,
+      "strict": "evidence_only",
+      "supplement": "all_pass",
+      "findings": [],
+      "paired_original": true,
+      "scores": {
+        "Astra": 70,
+        "Terra": 90
+      },
+      "design_mean": 80.0,
+      "score_gap_flag": true
+    },
+    {
+      "id": "formal-038",
+      "block": 4,
+      "config": "C-H",
+      "workflow": "N0",
+      "status": "generated",
+      "reason": null,
+      "historical": true,
+      "seconds": 504.091,
+      "usage": {
+        "input_tokens": 371885,
+        "cached_input_tokens": 355968,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 21307,
+        "reasoning_output_tokens": 1278,
+        "total_tokens": 393192
+      },
+      "browser_evidence": true,
+      "strict": "confirmed_defect",
+      "supplement": "confirmed_defect",
+      "findings": [],
+      "paired_original": true,
+      "scores": {
+        "Astra": 75,
+        "Terra": 90
+      },
+      "design_mean": 82.5,
+      "score_gap_flag": false
+    },
+    {
+      "id": "formal-039",
+      "block": 4,
+      "config": "Q-H",
+      "workflow": "N0",
+      "status": "not_started",
+      "reason": "waiting_registered_order",
+      "historical": false,
+      "seconds": null,
+      "usage": {},
+      "browser_evidence": false,
+      "strict": null,
+      "supplement": null,
+      "findings": [],
+      "paired_original": false,
+      "scores": {},
+      "design_mean": null,
+      "score_gap_flag": null
+    },
+    {
+      "id": "formal-040",
+      "block": 4,
+      "config": "Q-H",
+      "workflow": "PB1",
+      "status": "not_started",
+      "reason": "waiting_registered_order",
+      "historical": false,
+      "seconds": null,
+      "usage": {},
+      "browser_evidence": false,
+      "strict": null,
+      "supplement": null,
+      "findings": [],
+      "paired_original": false,
+      "scores": {},
+      "design_mean": null,
+      "score_gap_flag": null
+    },
+    {
+      "id": "formal-041",
+      "block": 4,
+      "config": "C-L",
+      "workflow": "L0",
+      "status": "generated",
+      "reason": null,
+      "historical": true,
+      "seconds": 365.972,
+      "usage": {
+        "input_tokens": 375732,
+        "cached_input_tokens": 359680,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 17990,
+        "reasoning_output_tokens": 1186,
+        "total_tokens": 393722
+      },
+      "browser_evidence": true,
+      "strict": "confirmed_defect",
+      "supplement": "confirmed_defect",
+      "findings": [],
+      "paired_original": true,
+      "scores": {
+        "Astra": 70,
+        "Terra": 75
+      },
+      "design_mean": 72.5,
+      "score_gap_flag": false
+    },
+    {
+      "id": "formal-042",
+      "block": 4,
+      "config": "C-H",
+      "workflow": "PB1",
+      "status": "generated",
+      "reason": null,
+      "historical": true,
+      "seconds": 514.574,
+      "usage": {
+        "input_tokens": 517564,
+        "cached_input_tokens": 491520,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 22649,
+        "reasoning_output_tokens": 682,
+        "total_tokens": 540213
+      },
+      "browser_evidence": true,
+      "strict": "all_pass",
+      "supplement": "all_pass",
+      "findings": [],
+      "paired_original": true,
+      "scores": {
+        "Astra": 80,
+        "Terra": 95
+      },
+      "design_mean": 87.5,
+      "score_gap_flag": false
+    },
+    {
+      "id": "formal-043",
+      "block": 4,
+      "config": "C-L",
+      "workflow": "PB1",
+      "status": "generated",
+      "reason": null,
+      "historical": true,
+      "seconds": 591.226,
+      "usage": {
+        "input_tokens": 1000498,
+        "cached_input_tokens": 973568,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 26092,
+        "reasoning_output_tokens": 2946,
+        "total_tokens": 1026590
+      },
+      "browser_evidence": true,
+      "strict": "confirmed_defect",
+      "supplement": "confirmed_defect",
+      "findings": [],
+      "paired_original": true,
+      "scores": {
+        "Astra": 70,
+        "Terra": 85
+      },
+      "design_mean": 77.5,
+      "score_gap_flag": false
+    },
+    {
+      "id": "formal-044",
+      "block": 4,
+      "config": "Q-L",
+      "workflow": "PB1",
+      "status": "generated",
+      "reason": null,
+      "historical": true,
+      "seconds": 237.191,
+      "usage": {
+        "credits": 8.011156582000002,
+        "message_credits_observed": 8.011156582,
+        "metered_messages": 38,
+        "credit_basis": "final_receipt"
+      },
+      "browser_evidence": true,
+      "strict": "all_pass",
+      "supplement": "all_pass",
+      "findings": [],
+      "paired_original": true,
+      "scores": {
+        "Astra": 70,
+        "Terra": 85
+      },
+      "design_mean": 77.5,
+      "score_gap_flag": false
+    },
+    {
+      "id": "formal-045",
+      "block": 4,
+      "config": "C-L",
+      "workflow": "N0",
+      "status": "generated",
+      "reason": null,
+      "historical": true,
+      "seconds": 270.906,
+      "usage": {
+        "input_tokens": 204750,
+        "cached_input_tokens": 176512,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 13781,
+        "reasoning_output_tokens": 622,
+        "total_tokens": 218531
+      },
+      "browser_evidence": true,
+      "strict": "all_pass",
+      "supplement": "all_pass",
+      "findings": [],
+      "paired_original": true,
+      "scores": {
+        "Astra": 75,
+        "Terra": 90
+      },
+      "design_mean": 82.5,
+      "score_gap_flag": false
+    },
+    {
+      "id": "formal-046",
+      "block": 4,
+      "config": "Q-H",
+      "workflow": "L0",
+      "status": "not_started",
+      "reason": "waiting_registered_order",
+      "historical": false,
+      "seconds": null,
+      "usage": {},
+      "browser_evidence": false,
+      "strict": null,
+      "supplement": null,
+      "findings": [],
+      "paired_original": false,
+      "scores": {},
+      "design_mean": null,
+      "score_gap_flag": null
+    },
+    {
+      "id": "formal-047",
+      "block": 4,
+      "config": "C-H",
+      "workflow": "L0",
+      "status": "generated",
+      "reason": null,
+      "historical": true,
+      "seconds": 458.908,
+      "usage": {
+        "input_tokens": 277936,
+        "cached_input_tokens": 266880,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 20782,
+        "reasoning_output_tokens": 1376,
+        "total_tokens": 298718
+      },
+      "browser_evidence": true,
+      "strict": "all_pass",
+      "supplement": "all_pass",
+      "findings": [],
+      "paired_original": true,
+      "scores": {
+        "Astra": 80,
+        "Terra": 95
+      },
+      "design_mean": 87.5,
+      "score_gap_flag": false
+    },
+    {
+      "id": "formal-048",
+      "block": 4,
+      "config": "Q-L",
+      "workflow": "L0",
+      "status": "generated",
+      "reason": null,
+      "historical": true,
+      "seconds": 728.353,
+      "usage": {
+        "credits": 12.422298757,
+        "message_credits_observed": 12.422298757,
+        "metered_messages": 47,
+        "credit_basis": "final_receipt"
+      },
+      "browser_evidence": true,
+      "strict": "confirmed_defect",
+      "supplement": "confirmed_defect",
+      "findings": [],
+      "paired_original": true,
+      "scores": {
+        "Astra": 70,
+        "Terra": 75
+      },
+      "design_mean": 72.5,
+      "score_gap_flag": false
+    },
+    {
+      "id": "formal-049",
+      "block": 5,
+      "config": "C-H",
+      "workflow": "N0",
+      "status": "generated",
+      "reason": null,
+      "historical": true,
+      "seconds": 329.675,
+      "usage": {
+        "input_tokens": 227434,
+        "cached_input_tokens": 218496,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 14600,
+        "reasoning_output_tokens": 466,
+        "total_tokens": 242034
+      },
+      "browser_evidence": true,
+      "strict": "confirmed_defect",
+      "supplement": "confirmed_defect",
+      "findings": [],
+      "paired_original": true,
+      "scores": {
+        "Astra": 70,
+        "Terra": 75
+      },
+      "design_mean": 72.5,
+      "score_gap_flag": false
+    },
+    {
+      "id": "formal-050",
+      "block": 5,
+      "config": "C-H",
+      "workflow": "L0",
+      "status": "generated",
+      "reason": null,
+      "historical": true,
+      "seconds": 441.076,
+      "usage": {
+        "input_tokens": 461811,
+        "cached_input_tokens": 443904,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 18865,
+        "reasoning_output_tokens": 759,
+        "total_tokens": 480676
+      },
+      "browser_evidence": true,
+      "strict": "all_pass",
+      "supplement": "all_pass",
+      "findings": [],
+      "paired_original": true,
+      "scores": {
+        "Astra": 80,
+        "Terra": 100
+      },
+      "design_mean": 90.0,
+      "score_gap_flag": true
+    },
+    {
+      "id": "formal-051",
+      "block": 5,
+      "config": "Q-L",
+      "workflow": "L0",
+      "status": "generated",
+      "reason": null,
+      "historical": false,
+      "seconds": 186.884,
+      "usage": {
+        "credits": 4.461300492000001,
+        "message_credits_observed": 4.461300492,
+        "metered_messages": 28,
+        "credit_basis": "final_receipt"
+      },
+      "browser_evidence": true,
+      "strict": "all_pass",
+      "supplement": "all_pass",
+      "findings": [],
+      "paired_original": false,
+      "scores": {
+        "Astra": 65,
+        "Terra": 75
+      },
+      "design_mean": 70.0,
+      "score_gap_flag": false
+    },
+    {
+      "id": "formal-052",
+      "block": 5,
+      "config": "C-L",
+      "workflow": "N0",
+      "status": "generated",
+      "reason": null,
+      "historical": true,
+      "seconds": 299.923,
+      "usage": {
+        "input_tokens": 246856,
+        "cached_input_tokens": 232960,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 15326,
+        "reasoning_output_tokens": 1131,
+        "total_tokens": 262182
+      },
+      "browser_evidence": true,
+      "strict": "all_pass",
+      "supplement": "all_pass",
+      "findings": [],
+      "paired_original": true,
+      "scores": {
+        "Astra": 80,
+        "Terra": 95
+      },
+      "design_mean": 87.5,
+      "score_gap_flag": false
+    },
+    {
+      "id": "formal-053",
+      "block": 5,
+      "config": "Q-H",
+      "workflow": "N0",
+      "status": "not_started",
+      "reason": "waiting_registered_order",
+      "historical": false,
+      "seconds": null,
+      "usage": {},
+      "browser_evidence": false,
+      "strict": null,
+      "supplement": null,
+      "findings": [],
+      "paired_original": false,
+      "scores": {},
+      "design_mean": null,
+      "score_gap_flag": null
+    },
+    {
+      "id": "formal-054",
+      "block": 5,
+      "config": "C-L",
+      "workflow": "PB1",
+      "status": "generated",
+      "reason": null,
+      "historical": true,
+      "seconds": 498.107,
+      "usage": {
+        "input_tokens": 915797,
+        "cached_input_tokens": 878464,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 24374,
+        "reasoning_output_tokens": 2629,
+        "total_tokens": 940171
+      },
+      "browser_evidence": true,
+      "strict": "evidence_only",
+      "supplement": "all_pass",
+      "findings": [],
+      "paired_original": true,
+      "scores": {
+        "Astra": 80,
+        "Terra": 95
+      },
+      "design_mean": 87.5,
+      "score_gap_flag": false
+    },
+    {
+      "id": "formal-055",
+      "block": 5,
+      "config": "Q-H",
+      "workflow": "PB1",
+      "status": "not_started",
+      "reason": "waiting_registered_order",
+      "historical": false,
+      "seconds": null,
+      "usage": {},
+      "browser_evidence": false,
+      "strict": null,
+      "supplement": null,
+      "findings": [],
+      "paired_original": false,
+      "scores": {},
+      "design_mean": null,
+      "score_gap_flag": null
+    },
+    {
+      "id": "formal-056",
+      "block": 5,
+      "config": "Q-H",
+      "workflow": "L0",
+      "status": "not_started",
+      "reason": "waiting_registered_order",
+      "historical": false,
+      "seconds": null,
+      "usage": {},
+      "browser_evidence": false,
+      "strict": null,
+      "supplement": null,
+      "findings": [],
+      "paired_original": false,
+      "scores": {},
+      "design_mean": null,
+      "score_gap_flag": null
+    },
+    {
+      "id": "formal-057",
+      "block": 5,
+      "config": "C-H",
+      "workflow": "PB1",
+      "status": "generated",
+      "reason": null,
+      "historical": true,
+      "seconds": 364.697,
+      "usage": {
+        "input_tokens": 317615,
+        "cached_input_tokens": 296064,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 15838,
+        "reasoning_output_tokens": 389,
+        "total_tokens": 333453
+      },
+      "browser_evidence": true,
+      "strict": "all_pass",
+      "supplement": "all_pass",
+      "findings": [],
+      "paired_original": true,
+      "scores": {
+        "Astra": 80,
+        "Terra": 95
+      },
+      "design_mean": 87.5,
+      "score_gap_flag": false
+    },
+    {
+      "id": "formal-058",
+      "block": 5,
+      "config": "Q-L",
+      "workflow": "PB1",
+      "status": "generated",
+      "reason": null,
+      "historical": false,
+      "seconds": 447.095,
+      "usage": {
+        "credits": 5.928958156000001,
+        "message_credits_observed": 5.928958156,
+        "metered_messages": 25,
+        "credit_basis": "final_receipt"
+      },
+      "browser_evidence": true,
+      "strict": "confirmed_defect",
+      "supplement": "confirmed_defect",
+      "findings": [],
+      "paired_original": true,
+      "scores": {
+        "Astra": 65,
+        "Terra": 80
+      },
+      "design_mean": 72.5,
+      "score_gap_flag": false
+    },
+    {
+      "id": "formal-059",
+      "block": 5,
+      "config": "Q-L",
+      "workflow": "N0",
+      "status": "running",
+      "reason": null,
+      "historical": false,
+      "seconds": null,
+      "usage": {},
+      "browser_evidence": false,
+      "strict": null,
+      "supplement": null,
+      "findings": [],
+      "paired_original": false,
+      "scores": {},
+      "design_mean": null,
+      "score_gap_flag": null
+    },
+    {
+      "id": "formal-060",
+      "block": 5,
+      "config": "C-L",
+      "workflow": "L0",
+      "status": "generated",
+      "reason": null,
+      "historical": true,
+      "seconds": 306.706,
+      "usage": {
+        "input_tokens": 393070,
+        "cached_input_tokens": 381696,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 15219,
+        "reasoning_output_tokens": 1349,
+        "total_tokens": 408289
+      },
+      "browser_evidence": true,
+      "strict": "all_pass",
+      "supplement": "all_pass",
+      "findings": [],
+      "paired_original": true,
+      "scores": {
+        "Astra": 80,
+        "Terra": 95
+      },
+      "design_mean": 87.5,
+      "score_gap_flag": false
+    }
+  ]
+}

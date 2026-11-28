@@ -2,6 +2,8 @@
 
 AI Native Benchmark 用实际交付物比较 AI 编程助手、模型和工作流。你可以直接看作品，也可以查看它完成了哪些任务、花了多少时间。
 
+**D01 正式续跑队列**　[查看新增账本、双屏验收和 60 个位置的最新状态](results/D01/continuation/README.md)。[查看 Founder 匿名盲评记录](results/D01/formal/human/README.md)
+
 **E01 采购审批升级 · 题面待审**　从五万元到三万元，旧申请如何继续审批？[查看初始工程](benchmarks/E01-procurement/README.md) · [查看实际验收与资源估算](results/E01/preparation/README.md)
 
 **D01 已观察的 42 件已验收 · ANB_D01_OBSERVED_COHORT_ACCEPTED**　按原判有 20 件全过、17 件有确认缺陷、5 件仅证据未决。双屏补充复核后，25 件获得全部功能支持。设计评分已从原文补齐到 42 对。[补充评审与工作流对照](results/D01/observed-cohort/README.md)
