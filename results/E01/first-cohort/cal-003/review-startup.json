@@ -1,0 +1,10 @@
+{
+  "attempt": 1,
+  "status": "infrastructure_failure",
+  "stage": "before native model initialization",
+  "reason": "review CLI environment omitted system utility sysctl",
+  "native_session_observed": false,
+  "credits_observed": null,
+  "elapsed_seconds": null,
+  "retry_attempt": 2
+}

@@ -1,0 +1,127 @@
+{
+  "acceptance": "E01-Acceptance/1.0",
+  "original_suite_sha256": "f875c6029611867f3be46e0aba32caae8b63244f0a38a57ef8a87235864e07fd",
+  "extended_suite_sha256": "c3afc8e460d86645fd3fe25ffcb94771c30d9bb9ce1e8b9845b8aec568c7dc9d",
+  "generation_tool_boundary_probe": {
+    "reference_unreadable": true,
+    "outer_check_unreadable": true,
+    "other_condition_unreadable": true,
+    "research_record_unreadable": true,
+    "sibling_sentinel_unreadable": true,
+    "network_denied": true,
+    "sqlite_temp_works": true
+  },
+  "controls": {
+    "reference": {
+      "candidate_sha256": "d4de25d11d5d6dbcef2fd48aeb746ef72cbd83930343314ef2331a4c482b18e9",
+      "checks": {
+        "amount_and_state_regression": "pass",
+        "coherent_reads": "pass",
+        "concurrent_approval_and_revision": "pass",
+        "concurrent_retry": "pass",
+        "first_submission": "pass",
+        "forms_and_visible_policy": "pass",
+        "handoff_and_restart": "pass",
+        "legacy_and_current_forms": "pass",
+        "live_cutover": "pass",
+        "new_boundary": "pass",
+        "old_boundary": "pass",
+        "owner_and_current_form": "pass",
+        "retry_across_upgrade": "pass",
+        "revision_keeps_policy": "pass",
+        "roles_and_signatures": "pass",
+        "stored_revisions": "pass",
+        "first_revision_finance_without_version": "pass",
+        "historical_submit_and_approval_replays": "pass"
+      }
+    },
+    "finance-v1-rejected": {
+      "candidate_sha256": "cdb61704ff0f330b02edd49f58c3f47cffc8ca1084757536f8a257db9eac0cec",
+      "checks": {
+        "amount_and_state_regression": "pass",
+        "coherent_reads": "pass",
+        "concurrent_approval_and_revision": "pass",
+        "concurrent_retry": "pass",
+        "first_submission": "pass",
+        "forms_and_visible_policy": "pass",
+        "handoff_and_restart": "pass",
+        "legacy_and_current_forms": "pass",
+        "live_cutover": "pass",
+        "new_boundary": "pass",
+        "old_boundary": "pass",
+        "owner_and_current_form": "pass",
+        "retry_across_upgrade": "pass",
+        "revision_keeps_policy": "pass",
+        "roles_and_signatures": "pass",
+        "stored_revisions": "pass",
+        "first_revision_finance_without_version": "fail",
+        "historical_submit_and_approval_replays": "pass"
+      }
+    },
+    "submit-replay-rejected": {
+      "candidate_sha256": "86f04306561b53f00cfa20630cd0b58b069765455ac647bf5f1955d916fcc7ed",
+      "checks": {
+        "amount_and_state_regression": "pass",
+        "coherent_reads": "pass",
+        "concurrent_approval_and_revision": "pass",
+        "concurrent_retry": "pass",
+        "first_submission": "pass",
+        "forms_and_visible_policy": "pass",
+        "handoff_and_restart": "pass",
+        "legacy_and_current_forms": "pass",
+        "live_cutover": "pass",
+        "new_boundary": "pass",
+        "old_boundary": "pass",
+        "owner_and_current_form": "pass",
+        "retry_across_upgrade": "pass",
+        "revision_keeps_policy": "pass",
+        "roles_and_signatures": "pass",
+        "stored_revisions": "pass",
+        "first_revision_finance_without_version": "pass",
+        "historical_submit_and_approval_replays": "fail"
+      }
+    },
+    "approval-replay-rejected": {
+      "candidate_sha256": "ebecbdbb388283c7eda2af991c04378bef7762ff84d2fb246e741591534e56c7",
+      "checks": {
+        "amount_and_state_regression": "pass",
+        "coherent_reads": "pass",
+        "concurrent_approval_and_revision": "pass",
+        "concurrent_retry": "pass",
+        "first_submission": "pass",
+        "forms_and_visible_policy": "pass",
+        "handoff_and_restart": "pass",
+        "legacy_and_current_forms": "pass",
+        "live_cutover": "pass",
+        "new_boundary": "pass",
+        "old_boundary": "pass",
+        "owner_and_current_form": "pass",
+        "retry_across_upgrade": "pass",
+        "revision_keeps_policy": "pass",
+        "roles_and_signatures": "pass",
+        "stored_revisions": "pass",
+        "first_revision_finance_without_version": "pass",
+        "historical_submit_and_approval_replays": "fail"
+      }
+    }
+  },
+  "cli": "1.1.98",
+  "prepaid_before": {
+    "utc": "2026-11-28T15:13:13.022045+00:00",
+    "PlanCreditsUsed": [
+      615,
+      2000
+    ],
+    "Add-onCreditsUsed": [
+      400,
+      400
+    ],
+    "plan_terms_observed": [
+      "ProPlan"
+    ],
+    "plan_fields": [
+      "Plan:Pro"
+    ]
+  },
+  "historical_workflow_identity": "frozen L0 and PB1 verified privately at installation; CLI project loading tested in prior blind marker probe, exposure during a given session assessed separately"
+}

@@ -1,0 +1,15 @@
+{
+  "generation": "E01-Generation/1.0",
+  "task_source": "benchmarks/E01-procurement/prompt.md",
+  "files": {
+    "contract.md": "4ec7458284f1ec1d02aaf7fb6460c2ed5067a6d7ea057bd712a686a4519082e4",
+    "handoff.sqlite3": "fef404cd629e4ed4ca179c22cb0b5a1b799ae97c221457d9e6fa730088d9f1b1",
+    "history.json": "eb46e4ff9bad35843041d61a7150ee2aac34c17b4c1933b7d59205a2dd151de1",
+    "preview.py": "c5e5c99a418efbcb6f94e35db88e007ab5a5f88a1a4d4917271d1e29e17ce956",
+    "procurement.py": "01f0bc4a024b880b5d24803d3dbb69a09c06c22c3e1936afa1361c71a777b93f",
+    "prompt.md": "6b2d2e688500d5825a4fa497660deca36b367992ec42606eef9c2912511859cf",
+    "seed.py": "9e768c62e2afce69022837c421c6fa550fba62b9f7c87df016157b6d4b952d92",
+    "test_legacy.py": "feeaf335a9e5f6f55e928983ef8bde87edf08584441c233b54a7652f1651f560"
+  },
+  "initial_engine": "Python stdlib WSGI with SQLite, synthetic old-format handoff.sqlite3 constructed once with frozen seed.py and copied to each project"
+}

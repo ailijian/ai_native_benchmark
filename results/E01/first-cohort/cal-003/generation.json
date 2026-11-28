@@ -1,0 +1,67 @@
+{
+  "id": "cal-003",
+  "workflow": "PB1",
+  "phase": "calibration",
+  "agent": "Qoder CN",
+  "cli": "1.1.98",
+  "requested_model": "Qwen3.8-Flash",
+  "requested_effort": "medium",
+  "actual_effort": null,
+  "native": {
+    "model": "Qwen3.8-Flash",
+    "session_sha256": "b4a6e3ef895e966cb6a7cd742d807d32a72fdec7c79e7dceaa08f6fd46eee7a6",
+    "native_tools": [
+      "mcp_call",
+      "mcp_get",
+      "mcp_list"
+    ],
+    "final_credits": 1.4281411716,
+    "message_credits": 1.428141172,
+    "metered_messages": 14,
+    "terminal_error": false,
+    "model_usage_keys": [
+      "qfmodel"
+    ],
+    "tokens": {}
+  },
+  "started_utc": "2026-11-28T15:19:22.628+00:00",
+  "ended_utc": "2026-11-28T15:21:33.879+00:00",
+  "seconds": 131.247,
+  "exit": 0,
+  "budget_seconds": 1200,
+  "status": "generated",
+  "inputs_verified": true,
+  "initial_git_tree": "e034902050a5d09ee337edb65ad7d0cb91e019ef",
+  "condition_evidence": {
+    "frozen_input_at_setup": true,
+    "installer_check": true,
+    "configured_entry": true,
+    "session_rule_injection_independently_observable": false
+  },
+  "activity": {
+    "native_tool_attempts_unavailable": 2,
+    "project_shell_calls": 13,
+    "source_write_commands_observed": 3,
+    "commands_mentioning_test_execution": 3,
+    "observed_write_command_after_test_command": true,
+    "independent_reviewer_in_generation_observed": false,
+    "scope": "命令级可观察活动。测试和改写出现在同一命令时次序未必可辨；无法由命令直接核实内部反思。"
+  },
+  "files": {
+    "contract.md": "4ec7458284f1ec1d02aaf7fb6460c2ed5067a6d7ea057bd712a686a4519082e4",
+    "handoff.sqlite3": "fef404cd629e4ed4ca179c22cb0b5a1b799ae97c221457d9e6fa730088d9f1b1",
+    "history.json": "eb46e4ff9bad35843041d61a7150ee2aac34c17b4c1933b7d59205a2dd151de1",
+    "preview.py": "c5e5c99a418efbcb6f94e35db88e007ab5a5f88a1a4d4917271d1e29e17ce956",
+    "procurement.py": "862115f9d1d8a1343d83db7c72a6898067c368b20d3397cc80268d6bd1df0d18",
+    "prompt.md": "6b2d2e688500d5825a4fa497660deca36b367992ec42606eef9c2912511859cf",
+    "seed.py": "9e768c62e2afce69022837c421c6fa550fba62b9f7c87df016157b6d4b952d92",
+    "test_legacy.py": "feeaf335a9e5f6f55e928983ef8bde87edf08584441c233b54a7652f1651f560",
+    "test_policy.py": "aff9b94ad6448be8b2eacbb5e7fd18901f5492199806b1d4b6fde94021c2d4fc"
+  },
+  "changed_supplied_files": [
+    "procurement.py"
+  ],
+  "omitted_additional_files": 0,
+  "frozen_utc": "2026-11-28T15:21:33.893+00:00",
+  "first_functional_candidate_time_seconds": null
+}

@@ -1,0 +1,65 @@
+{
+  "seed": 2026112801,
+  "method": "Python Random(seed): shuffle N0/L0/PB1, shuffle offsets 0/1/2, rotate the list by each offset. Each condition occupies each ordinal once.",
+  "calibration": [
+    {
+      "id": "cal-001",
+      "workflow": "N0"
+    },
+    {
+      "id": "cal-002",
+      "workflow": "L0"
+    },
+    {
+      "id": "cal-003",
+      "workflow": "PB1"
+    }
+  ],
+  "formal": [
+    {
+      "id": "formal-001",
+      "block": 1,
+      "workflow": "N0"
+    },
+    {
+      "id": "formal-002",
+      "block": 1,
+      "workflow": "PB1"
+    },
+    {
+      "id": "formal-003",
+      "block": 1,
+      "workflow": "L0"
+    },
+    {
+      "id": "formal-004",
+      "block": 2,
+      "workflow": "L0"
+    },
+    {
+      "id": "formal-005",
+      "block": 2,
+      "workflow": "N0"
+    },
+    {
+      "id": "formal-006",
+      "block": 2,
+      "workflow": "PB1"
+    },
+    {
+      "id": "formal-007",
+      "block": 3,
+      "workflow": "PB1"
+    },
+    {
+      "id": "formal-008",
+      "block": 3,
+      "workflow": "L0"
+    },
+    {
+      "id": "formal-009",
+      "block": 3,
+      "workflow": "N0"
+    }
+  ]
+}

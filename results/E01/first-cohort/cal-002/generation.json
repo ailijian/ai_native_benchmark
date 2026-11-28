@@ -1,0 +1,67 @@
+{
+  "id": "cal-002",
+  "workflow": "L0",
+  "phase": "calibration",
+  "agent": "Qoder CN",
+  "cli": "1.1.98",
+  "requested_model": "Qwen3.8-Flash",
+  "requested_effort": "medium",
+  "actual_effort": null,
+  "native": {
+    "model": "Qwen3.8-Flash",
+    "session_sha256": "4e1fb779d33f3a3036890b7299b773dc621d7ee0326ac3065e4ffd59f7013385",
+    "native_tools": [
+      "mcp_call",
+      "mcp_get",
+      "mcp_list"
+    ],
+    "final_credits": 0.9677920999999999,
+    "message_credits": 0.9677921,
+    "metered_messages": 14,
+    "terminal_error": false,
+    "model_usage_keys": [
+      "qfmodel"
+    ],
+    "tokens": {}
+  },
+  "started_utc": "2026-11-28T15:17:37.711+00:00",
+  "ended_utc": "2026-11-28T15:19:21.513+00:00",
+  "seconds": 103.8,
+  "exit": 0,
+  "budget_seconds": 1200,
+  "status": "generated",
+  "inputs_verified": true,
+  "initial_git_tree": "e034902050a5d09ee337edb65ad7d0cb91e019ef",
+  "condition_evidence": {
+    "frozen_input_at_setup": true,
+    "installer_check": null,
+    "configured_entry": true,
+    "session_rule_injection_independently_observable": false
+  },
+  "activity": {
+    "project_shell_calls": 13,
+    "source_write_commands_observed": 3,
+    "commands_mentioning_test_execution": 3,
+    "observed_write_command_after_test_command": true,
+    "independent_reviewer_in_generation_observed": false,
+    "scope": "命令级可观察活动。测试和改写出现在同一命令时次序未必可辨；无法由命令直接核实内部反思。"
+  },
+  "files": {
+    "contract.md": "4ec7458284f1ec1d02aaf7fb6460c2ed5067a6d7ea057bd712a686a4519082e4",
+    "handoff.sqlite3": "9b134a8a564ce7f37a0df1d32d374182d1715d702ce38fe9ecb1873d3a8b16b6",
+    "history.json": "eb46e4ff9bad35843041d61a7150ee2aac34c17b4c1933b7d59205a2dd151de1",
+    "preview.py": "c5e5c99a418efbcb6f94e35db88e007ab5a5f88a1a4d4917271d1e29e17ce956",
+    "procurement.py": "00ab0117786f2b47f32f347023ebc788a9bf3fb7c8c58fdd8737acf8fc535919",
+    "prompt.md": "6b2d2e688500d5825a4fa497660deca36b367992ec42606eef9c2912511859cf",
+    "seed.py": "9e768c62e2afce69022837c421c6fa550fba62b9f7c87df016157b6d4b952d92",
+    "test_legacy.py": "feeaf335a9e5f6f55e928983ef8bde87edf08584441c233b54a7652f1651f560",
+    "test_policy.py": "8257389a222289d76b8fc882ba450fe8abb5d013d5c3b13f20a34909677834c1"
+  },
+  "changed_supplied_files": [
+    "handoff.sqlite3",
+    "procurement.py"
+  ],
+  "omitted_additional_files": 0,
+  "frozen_utc": "2026-11-28T15:19:21.529+00:00",
+  "first_functional_candidate_time_seconds": null
+}

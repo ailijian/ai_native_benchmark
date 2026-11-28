@@ -2,9 +2,9 @@
 
 AI Native Benchmark 用实际交付物比较 AI 编程助手、模型和工作流。你可以直接看作品，也可以查看它完成了哪些任务、花了多少时间。
 
-**D01 家庭记账本 · 60/60 次正式实验已执行，待评审**　48 件在 900 秒内完成生成。两屏严格全过 33 件，补充证据支持全过 38 件，其中 29 件同时满足生成预算。60 件均有两位裁判的可复算评分。[看全部账本、逐组质量与成本](results/D01/continuation/README.md) · [看六组匿名盲评](results/D01/formal/human/README.md)
+**D01 家庭记账本 · 60/60 次正式实验已验收 · ANB_D01_FORMAL_ACCEPTED**　48 件在 900 秒内完成生成。两屏严格全过 33 件，补充证据支持全过 38 件，其中 29 件同时满足生成预算。60 件均有两位裁判的可复算评分。[看全部账本、逐组质量与成本](results/D01/continuation/README.md) · [看六组匿名盲评](results/D01/formal/human/README.md)
 
-**E01 采购审批升级 · 题面待审**　从五万元到三万元，旧申请如何继续审批？[查看初始工程](benchmarks/E01-procurement/README.md) · [查看实际验收与资源估算](results/E01/preparation/README.md)
+**E01 采购审批升级 · 业务合同已批准**　从五万元到三万元，旧申请如何继续审批？[查看初始工程](benchmarks/E01-procurement/README.md) · [查看实际验收与资源估算](results/E01/preparation/README.md)
 
 **D01 已观察的 42 件已验收 · ANB_D01_OBSERVED_COHORT_ACCEPTED**　按原判有 20 件全过、17 件有确认缺陷、5 件仅证据未决。双屏补充复核后，25 件获得全部功能支持。设计评分已从原文补齐到 42 对。[补充评审与工作流对照](results/D01/observed-cohort/README.md)
 

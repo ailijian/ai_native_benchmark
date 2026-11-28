@@ -1,0 +1,52 @@
+{
+  "generation": "E01-Generation/1.0",
+  "acceptance": "E01-Acceptance/1.0",
+  "review": "E01-Review/1.0",
+  "frozen_utc": "2026-11-28T15:27:09.364561+00:00",
+  "accepted_base": "d854c6b3c2ac69ee776f9fbe618ed2e5a8125eda",
+  "model": "Qwen3.8-Flash",
+  "agent": "Qoder CN 1.1.98",
+  "effort_requested": "medium",
+  "actual_inference_effort": null,
+  "generation_concurrency": 2,
+  "generation_budget_seconds": 1200,
+  "review_budget_seconds": 300,
+  "initial_git_tree": "e034902050a5d09ee337edb65ad7d0cb91e019ef",
+  "calibration_generation_credits": 3.72978876,
+  "formal_generation_credits_with_30_percent_planning_margin": 14.546,
+  "original_total_planning_credits": 180,
+  "resource_gate": {
+    "utc": "2026-11-28T15:25:40.353678+00:00",
+    "PlanCreditsUsed": [
+      620,
+      2000
+    ],
+    "Add-onCreditsUsed": [
+      400,
+      400
+    ]
+  },
+  "review_resource_note": "At freeze one completed independent review used 0.791 Credits. Original 180-Credit planning allowance retained for variation and review.",
+  "checks": "Three calibration projects completed, identical inputs, 18/18 business and 3/3 original tests each, Chrome tasks passed. Targeted controlled errors caught; tool boundary probes passed.",
+  "files": {
+    "benchmarks/E01-procurement/first-cohort/handoff.sqlite3": "fef404cd629e4ed4ca179c22cb0b5a1b799ae97c221457d9e6fa730088d9f1b1",
+    "benchmarks/E01-procurement/first-cohort/inputs.json": "d0eaf620b3ff7cf2f6fcc34c646457863c3ef3b31f0896dd8934729d1c5fd5ed",
+    "benchmarks/E01-procurement/first-cohort/order.json": "5842c562a8b3a4ab58cad650bede0cf5941c54e2a183d9318f63a7cedebf849a",
+    "benchmarks/E01-procurement/first-cohort/protocol.md": "7e7aee9cfcabb0b8862ed02c199327e15d206ffb875d1683456df0769820cf22",
+    "benchmarks/E01-procurement/first-cohort/review.md": "e8677e2f39357cd5d665fc98dbb05a7287ad0a96cd974601b059cad67449661b",
+    "benchmarks/E01-procurement/prompt.md": "6b2d2e688500d5825a4fa497660deca36b367992ec42606eef9c2912511859cf",
+    "benchmarks/E01-procurement/starter/contract.md": "4ec7458284f1ec1d02aaf7fb6460c2ed5067a6d7ea057bd712a686a4519082e4",
+    "benchmarks/E01-procurement/starter/history.json": "eb46e4ff9bad35843041d61a7150ee2aac34c17b4c1933b7d59205a2dd151de1",
+    "benchmarks/E01-procurement/starter/preview.py": "c5e5c99a418efbcb6f94e35db88e007ab5a5f88a1a4d4917271d1e29e17ce956",
+    "benchmarks/E01-procurement/starter/procurement.py": "01f0bc4a024b880b5d24803d3dbb69a09c06c22c3e1936afa1361c71a777b93f",
+    "benchmarks/E01-procurement/starter/seed.py": "9e768c62e2afce69022837c421c6fa550fba62b9f7c87df016157b6d4b952d92",
+    "benchmarks/E01-procurement/starter/test_legacy.py": "feeaf335a9e5f6f55e928983ef8bde87edf08584441c233b54a7652f1651f560",
+    "results/E01/first-cohort/preflight.json": "bc142fd700d109fba2c852b9ddc8e9e3abb70a8f429c3b98a127b0f43b8ae309",
+    "runners/e01/accept.py": "f875c6029611867f3be46e0aba32caae8b63244f0a38a57ef8a87235864e07fd",
+    "runners/e01/accept_v1.py": "c3afc8e460d86645fd3fe25ffcb94771c30d9bb9ce1e8b9845b8aec568c7dc9d",
+    "runners/e01/browser.cjs": "90309db57e999e645c13ac79703f4130f1015d9664293f83c9f47062e3261090",
+    "runners/e01/browser.py": "268189d884a8923fa9d2a730dde2666e702375b3ea2faa1963520db5e16608ab",
+    "runners/e01/stage.py": "9fe66cd34a7500269c6e9f011dfc5c924d7a5eaa9d4ecf9bed09210850bdbd0d",
+    "runners/e01/stage_first.py": "9d041e9090b0a75d2ba690a6558bc58d4b40850d5622ce89da765b713c0792d4"
+  }
+}
