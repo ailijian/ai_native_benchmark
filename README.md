@@ -8,10 +8,9 @@
 
 本轮正式计划 60 次，已完成 60 次，预算内有效交付 55 件。校准另有 22 次启动，涵盖全部 12 种组合，并保留 10 次补跑及其原记录。
 
-[<img src="results/V01/run-002/render.png" width="184" alt="gpt-6-astra 鹈鹕作品 run-002">](results/V01/run-002/pelican.svg)
-[<img src="results/V01/run-003/render.png" width="184" alt="gpt-5.6-sol 鹈鹕作品 run-003">](results/V01/run-003/pelican.svg)
-[<img src="results/V01/run-004/render.png" width="184" alt="Qwen3.8-Max 鹈鹕作品 run-004">](results/V01/run-004/pelican.svg)
-[<img src="results/V01/run-001/render.png" width="184" alt="Qwen3.8-Flash 鹈鹕作品 run-001">](results/V01/run-001/pelican.svg)
+| [<img src="results/V01/run-002/render.png" width="184" alt="gpt-6-astra 鹈鹕作品 run-002">](results/V01/run-002/pelican.svg) | [<img src="results/V01/run-003/render.png" width="184" alt="gpt-5.6-sol 鹈鹕作品 run-003">](results/V01/run-003/pelican.svg) | [<img src="results/V01/run-004/render.png" width="184" alt="Qwen3.8-Max 鹈鹕作品 run-004">](results/V01/run-004/pelican.svg) | [<img src="results/V01/run-001/render.png" width="184" alt="Qwen3.8-Flash 鹈鹕作品 run-001">](results/V01/run-001/pelican.svg) |
+| --- | --- | --- | --- |
+| Codex<br>**GPT-6 Astra**<br>原生模式（N0） | Codex<br>**GPT-5.6 Sol**<br>完整工作流（PB1） | Qoder CN<br>**Qwen3.8-Max**<br>完整工作流（PB1） | Qoder CN<br>**Qwen3.8-Flash**<br>原生模式（N0） |
 
 缩略图取各组合在队列中首件可公开的正式作品。点击看原始 SVG。
 

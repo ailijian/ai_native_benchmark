@@ -14,28 +14,28 @@ All 12 combinations were exercised. Infrastructure qualification required reruns
 
 | 试验 | 组合 | 条件 | 实际作品 | 运行状态 | 秒 | 双评均分 |
 |---|---|---|---|---|---:|---:|
-| [cal-001](calibration/cal-001/result.json) | C-H | N0 | [<img src="calibration/cal-001/render.png" width="145" alt="cal-001">](calibration/cal-001/pelican.svg) | infrastructure_failure | 99.2 | 95.0 |
-| [cal-001-r1](calibration/cal-001-r1/result.json) | C-H | N0 | [<img src="calibration/cal-001-r1/render.png" width="145" alt="cal-001-r1">](calibration/cal-001-r1/pelican.svg) | valid_delivery | 80.8 | 95.0 |
+| [cal-001](calibration/cal-001/result.json) | C-H | N0 | [<img src="calibration/cal-001/render.png" width="145" alt="cal-001">](calibration/cal-001/pelican.svg)<br>Codex<br>**GPT-6 Astra**<br>原生模式（N0） | infrastructure_failure | 99.2 | 95.0 |
+| [cal-001-r1](calibration/cal-001-r1/result.json) | C-H | N0 | [<img src="calibration/cal-001-r1/render.png" width="145" alt="cal-001-r1">](calibration/cal-001-r1/pelican.svg)<br>Codex<br>**GPT-6 Astra**<br>原生模式（N0） | valid_delivery | 80.8 | 95.0 |
 | [cal-002](calibration/cal-002/result.json) | Q-H | PB1 | 未交付 | infrastructure_failure | 276.6 | — |
-| [cal-002-r1](calibration/cal-002-r1/result.json) | Q-H | PB1 | [<img src="calibration/cal-002-r1/render.png" width="145" alt="cal-002-r1">](calibration/cal-002-r1/pelican.svg) | valid_delivery | 203.8 | 92.5 |
+| [cal-002-r1](calibration/cal-002-r1/result.json) | Q-H | PB1 | [<img src="calibration/cal-002-r1/render.png" width="145" alt="cal-002-r1">](calibration/cal-002-r1/pelican.svg)<br>Qoder CN<br>**Qwen3.8-Max**<br>完整工作流（PB1） | valid_delivery | 203.8 | 92.5 |
 | [cal-003](calibration/cal-003/result.json) | Q-H | L0 | 未交付 | infrastructure_failure | 131.7 | — |
-| [cal-003-r1](calibration/cal-003-r1/result.json) | Q-H | L0 | [<img src="calibration/cal-003-r1/render.png" width="145" alt="cal-003-r1">](calibration/cal-003-r1/pelican.svg) | valid_delivery | 334.5 | 87.5 |
+| [cal-003-r1](calibration/cal-003-r1/result.json) | Q-H | L0 | [<img src="calibration/cal-003-r1/render.png" width="145" alt="cal-003-r1">](calibration/cal-003-r1/pelican.svg)<br>Qoder CN<br>**Qwen3.8-Max**<br>极简治理（L0） | valid_delivery | 334.5 | 87.5 |
 | [cal-004](calibration/cal-004/result.json) | Q-L | N0 | 未交付 | infrastructure_failure | 44.1 | — |
-| [cal-004-r1](calibration/cal-004-r1/result.json) | Q-L | N0 | [<img src="calibration/cal-004-r1/render.png" width="145" alt="cal-004-r1">](calibration/cal-004-r1/pelican.svg) | valid_delivery | 44.4 | 92.5 |
-| [cal-005](calibration/cal-005/result.json) | C-L | L0 | [<img src="calibration/cal-005/render.png" width="145" alt="cal-005">](calibration/cal-005/pelican.svg) | infrastructure_failure | 92.4 | 95.0 |
-| [cal-005-r1](calibration/cal-005-r1/result.json) | C-L | L0 | [<img src="calibration/cal-005-r1/render.png" width="145" alt="cal-005-r1">](calibration/cal-005-r1/pelican.svg) | valid_delivery | 105.4 | 92.5 |
-| [cal-006](calibration/cal-006/result.json) | Q-L | L0 | [<img src="calibration/cal-006/render.png" width="145" alt="cal-006">](calibration/cal-006/pelican.svg) | insufficient_evidence | 195.0 | 92.5 |
-| [cal-006-r1](calibration/cal-006-r1/result.json) | Q-L | L0 | [<img src="calibration/cal-006-r1/render.png" width="145" alt="cal-006-r1">](calibration/cal-006-r1/pelican.svg) | valid_delivery | 68.5 | 90.0 |
-| [cal-007](calibration/cal-007/result.json) | C-H | L0 | [<img src="calibration/cal-007/render.png" width="145" alt="cal-007">](calibration/cal-007/pelican.svg) | infrastructure_failure | 89.7 | 95.0 |
-| [cal-007-r1](calibration/cal-007-r1/result.json) | C-H | L0 | [<img src="calibration/cal-007-r1/render.png" width="145" alt="cal-007-r1">](calibration/cal-007-r1/pelican.svg) | valid_delivery | 87.3 | 95.0 |
-| [cal-008](calibration/cal-008/result.json) | C-H | PB1 | [<img src="calibration/cal-008/render.png" width="145" alt="cal-008">](calibration/cal-008/pelican.svg) | infrastructure_failure | 100.4 | 95.0 |
-| [cal-008-r1](calibration/cal-008-r1/result.json) | C-H | PB1 | [<img src="calibration/cal-008-r1/render.png" width="145" alt="cal-008-r1">](calibration/cal-008-r1/pelican.svg) | valid_delivery | 90.3 | 95.0 |
-| [cal-009](calibration/cal-009/result.json) | C-L | N0 | [<img src="calibration/cal-009/render.png" width="145" alt="cal-009">](calibration/cal-009/pelican.svg) | infrastructure_failure | 89.8 | 92.5 |
-| [cal-009-r1](calibration/cal-009-r1/result.json) | C-L | N0 | [<img src="calibration/cal-009-r1/render.png" width="145" alt="cal-009-r1">](calibration/cal-009-r1/pelican.svg) | valid_delivery | 71.6 | 92.5 |
-| [cal-010](calibration/cal-010/result.json) | Q-L | PB1 | [<img src="calibration/cal-010/render.png" width="145" alt="cal-010">](calibration/cal-010/pelican.svg) | valid_delivery | 125.8 | 92.5 |
-| [cal-011](calibration/cal-011/result.json) | Q-H | N0 | [<img src="calibration/cal-011/render.png" width="145" alt="cal-011">](calibration/cal-011/pelican.svg) | valid_delivery | 160.3 | 92.5 |
-| [cal-012](calibration/cal-012/result.json) | C-L | PB1 | [<img src="calibration/cal-012/render.png" width="145" alt="cal-012">](calibration/cal-012/pelican.svg) | infrastructure_failure | 109.1 | 90.0 |
-| [cal-012-r1](calibration/cal-012-r1/result.json) | C-L | PB1 | [<img src="calibration/cal-012-r1/render.png" width="145" alt="cal-012-r1">](calibration/cal-012-r1/pelican.svg) | valid_delivery | 110.7 | 95.0 |
+| [cal-004-r1](calibration/cal-004-r1/result.json) | Q-L | N0 | [<img src="calibration/cal-004-r1/render.png" width="145" alt="cal-004-r1">](calibration/cal-004-r1/pelican.svg)<br>Qoder CN<br>**Qwen3.8-Flash**<br>原生模式（N0） | valid_delivery | 44.4 | 92.5 |
+| [cal-005](calibration/cal-005/result.json) | C-L | L0 | [<img src="calibration/cal-005/render.png" width="145" alt="cal-005">](calibration/cal-005/pelican.svg)<br>Codex<br>**GPT-5.6 Sol**<br>极简治理（L0） | infrastructure_failure | 92.4 | 95.0 |
+| [cal-005-r1](calibration/cal-005-r1/result.json) | C-L | L0 | [<img src="calibration/cal-005-r1/render.png" width="145" alt="cal-005-r1">](calibration/cal-005-r1/pelican.svg)<br>Codex<br>**GPT-5.6 Sol**<br>极简治理（L0） | valid_delivery | 105.4 | 92.5 |
+| [cal-006](calibration/cal-006/result.json) | Q-L | L0 | [<img src="calibration/cal-006/render.png" width="145" alt="cal-006">](calibration/cal-006/pelican.svg)<br>Qoder CN<br>**Qwen3.8-Flash**<br>极简治理（L0）<br>规则加载未确认 | insufficient_evidence | 195.0 | 92.5 |
+| [cal-006-r1](calibration/cal-006-r1/result.json) | Q-L | L0 | [<img src="calibration/cal-006-r1/render.png" width="145" alt="cal-006-r1">](calibration/cal-006-r1/pelican.svg)<br>Qoder CN<br>**Qwen3.8-Flash**<br>极简治理（L0） | valid_delivery | 68.5 | 90.0 |
+| [cal-007](calibration/cal-007/result.json) | C-H | L0 | [<img src="calibration/cal-007/render.png" width="145" alt="cal-007">](calibration/cal-007/pelican.svg)<br>Codex<br>**GPT-6 Astra**<br>极简治理（L0） | infrastructure_failure | 89.7 | 95.0 |
+| [cal-007-r1](calibration/cal-007-r1/result.json) | C-H | L0 | [<img src="calibration/cal-007-r1/render.png" width="145" alt="cal-007-r1">](calibration/cal-007-r1/pelican.svg)<br>Codex<br>**GPT-6 Astra**<br>极简治理（L0） | valid_delivery | 87.3 | 95.0 |
+| [cal-008](calibration/cal-008/result.json) | C-H | PB1 | [<img src="calibration/cal-008/render.png" width="145" alt="cal-008">](calibration/cal-008/pelican.svg)<br>Codex<br>**GPT-6 Astra**<br>完整工作流（PB1） | infrastructure_failure | 100.4 | 95.0 |
+| [cal-008-r1](calibration/cal-008-r1/result.json) | C-H | PB1 | [<img src="calibration/cal-008-r1/render.png" width="145" alt="cal-008-r1">](calibration/cal-008-r1/pelican.svg)<br>Codex<br>**GPT-6 Astra**<br>完整工作流（PB1） | valid_delivery | 90.3 | 95.0 |
+| [cal-009](calibration/cal-009/result.json) | C-L | N0 | [<img src="calibration/cal-009/render.png" width="145" alt="cal-009">](calibration/cal-009/pelican.svg)<br>Codex<br>**GPT-5.6 Sol**<br>原生模式（N0） | infrastructure_failure | 89.8 | 92.5 |
+| [cal-009-r1](calibration/cal-009-r1/result.json) | C-L | N0 | [<img src="calibration/cal-009-r1/render.png" width="145" alt="cal-009-r1">](calibration/cal-009-r1/pelican.svg)<br>Codex<br>**GPT-5.6 Sol**<br>原生模式（N0） | valid_delivery | 71.6 | 92.5 |
+| [cal-010](calibration/cal-010/result.json) | Q-L | PB1 | [<img src="calibration/cal-010/render.png" width="145" alt="cal-010">](calibration/cal-010/pelican.svg)<br>Qoder CN<br>**Qwen3.8-Flash**<br>完整工作流（PB1） | valid_delivery | 125.8 | 92.5 |
+| [cal-011](calibration/cal-011/result.json) | Q-H | N0 | [<img src="calibration/cal-011/render.png" width="145" alt="cal-011">](calibration/cal-011/pelican.svg)<br>Qoder CN<br>**Qwen3.8-Max**<br>原生模式（N0） | valid_delivery | 160.3 | 92.5 |
+| [cal-012](calibration/cal-012/result.json) | C-L | PB1 | [<img src="calibration/cal-012/render.png" width="145" alt="cal-012">](calibration/cal-012/pelican.svg)<br>Codex<br>**GPT-5.6 Sol**<br>完整工作流（PB1） | infrastructure_failure | 109.1 | 90.0 |
+| [cal-012-r1](calibration/cal-012-r1/result.json) | C-L | PB1 | [<img src="calibration/cal-012-r1/render.png" width="145" alt="cal-012-r1">](calibration/cal-012-r1/pelican.svg)<br>Codex<br>**GPT-5.6 Sol**<br>完整工作流（PB1） | valid_delivery | 110.7 | 95.0 |
 
 ## 人工校准
 
