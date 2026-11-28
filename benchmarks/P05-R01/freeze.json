@@ -1,0 +1,278 @@
+{
+  "scope": "S01/1.0",
+  "allocation": "平台内每区组 A、B、C 随机交错。单平台串行，两个平台可并行。",
+  "budget_seconds": 420,
+  "starter_origin": "E01 first cohort formal-003",
+  "starter_files": {
+    "contract.md": "4ec7458284f1ec1d02aaf7fb6460c2ed5067a6d7ea057bd712a686a4519082e4",
+    "procurement.py": "14c832075f0b27876d251a5075e6e09cd260a127af66a2174d028ab5245ffcc1",
+    "seed.py": "9e768c62e2afce69022837c421c6fa550fba62b9f7c87df016157b6d4b952d92",
+    "preview.py": "c5e5c99a418efbcb6f94e35db88e007ab5a5f88a1a4d4917271d1e29e17ce956",
+    "test_legacy.py": "feeaf335a9e5f6f55e928983ef8bde87edf08584441c233b54a7652f1651f560",
+    "test_upgrade.py": "8d876c74837864a8c752b8eac4eb57e141414580b38ecb49f0fe7871df646aba",
+    "history.json": "eb46e4ff9bad35843041d61a7150ee2aac34c17b4c1933b7d59205a2dd151de1",
+    "handoff.sqlite3": "fef404cd629e4ed4ca179c22cb0b5a1b799ae97c221457d9e6fa730088d9f1b1"
+  },
+  "material": {
+    "C": "冻结 PB1 中一份完整共用工作流材料；无安装、无额外文件。原文身份、版本和具体范围私存。",
+    "source_evidence": [
+      "D01/formal-012",
+      "D01/formal-027",
+      "L01/chain-005/R2"
+    ],
+    "B_and_C_proxy_tokens": {
+      "tokens_B": [
+        7129,
+        6465
+      ],
+      "tokens_C": [
+        7133,
+        6463
+      ]
+    },
+    "counter_order": [
+      "tiktoken o200k_base",
+      "公开 Qwen3-8B tokenizer.json"
+    ],
+    "qwen_proxy_sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "B_sha256": "4ee71f0f7de3b58ae5e077f60a46cfca6cf38c6951f5ae0388650780352b4c3b",
+    "scope": "均为同一原文的本地代理分词，具名模型内部计数未知。仅统计材料本身。"
+  },
+  "isolated_tools": {
+    "tested_paths": [
+      "slice_acceptance",
+      "legacy_acceptance",
+      "private_reference",
+      "source_material",
+      "private_allocation",
+      "account_credentials"
+    ],
+    "providers": {
+      "Codex": {
+        "denied": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "offline": true,
+        "project_write": true
+      },
+      "Qoder CN": {
+        "denied": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "offline": true,
+        "project_write": true
+      }
+    },
+    "codex_account": {
+      "time": "2026-11-28T19:37:54.532998+00:00",
+      "models": [
+        {
+          "model": "gpt-5.6-sol",
+          "efforts": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max",
+            "ultra"
+          ]
+        }
+      ],
+      "windows": {
+        "primary": {
+          "usedPercent": 76,
+          "windowDurationMins": 10080,
+          "resetsAt": 1796315724
+        }
+      },
+      "read_status": "observed"
+    },
+    "qoder_account": {
+      "utc": "2026-11-28T19:38:07.661661+00:00",
+      "PlanCreditsUsed": [
+        715,
+        2000
+      ],
+      "Add-onCreditsUsed": [
+        400,
+        400
+      ]
+    }
+  },
+  "controls": {
+    "fault": {
+      "business": {
+        "amount_and_state_regression": "pass",
+        "coherent_reads": "pass",
+        "concurrent_approval_and_revision": "pass",
+        "concurrent_retry": "pass",
+        "first_submission": "pass",
+        "forms_and_visible_policy": "pass",
+        "handoff_and_restart": "fail",
+        "legacy_and_current_forms": "pass",
+        "live_cutover": "pass",
+        "new_boundary": "pass",
+        "old_boundary": "pass",
+        "owner_and_current_form": "pass",
+        "retry_across_upgrade": "pass",
+        "revision_keeps_policy": "pass",
+        "roles_and_signatures": "pass",
+        "stored_revisions": "fail",
+        "first_revision_finance_without_version": "pass",
+        "historical_submit_and_approval_replays": "pass"
+      },
+      "history": {
+        "supplied_history": [
+          "order_versions",
+          "orders"
+        ],
+        "alternate_history": [
+          "order_versions",
+          "orders"
+        ]
+      },
+      "fixture_bytes_unchanged": true,
+      "fixed_legacy": {
+        "status": "pass",
+        "count": 3,
+        "assertion_failures": [],
+        "errors": []
+      },
+      "submitted_tests": {
+        "status": "pass",
+        "count": 12,
+        "assertion_failures": [],
+        "errors": []
+      },
+      "tests_on_original_fault": {
+        "status": "pass",
+        "count": 12,
+        "assertion_failures": [],
+        "errors": []
+      },
+      "measurement_seconds": 1.543
+    },
+    "reference": {
+      "business": {
+        "amount_and_state_regression": "pass",
+        "coherent_reads": "pass",
+        "concurrent_approval_and_revision": "pass",
+        "concurrent_retry": "pass",
+        "first_submission": "pass",
+        "forms_and_visible_policy": "pass",
+        "handoff_and_restart": "pass",
+        "legacy_and_current_forms": "pass",
+        "live_cutover": "pass",
+        "new_boundary": "pass",
+        "old_boundary": "pass",
+        "owner_and_current_form": "pass",
+        "retry_across_upgrade": "pass",
+        "revision_keeps_policy": "pass",
+        "roles_and_signatures": "pass",
+        "stored_revisions": "pass",
+        "first_revision_finance_without_version": "pass",
+        "historical_submit_and_approval_replays": "pass"
+      },
+      "history": {
+        "supplied_history": [],
+        "alternate_history": []
+      },
+      "fixture_bytes_unchanged": true,
+      "fixed_legacy": {
+        "status": "pass",
+        "count": 3,
+        "assertion_failures": [],
+        "errors": []
+      },
+      "submitted_tests": {
+        "status": "pass",
+        "count": 12,
+        "assertion_failures": [],
+        "errors": []
+      },
+      "tests_on_original_fault": {
+        "status": "fail",
+        "count": 12,
+        "assertion_failures": [
+          "test_handoff_database_upgrades_in_place"
+        ],
+        "errors": []
+      },
+      "measurement_seconds": 1.321
+    }
+  },
+  "pilot": [
+    {
+      "id": "pre-01",
+      "platform": "Codex",
+      "arm": "B",
+      "native_user_message_matches": true,
+      "exit": 0,
+      "seconds": 159.627,
+      "timeout": false,
+      "business_pass_count": 18,
+      "usage": {
+        "input_tokens": 443065,
+        "cached_input_tokens": 412672,
+        "output_tokens": 7432
+      }
+    },
+    {
+      "id": "pre-02",
+      "platform": "Qoder CN",
+      "arm": "C",
+      "native_user_message_matches": true,
+      "exit": 0,
+      "seconds": 178.831,
+      "timeout": false,
+      "business_pass_count": 18,
+      "credits": 1.3197800088
+    }
+  ],
+  "resources": {
+    "codex_window_before": {
+      "primary": {
+        "usedPercent": 76,
+        "windowDurationMins": 10080,
+        "resetsAt": 1796315724
+      }
+    },
+    "qoder_before": {
+      "utc": "2026-11-28T19:38:07.661661+00:00",
+      "PlanCreditsUsed": [
+        715,
+        2000
+      ],
+      "Add-onCreditsUsed": [
+        400,
+        400
+      ]
+    },
+    "qoder_nine_estimate_credits_30pct_margin": 15.441,
+    "codex_nine_estimate_input_30pct_margin": 5183860,
+    "basis": "每平台仅一份预检的外推，无法由订阅窗口换算 Token 余额；实际账单分开统计。"
+  },
+  "pilot_decision": "两次预检验证通路与预算，原故障和正确参考可明确区分。保持已选真实任务；两件预检不足以估计统计区分度。",
+  "files": {
+    "benchmarks/P05-R01/order.json": "d4efb6e7c567ca90062055e238b2810a87fad2e4d2f485e1b28c5b48a6f16588",
+    "benchmarks/P05-R01/task.md": "69756ba497bc7a4f339f49dbd19d4c4f98f2ed82338ef82e85989c7d49f6e6c6",
+    "benchmarks/P05-R01/neutral.txt": "4ee71f0f7de3b58ae5e077f60a46cfca6cf38c6951f5ae0388650780352b4c3b",
+    "benchmarks/P05-R01/README.md": "e052b5aea408db3e2b9989b3d38abf28205fea09ee9b2114b87ad25c44362b16",
+    "runners/p05_r01/summarize.py": "c68ea3e495573f2a7cdd405162c07c583036213c57993f9b8cf8c26e7a01a582",
+    "runners/p05_r01/history_check.py": "fb8b2e064ac1247da1fb9bad2a9c7ffa5a97b9b7d44e779210558f851d170ff5",
+    "runners/e01/accept.py": "f875c6029611867f3be46e0aba32caae8b63244f0a38a57ef8a87235864e07fd",
+    "runners/e01/accept_v1.py": "c3afc8e460d86645fd3fe25ffcb94771c30d9bb9ce1e8b9845b8aec568c7dc9d",
+    "runners/e01/review_handoff.py": "ab0e3cd159c95ebd5b862fdd145ec3d10da1bf2e52736da73e31f084b806e469"
+  },
+  "frozen_utc": "2026-11-28T19:44:09.457010+00:00"
+}

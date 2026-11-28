@@ -1,0 +1,126 @@
+{
+  "pilot": [
+    {
+      "id": "pre-01",
+      "arm": "B",
+      "platform": "Codex",
+      "block": 0
+    },
+    {
+      "id": "pre-02",
+      "arm": "C",
+      "platform": "Qoder CN",
+      "block": 0
+    }
+  ],
+  "formal": [
+    {
+      "id": "s01-01",
+      "arm": "A",
+      "platform": "Codex",
+      "block": 1
+    },
+    {
+      "id": "s01-02",
+      "arm": "B",
+      "platform": "Codex",
+      "block": 1
+    },
+    {
+      "id": "s01-03",
+      "arm": "C",
+      "platform": "Codex",
+      "block": 1
+    },
+    {
+      "id": "s01-04",
+      "arm": "C",
+      "platform": "Qoder CN",
+      "block": 1
+    },
+    {
+      "id": "s01-05",
+      "arm": "B",
+      "platform": "Qoder CN",
+      "block": 1
+    },
+    {
+      "id": "s01-06",
+      "arm": "A",
+      "platform": "Qoder CN",
+      "block": 1
+    },
+    {
+      "id": "s01-07",
+      "arm": "B",
+      "platform": "Codex",
+      "block": 2
+    },
+    {
+      "id": "s01-08",
+      "arm": "A",
+      "platform": "Codex",
+      "block": 2
+    },
+    {
+      "id": "s01-09",
+      "arm": "C",
+      "platform": "Codex",
+      "block": 2
+    },
+    {
+      "id": "s01-10",
+      "arm": "B",
+      "platform": "Qoder CN",
+      "block": 2
+    },
+    {
+      "id": "s01-11",
+      "arm": "C",
+      "platform": "Qoder CN",
+      "block": 2
+    },
+    {
+      "id": "s01-12",
+      "arm": "A",
+      "platform": "Qoder CN",
+      "block": 2
+    },
+    {
+      "id": "s01-13",
+      "arm": "A",
+      "platform": "Codex",
+      "block": 3
+    },
+    {
+      "id": "s01-14",
+      "arm": "C",
+      "platform": "Codex",
+      "block": 3
+    },
+    {
+      "id": "s01-15",
+      "arm": "B",
+      "platform": "Codex",
+      "block": 3
+    },
+    {
+      "id": "s01-16",
+      "arm": "C",
+      "platform": "Qoder CN",
+      "block": 3
+    },
+    {
+      "id": "s01-17",
+      "arm": "A",
+      "platform": "Qoder CN",
+      "block": 3
+    },
+    {
+      "id": "s01-18",
+      "arm": "B",
+      "platform": "Qoder CN",
+      "block": 3
+    }
+  ]
+}
