@@ -1,0 +1,51 @@
+{
+  "version": "V01-Evaluation/1.1",
+  "frozen_utc": "2026-11-28T04:47:37.833+00:00",
+  "authorized_panel": [
+    {
+      "model": "gpt-6-astra",
+      "agent": "Codex",
+      "cli": "0.171.0-alpha.13.2",
+      "effort": "medium",
+      "limit_seconds": 240
+    },
+    {
+      "model": "gpt-5.6-terra",
+      "agent": "Codex",
+      "cli": "0.171.0-alpha.13.2",
+      "effort": "medium",
+      "limit_seconds": 240
+    }
+  ],
+  "plan_sha256": "857a164f44da9fb7a1f692ad35961df82885715263e9e885c9becd41738c4b04",
+  "protocol_sha256": "c45801950b24d124aa878ffc6cc60b611e504510baef2d36af1ed789b48fa1b9",
+  "qualification_sha256": "6ae6508d8716a9cd7c5c71a9f513194a01f6fd2329f234491968f3b87c340c54",
+  "pre_registration_commit": "91e82e6",
+  "primary_calls": 110,
+  "supplement_calls": 8,
+  "max_concurrent": 6,
+  "joint_missing_policy": "仅两份完整评分计入双评均值；计划内逐个列出缺失。",
+  "same_family": true,
+  "budget_check": {
+    "gpt-6-astra": {
+      "calibration_n": 18,
+      "calibration_mean_seconds": 19.37,
+      "observed_used_percent_range": [
+        41.0,
+        41.0
+      ],
+      "projected_tokens_for_59_at_calibration_mean": 807979,
+      "absolute_remaining_requests": null
+    },
+    "gpt-5.6-terra": {
+      "calibration_n": 18,
+      "calibration_mean_seconds": 20.61,
+      "observed_used_percent_range": [
+        41.0,
+        41.0
+      ],
+      "projected_tokens_for_59_at_calibration_mean": 749215,
+      "absolute_remaining_requests": null
+    }
+  }
+}

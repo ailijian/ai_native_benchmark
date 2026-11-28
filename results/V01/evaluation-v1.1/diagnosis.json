@@ -1,0 +1,7072 @@
+{
+  "version": "V01-Agent/1.0",
+  "groups": {
+    "all": {
+      "planned": 60,
+      "valid": 55,
+      "technical_pass": 59,
+      "individual": {
+        "gpt-6-astra": {
+          "total": {
+            "n": 59,
+            "mean": 87.2034,
+            "median": 85,
+            "range": [
+              70,
+              100
+            ],
+            "sample_sd": 5.0233,
+            "histogram": {
+              "70": 1,
+              "75": 1,
+              "80": 3,
+              "85": 29,
+              "90": 17,
+              "95": 7,
+              "100": 1
+            }
+          },
+          "perfect_n": 1,
+          "perfect_fraction": 0.0169,
+          "task": {
+            "n": 59,
+            "mean": 50.678,
+            "median": 50,
+            "range": [
+              40,
+              60
+            ],
+            "sample_sd": 3.6504,
+            "histogram": {
+              "40": 2,
+              "45": 4,
+              "50": 39,
+              "55": 12,
+              "60": 2
+            }
+          },
+          "design": {
+            "n": 59,
+            "mean": 36.5254,
+            "median": 35,
+            "range": [
+              30,
+              40
+            ],
+            "sample_sd": 2.5007,
+            "histogram": {
+              "30": 1,
+              "35": 39,
+              "40": 19
+            }
+          },
+          "dimensions": {
+            "pelican": {
+              "n": 59,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 59
+              },
+              "at_least_15": 59,
+              "at_20": 59
+            },
+            "bicycle": {
+              "n": 59,
+              "mean": 15.9322,
+              "median": 15,
+              "range": [
+                10,
+                20
+              ],
+              "sample_sd": 2.3625,
+              "histogram": {
+                "10": 2,
+                "15": 44,
+                "20": 13
+              },
+              "at_least_15": 57,
+              "at_20": 13
+            },
+            "riding": {
+              "n": 59,
+              "mean": 14.7458,
+              "median": 15,
+              "range": [
+                10,
+                20
+              ],
+              "sample_sd": 1.9528,
+              "histogram": {
+                "10": 6,
+                "15": 50,
+                "20": 3
+              },
+              "at_least_15": 53,
+              "at_20": 3
+            },
+            "composition": {
+              "n": 59,
+              "mean": 19.9153,
+              "median": 20,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 0.6509,
+              "histogram": {
+                "15": 1,
+                "20": 58
+              },
+              "at_least_15": 59,
+              "at_20": 58
+            },
+            "creativity": {
+              "n": 59,
+              "mean": 16.6102,
+              "median": 15,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 2.3563,
+              "histogram": {
+                "15": 40,
+                "20": 19
+              },
+              "at_least_15": 59,
+              "at_20": 19
+            }
+          }
+        },
+        "Qwen3.8-Max": {
+          "total": {
+            "n": 31,
+            "mean": 96.4516,
+            "median": 100,
+            "range": [
+              85,
+              100
+            ],
+            "sample_sd": 4.5081,
+            "histogram": {
+              "85": 1,
+              "90": 6,
+              "95": 7,
+              "100": 17
+            }
+          },
+          "perfect_n": 17,
+          "perfect_fraction": 0.5484,
+          "task": {
+            "n": 31,
+            "mean": 58.7097,
+            "median": 60,
+            "range": [
+              50,
+              60
+            ],
+            "sample_sd": 2.5716,
+            "histogram": {
+              "50": 1,
+              "55": 6,
+              "60": 24
+            }
+          },
+          "design": {
+            "n": 31,
+            "mean": 37.7419,
+            "median": 40,
+            "range": [
+              30,
+              40
+            ],
+            "sample_sd": 2.8398,
+            "histogram": {
+              "30": 1,
+              "35": 12,
+              "40": 18
+            }
+          },
+          "dimensions": {
+            "pelican": {
+              "n": 31,
+              "mean": 19.8387,
+              "median": 20,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 0.898,
+              "histogram": {
+                "15": 1,
+                "20": 30
+              },
+              "at_least_15": 31,
+              "at_20": 30
+            },
+            "bicycle": {
+              "n": 31,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 31
+              },
+              "at_least_15": 31,
+              "at_20": 31
+            },
+            "riding": {
+              "n": 31,
+              "mean": 18.871,
+              "median": 20,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 2.1251,
+              "histogram": {
+                "15": 7,
+                "20": 24
+              },
+              "at_least_15": 31,
+              "at_20": 24
+            },
+            "composition": {
+              "n": 31,
+              "mean": 19.8387,
+              "median": 20,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 0.898,
+              "histogram": {
+                "15": 1,
+                "20": 30
+              },
+              "at_least_15": 31,
+              "at_20": 30
+            },
+            "creativity": {
+              "n": 31,
+              "mean": 17.9032,
+              "median": 20,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 2.5081,
+              "histogram": {
+                "15": 13,
+                "20": 18
+              },
+              "at_least_15": 31,
+              "at_20": 18
+            }
+          }
+        }
+      },
+      "on_paired": {
+        "gpt-6-astra": {
+          "total": {
+            "n": 31,
+            "mean": 87.7419,
+            "median": 85,
+            "range": [
+              75,
+              100
+            ],
+            "sample_sd": 5.1379,
+            "histogram": {
+              "75": 1,
+              "80": 1,
+              "85": 16,
+              "90": 7,
+              "95": 5,
+              "100": 1
+            }
+          },
+          "perfect_n": 1,
+          "perfect_fraction": 0.0323,
+          "task": {
+            "n": 31,
+            "mean": 51.129,
+            "median": 50,
+            "range": [
+              40,
+              60
+            ],
+            "sample_sd": 4.0228,
+            "histogram": {
+              "40": 1,
+              "45": 2,
+              "50": 19,
+              "55": 7,
+              "60": 2
+            }
+          },
+          "design": {
+            "n": 31,
+            "mean": 36.6129,
+            "median": 35,
+            "range": [
+              35,
+              40
+            ],
+            "sample_sd": 2.376,
+            "histogram": {
+              "35": 21,
+              "40": 10
+            }
+          },
+          "dimensions": {
+            "pelican": {
+              "n": 31,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 31
+              },
+              "at_least_15": 31,
+              "at_20": 31
+            },
+            "bicycle": {
+              "n": 31,
+              "mean": 16.129,
+              "median": 15,
+              "range": [
+                10,
+                20
+              ],
+              "sample_sd": 2.4865,
+              "histogram": {
+                "10": 1,
+                "15": 22,
+                "20": 8
+              },
+              "at_least_15": 30,
+              "at_20": 8
+            },
+            "riding": {
+              "n": 31,
+              "mean": 15,
+              "median": 15,
+              "range": [
+                10,
+                20
+              ],
+              "sample_sd": 2.2361,
+              "histogram": {
+                "10": 3,
+                "15": 25,
+                "20": 3
+              },
+              "at_least_15": 28,
+              "at_20": 3
+            },
+            "composition": {
+              "n": 31,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 31
+              },
+              "at_least_15": 31,
+              "at_20": 31
+            },
+            "creativity": {
+              "n": 31,
+              "mean": 16.6129,
+              "median": 15,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 2.376,
+              "histogram": {
+                "15": 21,
+                "20": 10
+              },
+              "at_least_15": 31,
+              "at_20": 10
+            }
+          }
+        },
+        "Qwen3.8-Max": {
+          "total": {
+            "n": 31,
+            "mean": 96.4516,
+            "median": 100,
+            "range": [
+              85,
+              100
+            ],
+            "sample_sd": 4.5081,
+            "histogram": {
+              "85": 1,
+              "90": 6,
+              "95": 7,
+              "100": 17
+            }
+          },
+          "perfect_n": 17,
+          "perfect_fraction": 0.5484,
+          "task": {
+            "n": 31,
+            "mean": 58.7097,
+            "median": 60,
+            "range": [
+              50,
+              60
+            ],
+            "sample_sd": 2.5716,
+            "histogram": {
+              "50": 1,
+              "55": 6,
+              "60": 24
+            }
+          },
+          "design": {
+            "n": 31,
+            "mean": 37.7419,
+            "median": 40,
+            "range": [
+              30,
+              40
+            ],
+            "sample_sd": 2.8398,
+            "histogram": {
+              "30": 1,
+              "35": 12,
+              "40": 18
+            }
+          },
+          "dimensions": {
+            "pelican": {
+              "n": 31,
+              "mean": 19.8387,
+              "median": 20,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 0.898,
+              "histogram": {
+                "15": 1,
+                "20": 30
+              },
+              "at_least_15": 31,
+              "at_20": 30
+            },
+            "bicycle": {
+              "n": 31,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 31
+              },
+              "at_least_15": 31,
+              "at_20": 31
+            },
+            "riding": {
+              "n": 31,
+              "mean": 18.871,
+              "median": 20,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 2.1251,
+              "histogram": {
+                "15": 7,
+                "20": 24
+              },
+              "at_least_15": 31,
+              "at_20": 24
+            },
+            "composition": {
+              "n": 31,
+              "mean": 19.8387,
+              "median": 20,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 0.898,
+              "histogram": {
+                "15": 1,
+                "20": 30
+              },
+              "at_least_15": 31,
+              "at_20": 30
+            },
+            "creativity": {
+              "n": 31,
+              "mean": 17.9032,
+              "median": 20,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 2.5081,
+              "histogram": {
+                "15": 13,
+                "20": 18
+              },
+              "at_least_15": 31,
+              "at_20": 18
+            }
+          }
+        }
+      }
+    },
+    "C-H/L0": {
+      "planned": 5,
+      "valid": 5,
+      "technical_pass": 5,
+      "individual": {
+        "gpt-6-astra": {
+          "total": {
+            "n": 5,
+            "mean": 92,
+            "median": 95,
+            "range": [
+              85,
+              95
+            ],
+            "sample_sd": 4.4721,
+            "histogram": {
+              "85": 1,
+              "90": 1,
+              "95": 3
+            }
+          },
+          "perfect_n": 0,
+          "perfect_fraction": 0,
+          "task": {
+            "n": 5,
+            "mean": 52,
+            "median": 55,
+            "range": [
+              45,
+              55
+            ],
+            "sample_sd": 4.4721,
+            "histogram": {
+              "45": 1,
+              "50": 1,
+              "55": 3
+            }
+          },
+          "design": {
+            "n": 5,
+            "mean": 40,
+            "median": 40,
+            "range": [
+              40,
+              40
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "40": 5
+            }
+          },
+          "dimensions": {
+            "pelican": {
+              "n": 5,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 5
+              },
+              "at_least_15": 5,
+              "at_20": 5
+            },
+            "bicycle": {
+              "n": 5,
+              "mean": 17,
+              "median": 15,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 2.7386,
+              "histogram": {
+                "15": 3,
+                "20": 2
+              },
+              "at_least_15": 5,
+              "at_20": 2
+            },
+            "riding": {
+              "n": 5,
+              "mean": 15,
+              "median": 15,
+              "range": [
+                10,
+                20
+              ],
+              "sample_sd": 3.5355,
+              "histogram": {
+                "10": 1,
+                "15": 3,
+                "20": 1
+              },
+              "at_least_15": 4,
+              "at_20": 1
+            },
+            "composition": {
+              "n": 5,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 5
+              },
+              "at_least_15": 5,
+              "at_20": 5
+            },
+            "creativity": {
+              "n": 5,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 5
+              },
+              "at_least_15": 5,
+              "at_20": 5
+            }
+          }
+        },
+        "Qwen3.8-Max": {
+          "total": {
+            "n": 3,
+            "mean": 98.3333,
+            "median": 100,
+            "range": [
+              95,
+              100
+            ],
+            "sample_sd": 2.8868,
+            "histogram": {
+              "95": 1,
+              "100": 2
+            }
+          },
+          "perfect_n": 2,
+          "perfect_fraction": 0.6667,
+          "task": {
+            "n": 3,
+            "mean": 58.3333,
+            "median": 60,
+            "range": [
+              55,
+              60
+            ],
+            "sample_sd": 2.8868,
+            "histogram": {
+              "55": 1,
+              "60": 2
+            }
+          },
+          "design": {
+            "n": 3,
+            "mean": 40,
+            "median": 40,
+            "range": [
+              40,
+              40
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "40": 3
+            }
+          },
+          "dimensions": {
+            "pelican": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "bicycle": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "riding": {
+              "n": 3,
+              "mean": 18.3333,
+              "median": 20,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 2.8868,
+              "histogram": {
+                "15": 1,
+                "20": 2
+              },
+              "at_least_15": 3,
+              "at_20": 2
+            },
+            "composition": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "creativity": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            }
+          }
+        }
+      },
+      "on_paired": {
+        "gpt-6-astra": {
+          "total": {
+            "n": 3,
+            "mean": 91.6667,
+            "median": 95,
+            "range": [
+              85,
+              95
+            ],
+            "sample_sd": 5.7735,
+            "histogram": {
+              "85": 1,
+              "95": 2
+            }
+          },
+          "perfect_n": 0,
+          "perfect_fraction": 0,
+          "task": {
+            "n": 3,
+            "mean": 51.6667,
+            "median": 55,
+            "range": [
+              45,
+              55
+            ],
+            "sample_sd": 5.7735,
+            "histogram": {
+              "45": 1,
+              "55": 2
+            }
+          },
+          "design": {
+            "n": 3,
+            "mean": 40,
+            "median": 40,
+            "range": [
+              40,
+              40
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "40": 3
+            }
+          },
+          "dimensions": {
+            "pelican": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "bicycle": {
+              "n": 3,
+              "mean": 16.6667,
+              "median": 15,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 2.8868,
+              "histogram": {
+                "15": 2,
+                "20": 1
+              },
+              "at_least_15": 3,
+              "at_20": 1
+            },
+            "riding": {
+              "n": 3,
+              "mean": 15,
+              "median": 15,
+              "range": [
+                10,
+                20
+              ],
+              "sample_sd": 5.0,
+              "histogram": {
+                "10": 1,
+                "15": 1,
+                "20": 1
+              },
+              "at_least_15": 2,
+              "at_20": 1
+            },
+            "composition": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "creativity": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            }
+          }
+        },
+        "Qwen3.8-Max": {
+          "total": {
+            "n": 3,
+            "mean": 98.3333,
+            "median": 100,
+            "range": [
+              95,
+              100
+            ],
+            "sample_sd": 2.8868,
+            "histogram": {
+              "95": 1,
+              "100": 2
+            }
+          },
+          "perfect_n": 2,
+          "perfect_fraction": 0.6667,
+          "task": {
+            "n": 3,
+            "mean": 58.3333,
+            "median": 60,
+            "range": [
+              55,
+              60
+            ],
+            "sample_sd": 2.8868,
+            "histogram": {
+              "55": 1,
+              "60": 2
+            }
+          },
+          "design": {
+            "n": 3,
+            "mean": 40,
+            "median": 40,
+            "range": [
+              40,
+              40
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "40": 3
+            }
+          },
+          "dimensions": {
+            "pelican": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "bicycle": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "riding": {
+              "n": 3,
+              "mean": 18.3333,
+              "median": 20,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 2.8868,
+              "histogram": {
+                "15": 1,
+                "20": 2
+              },
+              "at_least_15": 3,
+              "at_20": 2
+            },
+            "composition": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "creativity": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            }
+          }
+        }
+      }
+    },
+    "C-H/N0": {
+      "planned": 5,
+      "valid": 5,
+      "technical_pass": 5,
+      "individual": {
+        "gpt-6-astra": {
+          "total": {
+            "n": 5,
+            "mean": 94,
+            "median": 95,
+            "range": [
+              90,
+              100
+            ],
+            "sample_sd": 4.1833,
+            "histogram": {
+              "90": 2,
+              "95": 2,
+              "100": 1
+            }
+          },
+          "perfect_n": 1,
+          "perfect_fraction": 0.2,
+          "task": {
+            "n": 5,
+            "mean": 54,
+            "median": 55,
+            "range": [
+              50,
+              60
+            ],
+            "sample_sd": 4.1833,
+            "histogram": {
+              "50": 2,
+              "55": 2,
+              "60": 1
+            }
+          },
+          "design": {
+            "n": 5,
+            "mean": 40,
+            "median": 40,
+            "range": [
+              40,
+              40
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "40": 5
+            }
+          },
+          "dimensions": {
+            "pelican": {
+              "n": 5,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 5
+              },
+              "at_least_15": 5,
+              "at_20": 5
+            },
+            "bicycle": {
+              "n": 5,
+              "mean": 18,
+              "median": 20,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 2.7386,
+              "histogram": {
+                "15": 2,
+                "20": 3
+              },
+              "at_least_15": 5,
+              "at_20": 3
+            },
+            "riding": {
+              "n": 5,
+              "mean": 16,
+              "median": 15,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 2.2361,
+              "histogram": {
+                "15": 4,
+                "20": 1
+              },
+              "at_least_15": 5,
+              "at_20": 1
+            },
+            "composition": {
+              "n": 5,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 5
+              },
+              "at_least_15": 5,
+              "at_20": 5
+            },
+            "creativity": {
+              "n": 5,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 5
+              },
+              "at_least_15": 5,
+              "at_20": 5
+            }
+          }
+        },
+        "Qwen3.8-Max": {
+          "total": {
+            "n": 3,
+            "mean": 100,
+            "median": 100,
+            "range": [
+              100,
+              100
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "100": 3
+            }
+          },
+          "perfect_n": 3,
+          "perfect_fraction": 1,
+          "task": {
+            "n": 3,
+            "mean": 60,
+            "median": 60,
+            "range": [
+              60,
+              60
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "60": 3
+            }
+          },
+          "design": {
+            "n": 3,
+            "mean": 40,
+            "median": 40,
+            "range": [
+              40,
+              40
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "40": 3
+            }
+          },
+          "dimensions": {
+            "pelican": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "bicycle": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "riding": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "composition": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "creativity": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            }
+          }
+        }
+      },
+      "on_paired": {
+        "gpt-6-astra": {
+          "total": {
+            "n": 3,
+            "mean": 95,
+            "median": 95,
+            "range": [
+              90,
+              100
+            ],
+            "sample_sd": 5.0,
+            "histogram": {
+              "90": 1,
+              "95": 1,
+              "100": 1
+            }
+          },
+          "perfect_n": 1,
+          "perfect_fraction": 0.3333,
+          "task": {
+            "n": 3,
+            "mean": 55,
+            "median": 55,
+            "range": [
+              50,
+              60
+            ],
+            "sample_sd": 5.0,
+            "histogram": {
+              "50": 1,
+              "55": 1,
+              "60": 1
+            }
+          },
+          "design": {
+            "n": 3,
+            "mean": 40,
+            "median": 40,
+            "range": [
+              40,
+              40
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "40": 3
+            }
+          },
+          "dimensions": {
+            "pelican": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "bicycle": {
+              "n": 3,
+              "mean": 18.3333,
+              "median": 20,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 2.8868,
+              "histogram": {
+                "15": 1,
+                "20": 2
+              },
+              "at_least_15": 3,
+              "at_20": 2
+            },
+            "riding": {
+              "n": 3,
+              "mean": 16.6667,
+              "median": 15,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 2.8868,
+              "histogram": {
+                "15": 2,
+                "20": 1
+              },
+              "at_least_15": 3,
+              "at_20": 1
+            },
+            "composition": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "creativity": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            }
+          }
+        },
+        "Qwen3.8-Max": {
+          "total": {
+            "n": 3,
+            "mean": 100,
+            "median": 100,
+            "range": [
+              100,
+              100
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "100": 3
+            }
+          },
+          "perfect_n": 3,
+          "perfect_fraction": 1,
+          "task": {
+            "n": 3,
+            "mean": 60,
+            "median": 60,
+            "range": [
+              60,
+              60
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "60": 3
+            }
+          },
+          "design": {
+            "n": 3,
+            "mean": 40,
+            "median": 40,
+            "range": [
+              40,
+              40
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "40": 3
+            }
+          },
+          "dimensions": {
+            "pelican": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "bicycle": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "riding": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "composition": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "creativity": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            }
+          }
+        }
+      }
+    },
+    "C-H/PB1": {
+      "planned": 5,
+      "valid": 5,
+      "technical_pass": 5,
+      "individual": {
+        "gpt-6-astra": {
+          "total": {
+            "n": 5,
+            "mean": 91,
+            "median": 90,
+            "range": [
+              90,
+              95
+            ],
+            "sample_sd": 2.2361,
+            "histogram": {
+              "90": 4,
+              "95": 1
+            }
+          },
+          "perfect_n": 0,
+          "perfect_fraction": 0,
+          "task": {
+            "n": 5,
+            "mean": 51,
+            "median": 50,
+            "range": [
+              50,
+              55
+            ],
+            "sample_sd": 2.2361,
+            "histogram": {
+              "50": 4,
+              "55": 1
+            }
+          },
+          "design": {
+            "n": 5,
+            "mean": 40,
+            "median": 40,
+            "range": [
+              40,
+              40
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "40": 5
+            }
+          },
+          "dimensions": {
+            "pelican": {
+              "n": 5,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 5
+              },
+              "at_least_15": 5,
+              "at_20": 5
+            },
+            "bicycle": {
+              "n": 5,
+              "mean": 16,
+              "median": 15,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 2.2361,
+              "histogram": {
+                "15": 4,
+                "20": 1
+              },
+              "at_least_15": 5,
+              "at_20": 1
+            },
+            "riding": {
+              "n": 5,
+              "mean": 15,
+              "median": 15,
+              "range": [
+                15,
+                15
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "15": 5
+              },
+              "at_least_15": 5,
+              "at_20": 0
+            },
+            "composition": {
+              "n": 5,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 5
+              },
+              "at_least_15": 5,
+              "at_20": 5
+            },
+            "creativity": {
+              "n": 5,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 5
+              },
+              "at_least_15": 5,
+              "at_20": 5
+            }
+          }
+        },
+        "Qwen3.8-Max": {
+          "total": {
+            "n": 3,
+            "mean": 100,
+            "median": 100,
+            "range": [
+              100,
+              100
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "100": 3
+            }
+          },
+          "perfect_n": 3,
+          "perfect_fraction": 1,
+          "task": {
+            "n": 3,
+            "mean": 60,
+            "median": 60,
+            "range": [
+              60,
+              60
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "60": 3
+            }
+          },
+          "design": {
+            "n": 3,
+            "mean": 40,
+            "median": 40,
+            "range": [
+              40,
+              40
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "40": 3
+            }
+          },
+          "dimensions": {
+            "pelican": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "bicycle": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "riding": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "composition": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "creativity": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            }
+          }
+        }
+      },
+      "on_paired": {
+        "gpt-6-astra": {
+          "total": {
+            "n": 3,
+            "mean": 91.6667,
+            "median": 90,
+            "range": [
+              90,
+              95
+            ],
+            "sample_sd": 2.8868,
+            "histogram": {
+              "90": 2,
+              "95": 1
+            }
+          },
+          "perfect_n": 0,
+          "perfect_fraction": 0,
+          "task": {
+            "n": 3,
+            "mean": 51.6667,
+            "median": 50,
+            "range": [
+              50,
+              55
+            ],
+            "sample_sd": 2.8868,
+            "histogram": {
+              "50": 2,
+              "55": 1
+            }
+          },
+          "design": {
+            "n": 3,
+            "mean": 40,
+            "median": 40,
+            "range": [
+              40,
+              40
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "40": 3
+            }
+          },
+          "dimensions": {
+            "pelican": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "bicycle": {
+              "n": 3,
+              "mean": 16.6667,
+              "median": 15,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 2.8868,
+              "histogram": {
+                "15": 2,
+                "20": 1
+              },
+              "at_least_15": 3,
+              "at_20": 1
+            },
+            "riding": {
+              "n": 3,
+              "mean": 15,
+              "median": 15,
+              "range": [
+                15,
+                15
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "15": 3
+              },
+              "at_least_15": 3,
+              "at_20": 0
+            },
+            "composition": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "creativity": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            }
+          }
+        },
+        "Qwen3.8-Max": {
+          "total": {
+            "n": 3,
+            "mean": 100,
+            "median": 100,
+            "range": [
+              100,
+              100
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "100": 3
+            }
+          },
+          "perfect_n": 3,
+          "perfect_fraction": 1,
+          "task": {
+            "n": 3,
+            "mean": 60,
+            "median": 60,
+            "range": [
+              60,
+              60
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "60": 3
+            }
+          },
+          "design": {
+            "n": 3,
+            "mean": 40,
+            "median": 40,
+            "range": [
+              40,
+              40
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "40": 3
+            }
+          },
+          "dimensions": {
+            "pelican": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "bicycle": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "riding": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "composition": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "creativity": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            }
+          }
+        }
+      }
+    },
+    "C-L/L0": {
+      "planned": 5,
+      "valid": 5,
+      "technical_pass": 5,
+      "individual": {
+        "gpt-6-astra": {
+          "total": {
+            "n": 5,
+            "mean": 85,
+            "median": 85,
+            "range": [
+              75,
+              90
+            ],
+            "sample_sd": 6.1237,
+            "histogram": {
+              "75": 1,
+              "85": 2,
+              "90": 2
+            }
+          },
+          "perfect_n": 0,
+          "perfect_fraction": 0,
+          "task": {
+            "n": 5,
+            "mean": 48,
+            "median": 50,
+            "range": [
+              40,
+              50
+            ],
+            "sample_sd": 4.4721,
+            "histogram": {
+              "40": 1,
+              "50": 4
+            }
+          },
+          "design": {
+            "n": 5,
+            "mean": 37,
+            "median": 35,
+            "range": [
+              35,
+              40
+            ],
+            "sample_sd": 2.7386,
+            "histogram": {
+              "35": 3,
+              "40": 2
+            }
+          },
+          "dimensions": {
+            "pelican": {
+              "n": 5,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 5
+              },
+              "at_least_15": 5,
+              "at_20": 5
+            },
+            "bicycle": {
+              "n": 5,
+              "mean": 14,
+              "median": 15,
+              "range": [
+                10,
+                15
+              ],
+              "sample_sd": 2.2361,
+              "histogram": {
+                "10": 1,
+                "15": 4
+              },
+              "at_least_15": 4,
+              "at_20": 0
+            },
+            "riding": {
+              "n": 5,
+              "mean": 14,
+              "median": 15,
+              "range": [
+                10,
+                15
+              ],
+              "sample_sd": 2.2361,
+              "histogram": {
+                "10": 1,
+                "15": 4
+              },
+              "at_least_15": 4,
+              "at_20": 0
+            },
+            "composition": {
+              "n": 5,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 5
+              },
+              "at_least_15": 5,
+              "at_20": 5
+            },
+            "creativity": {
+              "n": 5,
+              "mean": 17,
+              "median": 15,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 2.7386,
+              "histogram": {
+                "15": 3,
+                "20": 2
+              },
+              "at_least_15": 5,
+              "at_20": 2
+            }
+          }
+        },
+        "Qwen3.8-Max": {
+          "total": {
+            "n": 2,
+            "mean": 97.5,
+            "median": 97.5,
+            "range": [
+              95,
+              100
+            ],
+            "sample_sd": 3.5355,
+            "histogram": {
+              "95": 1,
+              "100": 1
+            }
+          },
+          "perfect_n": 1,
+          "perfect_fraction": 0.5,
+          "task": {
+            "n": 2,
+            "mean": 60,
+            "median": 60.0,
+            "range": [
+              60,
+              60
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "60": 2
+            }
+          },
+          "design": {
+            "n": 2,
+            "mean": 37.5,
+            "median": 37.5,
+            "range": [
+              35,
+              40
+            ],
+            "sample_sd": 3.5355,
+            "histogram": {
+              "35": 1,
+              "40": 1
+            }
+          },
+          "dimensions": {
+            "pelican": {
+              "n": 2,
+              "mean": 20,
+              "median": 20.0,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 2
+              },
+              "at_least_15": 2,
+              "at_20": 2
+            },
+            "bicycle": {
+              "n": 2,
+              "mean": 20,
+              "median": 20.0,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 2
+              },
+              "at_least_15": 2,
+              "at_20": 2
+            },
+            "riding": {
+              "n": 2,
+              "mean": 20,
+              "median": 20.0,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 2
+              },
+              "at_least_15": 2,
+              "at_20": 2
+            },
+            "composition": {
+              "n": 2,
+              "mean": 20,
+              "median": 20.0,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 2
+              },
+              "at_least_15": 2,
+              "at_20": 2
+            },
+            "creativity": {
+              "n": 2,
+              "mean": 17.5,
+              "median": 17.5,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 3.5355,
+              "histogram": {
+                "15": 1,
+                "20": 1
+              },
+              "at_least_15": 2,
+              "at_20": 1
+            }
+          }
+        }
+      },
+      "on_paired": {
+        "gpt-6-astra": {
+          "total": {
+            "n": 2,
+            "mean": 80,
+            "median": 80.0,
+            "range": [
+              75,
+              85
+            ],
+            "sample_sd": 7.0711,
+            "histogram": {
+              "75": 1,
+              "85": 1
+            }
+          },
+          "perfect_n": 0,
+          "perfect_fraction": 0,
+          "task": {
+            "n": 2,
+            "mean": 45,
+            "median": 45.0,
+            "range": [
+              40,
+              50
+            ],
+            "sample_sd": 7.0711,
+            "histogram": {
+              "40": 1,
+              "50": 1
+            }
+          },
+          "design": {
+            "n": 2,
+            "mean": 35,
+            "median": 35.0,
+            "range": [
+              35,
+              35
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "35": 2
+            }
+          },
+          "dimensions": {
+            "pelican": {
+              "n": 2,
+              "mean": 20,
+              "median": 20.0,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 2
+              },
+              "at_least_15": 2,
+              "at_20": 2
+            },
+            "bicycle": {
+              "n": 2,
+              "mean": 12.5,
+              "median": 12.5,
+              "range": [
+                10,
+                15
+              ],
+              "sample_sd": 3.5355,
+              "histogram": {
+                "10": 1,
+                "15": 1
+              },
+              "at_least_15": 1,
+              "at_20": 0
+            },
+            "riding": {
+              "n": 2,
+              "mean": 12.5,
+              "median": 12.5,
+              "range": [
+                10,
+                15
+              ],
+              "sample_sd": 3.5355,
+              "histogram": {
+                "10": 1,
+                "15": 1
+              },
+              "at_least_15": 1,
+              "at_20": 0
+            },
+            "composition": {
+              "n": 2,
+              "mean": 20,
+              "median": 20.0,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 2
+              },
+              "at_least_15": 2,
+              "at_20": 2
+            },
+            "creativity": {
+              "n": 2,
+              "mean": 15,
+              "median": 15.0,
+              "range": [
+                15,
+                15
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "15": 2
+              },
+              "at_least_15": 2,
+              "at_20": 0
+            }
+          }
+        },
+        "Qwen3.8-Max": {
+          "total": {
+            "n": 2,
+            "mean": 97.5,
+            "median": 97.5,
+            "range": [
+              95,
+              100
+            ],
+            "sample_sd": 3.5355,
+            "histogram": {
+              "95": 1,
+              "100": 1
+            }
+          },
+          "perfect_n": 1,
+          "perfect_fraction": 0.5,
+          "task": {
+            "n": 2,
+            "mean": 60,
+            "median": 60.0,
+            "range": [
+              60,
+              60
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "60": 2
+            }
+          },
+          "design": {
+            "n": 2,
+            "mean": 37.5,
+            "median": 37.5,
+            "range": [
+              35,
+              40
+            ],
+            "sample_sd": 3.5355,
+            "histogram": {
+              "35": 1,
+              "40": 1
+            }
+          },
+          "dimensions": {
+            "pelican": {
+              "n": 2,
+              "mean": 20,
+              "median": 20.0,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 2
+              },
+              "at_least_15": 2,
+              "at_20": 2
+            },
+            "bicycle": {
+              "n": 2,
+              "mean": 20,
+              "median": 20.0,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 2
+              },
+              "at_least_15": 2,
+              "at_20": 2
+            },
+            "riding": {
+              "n": 2,
+              "mean": 20,
+              "median": 20.0,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 2
+              },
+              "at_least_15": 2,
+              "at_20": 2
+            },
+            "composition": {
+              "n": 2,
+              "mean": 20,
+              "median": 20.0,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 2
+              },
+              "at_least_15": 2,
+              "at_20": 2
+            },
+            "creativity": {
+              "n": 2,
+              "mean": 17.5,
+              "median": 17.5,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 3.5355,
+              "histogram": {
+                "15": 1,
+                "20": 1
+              },
+              "at_least_15": 2,
+              "at_20": 1
+            }
+          }
+        }
+      }
+    },
+    "C-L/N0": {
+      "planned": 5,
+      "valid": 5,
+      "technical_pass": 5,
+      "individual": {
+        "gpt-6-astra": {
+          "total": {
+            "n": 5,
+            "mean": 86,
+            "median": 85,
+            "range": [
+              85,
+              90
+            ],
+            "sample_sd": 2.2361,
+            "histogram": {
+              "85": 4,
+              "90": 1
+            }
+          },
+          "perfect_n": 0,
+          "perfect_fraction": 0,
+          "task": {
+            "n": 5,
+            "mean": 50,
+            "median": 50,
+            "range": [
+              50,
+              50
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "50": 5
+            }
+          },
+          "design": {
+            "n": 5,
+            "mean": 36,
+            "median": 35,
+            "range": [
+              35,
+              40
+            ],
+            "sample_sd": 2.2361,
+            "histogram": {
+              "35": 4,
+              "40": 1
+            }
+          },
+          "dimensions": {
+            "pelican": {
+              "n": 5,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 5
+              },
+              "at_least_15": 5,
+              "at_20": 5
+            },
+            "bicycle": {
+              "n": 5,
+              "mean": 15,
+              "median": 15,
+              "range": [
+                15,
+                15
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "15": 5
+              },
+              "at_least_15": 5,
+              "at_20": 0
+            },
+            "riding": {
+              "n": 5,
+              "mean": 15,
+              "median": 15,
+              "range": [
+                15,
+                15
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "15": 5
+              },
+              "at_least_15": 5,
+              "at_20": 0
+            },
+            "composition": {
+              "n": 5,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 5
+              },
+              "at_least_15": 5,
+              "at_20": 5
+            },
+            "creativity": {
+              "n": 5,
+              "mean": 16,
+              "median": 15,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 2.2361,
+              "histogram": {
+                "15": 4,
+                "20": 1
+              },
+              "at_least_15": 5,
+              "at_20": 1
+            }
+          }
+        },
+        "Qwen3.8-Max": {
+          "total": {
+            "n": 3,
+            "mean": 96.6667,
+            "median": 100,
+            "range": [
+              90,
+              100
+            ],
+            "sample_sd": 5.7735,
+            "histogram": {
+              "90": 1,
+              "100": 2
+            }
+          },
+          "perfect_n": 2,
+          "perfect_fraction": 0.6667,
+          "task": {
+            "n": 3,
+            "mean": 58.3333,
+            "median": 60,
+            "range": [
+              55,
+              60
+            ],
+            "sample_sd": 2.8868,
+            "histogram": {
+              "55": 1,
+              "60": 2
+            }
+          },
+          "design": {
+            "n": 3,
+            "mean": 38.3333,
+            "median": 40,
+            "range": [
+              35,
+              40
+            ],
+            "sample_sd": 2.8868,
+            "histogram": {
+              "35": 1,
+              "40": 2
+            }
+          },
+          "dimensions": {
+            "pelican": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "bicycle": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "riding": {
+              "n": 3,
+              "mean": 18.3333,
+              "median": 20,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 2.8868,
+              "histogram": {
+                "15": 1,
+                "20": 2
+              },
+              "at_least_15": 3,
+              "at_20": 2
+            },
+            "composition": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "creativity": {
+              "n": 3,
+              "mean": 18.3333,
+              "median": 20,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 2.8868,
+              "histogram": {
+                "15": 1,
+                "20": 2
+              },
+              "at_least_15": 3,
+              "at_20": 2
+            }
+          }
+        }
+      },
+      "on_paired": {
+        "gpt-6-astra": {
+          "total": {
+            "n": 3,
+            "mean": 86.6667,
+            "median": 85,
+            "range": [
+              85,
+              90
+            ],
+            "sample_sd": 2.8868,
+            "histogram": {
+              "85": 2,
+              "90": 1
+            }
+          },
+          "perfect_n": 0,
+          "perfect_fraction": 0,
+          "task": {
+            "n": 3,
+            "mean": 50,
+            "median": 50,
+            "range": [
+              50,
+              50
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "50": 3
+            }
+          },
+          "design": {
+            "n": 3,
+            "mean": 36.6667,
+            "median": 35,
+            "range": [
+              35,
+              40
+            ],
+            "sample_sd": 2.8868,
+            "histogram": {
+              "35": 2,
+              "40": 1
+            }
+          },
+          "dimensions": {
+            "pelican": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "bicycle": {
+              "n": 3,
+              "mean": 15,
+              "median": 15,
+              "range": [
+                15,
+                15
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "15": 3
+              },
+              "at_least_15": 3,
+              "at_20": 0
+            },
+            "riding": {
+              "n": 3,
+              "mean": 15,
+              "median": 15,
+              "range": [
+                15,
+                15
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "15": 3
+              },
+              "at_least_15": 3,
+              "at_20": 0
+            },
+            "composition": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "creativity": {
+              "n": 3,
+              "mean": 16.6667,
+              "median": 15,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 2.8868,
+              "histogram": {
+                "15": 2,
+                "20": 1
+              },
+              "at_least_15": 3,
+              "at_20": 1
+            }
+          }
+        },
+        "Qwen3.8-Max": {
+          "total": {
+            "n": 3,
+            "mean": 96.6667,
+            "median": 100,
+            "range": [
+              90,
+              100
+            ],
+            "sample_sd": 5.7735,
+            "histogram": {
+              "90": 1,
+              "100": 2
+            }
+          },
+          "perfect_n": 2,
+          "perfect_fraction": 0.6667,
+          "task": {
+            "n": 3,
+            "mean": 58.3333,
+            "median": 60,
+            "range": [
+              55,
+              60
+            ],
+            "sample_sd": 2.8868,
+            "histogram": {
+              "55": 1,
+              "60": 2
+            }
+          },
+          "design": {
+            "n": 3,
+            "mean": 38.3333,
+            "median": 40,
+            "range": [
+              35,
+              40
+            ],
+            "sample_sd": 2.8868,
+            "histogram": {
+              "35": 1,
+              "40": 2
+            }
+          },
+          "dimensions": {
+            "pelican": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "bicycle": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "riding": {
+              "n": 3,
+              "mean": 18.3333,
+              "median": 20,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 2.8868,
+              "histogram": {
+                "15": 1,
+                "20": 2
+              },
+              "at_least_15": 3,
+              "at_20": 2
+            },
+            "composition": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "creativity": {
+              "n": 3,
+              "mean": 18.3333,
+              "median": 20,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 2.8868,
+              "histogram": {
+                "15": 1,
+                "20": 2
+              },
+              "at_least_15": 3,
+              "at_20": 2
+            }
+          }
+        }
+      }
+    },
+    "C-L/PB1": {
+      "planned": 5,
+      "valid": 5,
+      "technical_pass": 5,
+      "individual": {
+        "gpt-6-astra": {
+          "total": {
+            "n": 5,
+            "mean": 86,
+            "median": 85,
+            "range": [
+              85,
+              90
+            ],
+            "sample_sd": 2.2361,
+            "histogram": {
+              "85": 4,
+              "90": 1
+            }
+          },
+          "perfect_n": 0,
+          "perfect_fraction": 0,
+          "task": {
+            "n": 5,
+            "mean": 50,
+            "median": 50,
+            "range": [
+              50,
+              50
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "50": 5
+            }
+          },
+          "design": {
+            "n": 5,
+            "mean": 36,
+            "median": 35,
+            "range": [
+              35,
+              40
+            ],
+            "sample_sd": 2.2361,
+            "histogram": {
+              "35": 4,
+              "40": 1
+            }
+          },
+          "dimensions": {
+            "pelican": {
+              "n": 5,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 5
+              },
+              "at_least_15": 5,
+              "at_20": 5
+            },
+            "bicycle": {
+              "n": 5,
+              "mean": 15,
+              "median": 15,
+              "range": [
+                15,
+                15
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "15": 5
+              },
+              "at_least_15": 5,
+              "at_20": 0
+            },
+            "riding": {
+              "n": 5,
+              "mean": 15,
+              "median": 15,
+              "range": [
+                15,
+                15
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "15": 5
+              },
+              "at_least_15": 5,
+              "at_20": 0
+            },
+            "composition": {
+              "n": 5,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 5
+              },
+              "at_least_15": 5,
+              "at_20": 5
+            },
+            "creativity": {
+              "n": 5,
+              "mean": 16,
+              "median": 15,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 2.2361,
+              "histogram": {
+                "15": 4,
+                "20": 1
+              },
+              "at_least_15": 5,
+              "at_20": 1
+            }
+          }
+        },
+        "Qwen3.8-Max": {
+          "total": {
+            "n": 3,
+            "mean": 95,
+            "median": 95,
+            "range": [
+              90,
+              100
+            ],
+            "sample_sd": 5.0,
+            "histogram": {
+              "90": 1,
+              "95": 1,
+              "100": 1
+            }
+          },
+          "perfect_n": 1,
+          "perfect_fraction": 0.3333,
+          "task": {
+            "n": 3,
+            "mean": 58.3333,
+            "median": 60,
+            "range": [
+              55,
+              60
+            ],
+            "sample_sd": 2.8868,
+            "histogram": {
+              "55": 1,
+              "60": 2
+            }
+          },
+          "design": {
+            "n": 3,
+            "mean": 36.6667,
+            "median": 35,
+            "range": [
+              35,
+              40
+            ],
+            "sample_sd": 2.8868,
+            "histogram": {
+              "35": 2,
+              "40": 1
+            }
+          },
+          "dimensions": {
+            "pelican": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "bicycle": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "riding": {
+              "n": 3,
+              "mean": 18.3333,
+              "median": 20,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 2.8868,
+              "histogram": {
+                "15": 1,
+                "20": 2
+              },
+              "at_least_15": 3,
+              "at_20": 2
+            },
+            "composition": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "creativity": {
+              "n": 3,
+              "mean": 16.6667,
+              "median": 15,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 2.8868,
+              "histogram": {
+                "15": 2,
+                "20": 1
+              },
+              "at_least_15": 3,
+              "at_20": 1
+            }
+          }
+        }
+      },
+      "on_paired": {
+        "gpt-6-astra": {
+          "total": {
+            "n": 3,
+            "mean": 85,
+            "median": 85,
+            "range": [
+              85,
+              85
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "85": 3
+            }
+          },
+          "perfect_n": 0,
+          "perfect_fraction": 0,
+          "task": {
+            "n": 3,
+            "mean": 50,
+            "median": 50,
+            "range": [
+              50,
+              50
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "50": 3
+            }
+          },
+          "design": {
+            "n": 3,
+            "mean": 35,
+            "median": 35,
+            "range": [
+              35,
+              35
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "35": 3
+            }
+          },
+          "dimensions": {
+            "pelican": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "bicycle": {
+              "n": 3,
+              "mean": 15,
+              "median": 15,
+              "range": [
+                15,
+                15
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "15": 3
+              },
+              "at_least_15": 3,
+              "at_20": 0
+            },
+            "riding": {
+              "n": 3,
+              "mean": 15,
+              "median": 15,
+              "range": [
+                15,
+                15
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "15": 3
+              },
+              "at_least_15": 3,
+              "at_20": 0
+            },
+            "composition": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "creativity": {
+              "n": 3,
+              "mean": 15,
+              "median": 15,
+              "range": [
+                15,
+                15
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "15": 3
+              },
+              "at_least_15": 3,
+              "at_20": 0
+            }
+          }
+        },
+        "Qwen3.8-Max": {
+          "total": {
+            "n": 3,
+            "mean": 95,
+            "median": 95,
+            "range": [
+              90,
+              100
+            ],
+            "sample_sd": 5.0,
+            "histogram": {
+              "90": 1,
+              "95": 1,
+              "100": 1
+            }
+          },
+          "perfect_n": 1,
+          "perfect_fraction": 0.3333,
+          "task": {
+            "n": 3,
+            "mean": 58.3333,
+            "median": 60,
+            "range": [
+              55,
+              60
+            ],
+            "sample_sd": 2.8868,
+            "histogram": {
+              "55": 1,
+              "60": 2
+            }
+          },
+          "design": {
+            "n": 3,
+            "mean": 36.6667,
+            "median": 35,
+            "range": [
+              35,
+              40
+            ],
+            "sample_sd": 2.8868,
+            "histogram": {
+              "35": 2,
+              "40": 1
+            }
+          },
+          "dimensions": {
+            "pelican": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "bicycle": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "riding": {
+              "n": 3,
+              "mean": 18.3333,
+              "median": 20,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 2.8868,
+              "histogram": {
+                "15": 1,
+                "20": 2
+              },
+              "at_least_15": 3,
+              "at_20": 2
+            },
+            "composition": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "creativity": {
+              "n": 3,
+              "mean": 16.6667,
+              "median": 15,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 2.8868,
+              "histogram": {
+                "15": 2,
+                "20": 1
+              },
+              "at_least_15": 3,
+              "at_20": 1
+            }
+          }
+        }
+      }
+    },
+    "Q-H/L0": {
+      "planned": 5,
+      "valid": 3,
+      "technical_pass": 5,
+      "individual": {
+        "gpt-6-astra": {
+          "total": {
+            "n": 5,
+            "mean": 88,
+            "median": 90,
+            "range": [
+              85,
+              90
+            ],
+            "sample_sd": 2.7386,
+            "histogram": {
+              "85": 2,
+              "90": 3
+            }
+          },
+          "perfect_n": 0,
+          "perfect_fraction": 0,
+          "task": {
+            "n": 5,
+            "mean": 53,
+            "median": 55,
+            "range": [
+              50,
+              55
+            ],
+            "sample_sd": 2.7386,
+            "histogram": {
+              "50": 2,
+              "55": 3
+            }
+          },
+          "design": {
+            "n": 5,
+            "mean": 35,
+            "median": 35,
+            "range": [
+              35,
+              35
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "35": 5
+            }
+          },
+          "dimensions": {
+            "pelican": {
+              "n": 5,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 5
+              },
+              "at_least_15": 5,
+              "at_20": 5
+            },
+            "bicycle": {
+              "n": 5,
+              "mean": 18,
+              "median": 20,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 2.7386,
+              "histogram": {
+                "15": 2,
+                "20": 3
+              },
+              "at_least_15": 5,
+              "at_20": 3
+            },
+            "riding": {
+              "n": 5,
+              "mean": 15,
+              "median": 15,
+              "range": [
+                15,
+                15
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "15": 5
+              },
+              "at_least_15": 5,
+              "at_20": 0
+            },
+            "composition": {
+              "n": 5,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 5
+              },
+              "at_least_15": 5,
+              "at_20": 5
+            },
+            "creativity": {
+              "n": 5,
+              "mean": 15,
+              "median": 15,
+              "range": [
+                15,
+                15
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "15": 5
+              },
+              "at_least_15": 5,
+              "at_20": 0
+            }
+          }
+        },
+        "Qwen3.8-Max": {
+          "total": {
+            "n": 3,
+            "mean": 98.3333,
+            "median": 100,
+            "range": [
+              95,
+              100
+            ],
+            "sample_sd": 2.8868,
+            "histogram": {
+              "95": 1,
+              "100": 2
+            }
+          },
+          "perfect_n": 2,
+          "perfect_fraction": 0.6667,
+          "task": {
+            "n": 3,
+            "mean": 60,
+            "median": 60,
+            "range": [
+              60,
+              60
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "60": 3
+            }
+          },
+          "design": {
+            "n": 3,
+            "mean": 38.3333,
+            "median": 40,
+            "range": [
+              35,
+              40
+            ],
+            "sample_sd": 2.8868,
+            "histogram": {
+              "35": 1,
+              "40": 2
+            }
+          },
+          "dimensions": {
+            "pelican": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "bicycle": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "riding": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "composition": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "creativity": {
+              "n": 3,
+              "mean": 18.3333,
+              "median": 20,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 2.8868,
+              "histogram": {
+                "15": 1,
+                "20": 2
+              },
+              "at_least_15": 3,
+              "at_20": 2
+            }
+          }
+        }
+      },
+      "on_paired": {
+        "gpt-6-astra": {
+          "total": {
+            "n": 3,
+            "mean": 88.3333,
+            "median": 90,
+            "range": [
+              85,
+              90
+            ],
+            "sample_sd": 2.8868,
+            "histogram": {
+              "85": 1,
+              "90": 2
+            }
+          },
+          "perfect_n": 0,
+          "perfect_fraction": 0,
+          "task": {
+            "n": 3,
+            "mean": 53.3333,
+            "median": 55,
+            "range": [
+              50,
+              55
+            ],
+            "sample_sd": 2.8868,
+            "histogram": {
+              "50": 1,
+              "55": 2
+            }
+          },
+          "design": {
+            "n": 3,
+            "mean": 35,
+            "median": 35,
+            "range": [
+              35,
+              35
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "35": 3
+            }
+          },
+          "dimensions": {
+            "pelican": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "bicycle": {
+              "n": 3,
+              "mean": 18.3333,
+              "median": 20,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 2.8868,
+              "histogram": {
+                "15": 1,
+                "20": 2
+              },
+              "at_least_15": 3,
+              "at_20": 2
+            },
+            "riding": {
+              "n": 3,
+              "mean": 15,
+              "median": 15,
+              "range": [
+                15,
+                15
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "15": 3
+              },
+              "at_least_15": 3,
+              "at_20": 0
+            },
+            "composition": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "creativity": {
+              "n": 3,
+              "mean": 15,
+              "median": 15,
+              "range": [
+                15,
+                15
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "15": 3
+              },
+              "at_least_15": 3,
+              "at_20": 0
+            }
+          }
+        },
+        "Qwen3.8-Max": {
+          "total": {
+            "n": 3,
+            "mean": 98.3333,
+            "median": 100,
+            "range": [
+              95,
+              100
+            ],
+            "sample_sd": 2.8868,
+            "histogram": {
+              "95": 1,
+              "100": 2
+            }
+          },
+          "perfect_n": 2,
+          "perfect_fraction": 0.6667,
+          "task": {
+            "n": 3,
+            "mean": 60,
+            "median": 60,
+            "range": [
+              60,
+              60
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "60": 3
+            }
+          },
+          "design": {
+            "n": 3,
+            "mean": 38.3333,
+            "median": 40,
+            "range": [
+              35,
+              40
+            ],
+            "sample_sd": 2.8868,
+            "histogram": {
+              "35": 1,
+              "40": 2
+            }
+          },
+          "dimensions": {
+            "pelican": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "bicycle": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "riding": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "composition": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "creativity": {
+              "n": 3,
+              "mean": 18.3333,
+              "median": 20,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 2.8868,
+              "histogram": {
+                "15": 1,
+                "20": 2
+              },
+              "at_least_15": 3,
+              "at_20": 2
+            }
+          }
+        }
+      }
+    },
+    "Q-H/N0": {
+      "planned": 5,
+      "valid": 5,
+      "technical_pass": 5,
+      "individual": {
+        "gpt-6-astra": {
+          "total": {
+            "n": 5,
+            "mean": 86,
+            "median": 85,
+            "range": [
+              80,
+              95
+            ],
+            "sample_sd": 5.4772,
+            "histogram": {
+              "80": 1,
+              "85": 3,
+              "95": 1
+            }
+          },
+          "perfect_n": 0,
+          "perfect_fraction": 0,
+          "task": {
+            "n": 5,
+            "mean": 51,
+            "median": 50,
+            "range": [
+              45,
+              60
+            ],
+            "sample_sd": 5.4772,
+            "histogram": {
+              "45": 1,
+              "50": 3,
+              "60": 1
+            }
+          },
+          "design": {
+            "n": 5,
+            "mean": 35,
+            "median": 35,
+            "range": [
+              35,
+              35
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "35": 5
+            }
+          },
+          "dimensions": {
+            "pelican": {
+              "n": 5,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 5
+              },
+              "at_least_15": 5,
+              "at_20": 5
+            },
+            "bicycle": {
+              "n": 5,
+              "mean": 16,
+              "median": 15,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 2.2361,
+              "histogram": {
+                "15": 4,
+                "20": 1
+              },
+              "at_least_15": 5,
+              "at_20": 1
+            },
+            "riding": {
+              "n": 5,
+              "mean": 15,
+              "median": 15,
+              "range": [
+                10,
+                20
+              ],
+              "sample_sd": 3.5355,
+              "histogram": {
+                "10": 1,
+                "15": 3,
+                "20": 1
+              },
+              "at_least_15": 4,
+              "at_20": 1
+            },
+            "composition": {
+              "n": 5,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 5
+              },
+              "at_least_15": 5,
+              "at_20": 5
+            },
+            "creativity": {
+              "n": 5,
+              "mean": 15,
+              "median": 15,
+              "range": [
+                15,
+                15
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "15": 5
+              },
+              "at_least_15": 5,
+              "at_20": 0
+            }
+          }
+        },
+        "Qwen3.8-Max": {
+          "total": {
+            "n": 3,
+            "mean": 95,
+            "median": 95,
+            "range": [
+              90,
+              100
+            ],
+            "sample_sd": 5.0,
+            "histogram": {
+              "90": 1,
+              "95": 1,
+              "100": 1
+            }
+          },
+          "perfect_n": 1,
+          "perfect_fraction": 0.3333,
+          "task": {
+            "n": 3,
+            "mean": 60,
+            "median": 60,
+            "range": [
+              60,
+              60
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "60": 3
+            }
+          },
+          "design": {
+            "n": 3,
+            "mean": 35,
+            "median": 35,
+            "range": [
+              30,
+              40
+            ],
+            "sample_sd": 5.0,
+            "histogram": {
+              "30": 1,
+              "35": 1,
+              "40": 1
+            }
+          },
+          "dimensions": {
+            "pelican": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "bicycle": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "riding": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "composition": {
+              "n": 3,
+              "mean": 18.3333,
+              "median": 20,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 2.8868,
+              "histogram": {
+                "15": 1,
+                "20": 2
+              },
+              "at_least_15": 3,
+              "at_20": 2
+            },
+            "creativity": {
+              "n": 3,
+              "mean": 16.6667,
+              "median": 15,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 2.8868,
+              "histogram": {
+                "15": 2,
+                "20": 1
+              },
+              "at_least_15": 3,
+              "at_20": 1
+            }
+          }
+        }
+      },
+      "on_paired": {
+        "gpt-6-astra": {
+          "total": {
+            "n": 3,
+            "mean": 88.3333,
+            "median": 85,
+            "range": [
+              85,
+              95
+            ],
+            "sample_sd": 5.7735,
+            "histogram": {
+              "85": 2,
+              "95": 1
+            }
+          },
+          "perfect_n": 0,
+          "perfect_fraction": 0,
+          "task": {
+            "n": 3,
+            "mean": 53.3333,
+            "median": 50,
+            "range": [
+              50,
+              60
+            ],
+            "sample_sd": 5.7735,
+            "histogram": {
+              "50": 2,
+              "60": 1
+            }
+          },
+          "design": {
+            "n": 3,
+            "mean": 35,
+            "median": 35,
+            "range": [
+              35,
+              35
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "35": 3
+            }
+          },
+          "dimensions": {
+            "pelican": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "bicycle": {
+              "n": 3,
+              "mean": 16.6667,
+              "median": 15,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 2.8868,
+              "histogram": {
+                "15": 2,
+                "20": 1
+              },
+              "at_least_15": 3,
+              "at_20": 1
+            },
+            "riding": {
+              "n": 3,
+              "mean": 16.6667,
+              "median": 15,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 2.8868,
+              "histogram": {
+                "15": 2,
+                "20": 1
+              },
+              "at_least_15": 3,
+              "at_20": 1
+            },
+            "composition": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "creativity": {
+              "n": 3,
+              "mean": 15,
+              "median": 15,
+              "range": [
+                15,
+                15
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "15": 3
+              },
+              "at_least_15": 3,
+              "at_20": 0
+            }
+          }
+        },
+        "Qwen3.8-Max": {
+          "total": {
+            "n": 3,
+            "mean": 95,
+            "median": 95,
+            "range": [
+              90,
+              100
+            ],
+            "sample_sd": 5.0,
+            "histogram": {
+              "90": 1,
+              "95": 1,
+              "100": 1
+            }
+          },
+          "perfect_n": 1,
+          "perfect_fraction": 0.3333,
+          "task": {
+            "n": 3,
+            "mean": 60,
+            "median": 60,
+            "range": [
+              60,
+              60
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "60": 3
+            }
+          },
+          "design": {
+            "n": 3,
+            "mean": 35,
+            "median": 35,
+            "range": [
+              30,
+              40
+            ],
+            "sample_sd": 5.0,
+            "histogram": {
+              "30": 1,
+              "35": 1,
+              "40": 1
+            }
+          },
+          "dimensions": {
+            "pelican": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "bicycle": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "riding": {
+              "n": 3,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 3
+              },
+              "at_least_15": 3,
+              "at_20": 3
+            },
+            "composition": {
+              "n": 3,
+              "mean": 18.3333,
+              "median": 20,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 2.8868,
+              "histogram": {
+                "15": 1,
+                "20": 2
+              },
+              "at_least_15": 3,
+              "at_20": 2
+            },
+            "creativity": {
+              "n": 3,
+              "mean": 16.6667,
+              "median": 15,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 2.8868,
+              "histogram": {
+                "15": 2,
+                "20": 1
+              },
+              "at_least_15": 3,
+              "at_20": 1
+            }
+          }
+        }
+      }
+    },
+    "Q-H/PB1": {
+      "planned": 5,
+      "valid": 4,
+      "technical_pass": 5,
+      "individual": {
+        "gpt-6-astra": {
+          "total": {
+            "n": 5,
+            "mean": 88,
+            "median": 90,
+            "range": [
+              85,
+              90
+            ],
+            "sample_sd": 2.7386,
+            "histogram": {
+              "85": 2,
+              "90": 3
+            }
+          },
+          "perfect_n": 0,
+          "perfect_fraction": 0,
+          "task": {
+            "n": 5,
+            "mean": 53,
+            "median": 55,
+            "range": [
+              50,
+              55
+            ],
+            "sample_sd": 2.7386,
+            "histogram": {
+              "50": 2,
+              "55": 3
+            }
+          },
+          "design": {
+            "n": 5,
+            "mean": 35,
+            "median": 35,
+            "range": [
+              35,
+              35
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "35": 5
+            }
+          },
+          "dimensions": {
+            "pelican": {
+              "n": 5,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 5
+              },
+              "at_least_15": 5,
+              "at_20": 5
+            },
+            "bicycle": {
+              "n": 5,
+              "mean": 18,
+              "median": 20,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 2.7386,
+              "histogram": {
+                "15": 2,
+                "20": 3
+              },
+              "at_least_15": 5,
+              "at_20": 3
+            },
+            "riding": {
+              "n": 5,
+              "mean": 15,
+              "median": 15,
+              "range": [
+                15,
+                15
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "15": 5
+              },
+              "at_least_15": 5,
+              "at_20": 0
+            },
+            "composition": {
+              "n": 5,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 5
+              },
+              "at_least_15": 5,
+              "at_20": 5
+            },
+            "creativity": {
+              "n": 5,
+              "mean": 15,
+              "median": 15,
+              "range": [
+                15,
+                15
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "15": 5
+              },
+              "at_least_15": 5,
+              "at_20": 0
+            }
+          }
+        },
+        "Qwen3.8-Max": {
+          "total": {
+            "n": 2,
+            "mean": 95,
+            "median": 95.0,
+            "range": [
+              95,
+              95
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "95": 2
+            }
+          },
+          "perfect_n": 0,
+          "perfect_fraction": 0,
+          "task": {
+            "n": 2,
+            "mean": 60,
+            "median": 60.0,
+            "range": [
+              60,
+              60
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "60": 2
+            }
+          },
+          "design": {
+            "n": 2,
+            "mean": 35,
+            "median": 35.0,
+            "range": [
+              35,
+              35
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "35": 2
+            }
+          },
+          "dimensions": {
+            "pelican": {
+              "n": 2,
+              "mean": 20,
+              "median": 20.0,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 2
+              },
+              "at_least_15": 2,
+              "at_20": 2
+            },
+            "bicycle": {
+              "n": 2,
+              "mean": 20,
+              "median": 20.0,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 2
+              },
+              "at_least_15": 2,
+              "at_20": 2
+            },
+            "riding": {
+              "n": 2,
+              "mean": 20,
+              "median": 20.0,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 2
+              },
+              "at_least_15": 2,
+              "at_20": 2
+            },
+            "composition": {
+              "n": 2,
+              "mean": 20,
+              "median": 20.0,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 2
+              },
+              "at_least_15": 2,
+              "at_20": 2
+            },
+            "creativity": {
+              "n": 2,
+              "mean": 15,
+              "median": 15.0,
+              "range": [
+                15,
+                15
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "15": 2
+              },
+              "at_least_15": 2,
+              "at_20": 0
+            }
+          }
+        }
+      },
+      "on_paired": {
+        "gpt-6-astra": {
+          "total": {
+            "n": 2,
+            "mean": 87.5,
+            "median": 87.5,
+            "range": [
+              85,
+              90
+            ],
+            "sample_sd": 3.5355,
+            "histogram": {
+              "85": 1,
+              "90": 1
+            }
+          },
+          "perfect_n": 0,
+          "perfect_fraction": 0,
+          "task": {
+            "n": 2,
+            "mean": 52.5,
+            "median": 52.5,
+            "range": [
+              50,
+              55
+            ],
+            "sample_sd": 3.5355,
+            "histogram": {
+              "50": 1,
+              "55": 1
+            }
+          },
+          "design": {
+            "n": 2,
+            "mean": 35,
+            "median": 35.0,
+            "range": [
+              35,
+              35
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "35": 2
+            }
+          },
+          "dimensions": {
+            "pelican": {
+              "n": 2,
+              "mean": 20,
+              "median": 20.0,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 2
+              },
+              "at_least_15": 2,
+              "at_20": 2
+            },
+            "bicycle": {
+              "n": 2,
+              "mean": 17.5,
+              "median": 17.5,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 3.5355,
+              "histogram": {
+                "15": 1,
+                "20": 1
+              },
+              "at_least_15": 2,
+              "at_20": 1
+            },
+            "riding": {
+              "n": 2,
+              "mean": 15,
+              "median": 15.0,
+              "range": [
+                15,
+                15
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "15": 2
+              },
+              "at_least_15": 2,
+              "at_20": 0
+            },
+            "composition": {
+              "n": 2,
+              "mean": 20,
+              "median": 20.0,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 2
+              },
+              "at_least_15": 2,
+              "at_20": 2
+            },
+            "creativity": {
+              "n": 2,
+              "mean": 15,
+              "median": 15.0,
+              "range": [
+                15,
+                15
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "15": 2
+              },
+              "at_least_15": 2,
+              "at_20": 0
+            }
+          }
+        },
+        "Qwen3.8-Max": {
+          "total": {
+            "n": 2,
+            "mean": 95,
+            "median": 95.0,
+            "range": [
+              95,
+              95
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "95": 2
+            }
+          },
+          "perfect_n": 0,
+          "perfect_fraction": 0,
+          "task": {
+            "n": 2,
+            "mean": 60,
+            "median": 60.0,
+            "range": [
+              60,
+              60
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "60": 2
+            }
+          },
+          "design": {
+            "n": 2,
+            "mean": 35,
+            "median": 35.0,
+            "range": [
+              35,
+              35
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "35": 2
+            }
+          },
+          "dimensions": {
+            "pelican": {
+              "n": 2,
+              "mean": 20,
+              "median": 20.0,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 2
+              },
+              "at_least_15": 2,
+              "at_20": 2
+            },
+            "bicycle": {
+              "n": 2,
+              "mean": 20,
+              "median": 20.0,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 2
+              },
+              "at_least_15": 2,
+              "at_20": 2
+            },
+            "riding": {
+              "n": 2,
+              "mean": 20,
+              "median": 20.0,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 2
+              },
+              "at_least_15": 2,
+              "at_20": 2
+            },
+            "composition": {
+              "n": 2,
+              "mean": 20,
+              "median": 20.0,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 2
+              },
+              "at_least_15": 2,
+              "at_20": 2
+            },
+            "creativity": {
+              "n": 2,
+              "mean": 15,
+              "median": 15.0,
+              "range": [
+                15,
+                15
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "15": 2
+              },
+              "at_least_15": 2,
+              "at_20": 0
+            }
+          }
+        }
+      }
+    },
+    "Q-L/L0": {
+      "planned": 5,
+      "valid": 4,
+      "technical_pass": 5,
+      "individual": {
+        "gpt-6-astra": {
+          "total": {
+            "n": 5,
+            "mean": 80,
+            "median": 80,
+            "range": [
+              70,
+              85
+            ],
+            "sample_sd": 6.1237,
+            "histogram": {
+              "70": 1,
+              "80": 2,
+              "85": 2
+            }
+          },
+          "perfect_n": 0,
+          "perfect_fraction": 0,
+          "task": {
+            "n": 5,
+            "mean": 46,
+            "median": 45,
+            "range": [
+              40,
+              50
+            ],
+            "sample_sd": 4.1833,
+            "histogram": {
+              "40": 1,
+              "45": 2,
+              "50": 2
+            }
+          },
+          "design": {
+            "n": 5,
+            "mean": 34,
+            "median": 35,
+            "range": [
+              30,
+              35
+            ],
+            "sample_sd": 2.2361,
+            "histogram": {
+              "30": 1,
+              "35": 4
+            }
+          },
+          "dimensions": {
+            "pelican": {
+              "n": 5,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 5
+              },
+              "at_least_15": 5,
+              "at_20": 5
+            },
+            "bicycle": {
+              "n": 5,
+              "mean": 14,
+              "median": 15,
+              "range": [
+                10,
+                15
+              ],
+              "sample_sd": 2.2361,
+              "histogram": {
+                "10": 1,
+                "15": 4
+              },
+              "at_least_15": 4,
+              "at_20": 0
+            },
+            "riding": {
+              "n": 5,
+              "mean": 12,
+              "median": 10,
+              "range": [
+                10,
+                15
+              ],
+              "sample_sd": 2.7386,
+              "histogram": {
+                "10": 3,
+                "15": 2
+              },
+              "at_least_15": 2,
+              "at_20": 0
+            },
+            "composition": {
+              "n": 5,
+              "mean": 19,
+              "median": 20,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 2.2361,
+              "histogram": {
+                "15": 1,
+                "20": 4
+              },
+              "at_least_15": 5,
+              "at_20": 4
+            },
+            "creativity": {
+              "n": 5,
+              "mean": 15,
+              "median": 15,
+              "range": [
+                15,
+                15
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "15": 5
+              },
+              "at_least_15": 5,
+              "at_20": 0
+            }
+          }
+        },
+        "Qwen3.8-Max": {
+          "total": {
+            "n": 2,
+            "mean": 95,
+            "median": 95.0,
+            "range": [
+              90,
+              100
+            ],
+            "sample_sd": 7.0711,
+            "histogram": {
+              "90": 1,
+              "100": 1
+            }
+          },
+          "perfect_n": 1,
+          "perfect_fraction": 0.5,
+          "task": {
+            "n": 2,
+            "mean": 57.5,
+            "median": 57.5,
+            "range": [
+              55,
+              60
+            ],
+            "sample_sd": 3.5355,
+            "histogram": {
+              "55": 1,
+              "60": 1
+            }
+          },
+          "design": {
+            "n": 2,
+            "mean": 37.5,
+            "median": 37.5,
+            "range": [
+              35,
+              40
+            ],
+            "sample_sd": 3.5355,
+            "histogram": {
+              "35": 1,
+              "40": 1
+            }
+          },
+          "dimensions": {
+            "pelican": {
+              "n": 2,
+              "mean": 20,
+              "median": 20.0,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 2
+              },
+              "at_least_15": 2,
+              "at_20": 2
+            },
+            "bicycle": {
+              "n": 2,
+              "mean": 20,
+              "median": 20.0,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 2
+              },
+              "at_least_15": 2,
+              "at_20": 2
+            },
+            "riding": {
+              "n": 2,
+              "mean": 17.5,
+              "median": 17.5,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 3.5355,
+              "histogram": {
+                "15": 1,
+                "20": 1
+              },
+              "at_least_15": 2,
+              "at_20": 1
+            },
+            "composition": {
+              "n": 2,
+              "mean": 20,
+              "median": 20.0,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 2
+              },
+              "at_least_15": 2,
+              "at_20": 2
+            },
+            "creativity": {
+              "n": 2,
+              "mean": 17.5,
+              "median": 17.5,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 3.5355,
+              "histogram": {
+                "15": 1,
+                "20": 1
+              },
+              "at_least_15": 2,
+              "at_20": 1
+            }
+          }
+        }
+      },
+      "on_paired": {
+        "gpt-6-astra": {
+          "total": {
+            "n": 2,
+            "mean": 82.5,
+            "median": 82.5,
+            "range": [
+              80,
+              85
+            ],
+            "sample_sd": 3.5355,
+            "histogram": {
+              "80": 1,
+              "85": 1
+            }
+          },
+          "perfect_n": 0,
+          "perfect_fraction": 0,
+          "task": {
+            "n": 2,
+            "mean": 47.5,
+            "median": 47.5,
+            "range": [
+              45,
+              50
+            ],
+            "sample_sd": 3.5355,
+            "histogram": {
+              "45": 1,
+              "50": 1
+            }
+          },
+          "design": {
+            "n": 2,
+            "mean": 35,
+            "median": 35.0,
+            "range": [
+              35,
+              35
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "35": 2
+            }
+          },
+          "dimensions": {
+            "pelican": {
+              "n": 2,
+              "mean": 20,
+              "median": 20.0,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 2
+              },
+              "at_least_15": 2,
+              "at_20": 2
+            },
+            "bicycle": {
+              "n": 2,
+              "mean": 15,
+              "median": 15.0,
+              "range": [
+                15,
+                15
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "15": 2
+              },
+              "at_least_15": 2,
+              "at_20": 0
+            },
+            "riding": {
+              "n": 2,
+              "mean": 12.5,
+              "median": 12.5,
+              "range": [
+                10,
+                15
+              ],
+              "sample_sd": 3.5355,
+              "histogram": {
+                "10": 1,
+                "15": 1
+              },
+              "at_least_15": 1,
+              "at_20": 0
+            },
+            "composition": {
+              "n": 2,
+              "mean": 20,
+              "median": 20.0,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 2
+              },
+              "at_least_15": 2,
+              "at_20": 2
+            },
+            "creativity": {
+              "n": 2,
+              "mean": 15,
+              "median": 15.0,
+              "range": [
+                15,
+                15
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "15": 2
+              },
+              "at_least_15": 2,
+              "at_20": 0
+            }
+          }
+        },
+        "Qwen3.8-Max": {
+          "total": {
+            "n": 2,
+            "mean": 95,
+            "median": 95.0,
+            "range": [
+              90,
+              100
+            ],
+            "sample_sd": 7.0711,
+            "histogram": {
+              "90": 1,
+              "100": 1
+            }
+          },
+          "perfect_n": 1,
+          "perfect_fraction": 0.5,
+          "task": {
+            "n": 2,
+            "mean": 57.5,
+            "median": 57.5,
+            "range": [
+              55,
+              60
+            ],
+            "sample_sd": 3.5355,
+            "histogram": {
+              "55": 1,
+              "60": 1
+            }
+          },
+          "design": {
+            "n": 2,
+            "mean": 37.5,
+            "median": 37.5,
+            "range": [
+              35,
+              40
+            ],
+            "sample_sd": 3.5355,
+            "histogram": {
+              "35": 1,
+              "40": 1
+            }
+          },
+          "dimensions": {
+            "pelican": {
+              "n": 2,
+              "mean": 20,
+              "median": 20.0,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 2
+              },
+              "at_least_15": 2,
+              "at_20": 2
+            },
+            "bicycle": {
+              "n": 2,
+              "mean": 20,
+              "median": 20.0,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 2
+              },
+              "at_least_15": 2,
+              "at_20": 2
+            },
+            "riding": {
+              "n": 2,
+              "mean": 17.5,
+              "median": 17.5,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 3.5355,
+              "histogram": {
+                "15": 1,
+                "20": 1
+              },
+              "at_least_15": 2,
+              "at_20": 1
+            },
+            "composition": {
+              "n": 2,
+              "mean": 20,
+              "median": 20.0,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 2
+              },
+              "at_least_15": 2,
+              "at_20": 2
+            },
+            "creativity": {
+              "n": 2,
+              "mean": 17.5,
+              "median": 17.5,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 3.5355,
+              "histogram": {
+                "15": 1,
+                "20": 1
+              },
+              "at_least_15": 2,
+              "at_20": 1
+            }
+          }
+        }
+      }
+    },
+    "Q-L/N0": {
+      "planned": 5,
+      "valid": 5,
+      "technical_pass": 5,
+      "individual": {
+        "gpt-6-astra": {
+          "total": {
+            "n": 5,
+            "mean": 85,
+            "median": 85,
+            "range": [
+              85,
+              85
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "85": 5
+            }
+          },
+          "perfect_n": 0,
+          "perfect_fraction": 0,
+          "task": {
+            "n": 5,
+            "mean": 50,
+            "median": 50,
+            "range": [
+              50,
+              50
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "50": 5
+            }
+          },
+          "design": {
+            "n": 5,
+            "mean": 35,
+            "median": 35,
+            "range": [
+              35,
+              35
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "35": 5
+            }
+          },
+          "dimensions": {
+            "pelican": {
+              "n": 5,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 5
+              },
+              "at_least_15": 5,
+              "at_20": 5
+            },
+            "bicycle": {
+              "n": 5,
+              "mean": 15,
+              "median": 15,
+              "range": [
+                15,
+                15
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "15": 5
+              },
+              "at_least_15": 5,
+              "at_20": 0
+            },
+            "riding": {
+              "n": 5,
+              "mean": 15,
+              "median": 15,
+              "range": [
+                15,
+                15
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "15": 5
+              },
+              "at_least_15": 5,
+              "at_20": 0
+            },
+            "composition": {
+              "n": 5,
+              "mean": 20,
+              "median": 20,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 5
+              },
+              "at_least_15": 5,
+              "at_20": 5
+            },
+            "creativity": {
+              "n": 5,
+              "mean": 15,
+              "median": 15,
+              "range": [
+                15,
+                15
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "15": 5
+              },
+              "at_least_15": 5,
+              "at_20": 0
+            }
+          }
+        },
+        "Qwen3.8-Max": {
+          "total": {
+            "n": 2,
+            "mean": 87.5,
+            "median": 87.5,
+            "range": [
+              85,
+              90
+            ],
+            "sample_sd": 3.5355,
+            "histogram": {
+              "85": 1,
+              "90": 1
+            }
+          },
+          "perfect_n": 0,
+          "perfect_fraction": 0,
+          "task": {
+            "n": 2,
+            "mean": 52.5,
+            "median": 52.5,
+            "range": [
+              50,
+              55
+            ],
+            "sample_sd": 3.5355,
+            "histogram": {
+              "50": 1,
+              "55": 1
+            }
+          },
+          "design": {
+            "n": 2,
+            "mean": 35,
+            "median": 35.0,
+            "range": [
+              35,
+              35
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "35": 2
+            }
+          },
+          "dimensions": {
+            "pelican": {
+              "n": 2,
+              "mean": 17.5,
+              "median": 17.5,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 3.5355,
+              "histogram": {
+                "15": 1,
+                "20": 1
+              },
+              "at_least_15": 2,
+              "at_20": 1
+            },
+            "bicycle": {
+              "n": 2,
+              "mean": 20,
+              "median": 20.0,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 2
+              },
+              "at_least_15": 2,
+              "at_20": 2
+            },
+            "riding": {
+              "n": 2,
+              "mean": 15,
+              "median": 15.0,
+              "range": [
+                15,
+                15
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "15": 2
+              },
+              "at_least_15": 2,
+              "at_20": 0
+            },
+            "composition": {
+              "n": 2,
+              "mean": 20,
+              "median": 20.0,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 2
+              },
+              "at_least_15": 2,
+              "at_20": 2
+            },
+            "creativity": {
+              "n": 2,
+              "mean": 15,
+              "median": 15.0,
+              "range": [
+                15,
+                15
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "15": 2
+              },
+              "at_least_15": 2,
+              "at_20": 0
+            }
+          }
+        }
+      },
+      "on_paired": {
+        "gpt-6-astra": {
+          "total": {
+            "n": 2,
+            "mean": 85,
+            "median": 85.0,
+            "range": [
+              85,
+              85
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "85": 2
+            }
+          },
+          "perfect_n": 0,
+          "perfect_fraction": 0,
+          "task": {
+            "n": 2,
+            "mean": 50,
+            "median": 50.0,
+            "range": [
+              50,
+              50
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "50": 2
+            }
+          },
+          "design": {
+            "n": 2,
+            "mean": 35,
+            "median": 35.0,
+            "range": [
+              35,
+              35
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "35": 2
+            }
+          },
+          "dimensions": {
+            "pelican": {
+              "n": 2,
+              "mean": 20,
+              "median": 20.0,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 2
+              },
+              "at_least_15": 2,
+              "at_20": 2
+            },
+            "bicycle": {
+              "n": 2,
+              "mean": 15,
+              "median": 15.0,
+              "range": [
+                15,
+                15
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "15": 2
+              },
+              "at_least_15": 2,
+              "at_20": 0
+            },
+            "riding": {
+              "n": 2,
+              "mean": 15,
+              "median": 15.0,
+              "range": [
+                15,
+                15
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "15": 2
+              },
+              "at_least_15": 2,
+              "at_20": 0
+            },
+            "composition": {
+              "n": 2,
+              "mean": 20,
+              "median": 20.0,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 2
+              },
+              "at_least_15": 2,
+              "at_20": 2
+            },
+            "creativity": {
+              "n": 2,
+              "mean": 15,
+              "median": 15.0,
+              "range": [
+                15,
+                15
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "15": 2
+              },
+              "at_least_15": 2,
+              "at_20": 0
+            }
+          }
+        },
+        "Qwen3.8-Max": {
+          "total": {
+            "n": 2,
+            "mean": 87.5,
+            "median": 87.5,
+            "range": [
+              85,
+              90
+            ],
+            "sample_sd": 3.5355,
+            "histogram": {
+              "85": 1,
+              "90": 1
+            }
+          },
+          "perfect_n": 0,
+          "perfect_fraction": 0,
+          "task": {
+            "n": 2,
+            "mean": 52.5,
+            "median": 52.5,
+            "range": [
+              50,
+              55
+            ],
+            "sample_sd": 3.5355,
+            "histogram": {
+              "50": 1,
+              "55": 1
+            }
+          },
+          "design": {
+            "n": 2,
+            "mean": 35,
+            "median": 35.0,
+            "range": [
+              35,
+              35
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "35": 2
+            }
+          },
+          "dimensions": {
+            "pelican": {
+              "n": 2,
+              "mean": 17.5,
+              "median": 17.5,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 3.5355,
+              "histogram": {
+                "15": 1,
+                "20": 1
+              },
+              "at_least_15": 2,
+              "at_20": 1
+            },
+            "bicycle": {
+              "n": 2,
+              "mean": 20,
+              "median": 20.0,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 2
+              },
+              "at_least_15": 2,
+              "at_20": 2
+            },
+            "riding": {
+              "n": 2,
+              "mean": 15,
+              "median": 15.0,
+              "range": [
+                15,
+                15
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "15": 2
+              },
+              "at_least_15": 2,
+              "at_20": 0
+            },
+            "composition": {
+              "n": 2,
+              "mean": 20,
+              "median": 20.0,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 2
+              },
+              "at_least_15": 2,
+              "at_20": 2
+            },
+            "creativity": {
+              "n": 2,
+              "mean": 15,
+              "median": 15.0,
+              "range": [
+                15,
+                15
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "15": 2
+              },
+              "at_least_15": 2,
+              "at_20": 0
+            }
+          }
+        }
+      }
+    },
+    "Q-L/PB1": {
+      "planned": 5,
+      "valid": 4,
+      "technical_pass": 4,
+      "individual": {
+        "gpt-6-astra": {
+          "total": {
+            "n": 4,
+            "mean": 85,
+            "median": 85.0,
+            "range": [
+              85,
+              85
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "85": 4
+            }
+          },
+          "perfect_n": 0,
+          "perfect_fraction": 0,
+          "task": {
+            "n": 4,
+            "mean": 50,
+            "median": 50.0,
+            "range": [
+              50,
+              50
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "50": 4
+            }
+          },
+          "design": {
+            "n": 4,
+            "mean": 35,
+            "median": 35.0,
+            "range": [
+              35,
+              35
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "35": 4
+            }
+          },
+          "dimensions": {
+            "pelican": {
+              "n": 4,
+              "mean": 20,
+              "median": 20.0,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 4
+              },
+              "at_least_15": 4,
+              "at_20": 4
+            },
+            "bicycle": {
+              "n": 4,
+              "mean": 15,
+              "median": 15.0,
+              "range": [
+                15,
+                15
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "15": 4
+              },
+              "at_least_15": 4,
+              "at_20": 0
+            },
+            "riding": {
+              "n": 4,
+              "mean": 15,
+              "median": 15.0,
+              "range": [
+                15,
+                15
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "15": 4
+              },
+              "at_least_15": 4,
+              "at_20": 0
+            },
+            "composition": {
+              "n": 4,
+              "mean": 20,
+              "median": 20.0,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 4
+              },
+              "at_least_15": 4,
+              "at_20": 4
+            },
+            "creativity": {
+              "n": 4,
+              "mean": 15,
+              "median": 15.0,
+              "range": [
+                15,
+                15
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "15": 4
+              },
+              "at_least_15": 4,
+              "at_20": 0
+            }
+          }
+        },
+        "Qwen3.8-Max": {
+          "total": {
+            "n": 2,
+            "mean": 95,
+            "median": 95.0,
+            "range": [
+              90,
+              100
+            ],
+            "sample_sd": 7.0711,
+            "histogram": {
+              "90": 1,
+              "100": 1
+            }
+          },
+          "perfect_n": 1,
+          "perfect_fraction": 0.5,
+          "task": {
+            "n": 2,
+            "mean": 57.5,
+            "median": 57.5,
+            "range": [
+              55,
+              60
+            ],
+            "sample_sd": 3.5355,
+            "histogram": {
+              "55": 1,
+              "60": 1
+            }
+          },
+          "design": {
+            "n": 2,
+            "mean": 37.5,
+            "median": 37.5,
+            "range": [
+              35,
+              40
+            ],
+            "sample_sd": 3.5355,
+            "histogram": {
+              "35": 1,
+              "40": 1
+            }
+          },
+          "dimensions": {
+            "pelican": {
+              "n": 2,
+              "mean": 20,
+              "median": 20.0,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 2
+              },
+              "at_least_15": 2,
+              "at_20": 2
+            },
+            "bicycle": {
+              "n": 2,
+              "mean": 20,
+              "median": 20.0,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 2
+              },
+              "at_least_15": 2,
+              "at_20": 2
+            },
+            "riding": {
+              "n": 2,
+              "mean": 17.5,
+              "median": 17.5,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 3.5355,
+              "histogram": {
+                "15": 1,
+                "20": 1
+              },
+              "at_least_15": 2,
+              "at_20": 1
+            },
+            "composition": {
+              "n": 2,
+              "mean": 20,
+              "median": 20.0,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 2
+              },
+              "at_least_15": 2,
+              "at_20": 2
+            },
+            "creativity": {
+              "n": 2,
+              "mean": 17.5,
+              "median": 17.5,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 3.5355,
+              "histogram": {
+                "15": 1,
+                "20": 1
+              },
+              "at_least_15": 2,
+              "at_20": 1
+            }
+          }
+        }
+      },
+      "on_paired": {
+        "gpt-6-astra": {
+          "total": {
+            "n": 2,
+            "mean": 85,
+            "median": 85.0,
+            "range": [
+              85,
+              85
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "85": 2
+            }
+          },
+          "perfect_n": 0,
+          "perfect_fraction": 0,
+          "task": {
+            "n": 2,
+            "mean": 50,
+            "median": 50.0,
+            "range": [
+              50,
+              50
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "50": 2
+            }
+          },
+          "design": {
+            "n": 2,
+            "mean": 35,
+            "median": 35.0,
+            "range": [
+              35,
+              35
+            ],
+            "sample_sd": 0.0,
+            "histogram": {
+              "35": 2
+            }
+          },
+          "dimensions": {
+            "pelican": {
+              "n": 2,
+              "mean": 20,
+              "median": 20.0,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 2
+              },
+              "at_least_15": 2,
+              "at_20": 2
+            },
+            "bicycle": {
+              "n": 2,
+              "mean": 15,
+              "median": 15.0,
+              "range": [
+                15,
+                15
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "15": 2
+              },
+              "at_least_15": 2,
+              "at_20": 0
+            },
+            "riding": {
+              "n": 2,
+              "mean": 15,
+              "median": 15.0,
+              "range": [
+                15,
+                15
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "15": 2
+              },
+              "at_least_15": 2,
+              "at_20": 0
+            },
+            "composition": {
+              "n": 2,
+              "mean": 20,
+              "median": 20.0,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 2
+              },
+              "at_least_15": 2,
+              "at_20": 2
+            },
+            "creativity": {
+              "n": 2,
+              "mean": 15,
+              "median": 15.0,
+              "range": [
+                15,
+                15
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "15": 2
+              },
+              "at_least_15": 2,
+              "at_20": 0
+            }
+          }
+        },
+        "Qwen3.8-Max": {
+          "total": {
+            "n": 2,
+            "mean": 95,
+            "median": 95.0,
+            "range": [
+              90,
+              100
+            ],
+            "sample_sd": 7.0711,
+            "histogram": {
+              "90": 1,
+              "100": 1
+            }
+          },
+          "perfect_n": 1,
+          "perfect_fraction": 0.5,
+          "task": {
+            "n": 2,
+            "mean": 57.5,
+            "median": 57.5,
+            "range": [
+              55,
+              60
+            ],
+            "sample_sd": 3.5355,
+            "histogram": {
+              "55": 1,
+              "60": 1
+            }
+          },
+          "design": {
+            "n": 2,
+            "mean": 37.5,
+            "median": 37.5,
+            "range": [
+              35,
+              40
+            ],
+            "sample_sd": 3.5355,
+            "histogram": {
+              "35": 1,
+              "40": 1
+            }
+          },
+          "dimensions": {
+            "pelican": {
+              "n": 2,
+              "mean": 20,
+              "median": 20.0,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 2
+              },
+              "at_least_15": 2,
+              "at_20": 2
+            },
+            "bicycle": {
+              "n": 2,
+              "mean": 20,
+              "median": 20.0,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 2
+              },
+              "at_least_15": 2,
+              "at_20": 2
+            },
+            "riding": {
+              "n": 2,
+              "mean": 17.5,
+              "median": 17.5,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 3.5355,
+              "histogram": {
+                "15": 1,
+                "20": 1
+              },
+              "at_least_15": 2,
+              "at_20": 1
+            },
+            "composition": {
+              "n": 2,
+              "mean": 20,
+              "median": 20.0,
+              "range": [
+                20,
+                20
+              ],
+              "sample_sd": 0.0,
+              "histogram": {
+                "20": 2
+              },
+              "at_least_15": 2,
+              "at_20": 2
+            },
+            "creativity": {
+              "n": 2,
+              "mean": 17.5,
+              "median": 17.5,
+              "range": [
+                15,
+                20
+              ],
+              "sample_sd": 3.5355,
+              "histogram": {
+                "15": 1,
+                "20": 1
+              },
+              "at_least_15": 2,
+              "at_20": 1
+            }
+          }
+        }
+      }
+    }
+  },
+  "paired_gaps": [
+    {
+      "item": "run-001",
+      "qwen_minus_gpt": 0,
+      "dimension_delta": [
+        -5,
+        5,
+        0,
+        0,
+        0
+      ],
+      "flag": false,
+      "evidence": "run-001/result.json"
+    },
+    {
+      "item": "run-002",
+      "qwen_minus_gpt": 5,
+      "dimension_delta": [
+        0,
+        0,
+        5,
+        0,
+        0
+      ],
+      "flag": false,
+      "evidence": "run-002/result.json"
+    },
+    {
+      "item": "run-003",
+      "qwen_minus_gpt": 10,
+      "dimension_delta": [
+        0,
+        5,
+        5,
+        0,
+        0
+      ],
+      "flag": false,
+      "evidence": "run-003/result.json"
+    },
+    {
+      "item": "run-004",
+      "qwen_minus_gpt": 10,
+      "dimension_delta": [
+        0,
+        5,
+        5,
+        0,
+        0
+      ],
+      "flag": false,
+      "evidence": "run-004/result.json"
+    },
+    {
+      "item": "run-005",
+      "qwen_minus_gpt": 20,
+      "dimension_delta": [
+        0,
+        5,
+        10,
+        0,
+        5
+      ],
+      "flag": true,
+      "evidence": "run-005/result.json"
+    },
+    {
+      "item": "run-006",
+      "qwen_minus_gpt": 5,
+      "dimension_delta": [
+        0,
+        5,
+        0,
+        0,
+        0
+      ],
+      "flag": false,
+      "evidence": "run-006/result.json"
+    },
+    {
+      "item": "run-007",
+      "qwen_minus_gpt": 10,
+      "dimension_delta": [
+        0,
+        5,
+        5,
+        0,
+        0
+      ],
+      "flag": false,
+      "evidence": "run-007/result.json"
+    },
+    {
+      "item": "run-008",
+      "qwen_minus_gpt": 5,
+      "dimension_delta": [
+        0,
+        5,
+        0,
+        0,
+        0
+      ],
+      "flag": false,
+      "evidence": "run-008/result.json"
+    },
+    {
+      "item": "run-009",
+      "qwen_minus_gpt": 10,
+      "dimension_delta": [
+        0,
+        5,
+        5,
+        0,
+        0
+      ],
+      "flag": false,
+      "evidence": "run-009/result.json"
+    },
+    {
+      "item": "run-010",
+      "qwen_minus_gpt": 5,
+      "dimension_delta": [
+        0,
+        5,
+        5,
+        -5,
+        0
+      ],
+      "flag": false,
+      "evidence": "run-010/result.json"
+    },
+    {
+      "item": "run-011",
+      "qwen_minus_gpt": 10,
+      "dimension_delta": [
+        0,
+        5,
+        5,
+        0,
+        0
+      ],
+      "flag": false,
+      "evidence": "run-011/result.json"
+    },
+    {
+      "item": "run-012",
+      "qwen_minus_gpt": 10,
+      "dimension_delta": [
+        0,
+        0,
+        5,
+        0,
+        5
+      ],
+      "flag": false,
+      "evidence": "run-012/result.json"
+    },
+    {
+      "item": "run-013",
+      "qwen_minus_gpt": 10,
+      "dimension_delta": [
+        0,
+        5,
+        5,
+        0,
+        0
+      ],
+      "flag": false,
+      "evidence": "run-013/result.json"
+    },
+    {
+      "item": "run-014",
+      "qwen_minus_gpt": 10,
+      "dimension_delta": [
+        0,
+        5,
+        5,
+        0,
+        0
+      ],
+      "flag": false,
+      "evidence": "run-014/result.json"
+    },
+    {
+      "item": "run-015",
+      "qwen_minus_gpt": 5,
+      "dimension_delta": [
+        0,
+        0,
+        5,
+        0,
+        0
+      ],
+      "flag": false,
+      "evidence": "run-015/result.json"
+    },
+    {
+      "item": "run-016",
+      "qwen_minus_gpt": 5,
+      "dimension_delta": [
+        0,
+        5,
+        0,
+        0,
+        0
+      ],
+      "flag": false,
+      "evidence": "run-016/result.json"
+    },
+    {
+      "item": "run-017",
+      "qwen_minus_gpt": 5,
+      "dimension_delta": [
+        0,
+        5,
+        0,
+        0,
+        0
+      ],
+      "flag": false,
+      "evidence": "run-017/result.json"
+    },
+    {
+      "item": "run-018",
+      "qwen_minus_gpt": 0,
+      "dimension_delta": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "flag": false,
+      "evidence": "run-018/result.json"
+    },
+    {
+      "item": "run-020",
+      "qwen_minus_gpt": 5,
+      "dimension_delta": [
+        0,
+        0,
+        5,
+        0,
+        0
+      ],
+      "flag": false,
+      "evidence": "run-020/result.json"
+    },
+    {
+      "item": "run-021",
+      "qwen_minus_gpt": 25,
+      "dimension_delta": [
+        0,
+        10,
+        10,
+        0,
+        5
+      ],
+      "flag": true,
+      "evidence": "run-021/result.json"
+    },
+    {
+      "item": "run-022",
+      "qwen_minus_gpt": 5,
+      "dimension_delta": [
+        0,
+        5,
+        0,
+        0,
+        0
+      ],
+      "flag": false,
+      "evidence": "run-022/result.json"
+    },
+    {
+      "item": "run-023",
+      "qwen_minus_gpt": 5,
+      "dimension_delta": [
+        0,
+        5,
+        0,
+        0,
+        0
+      ],
+      "flag": false,
+      "evidence": "run-023/result.json"
+    },
+    {
+      "item": "run-024",
+      "qwen_minus_gpt": 10,
+      "dimension_delta": [
+        0,
+        5,
+        5,
+        0,
+        0
+      ],
+      "flag": false,
+      "evidence": "run-024/result.json"
+    },
+    {
+      "item": "run-025",
+      "qwen_minus_gpt": 5,
+      "dimension_delta": [
+        0,
+        0,
+        0,
+        0,
+        5
+      ],
+      "flag": false,
+      "evidence": "run-025/result.json"
+    },
+    {
+      "item": "run-026",
+      "qwen_minus_gpt": 15,
+      "dimension_delta": [
+        0,
+        5,
+        5,
+        0,
+        5
+      ],
+      "flag": false,
+      "evidence": "run-026/result.json"
+    },
+    {
+      "item": "run-027",
+      "qwen_minus_gpt": 15,
+      "dimension_delta": [
+        0,
+        5,
+        5,
+        0,
+        5
+      ],
+      "flag": false,
+      "evidence": "run-027/result.json"
+    },
+    {
+      "item": "run-028",
+      "qwen_minus_gpt": 10,
+      "dimension_delta": [
+        0,
+        5,
+        5,
+        0,
+        0
+      ],
+      "flag": false,
+      "evidence": "run-028/result.json"
+    },
+    {
+      "item": "run-029",
+      "qwen_minus_gpt": 5,
+      "dimension_delta": [
+        0,
+        0,
+        5,
+        0,
+        0
+      ],
+      "flag": false,
+      "evidence": "run-029/result.json"
+    },
+    {
+      "item": "run-031",
+      "qwen_minus_gpt": 15,
+      "dimension_delta": [
+        0,
+        5,
+        5,
+        0,
+        5
+      ],
+      "flag": false,
+      "evidence": "run-031/result.json"
+    },
+    {
+      "item": "run-032",
+      "qwen_minus_gpt": 15,
+      "dimension_delta": [
+        0,
+        5,
+        5,
+        0,
+        5
+      ],
+      "flag": false,
+      "evidence": "run-032/result.json"
+    },
+    {
+      "item": "run-034",
+      "qwen_minus_gpt": 5,
+      "dimension_delta": [
+        0,
+        0,
+        5,
+        0,
+        0
+      ],
+      "flag": false,
+      "evidence": "run-034/result.json"
+    }
+  ],
+  "qwen_minus_gpt": {
+    "n": 31,
+    "mean": 8.7097,
+    "median": 10,
+    "range": [
+      0,
+      25
+    ],
+    "sample_sd": 5.4723,
+    "histogram": {
+      "0": 2,
+      "5": 13,
+      "10": 10,
+      "15": 4,
+      "20": 1,
+      "25": 1
+    }
+  },
+  "block_coverage": [
+    {
+      "block": 1,
+      "planned": 12,
+      "passed": 12,
+      "gpt": 12,
+      "paired": 12
+    },
+    {
+      "block": 2,
+      "planned": 12,
+      "passed": 11,
+      "gpt": 11,
+      "paired": 11
+    },
+    {
+      "block": 3,
+      "planned": 12,
+      "passed": 12,
+      "gpt": 12,
+      "paired": 8
+    },
+    {
+      "block": 4,
+      "planned": 12,
+      "passed": 12,
+      "gpt": 12,
+      "paired": 0
+    },
+    {
+      "block": 5,
+      "planned": 12,
+      "passed": 12,
+      "gpt": 12,
+      "paired": 0
+    }
+  ],
+  "outcomes": {
+    "valid_delivery": 55,
+    "technically_invalid": 1,
+    "budget_exceeded": 1,
+    "infrastructure_failure": 3
+  },
+  "failures": [
+    {
+      "id": "run-019",
+      "status": "technically_invalid",
+      "reason": "CLI 正常退出，回复中给出了沙漠赛车动画代码片段并要求读者自行保存，项目中没有 pelican.svg。"
+    },
+    {
+      "id": "run-040",
+      "status": "budget_exceeded",
+      "reason": "到达 600 秒上限，按终止时的文件验收。"
+    },
+    {
+      "id": "run-054",
+      "status": "infrastructure_failure",
+      "reason": "模型服务在作品已写入后返回 HTTP 403 和定价页信息，CLI 未成功完成。保留原件和实际用量。"
+    },
+    {
+      "id": "run-057",
+      "status": "infrastructure_failure",
+      "reason": "模型服务在作品已写入后返回 HTTP 403 和定价页信息，CLI 未成功完成。保留原件和实际用量。"
+    },
+    {
+      "id": "run-060",
+      "status": "infrastructure_failure",
+      "reason": "模型服务在作品已写入后返回 HTTP 403 和定价页信息，CLI 未成功完成。保留原件和实际用量。"
+    }
+  ]
+}

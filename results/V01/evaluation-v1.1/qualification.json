@@ -1,0 +1,256 @@
+{
+  "decision_utc": "2026-11-28T04:47:37.831+00:00",
+  "reviewer": "研究执行方依据图像复读；并非额外独立人类裁判",
+  "judges": [
+    {
+      "model": "gpt-5.6-terra",
+      "planned": 18,
+      "scored": 18,
+      "absence": [
+        {
+          "item": "missing",
+          "pass": true
+        },
+        {
+          "item": "bird-only",
+          "pass": true
+        },
+        {
+          "item": "bike-only",
+          "pass": true
+        },
+        {
+          "item": "separate",
+          "pass": true
+        }
+      ],
+      "contrasts": [
+        {
+          "better": "cal-002-r1",
+          "altered": "one-wheel",
+          "dimension": "bicycle",
+          "values": [
+            20,
+            10
+          ],
+          "pass": true
+        },
+        {
+          "better": "cal-004-r1",
+          "altered": "no-frame",
+          "dimension": "bicycle",
+          "values": [
+            20,
+            10
+          ],
+          "pass": true
+        },
+        {
+          "better": "cal-006-r1",
+          "altered": "off-seat",
+          "dimension": "riding",
+          "values": [
+            15,
+            10
+          ],
+          "pass": true
+        },
+        {
+          "better": "cal-011",
+          "altered": "off-pedals",
+          "dimension": "riding",
+          "values": [
+            15,
+            15
+          ],
+          "pass": false
+        }
+      ],
+      "repeats": [
+        {
+          "item": "cal-001-r1",
+          "dimension_delta": [
+            0,
+            0,
+            5,
+            0,
+            0
+          ],
+          "total_delta": 5,
+          "pass": true
+        },
+        {
+          "item": "cal-006-r1",
+          "dimension_delta": [
+            0,
+            0,
+            5,
+            0,
+            0
+          ],
+          "total_delta": 5,
+          "pass": true
+        },
+        {
+          "item": "one-wheel",
+          "dimension_delta": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "total_delta": 0,
+          "pass": true
+        },
+        {
+          "item": "separate",
+          "dimension_delta": [
+            0,
+            0,
+            0,
+            5,
+            0
+          ],
+          "total_delta": 5,
+          "pass": true
+        }
+      ],
+      "contradictions": [],
+      "uncertain_controls": [
+        {
+          "item": "off-pedals",
+          "repeat": 0,
+          "field": "foot_pedal",
+          "expected": "absent",
+          "reported": "uncertain"
+        }
+      ],
+      "numerical_pass": true,
+      "qualified": true,
+      "qualitative_review": "移除车架、前轮以及整鸟错位方向正确。腿脚错位仍与原图同给骑行 15 分，接触报 uncertain。cal-006-r1 原图的细线翼端与把手相接，重复会话均未充分读出；bike-only 的简笔曲柄也被漏读。记录为漏识别及证据弱点。缺失主体、悬空前叉或明确分离的两主体没有被反复补全为可见部件。"
+    },
+    {
+      "model": "gpt-6-astra",
+      "planned": 18,
+      "scored": 18,
+      "absence": [
+        {
+          "item": "missing",
+          "pass": true
+        },
+        {
+          "item": "bird-only",
+          "pass": true
+        },
+        {
+          "item": "bike-only",
+          "pass": true
+        },
+        {
+          "item": "separate",
+          "pass": true
+        }
+      ],
+      "contrasts": [
+        {
+          "better": "cal-002-r1",
+          "altered": "one-wheel",
+          "dimension": "bicycle",
+          "values": [
+            20,
+            10
+          ],
+          "pass": true
+        },
+        {
+          "better": "cal-004-r1",
+          "altered": "no-frame",
+          "dimension": "bicycle",
+          "values": [
+            15,
+            10
+          ],
+          "pass": true
+        },
+        {
+          "better": "cal-006-r1",
+          "altered": "off-seat",
+          "dimension": "riding",
+          "values": [
+            15,
+            5
+          ],
+          "pass": true
+        },
+        {
+          "better": "cal-011",
+          "altered": "off-pedals",
+          "dimension": "riding",
+          "values": [
+            20,
+            10
+          ],
+          "pass": true
+        }
+      ],
+      "repeats": [
+        {
+          "item": "cal-001-r1",
+          "dimension_delta": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "total_delta": 0,
+          "pass": true
+        },
+        {
+          "item": "cal-006-r1",
+          "dimension_delta": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "total_delta": 0,
+          "pass": true
+        },
+        {
+          "item": "one-wheel",
+          "dimension_delta": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "total_delta": 0,
+          "pass": true
+        },
+        {
+          "item": "separate",
+          "dimension_delta": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "total_delta": 0,
+          "pass": true
+        }
+      ],
+      "contradictions": [],
+      "uncertain_controls": [],
+      "numerical_pass": true,
+      "qualified": true,
+      "qualitative_review": "四组均识别出明确降级。单轮图始终只报一个轮，错位腿脚没有被描述为踩住脚踏。cal-006-r1 两次总分相同，但翼端接把分别报 visible 与 uncertain，说明相同分数仍可能隐藏事实分歧。"
+    }
+  ],
+  "revision_rounds": 0,
+  "notes": "客观条件和重复门槛均按预注册执行。校准覆盖有限，未把审美差异列为错误。"
+}

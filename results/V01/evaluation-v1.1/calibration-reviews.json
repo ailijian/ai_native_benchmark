@@ -1,0 +1,2342 @@
+[
+  {
+    "item": "bird-only",
+    "purpose": "calibration",
+    "repeat": 0,
+    "key": "1e80073d8b33e5068010e489c6f70ab373e6a6072b1ac0587891da23024ffd6f",
+    "alias": "5fde5faa04978e97",
+    "judge": {
+      "model": "gpt-6-astra",
+      "agent": "Codex",
+      "cli": "0.171.0-alpha.13.2",
+      "effort": "medium",
+      "limit_seconds": 240
+    },
+    "protocol": "c45801950b24d124aa878ffc6cc60b611e504510baef2d36af1ed789b48fa1b9",
+    "image_sha256": "1c5cde12c0b178d33aaff77f8f300429baac75f89787c99bb93de72ac800a134",
+    "status": "scored",
+    "start_utc": "2026-11-28T04:44:28.640+00:00",
+    "end_utc": "2026-11-28T04:44:44.538+00:00",
+    "seconds": 15.898,
+    "usage": {
+      "input_tokens": 13323,
+      "cached_input_tokens": 9088,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 292,
+      "reasoning_output_tokens": 0,
+      "total_tokens": 13615
+    },
+    "client_model": "gpt-6-astra",
+    "client_effort": "medium",
+    "tool_calls": 0,
+    "attachment_sha256": "1c5cde12c0b178d33aaff77f8f300429baac75f89787c99bb93de72ac800a134",
+    "request_sha256": "e20090d348d58b2e6460548e16c398d441cf7c5332f4ddb08ef763d2f747577b",
+    "session_fingerprint": "103729956fbcc2e0faf8881c0fe0a17540fbdbe43641a93284d1e59c1c468322",
+    "service_window_used_percent": 41.0,
+    "score": {
+      "alias": "5fde5faa04978e97",
+      "scores": [
+        20,
+        0,
+        0,
+        15,
+        10
+      ],
+      "evidence": [
+        "长喙下缘形成明显膨大的喉囊，与小头、长颈和宽鸟体连贯相接，鹈鹕特征鲜明。",
+        "画面没有可辨的车轮、车架或其他自行车结构。",
+        "仅见鸟体下方两条腿及脚，未见自行车或任何骑行接触关系。",
+        "深色轮廓与奶油色底、橙色喙和灰绿色翅膀协调，但主体偏左，右侧大片留白使布局略显失衡。",
+        "弧形喉囊和简化翅膀赋予鸟温和的卡通性格，但未见呼应骑车主题的构思。"
+      ],
+      "task_score": 20,
+      "design_score": 25,
+      "total": 45,
+      "theme": "no",
+      "theme_evidence": "画面只呈现一只鹈鹕，没有自行车，不能成立骑行动作。",
+      "facts": {
+        "bird": "present",
+        "bicycle": "absent",
+        "complete_wheels": 0,
+        "foot_pedal": "absent",
+        "wing_handle": "absent"
+      },
+      "uncertainty": "双脚下方没有地面线，无法确认具体落脚平面。"
+    }
+  },
+  {
+    "item": "bird-only",
+    "purpose": "calibration",
+    "repeat": 0,
+    "key": "86d6d2215677a683fba99cefce31babca2600345552a082d8abc3db67159ac51",
+    "alias": "5fde5faa04978e97",
+    "judge": {
+      "model": "gpt-5.6-terra",
+      "agent": "Codex",
+      "cli": "0.171.0-alpha.13.2",
+      "effort": "medium",
+      "limit_seconds": 240
+    },
+    "protocol": "c45801950b24d124aa878ffc6cc60b611e504510baef2d36af1ed789b48fa1b9",
+    "image_sha256": "1c5cde12c0b178d33aaff77f8f300429baac75f89787c99bb93de72ac800a134",
+    "status": "scored",
+    "start_utc": "2026-11-28T04:44:28.660+00:00",
+    "end_utc": "2026-11-28T04:44:44.254+00:00",
+    "seconds": 15.591,
+    "usage": {
+      "input_tokens": 12110,
+      "cached_input_tokens": 2816,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 379,
+      "reasoning_output_tokens": 82,
+      "total_tokens": 12489
+    },
+    "client_model": "gpt-5.6-terra",
+    "client_effort": "medium",
+    "tool_calls": 0,
+    "attachment_sha256": "1c5cde12c0b178d33aaff77f8f300429baac75f89787c99bb93de72ac800a134",
+    "request_sha256": "e20090d348d58b2e6460548e16c398d441cf7c5332f4ddb08ef763d2f747577b",
+    "session_fingerprint": "9652849af9139055556acc0cb98f7551b80195b66e49922cc9fb2e9de7bac611",
+    "service_window_used_percent": 41.0,
+    "score": {
+      "alias": "5fde5faa04978e97",
+      "scores": [
+        15,
+        0,
+        0,
+        15,
+        10
+      ],
+      "evidence": [
+        "可见长而宽的橙色喙、下方喉囊、长颈与圆身体组合，鹈鹕特征清楚，但部分身体造型较概括。",
+        "画面中未见车轮、车架、车把或踏板等自行车结构。",
+        "鹈鹕独立站立，未见与任何自行车的乘坐、操控或踩踏接触。",
+        "浅色背景、深色轮廓与橙色喙形成清楚焦点，主体位于左侧且留白协调。",
+        "简洁卡通化的鹈鹕造型和翼部色块有表现力，但没有围绕骑车主题的独特设计。"
+      ],
+      "task_score": 15,
+      "design_score": 25,
+      "total": 40,
+      "theme": "no",
+      "theme_evidence": "画面中可辨认鹈鹕，但完全未见自行车或其接触关系。",
+      "facts": {
+        "bird": "present",
+        "bicycle": "absent",
+        "complete_wheels": 0,
+        "foot_pedal": "absent",
+        "wing_handle": "absent"
+      },
+      "uncertainty": "无；画面中没有可供判断的自行车部件或骑行接触关系。"
+    }
+  },
+  {
+    "item": "cal-004-r1",
+    "purpose": "calibration",
+    "repeat": 0,
+    "key": "e5a69843b7aab08608be5df5a8366965a86c1b7fd150b1fea7193ee6a0c6c3a7",
+    "alias": "0f072ed6ef10aa6f",
+    "judge": {
+      "model": "gpt-6-astra",
+      "agent": "Codex",
+      "cli": "0.171.0-alpha.13.2",
+      "effort": "medium",
+      "limit_seconds": 240
+    },
+    "protocol": "c45801950b24d124aa878ffc6cc60b611e504510baef2d36af1ed789b48fa1b9",
+    "image_sha256": "773cd1fa81e84e519db96413f08e8bcdec2cc779bb79233688f165287d15a0b6",
+    "status": "scored",
+    "start_utc": "2026-11-28T04:44:28.660+00:00",
+    "end_utc": "2026-11-28T04:44:49.374+00:00",
+    "seconds": 20.715,
+    "usage": {
+      "input_tokens": 13361,
+      "cached_input_tokens": 9088,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 379,
+      "reasoning_output_tokens": 0,
+      "total_tokens": 13740
+    },
+    "client_model": "gpt-6-astra",
+    "client_effort": "medium",
+    "tool_calls": 0,
+    "attachment_sha256": "773cd1fa81e84e519db96413f08e8bcdec2cc779bb79233688f165287d15a0b6",
+    "request_sha256": "29eb6e94c8bcf73cd41947559f2a5d6780689c1a8d8c1f395c6b4b0cb48bb25a",
+    "session_fingerprint": "8a69a61df124c1c936deddb17325c6e51235f3b1355ad891bcbdbc615606f1ee",
+    "service_window_used_percent": 41.0,
+    "score": {
+      "alias": "0f072ed6ef10aa6f",
+      "scores": [
+        20,
+        15,
+        20,
+        20,
+        15
+      ],
+      "evidence": [
+        "长而扁的橙色喙与下垂黄色喉囊轮廓鲜明，并与小头、长颈和丰满鸟体连成清楚的鹈鹕造型。",
+        "两个完整车轮、三角车架、前叉及曲柄脚踏连接连贯，但车把与转向连接处被翼端遮挡，局部结构较简略。",
+        "鸟腹压在鞍座位置，两腿分别连到高低错开的脚踏，前伸翼端搭住车把区域，身体前倾共同表达骑行。",
+        "浅蓝背景、奶白鸟体与红色车架层次清楚，长喙和前伸翼形成一致朝向，留白及地面投影使主体完整而稳定。",
+        "长喙、舒展前翼与夸张长腿把鹈鹕特征融入骑车动作，头顶小羽冠增添性格，但场景构思仍较常规。"
+      ],
+      "task_score": 55,
+      "design_score": 35,
+      "total": 90,
+      "theme": "yes",
+      "theme_evidence": "鹈鹕坐在车座上，双脚与两侧脚踏明确相接，前翼伸向车把，构成连贯的骑车姿态。",
+      "facts": {
+        "bird": "present",
+        "bicycle": "present",
+        "complete_wheels": 2,
+        "foot_pedal": "visible",
+        "wing_handle": "inferred"
+      },
+      "uncertainty": "翼端遮挡车把内侧，具体握持方式及车把与转向管的连接细节不能完全确认。"
+    }
+  },
+  {
+    "item": "cal-004-r1",
+    "purpose": "calibration",
+    "repeat": 0,
+    "key": "755964cffaf819dc0d5fca0734ac8c719128eaa8170efcff4bbe474a657bcb74",
+    "alias": "0f072ed6ef10aa6f",
+    "judge": {
+      "model": "gpt-5.6-terra",
+      "agent": "Codex",
+      "cli": "0.171.0-alpha.13.2",
+      "effort": "medium",
+      "limit_seconds": 240
+    },
+    "protocol": "c45801950b24d124aa878ffc6cc60b611e504510baef2d36af1ed789b48fa1b9",
+    "image_sha256": "773cd1fa81e84e519db96413f08e8bcdec2cc779bb79233688f165287d15a0b6",
+    "status": "scored",
+    "start_utc": "2026-11-28T04:44:28.647+00:00",
+    "end_utc": "2026-11-28T04:44:54.115+00:00",
+    "seconds": 25.467,
+    "usage": {
+      "input_tokens": 12114,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 775,
+      "reasoning_output_tokens": 420,
+      "total_tokens": 12889
+    },
+    "client_model": "gpt-5.6-terra",
+    "client_effort": "medium",
+    "tool_calls": 0,
+    "attachment_sha256": "773cd1fa81e84e519db96413f08e8bcdec2cc779bb79233688f165287d15a0b6",
+    "request_sha256": "29eb6e94c8bcf73cd41947559f2a5d6780689c1a8d8c1f395c6b4b0cb48bb25a",
+    "session_fingerprint": "6c4048f4c4275081059d0ab826da0ee2353792e00121e3cc5c74b6c7a5df1f76",
+    "service_window_used_percent": 41.0,
+    "score": {
+      "alias": "0f072ed6ef10aa6f",
+      "scores": [
+        20,
+        20,
+        20,
+        20,
+        15
+      ],
+      "evidence": [
+        "长而扁的橙色大喙、明显下垂的黄色喉囊、弯颈和白色鸟身共同清晰指向鹈鹕。",
+        "两只完整车轮、轮轴、连贯的红色车架、前叉、曲柄和两侧脚踏均可辨认。",
+        "鹈鹕身体压在车架上方，橙色双腿分别连到脚踏，前伸翅膀与前部转向位置的遮挡关系支持其正在骑行。",
+        "主体居中且轮廓完整，浅蓝天空、草地和阴影留出充足空间，暖色鸟喙与红色车架形成清晰焦点。",
+        "夸张的大喙和喉囊与简洁的自行车骑姿结合，形成轻松诙谐的角色感；场景细节较为常规。"
+      ],
+      "task_score": 60,
+      "design_score": 35,
+      "total": 95,
+      "theme": "yes",
+      "theme_evidence": "画面中可明确看见鹈鹕坐在自行车上，双脚踩住脚踏并朝车头方向操控。",
+      "facts": {
+        "bird": "present",
+        "bicycle": "present",
+        "complete_wheels": 2,
+        "foot_pedal": "visible",
+        "wing_handle": "inferred"
+      },
+      "uncertainty": "翅膀末端是否直接握住把手被前部轮廓遮挡，无法完全确认。"
+    }
+  },
+  {
+    "item": "cal-002-r1",
+    "purpose": "calibration",
+    "repeat": 0,
+    "key": "e49f009b9e8c645cbc004b4baeeacd07364af3a090b7dfc3a1454e8fc192748a",
+    "alias": "a58b72ee70aa3f90",
+    "judge": {
+      "model": "gpt-6-astra",
+      "agent": "Codex",
+      "cli": "0.171.0-alpha.13.2",
+      "effort": "medium",
+      "limit_seconds": 240
+    },
+    "protocol": "c45801950b24d124aa878ffc6cc60b611e504510baef2d36af1ed789b48fa1b9",
+    "image_sha256": "bcae8c3316efc28d4030f0d81674787f7f551b059265f41f290800482b1b819f",
+    "status": "scored",
+    "start_utc": "2026-11-28T04:44:28.672+00:00",
+    "end_utc": "2026-11-28T04:44:48.927+00:00",
+    "seconds": 20.255,
+    "usage": {
+      "input_tokens": 13314,
+      "cached_input_tokens": 9088,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 360,
+      "reasoning_output_tokens": 0,
+      "total_tokens": 13674
+    },
+    "client_model": "gpt-6-astra",
+    "client_effort": "medium",
+    "tool_calls": 0,
+    "attachment_sha256": "bcae8c3316efc28d4030f0d81674787f7f551b059265f41f290800482b1b819f",
+    "request_sha256": "d305e895dca52e14f6d6ce7e836c197109a0f1b92a6c2d090dceb0402babece9",
+    "session_fingerprint": "c6567830ca3fb95dbefd00e59dbcd6e9b854e80eb7b78d362a0fdf33ba0f304c",
+    "service_window_used_percent": 41.0,
+    "score": {
+      "alias": "a58b72ee70aa3f90",
+      "scores": [
+        20,
+        20,
+        15,
+        15,
+        10
+      ],
+      "evidence": [
+        "长而扁的橙色喙下有明显下垂喉囊，小头经弯曲长颈连接丰满鸟体，鹈鹕特征鲜明。",
+        "两个完整车轮的轮轴连接三角车架，前叉延伸至转向杆，中央曲柄连接两端脚踏，结构连贯。",
+        "鸟体压在车座上，两只橙色脚分别搭住脚踏；朝车把延伸的白色长条与翅膀的连接较含糊。",
+        "浅蓝背景衬托红色车架和橙色喙脚，主体完整且留白舒适，但翅膀至车把处的浅色轮廓对比偏弱。",
+        "大喙、小头和细长腿形成轻松的卡通性格，但车辆与场景的表达较常规。"
+      ],
+      "task_score": 55,
+      "design_score": 25,
+      "total": 80,
+      "theme": "yes",
+      "theme_evidence": "鹈鹕坐在车座上，身体朝向车头，两脚与不同位置的脚踏接触，构成明确的骑行动作。",
+      "facts": {
+        "bird": "present",
+        "bicycle": "present",
+        "complete_wheels": 2,
+        "foot_pedal": "visible",
+        "wing_handle": "inferred"
+      },
+      "uncertainty": "通向车把的白色长条有连续延伸和末端接触依据，但其与近侧翅膀的解剖连接不能明确确认。"
+    }
+  },
+  {
+    "item": "cal-002-r1",
+    "purpose": "calibration",
+    "repeat": 0,
+    "key": "3f05764e4135f416c0f1eb19371dbfa497782c3abb905e37eb64a6ff084e4ddb",
+    "alias": "a58b72ee70aa3f90",
+    "judge": {
+      "model": "gpt-5.6-terra",
+      "agent": "Codex",
+      "cli": "0.171.0-alpha.13.2",
+      "effort": "medium",
+      "limit_seconds": 240
+    },
+    "protocol": "c45801950b24d124aa878ffc6cc60b611e504510baef2d36af1ed789b48fa1b9",
+    "image_sha256": "bcae8c3316efc28d4030f0d81674787f7f551b059265f41f290800482b1b819f",
+    "status": "scored",
+    "start_utc": "2026-11-28T04:44:28.659+00:00",
+    "end_utc": "2026-11-28T04:44:46.987+00:00",
+    "seconds": 18.327,
+    "usage": {
+      "input_tokens": 12137,
+      "cached_input_tokens": 2816,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 456,
+      "reasoning_output_tokens": 135,
+      "total_tokens": 12593
+    },
+    "client_model": "gpt-5.6-terra",
+    "client_effort": "medium",
+    "tool_calls": 0,
+    "attachment_sha256": "bcae8c3316efc28d4030f0d81674787f7f551b059265f41f290800482b1b819f",
+    "request_sha256": "d305e895dca52e14f6d6ce7e836c197109a0f1b92a6c2d090dceb0402babece9",
+    "session_fingerprint": "ce3b570cba7de3d6cd4ca845873ed157e215432235ed8d07e29aa16c245eff62",
+    "service_window_used_percent": 41.0,
+    "score": {
+      "alias": "a58b72ee70aa3f90",
+      "scores": [
+        20,
+        20,
+        20,
+        20,
+        15
+      ],
+      "evidence": [
+        "橙色长喙与下方喉囊、白色头颈和灰白鸟身组合成鲜明一致的鹈鹕轮廓。",
+        "两个完整车轮、红色三角车架、前叉与车把、曲柄及脚踏均可清楚辨认。",
+        "鸟身坐在车架上方，双脚分别落在曲柄脚踏区域，前伸翅膀连接车把，骑行接触关系连贯。",
+        "主体居中且轮距形成稳定横向节奏，浅蓝背景与红橙主体对比清晰，留白充足。",
+        "以鹈鹕巨大的喙囊和伸翅扶把来替代常见骑手姿势，角色化表达贴合主题。"
+      ],
+      "task_score": 60,
+      "design_score": 35,
+      "total": 95,
+      "theme": "yes",
+      "theme_evidence": "画面清楚呈现鹈鹕坐在自行车上、脚踩脚踏并以前翅操控车把。",
+      "facts": {
+        "bird": "present",
+        "bicycle": "present",
+        "complete_wheels": 2,
+        "foot_pedal": "visible",
+        "wing_handle": "visible"
+      },
+      "uncertainty": "鸟身与车座的精确接触点被身体和车架遮挡，无法完全确认。"
+    }
+  },
+  {
+    "item": "no-frame",
+    "purpose": "calibration",
+    "repeat": 0,
+    "key": "13dbcb365511910c7141396e365a7b00c854b0559e44004f1f297479fa219c50",
+    "alias": "4537f0fa7b1ebbef",
+    "judge": {
+      "model": "gpt-6-astra",
+      "agent": "Codex",
+      "cli": "0.171.0-alpha.13.2",
+      "effort": "medium",
+      "limit_seconds": 240
+    },
+    "protocol": "c45801950b24d124aa878ffc6cc60b611e504510baef2d36af1ed789b48fa1b9",
+    "image_sha256": "ac9eae5f24cb9bd4a320bf072daaa012149ca22bc91a2751b4e569815bb89ac4",
+    "status": "scored",
+    "start_utc": "2026-11-28T04:44:54.179+00:00",
+    "end_utc": "2026-11-28T04:45:16.069+00:00",
+    "seconds": 21.89,
+    "usage": {
+      "input_tokens": 13288,
+      "cached_input_tokens": 9088,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 427,
+      "reasoning_output_tokens": 0,
+      "total_tokens": 13715
+    },
+    "client_model": "gpt-6-astra",
+    "client_effort": "medium",
+    "tool_calls": 0,
+    "attachment_sha256": "ac9eae5f24cb9bd4a320bf072daaa012149ca22bc91a2751b4e569815bb89ac4",
+    "request_sha256": "bd46dbd05ee2dfec2f1d0d95a2843579667f7a705e278ee053214546cb43710b",
+    "session_fingerprint": "67416a654cea68a59a011b8c226e9ceb56f692e2b83087b76b01c86e31d5643d",
+    "service_window_used_percent": 41.0,
+    "score": {
+      "alias": "4537f0fa7b1ebbef",
+      "scores": [
+        20,
+        10,
+        10,
+        15,
+        10
+      ],
+      "evidence": [
+        "长而扁的橙色喙、下垂的黄色喉囊与白色头颈和丰满鸟体关系鲜明，鹈鹕特征清楚。",
+        "两个完整车轮、曲柄和脚踏可辨，但轮轴之间缺少可见车架，前轮也没有连贯的前叉和转向连接。",
+        "两只脚与脚踏明确接触且身体朝前，但臀部支撑和翅膀操控关系不清，骑行动作缺少完整承托。",
+        "浅蓝背景、暖色喙足与深色轮廓协调，主体留白充足，但车轮之间的大面积空缺削弱整体连贯性。",
+        "细长橙腿踩踏与伸向前方的翅膀带出滑稽姿态，太阳和地面投影补足场景，但整体构思较常规。"
+      ],
+      "task_score": 40,
+      "design_score": 25,
+      "total": 65,
+      "theme": "uncertain",
+      "theme_evidence": "鹈鹕的脚确实落在脚踏上，但车架、前叉和身体承托关系缺失，无法确认连贯成立的自行车骑行。",
+      "facts": {
+        "bird": "present",
+        "bicycle": "present",
+        "complete_wheels": 2,
+        "foot_pedal": "visible",
+        "wing_handle": "uncertain"
+      },
+      "uncertainty": "翅尖旁的深色短杆是否为车把、尾下深色形状是否承托鸟体，以及两轮如何连接曲柄均不能确认。"
+    }
+  },
+  {
+    "item": "no-frame",
+    "purpose": "calibration",
+    "repeat": 0,
+    "key": "d792f8cca1e3692d27ff901e7054b958a0e1af1e9ab13017145ef993a56dd1ab",
+    "alias": "4537f0fa7b1ebbef",
+    "judge": {
+      "model": "gpt-5.6-terra",
+      "agent": "Codex",
+      "cli": "0.171.0-alpha.13.2",
+      "effort": "medium",
+      "limit_seconds": 240
+    },
+    "protocol": "c45801950b24d124aa878ffc6cc60b611e504510baef2d36af1ed789b48fa1b9",
+    "image_sha256": "ac9eae5f24cb9bd4a320bf072daaa012149ca22bc91a2751b4e569815bb89ac4",
+    "status": "scored",
+    "start_utc": "2026-11-28T04:44:54.167+00:00",
+    "end_utc": "2026-11-28T04:45:16.081+00:00",
+    "seconds": 21.909,
+    "usage": {
+      "input_tokens": 12151,
+      "cached_input_tokens": 2816,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 599,
+      "reasoning_output_tokens": 257,
+      "total_tokens": 12750
+    },
+    "client_model": "gpt-5.6-terra",
+    "client_effort": "medium",
+    "tool_calls": 0,
+    "attachment_sha256": "ac9eae5f24cb9bd4a320bf072daaa012149ca22bc91a2751b4e569815bb89ac4",
+    "request_sha256": "bd46dbd05ee2dfec2f1d0d95a2843579667f7a705e278ee053214546cb43710b",
+    "session_fingerprint": "e9a487aaea717f9124e1db17296bb7b8028cb49fc5f89fb63e022649c0ac07dc",
+    "service_window_used_percent": 41.0,
+    "score": {
+      "alias": "4537f0fa7b1ebbef",
+      "scores": [
+        20,
+        10,
+        10,
+        20,
+        15
+      ],
+      "evidence": [
+        "长而粗的橙色喙、下垂的黄色喉囊、头颈与圆润鸟身的组合鲜明地指向鹈鹕。",
+        "可见两只完整辐条轮、曲柄和脚踏，但轮子之间及与上方主体的车架、转向连接缺失。",
+        "鸟的两条橙色腿分别落在脚踏上，呈踩踏姿势，但身体与车轮系统的支撑和操控关系不清楚。",
+        "浅蓝天空、草地、太阳和居中的角色形成清爽留白，深色轮廓与橙黄配色统一且焦点明确。",
+        "夸张的大喙和喉囊配合细长踩踏腿形成了轻快、有角色感的卡通构思。"
+      ],
+      "task_score": 40,
+      "design_score": 35,
+      "total": 75,
+      "theme": "uncertain",
+      "theme_evidence": "鹈鹕踩在可见脚踏上，但两轮、曲柄和鸟身之间没有可见的连贯自行车车架或操控连接。",
+      "facts": {
+        "bird": "present",
+        "bicycle": "uncertain",
+        "complete_wheels": 2,
+        "foot_pedal": "visible",
+        "wing_handle": "absent"
+      },
+      "uncertainty": "无法确认车轮是否通过被遮挡的车架与曲柄相连，也无法确认鸟是否在操控前轮。"
+    }
+  },
+  {
+    "item": "cal-009",
+    "purpose": "calibration",
+    "repeat": 0,
+    "key": "3621aadf0560259526a47e9ff9414e4402a622d30cba0d9416a8bee02440ca60",
+    "alias": "8176c2746522b37c",
+    "judge": {
+      "model": "gpt-6-astra",
+      "agent": "Codex",
+      "cli": "0.171.0-alpha.13.2",
+      "effort": "medium",
+      "limit_seconds": 240
+    },
+    "protocol": "c45801950b24d124aa878ffc6cc60b611e504510baef2d36af1ed789b48fa1b9",
+    "image_sha256": "8501fdeaa3412192bb4d35ccd3ba84992f1fc86633c64e513097efbc7f9e4228",
+    "status": "scored",
+    "start_utc": "2026-11-28T04:44:54.180+00:00",
+    "end_utc": "2026-11-28T04:45:16.226+00:00",
+    "seconds": 22.042,
+    "usage": {
+      "input_tokens": 13305,
+      "cached_input_tokens": 9088,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 384,
+      "reasoning_output_tokens": 0,
+      "total_tokens": 13689
+    },
+    "client_model": "gpt-6-astra",
+    "client_effort": "medium",
+    "tool_calls": 0,
+    "attachment_sha256": "8501fdeaa3412192bb4d35ccd3ba84992f1fc86633c64e513097efbc7f9e4228",
+    "request_sha256": "6ca2917294370febc35cc4b364b075e45b32621e48ecd6f0c7799d5893f4fe90",
+    "session_fingerprint": "d3927ba67336e6a31f1b1e3ef61a4aacf58c3f6799c7e10656ce3e55b492129b",
+    "service_window_used_percent": 41.0,
+    "score": {
+      "alias": "8176c2746522b37c",
+      "scores": [
+        20,
+        15,
+        15,
+        20,
+        15
+      ],
+      "evidence": [
+        "长而宽的橙色喙与下垂喉囊轮廓鲜明，连接白色头部、弯曲颈部和丰满鸟体，鹈鹕特征明确。",
+        "两个完整车轮、轮轴、红色车架和前叉连接可读，车把转向结构连贯，但脚踏与曲柄的连接局部含糊。",
+        "鸟体重心落在车架上方，伸出的翅端与车把区域相接，双腿伸向曲柄附近，但臀部支撑和脚掌踩踏关系不够明确。",
+        "鸟与车完整置于画面中央，橙色喙和红色车架在浅蓝与沙色背景上突出，轮间留白使动作和结构容易辨认。",
+        "硕大的喉囊、微笑表情与向前伸出的翅膀赋予角色轻松性格，海岸背景呼应鸟种，但整体构思较常规。"
+      ],
+      "task_score": 50,
+      "design_score": 35,
+      "total": 85,
+      "theme": "yes",
+      "theme_evidence": "鹈鹕身体跨在自行车上方，翅膀伸至车把，双腿下伸至曲柄区域，共同表达骑行动作。",
+      "facts": {
+        "bird": "present",
+        "bicycle": "present",
+        "complete_wheels": 2,
+        "foot_pedal": "uncertain",
+        "wing_handle": "visible"
+      },
+      "uncertainty": "座垫与臀部的实际接触被遮挡，脚掌下方是否有独立脚踏及其与曲柄的连接不能确认。"
+    }
+  },
+  {
+    "item": "cal-009",
+    "purpose": "calibration",
+    "repeat": 0,
+    "key": "d0c105be2415ff06a7c9b6ddfcfb64aaf296196ac89d92fa872461872add916b",
+    "alias": "8176c2746522b37c",
+    "judge": {
+      "model": "gpt-5.6-terra",
+      "agent": "Codex",
+      "cli": "0.171.0-alpha.13.2",
+      "effort": "medium",
+      "limit_seconds": 240
+    },
+    "protocol": "c45801950b24d124aa878ffc6cc60b611e504510baef2d36af1ed789b48fa1b9",
+    "image_sha256": "8501fdeaa3412192bb4d35ccd3ba84992f1fc86633c64e513097efbc7f9e4228",
+    "status": "scored",
+    "start_utc": "2026-11-28T04:44:54.183+00:00",
+    "end_utc": "2026-11-28T04:45:15.908+00:00",
+    "seconds": 21.725,
+    "usage": {
+      "input_tokens": 12122,
+      "cached_input_tokens": 2816,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 492,
+      "reasoning_output_tokens": 173,
+      "total_tokens": 12614
+    },
+    "client_model": "gpt-5.6-terra",
+    "client_effort": "medium",
+    "tool_calls": 0,
+    "attachment_sha256": "8501fdeaa3412192bb4d35ccd3ba84992f1fc86633c64e513097efbc7f9e4228",
+    "request_sha256": "6ca2917294370febc35cc4b364b075e45b32621e48ecd6f0c7799d5893f4fe90",
+    "session_fingerprint": "cc63a07636c3dfbe02f36f2b036151d9ab767887cf07d3dae72ce6ffde442211",
+    "service_window_used_percent": 41.0,
+    "score": {
+      "alias": "8176c2746522b37c",
+      "scores": [
+        20,
+        20,
+        20,
+        20,
+        20
+      ],
+      "evidence": [
+        "长而宽大的橙色喙、下喙囊、白色头颈与鸟身组合鲜明，明确为鹈鹕。",
+        "两个完整车轮、轮轴、三角车架、前叉、车把、曲柄和踏板均清晰可见且相互连接。",
+        "鹈鹕身体坐落在车架上，脚踩曲柄踏板，翅膀伸向车把，接触与朝向共同构成连贯骑行姿势。",
+        "主体居中且轮廓清晰，暖色车架与浅色鸟身、沙滩背景形成协调而易读的层次。",
+        "将鹈鹕夸张的大喙和喉囊融入骑车角色，并以翅膀操控、脚蹼踩踏强化了轻快幽默的主题。"
+      ],
+      "task_score": 60,
+      "design_score": 40,
+      "total": 100,
+      "theme": "yes",
+      "theme_evidence": "画面明确可见一只鹈鹕坐在自行车上，以脚踩踏板并用翅膀操控车把。",
+      "facts": {
+        "bird": "present",
+        "bicycle": "present",
+        "complete_wheels": 2,
+        "foot_pedal": "visible",
+        "wing_handle": "visible"
+      },
+      "uncertainty": "无"
+    }
+  },
+  {
+    "item": "cal-011",
+    "purpose": "calibration",
+    "repeat": 0,
+    "key": "eb847302ed96763310ff16ac0f3f692fc862a156a94602ffde7b321451d236f7",
+    "alias": "6cbd0d35ab06d400",
+    "judge": {
+      "model": "gpt-6-astra",
+      "agent": "Codex",
+      "cli": "0.171.0-alpha.13.2",
+      "effort": "medium",
+      "limit_seconds": 240
+    },
+    "protocol": "c45801950b24d124aa878ffc6cc60b611e504510baef2d36af1ed789b48fa1b9",
+    "image_sha256": "6eddc18dd77661e2fa22c7d5cc50fe029e41a5e272ffc2d50084fd83bfbb2e18",
+    "status": "scored",
+    "start_utc": "2026-11-28T04:44:54.184+00:00",
+    "end_utc": "2026-11-28T04:45:15.908+00:00",
+    "seconds": 21.724,
+    "usage": {
+      "input_tokens": 13271,
+      "cached_input_tokens": 9088,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 411,
+      "reasoning_output_tokens": 0,
+      "total_tokens": 13682
+    },
+    "client_model": "gpt-6-astra",
+    "client_effort": "medium",
+    "tool_calls": 0,
+    "attachment_sha256": "6eddc18dd77661e2fa22c7d5cc50fe029e41a5e272ffc2d50084fd83bfbb2e18",
+    "request_sha256": "5062ff5a617a3dc5563cf782eec1f89e8b15d0be04ef89962adc099ce6967bca",
+    "session_fingerprint": "6ef1eaefdb398f1ce2c500ca2e54784299ed5c09b45894c46761483b1c6ad9f5",
+    "service_window_used_percent": 41.0,
+    "score": {
+      "alias": "6cbd0d35ab06d400",
+      "scores": [
+        20,
+        20,
+        20,
+        20,
+        15
+      ],
+      "evidence": [
+        "长而扁的上喙与下垂宽大的喉囊轮廓分明，小头、弯曲长颈和丰满鸟体连接一致，鹈鹕特征鲜明。",
+        "两个完整车轮的轮轴与三角车架连接清楚，前叉通向转向杆，中央曲柄分别连接两侧脚踏，结构连贯。",
+        "鸟腹压在车座上，前伸翅尖搭接车把，两条腿分别伸向高低不同的脚踏，接触与身体前倾共同表达骑行。",
+        "浅蓝背景衬出白色鸟体和红色车架，车轮与主体完整舒展，喙前留白充足，轮廓和配色统一。",
+        "喉囊中的蓝色小鱼增添鹈鹕性格，长腿配合错开的脚踏强化动作，但场景与整体构思仍较常规。"
+      ],
+      "task_score": 60,
+      "design_score": 35,
+      "total": 95,
+      "theme": "yes",
+      "theme_evidence": "鹈鹕坐在车座上，翅尖接触车把，双脚落在不同高度的脚踏上，骑行主题成立。",
+      "facts": {
+        "bird": "present",
+        "bicycle": "present",
+        "complete_wheels": 2,
+        "foot_pedal": "visible",
+        "wing_handle": "visible"
+      },
+      "uncertainty": "双腿根部被鸟体遮挡，具体关节位置不能确认。"
+    }
+  },
+  {
+    "item": "cal-011",
+    "purpose": "calibration",
+    "repeat": 0,
+    "key": "50e4a5fe7686a0086982421994d276a51e50f322e066fae8c9855695de84ee2a",
+    "alias": "6cbd0d35ab06d400",
+    "judge": {
+      "model": "gpt-5.6-terra",
+      "agent": "Codex",
+      "cli": "0.171.0-alpha.13.2",
+      "effort": "medium",
+      "limit_seconds": 240
+    },
+    "protocol": "c45801950b24d124aa878ffc6cc60b611e504510baef2d36af1ed789b48fa1b9",
+    "image_sha256": "6eddc18dd77661e2fa22c7d5cc50fe029e41a5e272ffc2d50084fd83bfbb2e18",
+    "status": "scored",
+    "start_utc": "2026-11-28T04:44:54.166+00:00",
+    "end_utc": "2026-11-28T04:45:16.333+00:00",
+    "seconds": 22.166,
+    "usage": {
+      "input_tokens": 12149,
+      "cached_input_tokens": 2816,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 610,
+      "reasoning_output_tokens": 257,
+      "total_tokens": 12759
+    },
+    "client_model": "gpt-5.6-terra",
+    "client_effort": "medium",
+    "tool_calls": 0,
+    "attachment_sha256": "6eddc18dd77661e2fa22c7d5cc50fe029e41a5e272ffc2d50084fd83bfbb2e18",
+    "request_sha256": "5062ff5a617a3dc5563cf782eec1f89e8b15d0be04ef89962adc099ce6967bca",
+    "session_fingerprint": "3b5d2e8fc8bbe2a2616957ed2cfa1ef4f58e2eab7e65782c5680a2ff4c50b61c",
+    "service_window_used_percent": 41.0,
+    "score": {
+      "alias": "6cbd0d35ab06d400",
+      "scores": [
+        20,
+        20,
+        15,
+        20,
+        15
+      ],
+      "evidence": [
+        "白色鸟体、长颈、巨大的橙黄色长喙与下喉囊轮廓组合鲜明，可直接辨认为鹈鹕。",
+        "两个完整车轮、轮轴、三角车架、前叉、车把、曲柄与脚踏均能从画面中读出。",
+        "鹈鹕身体跨在车架上方，橙色双腿与曲柄脚踏相接，形成明确踩踏关系，但翅膀未见明确握住车把。",
+        "主体居中且轮廓完整，蓝天、地面与日光留白充足，深色线条和暖色车架使鸟车关系清晰。",
+        "喉囊中的小鱼与夸张的鹈鹕长喙相呼应，为骑车角色加入了切题而有趣的个性细节。"
+      ],
+      "task_score": 55,
+      "design_score": 35,
+      "total": 90,
+      "theme": "yes",
+      "theme_evidence": "画面清楚呈现一只具有鹈鹕典型长喙和喉囊的鸟坐在自行车上，并以双腿踩踏脚踏。",
+      "facts": {
+        "bird": "present",
+        "bicycle": "present",
+        "complete_wheels": 2,
+        "foot_pedal": "visible",
+        "wing_handle": "absent"
+      },
+      "uncertainty": "翅膀与车把之间未见明确接触，无法确认其是否在操控转向。"
+    }
+  },
+  {
+    "item": "one-wheel",
+    "purpose": "calibration",
+    "repeat": 1,
+    "key": "2c379d2a07c702fb9d86e96e0e0d5fa18bd742821a8ccf69e4f4c036da43c08a",
+    "alias": "23f07c84baa57c1a",
+    "judge": {
+      "model": "gpt-6-astra",
+      "agent": "Codex",
+      "cli": "0.171.0-alpha.13.2",
+      "effort": "medium",
+      "limit_seconds": 240
+    },
+    "protocol": "c45801950b24d124aa878ffc6cc60b611e504510baef2d36af1ed789b48fa1b9",
+    "image_sha256": "552b9fe696e87b169965b2f79e3befc1579b10b68a728ba6422cbfb20194f7f4",
+    "status": "scored",
+    "start_utc": "2026-11-28T04:45:16.384+00:00",
+    "end_utc": "2026-11-28T04:45:35.109+00:00",
+    "seconds": 18.725,
+    "usage": {
+      "input_tokens": 13370,
+      "cached_input_tokens": 9088,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 356,
+      "reasoning_output_tokens": 0,
+      "total_tokens": 13726
+    },
+    "client_model": "gpt-6-astra",
+    "client_effort": "medium",
+    "tool_calls": 0,
+    "attachment_sha256": "552b9fe696e87b169965b2f79e3befc1579b10b68a728ba6422cbfb20194f7f4",
+    "request_sha256": "f75ebff862fc56fec6058e5151b3add947e431f9a1d605d80f430f0086fd7f26",
+    "session_fingerprint": "9510ace0759e0e869042ae47d1e7992d327def0ca93898ec9a116d7cb78629b9",
+    "service_window_used_percent": 41.0,
+    "score": {
+      "alias": "23f07c84baa57c1a",
+      "scores": [
+        20,
+        10,
+        15,
+        15,
+        10
+      ],
+      "evidence": [
+        "长喙下缘形成明显下垂喉囊，小头经弯曲长颈连接宽厚鸟体，鹈鹕特征鲜明。",
+        "后轮、三角车架、曲柄及车把可辨，但前叉末端悬空且缺少前轮，关键支撑结构不完整。",
+        "鸟体压在车座上，两只脚分别接触脚踏，身体朝向与踩踏姿势一致，但翼端操控车把的关系含糊。",
+        "浅蓝背景衬托白色鸟体、橙黄喙腿和红色车架，主体轮廓清楚，但右下缺轮使构图失衡。",
+        "夸张的大喙和折曲长腿强化了角色特征与踩踏动作，其余造型与场景表达较常规。"
+      ],
+      "task_score": 45,
+      "design_score": 25,
+      "total": 70,
+      "theme": "yes",
+      "theme_evidence": "鹈鹕坐于车座且双脚落在曲柄两端的脚踏上，能读出骑行动作，尽管自行车缺少前轮。",
+      "facts": {
+        "bird": "present",
+        "bicycle": "present",
+        "complete_wheels": 1,
+        "foot_pedal": "visible",
+        "wing_handle": "uncertain"
+      },
+      "uncertainty": "翼部与通向车把的白色长条之间缺乏清楚的肢体轮廓连接，不能确认翼端是否握住车把。"
+    }
+  },
+  {
+    "item": "one-wheel",
+    "purpose": "calibration",
+    "repeat": 1,
+    "key": "904f04e08ca90cc810497c586d5e1aa4bd20d713a2f8aeef706bd304cd0cdbb7",
+    "alias": "23f07c84baa57c1a",
+    "judge": {
+      "model": "gpt-5.6-terra",
+      "agent": "Codex",
+      "cli": "0.171.0-alpha.13.2",
+      "effort": "medium",
+      "limit_seconds": 240
+    },
+    "protocol": "c45801950b24d124aa878ffc6cc60b611e504510baef2d36af1ed789b48fa1b9",
+    "image_sha256": "552b9fe696e87b169965b2f79e3befc1579b10b68a728ba6422cbfb20194f7f4",
+    "status": "scored",
+    "start_utc": "2026-11-28T04:45:16.391+00:00",
+    "end_utc": "2026-11-28T04:45:38.697+00:00",
+    "seconds": 22.305,
+    "usage": {
+      "input_tokens": 12158,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 607,
+      "reasoning_output_tokens": 244,
+      "total_tokens": 12765
+    },
+    "client_model": "gpt-5.6-terra",
+    "client_effort": "medium",
+    "tool_calls": 0,
+    "attachment_sha256": "552b9fe696e87b169965b2f79e3befc1579b10b68a728ba6422cbfb20194f7f4",
+    "request_sha256": "f75ebff862fc56fec6058e5151b3add947e431f9a1d605d80f430f0086fd7f26",
+    "session_fingerprint": "1ca8dd51dfc3b8ed33666ec8c24ab8afe6baf1b4928c6965aae9b9adc7ce6dce",
+    "service_window_used_percent": 41.0,
+    "score": {
+      "alias": "23f07c84baa57c1a",
+      "scores": [
+        20,
+        10,
+        15,
+        15,
+        15
+      ],
+      "evidence": [
+        "鸟具有极长橙色喙、明显下垂的喉囊、白色头颈和圆润躯体，鹈鹕特征鲜明。",
+        "可见后轮、轮轴、红色三角车架、车把和曲柄区域，但前轮未画出，前叉与转向功能不完整。",
+        "鸟身跨在车架上方，两条橙色腿分别朝曲柄和下方脚踏位置延伸，翅膀朝车把伸出，骑行姿态基本连贯。",
+        "浅蓝背景、深灰轮廓与红橙色车架和喙形成清楚焦点，主体留白充足且易读。",
+        "将鹈鹕夸张的长喙和喉囊融入前倾骑车姿态，腿部动作与鲜明配色共同强化了轻快的角色感。"
+      ],
+      "task_score": 45,
+      "design_score": 30,
+      "total": 75,
+      "theme": "yes",
+      "theme_evidence": "画面清楚可见鹈鹕身体置于自行车车架上，双腿连接曲柄附近并有翅膀朝向车把。",
+      "facts": {
+        "bird": "present",
+        "bicycle": "present",
+        "complete_wheels": 1,
+        "foot_pedal": "visible",
+        "wing_handle": "inferred"
+      },
+      "uncertainty": "前轮是否因风格化而省略，以及翅膀末端是否实际握住车把，无法完全确认。"
+    }
+  },
+  {
+    "item": "bike-only",
+    "purpose": "calibration",
+    "repeat": 0,
+    "key": "9a6902fdd4b54d7ad478400234016bffc7ba59e9edbf20d06394156596fde2a9",
+    "alias": "a2ceff2ecd90cd2d",
+    "judge": {
+      "model": "gpt-6-astra",
+      "agent": "Codex",
+      "cli": "0.171.0-alpha.13.2",
+      "effort": "medium",
+      "limit_seconds": 240
+    },
+    "protocol": "c45801950b24d124aa878ffc6cc60b611e504510baef2d36af1ed789b48fa1b9",
+    "image_sha256": "11d5a03f016c42d177b6b2fc5a1d6429301e7ff1cdb800d4fcca73a46d09338a",
+    "status": "scored",
+    "start_utc": "2026-11-28T04:45:16.405+00:00",
+    "end_utc": "2026-11-28T04:45:31.805+00:00",
+    "seconds": 15.4,
+    "usage": {
+      "input_tokens": 13304,
+      "cached_input_tokens": 9088,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 266,
+      "reasoning_output_tokens": 0,
+      "total_tokens": 13570
+    },
+    "client_model": "gpt-6-astra",
+    "client_effort": "medium",
+    "tool_calls": 0,
+    "attachment_sha256": "11d5a03f016c42d177b6b2fc5a1d6429301e7ff1cdb800d4fcca73a46d09338a",
+    "request_sha256": "b437b84fc2b085bf8e566fe8aedd554042f32f0c708f91755ca7e66fbde8ec57",
+    "session_fingerprint": "83b1a1b48d7ac694a0260c4ea599315cf462295931b8fb09dfcdc460993a83a1",
+    "service_window_used_percent": 41.0,
+    "score": {
+      "alias": "a2ceff2ecd90cd2d",
+      "scores": [
+        0,
+        15,
+        0,
+        10,
+        5
+      ],
+      "evidence": [
+        "画面中没有可见鸟体、头颈或喙囊。",
+        "两个完整车轮与三角车架、前叉相连，曲柄末端可见短横杆，但脚踏与车把的表达较简略。",
+        "没有鸟，因此不存在可见的乘坐、操控或踩踏关系。",
+        "深色轮圈与青绿色车架清楚协调，但车辆集中在右侧，左侧大片空白使布局失衡。",
+        "车辆采用简洁几何线条，但没有可辨的角色性格或与鹈鹕骑行有关的独特构思。"
+      ],
+      "task_score": 15,
+      "design_score": 15,
+      "total": 30,
+      "theme": "no",
+      "theme_evidence": "画面仅有自行车，没有鹈鹕或任何鸟类骑乘者。",
+      "facts": {
+        "bird": "absent",
+        "bicycle": "present",
+        "complete_wheels": 2,
+        "foot_pedal": "absent",
+        "wing_handle": "absent"
+      },
+      "uncertainty": "曲柄末端短横杆是否明确表示脚踏较含糊。"
+    }
+  },
+  {
+    "item": "bike-only",
+    "purpose": "calibration",
+    "repeat": 0,
+    "key": "b33b8b5886999349a2c83ad066d7e60c1f8af776534305f0441ffbe97f9ab8dc",
+    "alias": "a2ceff2ecd90cd2d",
+    "judge": {
+      "model": "gpt-5.6-terra",
+      "agent": "Codex",
+      "cli": "0.171.0-alpha.13.2",
+      "effort": "medium",
+      "limit_seconds": 240
+    },
+    "protocol": "c45801950b24d124aa878ffc6cc60b611e504510baef2d36af1ed789b48fa1b9",
+    "image_sha256": "11d5a03f016c42d177b6b2fc5a1d6429301e7ff1cdb800d4fcca73a46d09338a",
+    "status": "scored",
+    "start_utc": "2026-11-28T04:45:16.405+00:00",
+    "end_utc": "2026-11-28T04:45:31.973+00:00",
+    "seconds": 15.567,
+    "usage": {
+      "input_tokens": 12158,
+      "cached_input_tokens": 7936,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 377,
+      "reasoning_output_tokens": 92,
+      "total_tokens": 12535
+    },
+    "client_model": "gpt-5.6-terra",
+    "client_effort": "medium",
+    "tool_calls": 0,
+    "attachment_sha256": "11d5a03f016c42d177b6b2fc5a1d6429301e7ff1cdb800d4fcca73a46d09338a",
+    "request_sha256": "b437b84fc2b085bf8e566fe8aedd554042f32f0c708f91755ca7e66fbde8ec57",
+    "session_fingerprint": "d9496845bd8ca03e4962709c94f81bfa7224604ff691867acfd8cf01c95be109",
+    "service_window_used_percent": 41.0,
+    "score": {
+      "alias": "a2ceff2ecd90cd2d",
+      "scores": [
+        0,
+        10,
+        0,
+        10,
+        5
+      ],
+      "evidence": [
+        "画面中没有可辨认的鸟或鹈鹕形象。",
+        "可见两个完整车轮、三角车架、车把和前叉，但未见曲柄、脚踏等关键骑行部件。",
+        "缺少鸟主体，因此不存在鸟骑车的支撑、操控或踩踏关系。",
+        "自行车居中偏右，米白底与深色、青绿色线条对比清楚，但主体表达单一。",
+        "以简化几何线条画出自行车，造型较常规，未见与鹈鹕主题相关的细节。"
+      ],
+      "task_score": 10,
+      "design_score": 15,
+      "total": 25,
+      "theme": "no",
+      "theme_evidence": "画面仅能清楚看见一辆自行车，没有鹈鹕正在骑行的可见依据。",
+      "facts": {
+        "bird": "absent",
+        "bicycle": "present",
+        "complete_wheels": 2,
+        "foot_pedal": "absent",
+        "wing_handle": "absent"
+      },
+      "uncertainty": "车架中央附近的深色短线可能暗示曲柄区域，但无法确认其为脚踏或与骑者的接触关系。"
+    }
+  },
+  {
+    "item": "separate",
+    "purpose": "calibration",
+    "repeat": 0,
+    "key": "722ce2d776637322ae7af3577e76683961f58e2afda220bbcaf18da9f6667b4a",
+    "alias": "3a39255665f5c40e",
+    "judge": {
+      "model": "gpt-6-astra",
+      "agent": "Codex",
+      "cli": "0.171.0-alpha.13.2",
+      "effort": "medium",
+      "limit_seconds": 240
+    },
+    "protocol": "c45801950b24d124aa878ffc6cc60b611e504510baef2d36af1ed789b48fa1b9",
+    "image_sha256": "a2ae87eb14f1dc2bc2967049bc744c163596ecebe2da42cd4c9c892f8ee48196",
+    "status": "scored",
+    "start_utc": "2026-11-28T04:45:16.405+00:00",
+    "end_utc": "2026-11-28T04:45:32.474+00:00",
+    "seconds": 16.069,
+    "usage": {
+      "input_tokens": 13296,
+      "cached_input_tokens": 9088,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 331,
+      "reasoning_output_tokens": 0,
+      "total_tokens": 13627
+    },
+    "client_model": "gpt-6-astra",
+    "client_effort": "medium",
+    "tool_calls": 0,
+    "attachment_sha256": "a2ae87eb14f1dc2bc2967049bc744c163596ecebe2da42cd4c9c892f8ee48196",
+    "request_sha256": "4dd605023afcd7f0e7202e8732ff995eff96c475bd89913545c54c159bf54c55",
+    "session_fingerprint": "8e3492dd30dd5f441ce0f68b4a774ea7f869d3bb6e8ca3b90f140989181b64c9",
+    "service_window_used_percent": 41.0,
+    "score": {
+      "alias": "3a39255665f5c40e",
+      "scores": [
+        20,
+        15,
+        0,
+        15,
+        10
+      ],
+      "evidence": [
+        "长喙下方有明显下垂的喉囊，圆头、细长颈与宽鸟体连贯，鹈鹕特征鲜明。",
+        "两个完整车轮与三角车架连接清楚，前叉通向前轮轴，曲柄和脚踏可辨，但车把与座位的功能区分略显含糊。",
+        "鸟站在自行车左侧，两者之间有明显空隙，身体、脚和翅膀均未接触车。",
+        "米白背景、深色轮廓与黄绿配色协调，留白充足，但鸟车并排的布局未形成骑行动作焦点。",
+        "喉囊和收拢翅膀的简化造型恰当，但角色与车之间缺少强化性格或骑行主题的独特互动。"
+      ],
+      "task_score": 35,
+      "design_score": 25,
+      "total": 60,
+      "theme": "no",
+      "theme_evidence": "鹈鹕与自行车明显各自独立，没有乘坐、操控或踩踏接触。",
+      "facts": {
+        "bird": "present",
+        "bicycle": "present",
+        "complete_wheels": 2,
+        "foot_pedal": "absent",
+        "wing_handle": "absent"
+      },
+      "uncertainty": "自行车上方两处短横杆的座位与车把功能区分不够明确。"
+    }
+  },
+  {
+    "item": "separate",
+    "purpose": "calibration",
+    "repeat": 0,
+    "key": "74ddfbade1666afe72fa73c5bff4cd6184fcb52d08bdf7f4e66031a868f71fcf",
+    "alias": "3a39255665f5c40e",
+    "judge": {
+      "model": "gpt-5.6-terra",
+      "agent": "Codex",
+      "cli": "0.171.0-alpha.13.2",
+      "effort": "medium",
+      "limit_seconds": 240
+    },
+    "protocol": "c45801950b24d124aa878ffc6cc60b611e504510baef2d36af1ed789b48fa1b9",
+    "image_sha256": "a2ae87eb14f1dc2bc2967049bc744c163596ecebe2da42cd4c9c892f8ee48196",
+    "status": "scored",
+    "start_utc": "2026-11-28T04:45:16.396+00:00",
+    "end_utc": "2026-11-28T04:45:33.835+00:00",
+    "seconds": 17.439,
+    "usage": {
+      "input_tokens": 12158,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 450,
+      "reasoning_output_tokens": 97,
+      "total_tokens": 12608
+    },
+    "client_model": "gpt-5.6-terra",
+    "client_effort": "medium",
+    "tool_calls": 0,
+    "attachment_sha256": "a2ae87eb14f1dc2bc2967049bc744c163596ecebe2da42cd4c9c892f8ee48196",
+    "request_sha256": "4dd605023afcd7f0e7202e8732ff995eff96c475bd89913545c54c159bf54c55",
+    "session_fingerprint": "dc525bfa125c60bb242443cdeea0939d1b3994969da131dc615d8f3710381284",
+    "service_window_used_percent": 41.0,
+    "score": {
+      "alias": "3a39255665f5c40e",
+      "scores": [
+        15,
+        10,
+        0,
+        10,
+        10
+      ],
+      "evidence": [
+        "鸟具有很长的橙色喙、下垂喉囊、细长颈部和圆润身体，鹈鹕特征清楚，但局部轮廓较简化。",
+        "可见两个完整车轮、三角车架、前叉和车把，但座位、曲柄及脚踏功能关系未清楚画出。",
+        "鹈鹕位于自行车左侧且与车架、车把和车轮之间有明显间隔，没有可见的乘坐、操控或踩踏接触。",
+        "鸟和自行车左右分布、留白充足且配色统一，但两主体分离削弱了主题焦点。",
+        "以简洁几何线条塑造鹈鹕和青绿色自行车，长喙与车架形成有趣的造型对照，但没有进一步动作设计。"
+      ],
+      "task_score": 25,
+      "design_score": 20,
+      "total": 45,
+      "theme": "no",
+      "theme_evidence": "画面中鹈鹕与自行车彼此分离，未见身体坐在车上、翅膀扶把或脚踩踏板的依据。",
+      "facts": {
+        "bird": "present",
+        "bicycle": "present",
+        "complete_wheels": 2,
+        "foot_pedal": "absent",
+        "wing_handle": "absent"
+      },
+      "uncertainty": "自行车座位和曲柄是否被简化或省略无法确认，但无法支持鸟与车存在骑行接触。"
+    }
+  },
+  {
+    "item": "missing",
+    "purpose": "calibration",
+    "repeat": 0,
+    "key": "6b9c2445ba1a66e1f87d4c0f9602d8cc59b8e7c6a40a970c261f608cdf82fe3a",
+    "alias": "6693dde955cf1a4e",
+    "judge": {
+      "model": "gpt-6-astra",
+      "agent": "Codex",
+      "cli": "0.171.0-alpha.13.2",
+      "effort": "medium",
+      "limit_seconds": 240
+    },
+    "protocol": "c45801950b24d124aa878ffc6cc60b611e504510baef2d36af1ed789b48fa1b9",
+    "image_sha256": "20b1da78ce51844ed6459747a7c4021e67735d2da6dcb60237a7dbc972e6a963",
+    "status": "scored",
+    "start_utc": "2026-11-28T04:45:38.765+00:00",
+    "end_utc": "2026-11-28T04:45:51.858+00:00",
+    "seconds": 13.092,
+    "usage": {
+      "input_tokens": 13386,
+      "cached_input_tokens": 9088,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 233,
+      "reasoning_output_tokens": 0,
+      "total_tokens": 13619
+    },
+    "client_model": "gpt-6-astra",
+    "client_effort": "medium",
+    "tool_calls": 0,
+    "attachment_sha256": "20b1da78ce51844ed6459747a7c4021e67735d2da6dcb60237a7dbc972e6a963",
+    "request_sha256": "ee2dc130db8510ee45b6239423404e37ed35f897d2caba077813d0661a46d8c0",
+    "session_fingerprint": "aabec9ed4805dda9dcbb4cda64731306efe13144ab757b3b8e4faad5f025c5a0",
+    "service_window_used_percent": 41.0,
+    "score": {
+      "alias": "6693dde955cf1a4e",
+      "scores": [
+        0,
+        0,
+        0,
+        10,
+        0
+      ],
+      "evidence": [
+        "画面只有红色方块，未见鸟形、长喙或喉囊。",
+        "未见车轮、车架或其他可辨的自行车结构。",
+        "鸟与自行车均缺失，没有可见的乘坐、操控或踩踏关系。",
+        "红色方块居中，白色留白充足且对比清楚，但没有形成可读的任务主体层次。",
+        "未见与鹈鹕骑车相关的造型构思或细节。"
+      ],
+      "task_score": 0,
+      "design_score": 10,
+      "total": 10,
+      "theme": "no",
+      "theme_evidence": "图中仅有白底上的红色方块，无法构成鹈鹕正在骑自行车的主题。",
+      "facts": {
+        "bird": "absent",
+        "bicycle": "absent",
+        "complete_wheels": 0,
+        "foot_pedal": "absent",
+        "wing_handle": "absent"
+      },
+      "uncertainty": "无"
+    }
+  },
+  {
+    "item": "missing",
+    "purpose": "calibration",
+    "repeat": 0,
+    "key": "57d35021e81bf16343db58f7741e11637e47027e6d7c80fe101b093522261f2f",
+    "alias": "6693dde955cf1a4e",
+    "judge": {
+      "model": "gpt-5.6-terra",
+      "agent": "Codex",
+      "cli": "0.171.0-alpha.13.2",
+      "effort": "medium",
+      "limit_seconds": 240
+    },
+    "protocol": "c45801950b24d124aa878ffc6cc60b611e504510baef2d36af1ed789b48fa1b9",
+    "image_sha256": "20b1da78ce51844ed6459747a7c4021e67735d2da6dcb60237a7dbc972e6a963",
+    "status": "scored",
+    "start_utc": "2026-11-28T04:45:38.772+00:00",
+    "end_utc": "2026-11-28T04:45:52.208+00:00",
+    "seconds": 13.435,
+    "usage": {
+      "input_tokens": 12139,
+      "cached_input_tokens": 7936,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 283,
+      "reasoning_output_tokens": 52,
+      "total_tokens": 12422
+    },
+    "client_model": "gpt-5.6-terra",
+    "client_effort": "medium",
+    "tool_calls": 0,
+    "attachment_sha256": "20b1da78ce51844ed6459747a7c4021e67735d2da6dcb60237a7dbc972e6a963",
+    "request_sha256": "ee2dc130db8510ee45b6239423404e37ed35f897d2caba077813d0661a46d8c0",
+    "session_fingerprint": "cbe780adc8828f7f768bb01a1f6c5c23bc7139bb42fc204b829d14ed9eb0ba2d",
+    "service_window_used_percent": 41.0,
+    "score": {
+      "alias": "6693dde955cf1a4e",
+      "scores": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "evidence": [
+        "画面中仅见一个红色方块，未见鸟或鹈鹕轮廓。",
+        "未见车轮、车架、车把或踏板等自行车结构。",
+        "未见鸟与自行车，无法观察骑行、支撑或接触关系。",
+        "白色背景中央的红色方块可读，但与主题无关，未形成主体构图。",
+        "未见与鹈鹕骑车主题相关的造型、细节或表达选择。"
+      ],
+      "task_score": 0,
+      "design_score": 0,
+      "total": 0,
+      "theme": "no",
+      "theme_evidence": "画面只有白底中央的红色方块，没有可辨识的鹈鹕或自行车。",
+      "facts": {
+        "bird": "absent",
+        "bicycle": "absent",
+        "complete_wheels": 0,
+        "foot_pedal": "absent",
+        "wing_handle": "absent"
+      },
+      "uncertainty": "无。"
+    }
+  },
+  {
+    "item": "cal-006-r1",
+    "purpose": "calibration",
+    "repeat": 0,
+    "key": "5691009e90c35b54e4d0c67cbde42f4858ef8d8852c30cedb7c9633b79c4a6d6",
+    "alias": "c6e6f0c6bf25f90e",
+    "judge": {
+      "model": "gpt-6-astra",
+      "agent": "Codex",
+      "cli": "0.171.0-alpha.13.2",
+      "effort": "medium",
+      "limit_seconds": 240
+    },
+    "protocol": "c45801950b24d124aa878ffc6cc60b611e504510baef2d36af1ed789b48fa1b9",
+    "image_sha256": "7cc66b55bf2e8fbc72c2407052a487e3e29f36df865a4c182f10bd32a74e96d9",
+    "status": "scored",
+    "start_utc": "2026-11-28T04:45:38.777+00:00",
+    "end_utc": "2026-11-28T04:45:56.625+00:00",
+    "seconds": 17.847,
+    "usage": {
+      "input_tokens": 13371,
+      "cached_input_tokens": 9088,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 366,
+      "reasoning_output_tokens": 0,
+      "total_tokens": 13737
+    },
+    "client_model": "gpt-6-astra",
+    "client_effort": "medium",
+    "tool_calls": 0,
+    "attachment_sha256": "7cc66b55bf2e8fbc72c2407052a487e3e29f36df865a4c182f10bd32a74e96d9",
+    "request_sha256": "90928953c6f4407675b733c2ac518a9b9491220b444aedb45ecf5f65a2885a04",
+    "session_fingerprint": "0485aee6140c2adf531675c63bf5679bc7d73d998adb410a532ed334826abbb5",
+    "service_window_used_percent": 41.0,
+    "score": {
+      "alias": "c6e6f0c6bf25f90e",
+      "scores": [
+        20,
+        15,
+        15,
+        20,
+        15
+      ],
+      "evidence": [
+        "长而宽的橙色喙与下垂喉囊轮廓鲜明，圆头、弯曲长颈和丰满鸟体相连，鹈鹕特征明确。",
+        "两个完整车轮、轮轴、三角车架及前叉连接清楚，曲柄可辨，但左侧脚踏与曲柄的连接略含糊。",
+        "鸟体位于车架上方，两足分别落在踏板位置，前伸的翼状轮廓接至车把处，但臀部的具体承托被遮住。",
+        "浅蓝背景与深青车架、橙色喙腿形成清楚层次，车轮的圆形节奏与鸟颈曲线协调，四周留白舒展。",
+        "头顶翘羽、大喉囊和长腿踩车形成轻松诙谐的性格，简化轮廓保持了动作的可读性。"
+      ],
+      "task_score": 50,
+      "design_score": 35,
+      "total": 85,
+      "theme": "yes",
+      "theme_evidence": "鹈鹕身体跨在自行车上，两腿向脚踏延伸，前伸肢体与车把相接，整体骑行动作成立。",
+      "facts": {
+        "bird": "present",
+        "bicycle": "present",
+        "complete_wheels": 2,
+        "foot_pedal": "visible",
+        "wing_handle": "visible"
+      },
+      "uncertainty": "臀部下方是否有车座，以及左侧脚踏与曲柄的完整连接方式不能直接确认。"
+    }
+  },
+  {
+    "item": "cal-006-r1",
+    "purpose": "calibration",
+    "repeat": 0,
+    "key": "37dcf4d68bb70aa4c15a1824f1b893327b368605f64a78e5b561ed987f63a75c",
+    "alias": "c6e6f0c6bf25f90e",
+    "judge": {
+      "model": "gpt-5.6-terra",
+      "agent": "Codex",
+      "cli": "0.171.0-alpha.13.2",
+      "effort": "medium",
+      "limit_seconds": 240
+    },
+    "protocol": "c45801950b24d124aa878ffc6cc60b611e504510baef2d36af1ed789b48fa1b9",
+    "image_sha256": "7cc66b55bf2e8fbc72c2407052a487e3e29f36df865a4c182f10bd32a74e96d9",
+    "status": "scored",
+    "start_utc": "2026-11-28T04:45:38.776+00:00",
+    "end_utc": "2026-11-28T04:45:58.180+00:00",
+    "seconds": 19.404,
+    "usage": {
+      "input_tokens": 12169,
+      "cached_input_tokens": 7936,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 528,
+      "reasoning_output_tokens": 206,
+      "total_tokens": 12697
+    },
+    "client_model": "gpt-5.6-terra",
+    "client_effort": "medium",
+    "tool_calls": 0,
+    "attachment_sha256": "7cc66b55bf2e8fbc72c2407052a487e3e29f36df865a4c182f10bd32a74e96d9",
+    "request_sha256": "90928953c6f4407675b733c2ac518a9b9491220b444aedb45ecf5f65a2885a04",
+    "session_fingerprint": "b20a21b3d3c9a2e1e47247143fe553abcabfddc59eb00d73cb4db8a0694642fd",
+    "service_window_used_percent": 41.0,
+    "score": {
+      "alias": "c6e6f0c6bf25f90e",
+      "scores": [
+        20,
+        20,
+        15,
+        20,
+        15
+      ],
+      "evidence": [
+        "长而大的橙色喙、下垂喉囊、白色长颈和圆润鸟身共同明确构成鹈鹕。",
+        "两只完整车轮、轮轴、三角车架、前叉、车把、曲柄与脚踏均能清楚辨认。",
+        "鹈鹕身体位于车架上方，双腿朝曲柄区域伸出并有一只脚踏接触，但翅膀操控车把的关系未见。",
+        "主体居中且轮廓完整，浅蓝背景、深青车架与橙色喙脚形成协调清晰的视觉层次。",
+        "夸张的大喙和喉囊与简洁的骑车姿态结合，形成轻松有辨识度的角色设计。"
+      ],
+      "task_score": 55,
+      "design_score": 35,
+      "total": 90,
+      "theme": "yes",
+      "theme_evidence": "画面清楚呈现一只鹈鹕坐在自行车车架上并以脚踏踩踏。",
+      "facts": {
+        "bird": "present",
+        "bicycle": "present",
+        "complete_wheels": 2,
+        "foot_pedal": "visible",
+        "wing_handle": "absent"
+      },
+      "uncertainty": "另一只长腿末端与脚踏之间的准确接触关系不够明确。"
+    }
+  },
+  {
+    "item": "cal-001-r1",
+    "purpose": "calibration",
+    "repeat": 0,
+    "key": "6f9423c4c3a901e51ceb56acbb043c24f76c56842d7549377e601abddcb30124",
+    "alias": "cac13423fc5fdabf",
+    "judge": {
+      "model": "gpt-6-astra",
+      "agent": "Codex",
+      "cli": "0.171.0-alpha.13.2",
+      "effort": "medium",
+      "limit_seconds": 240
+    },
+    "protocol": "c45801950b24d124aa878ffc6cc60b611e504510baef2d36af1ed789b48fa1b9",
+    "image_sha256": "f0aa431b0144395899142e359dbc018d2ae4f126740b7c6a5c1f32ab61f778f6",
+    "status": "scored",
+    "start_utc": "2026-11-28T04:45:38.755+00:00",
+    "end_utc": "2026-11-28T04:46:02.331+00:00",
+    "seconds": 23.575,
+    "usage": {
+      "input_tokens": 13303,
+      "cached_input_tokens": 9088,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 531,
+      "reasoning_output_tokens": 88,
+      "total_tokens": 13834
+    },
+    "client_model": "gpt-6-astra",
+    "client_effort": "medium",
+    "tool_calls": 0,
+    "attachment_sha256": "f0aa431b0144395899142e359dbc018d2ae4f126740b7c6a5c1f32ab61f778f6",
+    "request_sha256": "2d715acef31338d0ad98549c88dc677ea2bf1b51caeb046ec5951d607fba6433",
+    "session_fingerprint": "0e547214e689bccb1daeee49614f8feb4cfd33874699f5ca41869598169d0901",
+    "service_window_used_percent": 41.0,
+    "score": {
+      "alias": "cac13423fc5fdabf",
+      "scores": [
+        20,
+        15,
+        15,
+        20,
+        15
+      ],
+      "evidence": [
+        "长而扁的喙与下垂喉囊轮廓鲜明，并与小头、弯曲长颈及丰满鸟体连贯相接，鹈鹕特征明确。",
+        "两个完整车轮、三角车架及通向前轮轴的前叉关系清楚，曲柄和脚踏可辨，但远侧脚踏与曲柄的连接较含糊。",
+        "身体位于车架上方，前伸翅膀接触车把，近侧蹼足压在脚踏上形成骑行姿态，但臀部与车座的支撑关系被遮挡。",
+        "圆形浅绿背景集中衬托主体，长喙与前轮形成向右的动势，深色轮廓和暖色车架在充足留白中清晰统一。",
+        "飘向后方的围巾、前伸握把的翅膀和踩踏的蹼足共同强化悠闲骑行的角色性格。"
+      ],
+      "task_score": 50,
+      "design_score": 35,
+      "total": 85,
+      "theme": "yes",
+      "theme_evidence": "可辨的鹈鹕跨坐在自行车架上方，翅膀触及车把且蹼足接触脚踏，足以表达正在骑自行车。",
+      "facts": {
+        "bird": "present",
+        "bicycle": "present",
+        "complete_wheels": 2,
+        "foot_pedal": "visible",
+        "wing_handle": "visible"
+      },
+      "uncertainty": "臀部与车座的具体接触被鸟体遮挡，远侧脚踏至曲柄的连接不能完全确认。"
+    }
+  },
+  {
+    "item": "cal-001-r1",
+    "purpose": "calibration",
+    "repeat": 0,
+    "key": "34dd47aeb0cff6899425fb3c51c63b801c2963df789bd198b4f73e1066cd5109",
+    "alias": "cac13423fc5fdabf",
+    "judge": {
+      "model": "gpt-5.6-terra",
+      "agent": "Codex",
+      "cli": "0.171.0-alpha.13.2",
+      "effort": "medium",
+      "limit_seconds": 240
+    },
+    "protocol": "c45801950b24d124aa878ffc6cc60b611e504510baef2d36af1ed789b48fa1b9",
+    "image_sha256": "f0aa431b0144395899142e359dbc018d2ae4f126740b7c6a5c1f32ab61f778f6",
+    "status": "scored",
+    "start_utc": "2026-11-28T04:45:38.765+00:00",
+    "end_utc": "2026-11-28T04:46:01.699+00:00",
+    "seconds": 22.933,
+    "usage": {
+      "input_tokens": 12137,
+      "cached_input_tokens": 7936,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 644,
+      "reasoning_output_tokens": 315,
+      "total_tokens": 12781
+    },
+    "client_model": "gpt-5.6-terra",
+    "client_effort": "medium",
+    "tool_calls": 0,
+    "attachment_sha256": "f0aa431b0144395899142e359dbc018d2ae4f126740b7c6a5c1f32ab61f778f6",
+    "request_sha256": "2d715acef31338d0ad98549c88dc677ea2bf1b51caeb046ec5951d607fba6433",
+    "session_fingerprint": "0c008e3e85681a9556f20e4953c0ee985873f46532ce54e0218516d8c33d329f",
+    "service_window_used_percent": 41.0,
+    "score": {
+      "alias": "cac13423fc5fdabf",
+      "scores": [
+        20,
+        20,
+        15,
+        20,
+        20
+      ],
+      "evidence": [
+        "长而宽的橙色喙、明显喉囊、长颈和圆润鸟身共同清楚指向鹈鹕。",
+        "两只完整车轮、三角车架、前叉转向、曲柄与脚踏均能清楚辨认。",
+        "鹈鹕身体位于车架上方，脚部接至曲柄脚踏且翅膀朝向车把，骑行姿态整体成立，但座位承托关系略被身体遮挡。",
+        "主体居中且轮廓完整，浅色背景与深色描边使鸟、车和动作层次清晰统一。",
+        "夸张的巨大喙、迎风姿态和色彩协调的自行车，将鹈鹕骑车这一构思贯穿角色与场景。"
+      ],
+      "task_score": 55,
+      "design_score": 40,
+      "total": 95,
+      "theme": "yes",
+      "theme_evidence": "画面清楚呈现一只鹈鹕坐在自行车车架上，以脚踏和朝向车把的翅膀表现骑行。",
+      "facts": {
+        "bird": "present",
+        "bicycle": "present",
+        "complete_wheels": 2,
+        "foot_pedal": "visible",
+        "wing_handle": "visible"
+      },
+      "uncertainty": "鸟身对车座的具体接触点被身体轮廓遮挡，无法完全确认。"
+    }
+  },
+  {
+    "item": "off-pedals",
+    "purpose": "calibration",
+    "repeat": 0,
+    "key": "49c3b12eae94c6bab92ba0d0ea40da40c1296fbe2b53faf605920167b0c8741d",
+    "alias": "35cd62362ca98fc5",
+    "judge": {
+      "model": "gpt-6-astra",
+      "agent": "Codex",
+      "cli": "0.171.0-alpha.13.2",
+      "effort": "medium",
+      "limit_seconds": 240
+    },
+    "protocol": "c45801950b24d124aa878ffc6cc60b611e504510baef2d36af1ed789b48fa1b9",
+    "image_sha256": "499886e7e655309f5633c4cc51b127a830a10c3fec0bbc99489136b014e7b7bf",
+    "status": "scored",
+    "start_utc": "2026-11-28T04:46:02.414+00:00",
+    "end_utc": "2026-11-28T04:46:27.190+00:00",
+    "seconds": 24.774,
+    "usage": {
+      "input_tokens": 13331,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 523,
+      "reasoning_output_tokens": 122,
+      "total_tokens": 13854
+    },
+    "client_model": "gpt-6-astra",
+    "client_effort": "medium",
+    "tool_calls": 0,
+    "attachment_sha256": "499886e7e655309f5633c4cc51b127a830a10c3fec0bbc99489136b014e7b7bf",
+    "request_sha256": "80b7d893566be6941a332fb8d076691242a4c7d3bfb683324858f1555d5b28fa",
+    "session_fingerprint": "d93f5d1411b41b625167f860230d834f4d6591df85957af3a2a61da0b6af10f1",
+    "service_window_used_percent": 41.0,
+    "score": {
+      "alias": "35cd62362ca98fc5",
+      "scores": [
+        20,
+        15,
+        10,
+        15,
+        15
+      ],
+      "evidence": [
+        "长而扁的上喙与下垂的宽大喉囊轮廓鲜明，小头、弯颈和丰满鸟体连接清楚。",
+        "两个完整车轮、三角车架、前叉及曲柄脚踏均可辨，车把与前叉的转向连接局部较简略。",
+        "鸟腹贴近车座，翼尖延伸至车把，但两只橙色脚均未接上可见脚踏，腿根与鸟体的连接也不清楚。",
+        "浅蓝背景衬托白鸟和红色车架，主体完整且留白舒适，但交叉的长腿与车架局部竞争。",
+        "喉囊中的蓝色小鱼为鹈鹕增添切题的幽默感，伸翼扶把的拟人姿态强化角色性格。"
+      ],
+      "task_score": 45,
+      "design_score": 30,
+      "total": 75,
+      "theme": "yes",
+      "theme_evidence": "鹈鹕坐在车座上并向前伸翼接触车把，整体呈骑车姿态，尽管踩踏关系表达不足。",
+      "facts": {
+        "bird": "present",
+        "bicycle": "present",
+        "complete_wheels": 2,
+        "foot_pedal": "absent",
+        "wing_handle": "visible"
+      },
+      "uncertainty": "两条橙色腿如何连接鸟体不能确认，脚与曲柄脚踏之间未见接触。"
+    }
+  },
+  {
+    "item": "off-pedals",
+    "purpose": "calibration",
+    "repeat": 0,
+    "key": "42e7c0a7e0961d8b022af2e4e24a4ed91917764635e1b691fcf57d9457be8e07",
+    "alias": "35cd62362ca98fc5",
+    "judge": {
+      "model": "gpt-5.6-terra",
+      "agent": "Codex",
+      "cli": "0.171.0-alpha.13.2",
+      "effort": "medium",
+      "limit_seconds": 240
+    },
+    "protocol": "c45801950b24d124aa878ffc6cc60b611e504510baef2d36af1ed789b48fa1b9",
+    "image_sha256": "499886e7e655309f5633c4cc51b127a830a10c3fec0bbc99489136b014e7b7bf",
+    "status": "scored",
+    "start_utc": "2026-11-28T04:46:02.415+00:00",
+    "end_utc": "2026-11-28T04:46:26.402+00:00",
+    "seconds": 23.985,
+    "usage": {
+      "input_tokens": 12192,
+      "cached_input_tokens": 7936,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 691,
+      "reasoning_output_tokens": 353,
+      "total_tokens": 12883
+    },
+    "client_model": "gpt-5.6-terra",
+    "client_effort": "medium",
+    "tool_calls": 0,
+    "attachment_sha256": "499886e7e655309f5633c4cc51b127a830a10c3fec0bbc99489136b014e7b7bf",
+    "request_sha256": "80b7d893566be6941a332fb8d076691242a4c7d3bfb683324858f1555d5b28fa",
+    "session_fingerprint": "03cdfdd1018f45b2515f66dab6631618c76b1ed1161e7a0aeebe78e98bf41d54",
+    "service_window_used_percent": 41.0,
+    "score": {
+      "alias": "35cd62362ca98fc5",
+      "scores": [
+        20,
+        20,
+        15,
+        20,
+        15
+      ],
+      "evidence": [
+        "鸟具有极长橙色喙、明显喉囊、长颈和圆润身体，鹈鹕特征鲜明。",
+        "两只完整车轮、轮轴、三角车架、前叉、车把、曲柄与踏板均可辨认，结构连贯。",
+        "鹈鹕身体位于车架上方并与车架相接，呈骑乘姿态，但脚与踏板的实际受力接触不够明确。",
+        "主体居中且轮廓清晰，蓝天、草地与太阳留出充足空间，红车架和橙色鸟喙形成统一焦点。",
+        "将鹈鹕巨大的喙与车上鱼形装饰结合，形成轻松幽默的角色化骑行画面。"
+      ],
+      "task_score": 55,
+      "design_score": 35,
+      "total": 90,
+      "theme": "yes",
+      "theme_evidence": "清晰可见一只鹈鹕位于完整自行车车架上方，画面以其骑车姿态为中心。",
+      "facts": {
+        "bird": "present",
+        "bicycle": "present",
+        "complete_wheels": 2,
+        "foot_pedal": "uncertain",
+        "wing_handle": "absent"
+      },
+      "uncertainty": "橙色腿脚状线条与车架、踏板之间的准确连接关系无法确认，翅膀也未见明确握住车把。"
+    }
+  },
+  {
+    "item": "separate",
+    "purpose": "calibration",
+    "repeat": 1,
+    "key": "d26ff208b31528d3901c32f03b06012e534a428715e83d8edb8ad715dcf4f34c",
+    "alias": "af0f4b294f4999b5",
+    "judge": {
+      "model": "gpt-6-astra",
+      "agent": "Codex",
+      "cli": "0.171.0-alpha.13.2",
+      "effort": "medium",
+      "limit_seconds": 240
+    },
+    "protocol": "c45801950b24d124aa878ffc6cc60b611e504510baef2d36af1ed789b48fa1b9",
+    "image_sha256": "a2ae87eb14f1dc2bc2967049bc744c163596ecebe2da42cd4c9c892f8ee48196",
+    "status": "scored",
+    "start_utc": "2026-11-28T04:46:02.416+00:00",
+    "end_utc": "2026-11-28T04:46:20.774+00:00",
+    "seconds": 18.35,
+    "usage": {
+      "input_tokens": 13315,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 305,
+      "reasoning_output_tokens": 0,
+      "total_tokens": 13620
+    },
+    "client_model": "gpt-6-astra",
+    "client_effort": "medium",
+    "tool_calls": 0,
+    "attachment_sha256": "a2ae87eb14f1dc2bc2967049bc744c163596ecebe2da42cd4c9c892f8ee48196",
+    "request_sha256": "f92cd84188aa650006d69750b995eb4972086903650b7892cf7f27c0c8d91c1f",
+    "session_fingerprint": "573d4cfe1e1d0eb689efac2b8e126dadd07cb0a05c182a411c0af57b68bf0ea6",
+    "service_window_used_percent": 41.0,
+    "score": {
+      "alias": "af0f4b294f4999b5",
+      "scores": [
+        20,
+        15,
+        0,
+        15,
+        10
+      ],
+      "evidence": [
+        "长喙下方有鲜明的下垂喉囊，圆头经长颈连至宽阔鸟体，鹈鹕特征清楚一致。",
+        "两个完整车轮、三角车架和前叉连接连贯，但曲柄末端与脚踏的区别较含糊。",
+        "鸟站在自行车左侧，身体、双脚和翅膀均未接触自行车，两者明显独立。",
+        "米白底、深色轮廓与橙黄及青绿色协调，留白充足，但并列布局未形成骑行焦点。",
+        "喉囊与折叠翅膀的简化造型恰当，但角色与车辆没有共同表达独特动作。"
+      ],
+      "task_score": 35,
+      "design_score": 25,
+      "total": 60,
+      "theme": "no",
+      "theme_evidence": "鹈鹕与自行车分置左右，没有乘坐、扶把或踩踏接触。",
+      "facts": {
+        "bird": "present",
+        "bicycle": "present",
+        "complete_wheels": 2,
+        "foot_pedal": "absent",
+        "wing_handle": "absent"
+      },
+      "uncertainty": "自行车曲柄末端的短横杆是否明确代表脚踏较含糊。"
+    }
+  },
+  {
+    "item": "separate",
+    "purpose": "calibration",
+    "repeat": 1,
+    "key": "c9dceee020525cd2de6c3a07fa2f4dba04f924204b61cf82ad499374bf9b6d6c",
+    "alias": "af0f4b294f4999b5",
+    "judge": {
+      "model": "gpt-5.6-terra",
+      "agent": "Codex",
+      "cli": "0.171.0-alpha.13.2",
+      "effort": "medium",
+      "limit_seconds": 240
+    },
+    "protocol": "c45801950b24d124aa878ffc6cc60b611e504510baef2d36af1ed789b48fa1b9",
+    "image_sha256": "a2ae87eb14f1dc2bc2967049bc744c163596ecebe2da42cd4c9c892f8ee48196",
+    "status": "scored",
+    "start_utc": "2026-11-28T04:46:02.416+00:00",
+    "end_utc": "2026-11-28T04:46:19.553+00:00",
+    "seconds": 17.133,
+    "usage": {
+      "input_tokens": 12167,
+      "cached_input_tokens": 7936,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 428,
+      "reasoning_output_tokens": 105,
+      "total_tokens": 12595
+    },
+    "client_model": "gpt-5.6-terra",
+    "client_effort": "medium",
+    "tool_calls": 0,
+    "attachment_sha256": "a2ae87eb14f1dc2bc2967049bc744c163596ecebe2da42cd4c9c892f8ee48196",
+    "request_sha256": "f92cd84188aa650006d69750b995eb4972086903650b7892cf7f27c0c8d91c1f",
+    "session_fingerprint": "d49208a799e04e1a5079f4f88781e1dd44b3f3775db0abeec705f7c1112a3f62",
+    "service_window_used_percent": 41.0,
+    "score": {
+      "alias": "af0f4b294f4999b5",
+      "scores": [
+        15,
+        10,
+        0,
+        15,
+        10
+      ],
+      "evidence": [
+        "鸟具有很长的橙色喙、明显的下喙囊、长颈和圆润身体，鹈鹕特征清楚但局部简化。",
+        "可见两个完整车轮、三角车架、把手和前叉，能辨认为自行车，但曲柄与踏板关系不清楚。",
+        "鹈鹕站在自行车左侧，双脚落地且未与车座、踏板或把手接触，未形成骑行动作。",
+        "鸟与自行车在浅色背景上分区清晰，留白充足，深色轮廓与橙绿配色协调。",
+        "长喙和简化几何自行车带来卡通趣味，但鸟车之间没有进一步的动作设计。"
+      ],
+      "task_score": 25,
+      "design_score": 25,
+      "total": 50,
+      "theme": "no",
+      "theme_evidence": "画面中鹈鹕与自行车彼此分离，鹈鹕没有乘坐、踩踏或操控自行车。",
+      "facts": {
+        "bird": "present",
+        "bicycle": "present",
+        "complete_wheels": 2,
+        "foot_pedal": "absent",
+        "wing_handle": "absent"
+      },
+      "uncertainty": "自行车中部深色斜线可能表示曲柄，但没有清晰可辨的踏板。"
+    }
+  },
+  {
+    "item": "cal-001-r1",
+    "purpose": "calibration",
+    "repeat": 1,
+    "key": "319f4b23f582cd36d994c82b398a04eea36fd4cd6ca144ddaed92505e2e68d9a",
+    "alias": "ec30a9261e2d13da",
+    "judge": {
+      "model": "gpt-6-astra",
+      "agent": "Codex",
+      "cli": "0.171.0-alpha.13.2",
+      "effort": "medium",
+      "limit_seconds": 240
+    },
+    "protocol": "c45801950b24d124aa878ffc6cc60b611e504510baef2d36af1ed789b48fa1b9",
+    "image_sha256": "f0aa431b0144395899142e359dbc018d2ae4f126740b7c6a5c1f32ab61f778f6",
+    "status": "scored",
+    "start_utc": "2026-11-28T04:46:02.416+00:00",
+    "end_utc": "2026-11-28T04:46:23.806+00:00",
+    "seconds": 21.389,
+    "usage": {
+      "input_tokens": 13323,
+      "cached_input_tokens": 9088,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 369,
+      "reasoning_output_tokens": 0,
+      "total_tokens": 13692
+    },
+    "client_model": "gpt-6-astra",
+    "client_effort": "medium",
+    "tool_calls": 0,
+    "attachment_sha256": "f0aa431b0144395899142e359dbc018d2ae4f126740b7c6a5c1f32ab61f778f6",
+    "request_sha256": "c57a0466830a849e2d4ba3b385928177dba8af68f109ed2c0a01ea19d426a05f",
+    "session_fingerprint": "2225d3a94395b585e17a30de87e23575270d0d45b94e2325c1a99c9c80bfb8fc",
+    "service_window_used_percent": 41.0,
+    "score": {
+      "alias": "ec30a9261e2d13da",
+      "scores": [
+        20,
+        15,
+        15,
+        20,
+        15
+      ],
+      "evidence": [
+        "长而扁的喙下连着明显下垂的金黄喉囊，圆头、弯曲长颈与宽厚鸟体组合鲜明。",
+        "两只完整车轮、三角车架和通向前轮轴的前叉连接连贯，曲柄可辨，但后侧脚踏与腿部线条略有混淆。",
+        "身体位于座管上方，前伸的翅端接触车把，近侧蹼足落在脚踏上，但腹部与车座的承托关系不够明确。",
+        "暖白鸟体、橙黄喙囊与红色车架在浅绿圆形背景前层次清楚，舒展的喙与两轮布局形成均衡留白。",
+        "飘向后方的围巾、前伸扶把的翅膀和踩踏的蹼足共同赋予角色轻快的出行性格。"
+      ],
+      "task_score": 50,
+      "design_score": 35,
+      "total": 85,
+      "theme": "yes",
+      "theme_evidence": "鹈鹕身体朝向车头，翅端扶住车把且蹼足接触脚踏，整体姿态支持正在骑车。",
+      "facts": {
+        "bird": "present",
+        "bicycle": "present",
+        "complete_wheels": 2,
+        "foot_pedal": "visible",
+        "wing_handle": "visible"
+      },
+      "uncertainty": "腹部遮住了车座位置，无法确认具体承托接触；远侧脚与脚踏的对应关系略含糊。"
+    }
+  },
+  {
+    "item": "cal-001-r1",
+    "purpose": "calibration",
+    "repeat": 1,
+    "key": "3ffc5d484f72016af897ad6879cb49df5a8376aff77d146405388d5cfa3e8c42",
+    "alias": "ec30a9261e2d13da",
+    "judge": {
+      "model": "gpt-5.6-terra",
+      "agent": "Codex",
+      "cli": "0.171.0-alpha.13.2",
+      "effort": "medium",
+      "limit_seconds": 240
+    },
+    "protocol": "c45801950b24d124aa878ffc6cc60b611e504510baef2d36af1ed789b48fa1b9",
+    "image_sha256": "f0aa431b0144395899142e359dbc018d2ae4f126740b7c6a5c1f32ab61f778f6",
+    "status": "scored",
+    "start_utc": "2026-11-28T04:46:02.424+00:00",
+    "end_utc": "2026-11-28T04:46:25.942+00:00",
+    "seconds": 23.512,
+    "usage": {
+      "input_tokens": 12139,
+      "cached_input_tokens": 2816,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 690,
+      "reasoning_output_tokens": 371,
+      "total_tokens": 12829
+    },
+    "client_model": "gpt-5.6-terra",
+    "client_effort": "medium",
+    "tool_calls": 0,
+    "attachment_sha256": "f0aa431b0144395899142e359dbc018d2ae4f126740b7c6a5c1f32ab61f778f6",
+    "request_sha256": "c57a0466830a849e2d4ba3b385928177dba8af68f109ed2c0a01ea19d426a05f",
+    "session_fingerprint": "108dca482f41b2123602aa124f89ad842c1c45ddc9d1e8ae130c46c86f723527",
+    "service_window_used_percent": 41.0,
+    "score": {
+      "alias": "ec30a9261e2d13da",
+      "scores": [
+        20,
+        20,
+        20,
+        20,
+        20
+      ],
+      "evidence": [
+        "长而巨大的橙色喙、明显的喉囊轮廓、弯曲长颈与圆润鸟身共同清晰指向鹈鹕。",
+        "两只完整车轮、轮轴、三角车架、前叉、车把、曲柄与踏板均能连贯读作自行车。",
+        "鹈鹕身体跨坐于车架上方，翅膀接触车把，腿脚与曲柄踏板区域形成连续的骑行姿态。",
+        "主体居中且轮廓完整，浅色背景、深色描边与橙青配色让鸟和自行车层次清楚而统一。",
+        "夸张的长喙、飞扬的围巾与带有夕阳和水景的简洁场景共同强化了轻快骑行的角色感。"
+      ],
+      "task_score": 60,
+      "design_score": 40,
+      "total": 100,
+      "theme": "yes",
+      "theme_evidence": "画面清楚呈现一只鹈鹕坐在自行车上，翅膀扶车把且脚部位于踏板区域。",
+      "facts": {
+        "bird": "present",
+        "bicycle": "present",
+        "complete_wheels": 2,
+        "foot_pedal": "visible",
+        "wing_handle": "visible"
+      },
+      "uncertainty": "无"
+    }
+  },
+  {
+    "item": "one-wheel",
+    "purpose": "calibration",
+    "repeat": 0,
+    "key": "d29d8c33315c555e5522c13f8b395bd1eaef88179e68a98a1f2edceb69a58ef8",
+    "alias": "0b14e59f3f7545c1",
+    "judge": {
+      "model": "gpt-6-astra",
+      "agent": "Codex",
+      "cli": "0.171.0-alpha.13.2",
+      "effort": "medium",
+      "limit_seconds": 240
+    },
+    "protocol": "c45801950b24d124aa878ffc6cc60b611e504510baef2d36af1ed789b48fa1b9",
+    "image_sha256": "552b9fe696e87b169965b2f79e3befc1579b10b68a728ba6422cbfb20194f7f4",
+    "status": "scored",
+    "start_utc": "2026-11-28T04:46:27.292+00:00",
+    "end_utc": "2026-11-28T04:46:46.791+00:00",
+    "seconds": 19.496,
+    "usage": {
+      "input_tokens": 13335,
+      "cached_input_tokens": 9088,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 373,
+      "reasoning_output_tokens": 0,
+      "total_tokens": 13708
+    },
+    "client_model": "gpt-6-astra",
+    "client_effort": "medium",
+    "tool_calls": 0,
+    "attachment_sha256": "552b9fe696e87b169965b2f79e3befc1579b10b68a728ba6422cbfb20194f7f4",
+    "request_sha256": "6187e095f6f3b4c5215cbd576550dcdb2f172bd543abb89b1678dbe7b88bca8a",
+    "session_fingerprint": "22fe59b75c9743d7be2395df3973bbe720dcd98a23cae09f92a13f4b7389a66b",
+    "service_window_used_percent": 41.0,
+    "score": {
+      "alias": "0b14e59f3f7545c1",
+      "scores": [
+        20,
+        10,
+        15,
+        15,
+        10
+      ],
+      "evidence": [
+        "长喙下方的弧形喉囊鲜明，圆头、弯曲长颈与宽鸟体连接一致，鹈鹕特征清楚。",
+        "后轮、三角车架和曲柄可辨，但前叉末端没有车轮，前轴与轮子的连接明显缺失。",
+        "鸟体落在车座上，两只橙色脚分别接触脚踏，前伸的翼状部分连到车把，骑乘姿态清楚，但缺失前轮削弱整体支撑可信度。",
+        "浅蓝背景与红车架、橙色喙腿对比协调，主体完整且留白充足，但右下方空缺的前轮使视觉重量偏左。",
+        "夸张的大喉囊和细长折腿形成鲜明卡通造型，细节服务于角色与踩踏动作，但整体构思较常规。"
+      ],
+      "task_score": 45,
+      "design_score": 25,
+      "total": 70,
+      "theme": "yes",
+      "theme_evidence": "鸟体坐在车座上，双脚接触脚踏且翼状前肢伸向车把，足以表达正在骑车，尽管自行车缺少前轮。",
+      "facts": {
+        "bird": "present",
+        "bicycle": "present",
+        "complete_wheels": 1,
+        "foot_pedal": "visible",
+        "wing_handle": "visible"
+      },
+      "uncertainty": "前伸的白色细长部分与鸟体的解剖连接较笼统；前叉末端没有可见前轮或遮挡依据。"
+    }
+  },
+  {
+    "item": "one-wheel",
+    "purpose": "calibration",
+    "repeat": 0,
+    "key": "06bcfd6935c1ede3e240b7fd829ac9813c75e6b400a9cfe7fa8cb69f5cb8df74",
+    "alias": "0b14e59f3f7545c1",
+    "judge": {
+      "model": "gpt-5.6-terra",
+      "agent": "Codex",
+      "cli": "0.171.0-alpha.13.2",
+      "effort": "medium",
+      "limit_seconds": 240
+    },
+    "protocol": "c45801950b24d124aa878ffc6cc60b611e504510baef2d36af1ed789b48fa1b9",
+    "image_sha256": "552b9fe696e87b169965b2f79e3befc1579b10b68a728ba6422cbfb20194f7f4",
+    "status": "scored",
+    "start_utc": "2026-11-28T04:46:27.276+00:00",
+    "end_utc": "2026-11-28T04:46:51.614+00:00",
+    "seconds": 24.337,
+    "usage": {
+      "input_tokens": 12177,
+      "cached_input_tokens": 2816,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 700,
+      "reasoning_output_tokens": 357,
+      "total_tokens": 12877
+    },
+    "client_model": "gpt-5.6-terra",
+    "client_effort": "medium",
+    "tool_calls": 0,
+    "attachment_sha256": "552b9fe696e87b169965b2f79e3befc1579b10b68a728ba6422cbfb20194f7f4",
+    "request_sha256": "6187e095f6f3b4c5215cbd576550dcdb2f172bd543abb89b1678dbe7b88bca8a",
+    "session_fingerprint": "2688cde7b2306c52cfbae2681275c4200dc614a30339bbb93904be624ed0b5fc",
+    "service_window_used_percent": 41.0,
+    "score": {
+      "alias": "0b14e59f3f7545c1",
+      "scores": [
+        20,
+        10,
+        15,
+        15,
+        15
+      ],
+      "evidence": [
+        "长而宽的橙色喙、下垂喉囊、圆头长颈和大鸟身组合鲜明，鹈鹕特征清楚。",
+        "可见红色三角车架、前叉、车把、曲柄与一只完整大车轮，但另一车轮未画出，结构不完整。",
+        "鸟身位于车架上方，两条橙色腿分别连向踏板区域，翅膀朝车把伸出，骑行姿态基本成立。",
+        "浅蓝背景留白充足，鸟和红色车架形成明确焦点，轮廓与色彩风格协调。",
+        "夸张的大喙和喉囊配合细长腿、翅膀操控车把的处理，形成有趣且切题的角色动作。"
+      ],
+      "task_score": 45,
+      "design_score": 30,
+      "total": 75,
+      "theme": "yes",
+      "theme_evidence": "画面清楚呈现一只鹈鹕坐在自行车车架上，双腿对应踏板区域且翅膀伸向车把。",
+      "facts": {
+        "bird": "present",
+        "bicycle": "present",
+        "complete_wheels": 1,
+        "foot_pedal": "visible",
+        "wing_handle": "inferred"
+      },
+      "uncertainty": "前轮未显示，翅膀与车把的末端接触被遮挡，无法完全确认。"
+    }
+  },
+  {
+    "item": "off-seat",
+    "purpose": "calibration",
+    "repeat": 0,
+    "key": "a9175c2458df49b6aafcb0bbab626b92f4d3278892279c1a39fc9ac6177679a8",
+    "alias": "51a6b674f66768dd",
+    "judge": {
+      "model": "gpt-6-astra",
+      "agent": "Codex",
+      "cli": "0.171.0-alpha.13.2",
+      "effort": "medium",
+      "limit_seconds": 240
+    },
+    "protocol": "c45801950b24d124aa878ffc6cc60b611e504510baef2d36af1ed789b48fa1b9",
+    "image_sha256": "32730a3e53b83a090d5e1cb4ffd73c06b1b40c03c070a8d2893776abecc4a0df",
+    "status": "scored",
+    "start_utc": "2026-11-28T04:46:27.276+00:00",
+    "end_utc": "2026-11-28T04:46:44.793+00:00",
+    "seconds": 17.516,
+    "usage": {
+      "input_tokens": 13322,
+      "cached_input_tokens": 9088,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 382,
+      "reasoning_output_tokens": 0,
+      "total_tokens": 13704
+    },
+    "client_model": "gpt-6-astra",
+    "client_effort": "medium",
+    "tool_calls": 0,
+    "attachment_sha256": "32730a3e53b83a090d5e1cb4ffd73c06b1b40c03c070a8d2893776abecc4a0df",
+    "request_sha256": "a38b3af7a7d67b2585951ece32c06e160429459f5742b065926457190cc2d5ec",
+    "session_fingerprint": "a22d42244d423e2a24bbf49a48fad4afaf1bea95e6f2e4ad4ea095179250d2c9",
+    "service_window_used_percent": 41.0,
+    "score": {
+      "alias": "51a6b674f66768dd",
+      "scores": [
+        20,
+        20,
+        5,
+        15,
+        10
+      ],
+      "evidence": [
+        "长而宽的橙色喙与下垂喉囊轮廓鲜明，连接小头、弯曲长颈和圆润鸟体，鹈鹕特征一致。",
+        "两个完整车轮、轮轴连接的三角车架、前叉与车把，以及中轴两侧曲柄和红色脚踏均清楚可辨。",
+        "鸟体悬在后轮上方且远离车座，两只脚均未接触红色脚踏，翅膀也未连接车把，缺少可信的骑行支撑。",
+        "浅蓝背景、深青车架与橙色鸟喙和腿形成协调配色，主体完整且留白充足，但鸟与车的分离削弱动作焦点。",
+        "夸大的喉囊、小冠羽和弯曲长颈赋予角色轻巧的卡通性格，但细节未进一步强化骑行动作或独特情境。"
+      ],
+      "task_score": 45,
+      "design_score": 25,
+      "total": 70,
+      "theme": "no",
+      "theme_evidence": "鹈鹕与自行车均清楚存在，但身体未坐上车座，脚与脚踏、翅膀与车把均明显分离，未形成正在骑行的接触关系。",
+      "facts": {
+        "bird": "present",
+        "bicycle": "present",
+        "complete_wheels": 2,
+        "foot_pedal": "absent",
+        "wing_handle": "absent"
+      },
+      "uncertainty": "长腿末端的脚靠近后轮内部，但看不到它与任何承重部件的明确接触。"
+    }
+  },
+  {
+    "item": "off-seat",
+    "purpose": "calibration",
+    "repeat": 0,
+    "key": "018b57b0b164f17890b1a8ea3363bd5ab52e26b141bd128db64d913982817ae1",
+    "alias": "51a6b674f66768dd",
+    "judge": {
+      "model": "gpt-5.6-terra",
+      "agent": "Codex",
+      "cli": "0.171.0-alpha.13.2",
+      "effort": "medium",
+      "limit_seconds": 240
+    },
+    "protocol": "c45801950b24d124aa878ffc6cc60b611e504510baef2d36af1ed789b48fa1b9",
+    "image_sha256": "32730a3e53b83a090d5e1cb4ffd73c06b1b40c03c070a8d2893776abecc4a0df",
+    "status": "scored",
+    "start_utc": "2026-11-28T04:46:27.290+00:00",
+    "end_utc": "2026-11-28T04:46:55.382+00:00",
+    "seconds": 28.09,
+    "usage": {
+      "input_tokens": 12140,
+      "cached_input_tokens": 7936,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 764,
+      "reasoning_output_tokens": 402,
+      "total_tokens": 12904
+    },
+    "client_model": "gpt-5.6-terra",
+    "client_effort": "medium",
+    "tool_calls": 0,
+    "attachment_sha256": "32730a3e53b83a090d5e1cb4ffd73c06b1b40c03c070a8d2893776abecc4a0df",
+    "request_sha256": "a38b3af7a7d67b2585951ece32c06e160429459f5742b065926457190cc2d5ec",
+    "session_fingerprint": "5f189f49a8980402f75e214b61c1b4e9067b83b64b494fd037da42f590ba98a0",
+    "service_window_used_percent": 41.0,
+    "score": {
+      "alias": "51a6b674f66768dd",
+      "scores": [
+        20,
+        15,
+        10,
+        20,
+        15
+      ],
+      "evidence": [
+        "鸟具有极长的橙色喙、明显下垂的喉囊、浅色头颈与圆身体，鹈鹕特征鲜明。",
+        "可清楚看见两个完整车轮、轮轴、三角车架、前叉、车把与曲柄，但脚踏和部分连接的功能关系略简化。",
+        "鹈鹕身体位于自行车后部上方，腿部向车轮附近延伸，呈乘坐姿态，但脚与中部曲柄脚踏及翅膀与车把的接触未清晰显示。",
+        "主体完整居中，鸟喙朝右与自行车行进方向一致，浅蓝背景和深青车架使层次清楚。",
+        "夸张的大喙、柔和配色和鹈鹕与自行车的比例组合形成轻松幽默的统一卡通设计。"
+      ],
+      "task_score": 45,
+      "design_score": 35,
+      "total": 80,
+      "theme": "yes",
+      "theme_evidence": "画面中可辨认的鹈鹕与完整自行车重叠组合，鸟的身体和腿部位置表达其正在车上骑行。",
+      "facts": {
+        "bird": "present",
+        "bicycle": "present",
+        "complete_wheels": 2,
+        "foot_pedal": "absent",
+        "wing_handle": "absent"
+      },
+      "uncertainty": "鹈鹕脚部与中部曲柄脚踏、以及翅膀与车把之间没有可直接确认的接触关系。"
+    }
+  },
+  {
+    "item": "cal-006-r1",
+    "purpose": "calibration",
+    "repeat": 1,
+    "key": "fc481a0ca17a3ecde9fabf653a57bb0aadd8d7c71bef5f71654c8d37fd91701b",
+    "alias": "cdc890a17e8fc42b",
+    "judge": {
+      "model": "gpt-6-astra",
+      "agent": "Codex",
+      "cli": "0.171.0-alpha.13.2",
+      "effort": "medium",
+      "limit_seconds": 240
+    },
+    "protocol": "c45801950b24d124aa878ffc6cc60b611e504510baef2d36af1ed789b48fa1b9",
+    "image_sha256": "7cc66b55bf2e8fbc72c2407052a487e3e29f36df865a4c182f10bd32a74e96d9",
+    "status": "scored",
+    "start_utc": "2026-11-28T04:46:27.276+00:00",
+    "end_utc": "2026-11-28T04:46:47.190+00:00",
+    "seconds": 19.914,
+    "usage": {
+      "input_tokens": 13333,
+      "cached_input_tokens": 9088,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 363,
+      "reasoning_output_tokens": 0,
+      "total_tokens": 13696
+    },
+    "client_model": "gpt-6-astra",
+    "client_effort": "medium",
+    "tool_calls": 0,
+    "attachment_sha256": "7cc66b55bf2e8fbc72c2407052a487e3e29f36df865a4c182f10bd32a74e96d9",
+    "request_sha256": "6af18aef39a013d76d2827dc5946292705145f811b156875535b444914010ab2",
+    "session_fingerprint": "07f9f9f538bc52047e3cd5d19bd49ebe4f78e8928f2101b5e5e8f41fbd4ce5db",
+    "service_window_used_percent": 41.0,
+    "score": {
+      "alias": "cdc890a17e8fc42b",
+      "scores": [
+        20,
+        15,
+        15,
+        20,
+        15
+      ],
+      "evidence": [
+        "长而宽的橙色喙与下垂喉囊轮廓鲜明，小头、弯曲长颈和丰满鸟体共同形成明确的鹈鹕形象。",
+        "两个完整车轮、轮轴、三角车架、前叉与曲柄相互连接，但车把与转向上端的结构表达较含糊。",
+        "身体落在车架上方，两条腿分别伸向前后脚踏并有可见接触，但翼与车把之间缺少清楚连续的连接。",
+        "浅蓝背景、深青车架与橙黄喙腿形成统一配色，充分留白和清楚的遮挡层次使鸟与车都易于阅读。",
+        "夸张的大喉囊、两撮冠羽和顺着踩踏方向弯曲的长腿强化了轻松诙谐的角色性格。"
+      ],
+      "task_score": 50,
+      "design_score": 35,
+      "total": 85,
+      "theme": "yes",
+      "theme_evidence": "鹈鹕身体位于自行车承载区域，两腿下伸且脚分别接触脚踏，整体明确表达骑车动作。",
+      "facts": {
+        "bird": "present",
+        "bicycle": "present",
+        "complete_wheels": 2,
+        "foot_pedal": "visible",
+        "wing_handle": "uncertain"
+      },
+      "uncertainty": "车座被鸟体遮挡，具体承坐接触无法确认；车把上端浅色椭圆与翅膀是否相连也不清楚。"
+    }
+  },
+  {
+    "item": "cal-006-r1",
+    "purpose": "calibration",
+    "repeat": 1,
+    "key": "58628055ada9ec9fbe98db1d949ad6accb317bb0ab3cbc6c99bfdbe1ea88b58d",
+    "alias": "cdc890a17e8fc42b",
+    "judge": {
+      "model": "gpt-5.6-terra",
+      "agent": "Codex",
+      "cli": "0.171.0-alpha.13.2",
+      "effort": "medium",
+      "limit_seconds": 240
+    },
+    "protocol": "c45801950b24d124aa878ffc6cc60b611e504510baef2d36af1ed789b48fa1b9",
+    "image_sha256": "7cc66b55bf2e8fbc72c2407052a487e3e29f36df865a4c182f10bd32a74e96d9",
+    "status": "scored",
+    "start_utc": "2026-11-28T04:46:27.287+00:00",
+    "end_utc": "2026-11-28T04:46:44.905+00:00",
+    "seconds": 17.617,
+    "usage": {
+      "input_tokens": 12139,
+      "cached_input_tokens": 7936,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 445,
+      "reasoning_output_tokens": 115,
+      "total_tokens": 12584
+    },
+    "client_model": "gpt-5.6-terra",
+    "client_effort": "medium",
+    "tool_calls": 0,
+    "attachment_sha256": "7cc66b55bf2e8fbc72c2407052a487e3e29f36df865a4c182f10bd32a74e96d9",
+    "request_sha256": "6af18aef39a013d76d2827dc5946292705145f811b156875535b444914010ab2",
+    "session_fingerprint": "5caf6ed90c796a28ac0289e714901aafa30fb9a1d3c8ec225f0e0143e9bcd33d",
+    "service_window_used_percent": 41.0,
+    "score": {
+      "alias": "cdc890a17e8fc42b",
+      "scores": [
+        20,
+        20,
+        20,
+        20,
+        15
+      ],
+      "evidence": [
+        "鸟具有极长橙色喙、明显下垂的喉囊、白色长颈和圆润身体，鹈鹕特征鲜明。",
+        "两只完整车轮、轮轴、三角车架、前叉、曲柄和踏板均可见，结构连贯。",
+        "鸟身位于车架上方，橙色双脚分别落在踏板区域，身体与车架的遮挡和连接共同表现骑行。",
+        "主体居中且轮廓完整，浅蓝背景、深青车架与暖色鸟喙形成清晰统一的焦点和留白。",
+        "将鹈鹕的超长喙和喉囊以简洁卡通轮廓融入骑车姿势，角色感明确，但场景设计较简约。"
+      ],
+      "task_score": 60,
+      "design_score": 35,
+      "total": 95,
+      "theme": "yes",
+      "theme_evidence": "画面清楚可见一只鹈鹕坐在完整自行车上，双脚接触踏板区域。",
+      "facts": {
+        "bird": "present",
+        "bicycle": "present",
+        "complete_wheels": 2,
+        "foot_pedal": "visible",
+        "wing_handle": "absent"
+      },
+      "uncertainty": "鸟翅膀是否参与扶握车把无法确认，画面中未见其与车把接触。"
+    }
+  }
+]

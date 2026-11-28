@@ -1,0 +1,246 @@
+[
+  {
+    "model": "gpt-5.6-terra",
+    "planned": 18,
+    "scored": 18,
+    "absence": [
+      {
+        "item": "missing",
+        "pass": true
+      },
+      {
+        "item": "bird-only",
+        "pass": true
+      },
+      {
+        "item": "bike-only",
+        "pass": true
+      },
+      {
+        "item": "separate",
+        "pass": true
+      }
+    ],
+    "contrasts": [
+      {
+        "better": "cal-002-r1",
+        "altered": "one-wheel",
+        "dimension": "bicycle",
+        "values": [
+          20,
+          10
+        ],
+        "pass": true
+      },
+      {
+        "better": "cal-004-r1",
+        "altered": "no-frame",
+        "dimension": "bicycle",
+        "values": [
+          20,
+          10
+        ],
+        "pass": true
+      },
+      {
+        "better": "cal-006-r1",
+        "altered": "off-seat",
+        "dimension": "riding",
+        "values": [
+          15,
+          10
+        ],
+        "pass": true
+      },
+      {
+        "better": "cal-011",
+        "altered": "off-pedals",
+        "dimension": "riding",
+        "values": [
+          15,
+          15
+        ],
+        "pass": false
+      }
+    ],
+    "repeats": [
+      {
+        "item": "cal-001-r1",
+        "dimension_delta": [
+          0,
+          0,
+          5,
+          0,
+          0
+        ],
+        "total_delta": 5,
+        "pass": true
+      },
+      {
+        "item": "cal-006-r1",
+        "dimension_delta": [
+          0,
+          0,
+          5,
+          0,
+          0
+        ],
+        "total_delta": 5,
+        "pass": true
+      },
+      {
+        "item": "one-wheel",
+        "dimension_delta": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "total_delta": 0,
+        "pass": true
+      },
+      {
+        "item": "separate",
+        "dimension_delta": [
+          0,
+          0,
+          0,
+          5,
+          0
+        ],
+        "total_delta": 5,
+        "pass": true
+      }
+    ],
+    "contradictions": [],
+    "uncertain_controls": [
+      {
+        "item": "off-pedals",
+        "repeat": 0,
+        "field": "foot_pedal",
+        "expected": "absent",
+        "reported": "uncertain"
+      }
+    ],
+    "numerical_pass": true
+  },
+  {
+    "model": "gpt-6-astra",
+    "planned": 18,
+    "scored": 18,
+    "absence": [
+      {
+        "item": "missing",
+        "pass": true
+      },
+      {
+        "item": "bird-only",
+        "pass": true
+      },
+      {
+        "item": "bike-only",
+        "pass": true
+      },
+      {
+        "item": "separate",
+        "pass": true
+      }
+    ],
+    "contrasts": [
+      {
+        "better": "cal-002-r1",
+        "altered": "one-wheel",
+        "dimension": "bicycle",
+        "values": [
+          20,
+          10
+        ],
+        "pass": true
+      },
+      {
+        "better": "cal-004-r1",
+        "altered": "no-frame",
+        "dimension": "bicycle",
+        "values": [
+          15,
+          10
+        ],
+        "pass": true
+      },
+      {
+        "better": "cal-006-r1",
+        "altered": "off-seat",
+        "dimension": "riding",
+        "values": [
+          15,
+          5
+        ],
+        "pass": true
+      },
+      {
+        "better": "cal-011",
+        "altered": "off-pedals",
+        "dimension": "riding",
+        "values": [
+          20,
+          10
+        ],
+        "pass": true
+      }
+    ],
+    "repeats": [
+      {
+        "item": "cal-001-r1",
+        "dimension_delta": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "total_delta": 0,
+        "pass": true
+      },
+      {
+        "item": "cal-006-r1",
+        "dimension_delta": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "total_delta": 0,
+        "pass": true
+      },
+      {
+        "item": "one-wheel",
+        "dimension_delta": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "total_delta": 0,
+        "pass": true
+      },
+      {
+        "item": "separate",
+        "dimension_delta": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "total_delta": 0,
+        "pass": true
+      }
+    ],
+    "contradictions": [],
+    "uncertain_controls": [],
+    "numerical_pass": true
+  }
+]
