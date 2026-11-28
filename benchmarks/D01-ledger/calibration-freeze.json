@@ -1,0 +1,8 @@
+{
+  "benchmarks/D01-ledger/prompt.txt": "5e752db25854f314f6e85351478975ae13e1f4949370feacd02cdbeb9ce96728",
+  "benchmarks/D01-ledger/environment.txt": "9956ad94beccce46f0ccc896f0f910638a4e04dbd892741305f8a6d3ae87bf5d",
+  "benchmarks/D01-ledger/fixture.json": "18cfff9a3be3963178382a29609b28615252c51ea0b48ea54dab7af9f79676b3",
+  "benchmarks/D01-ledger/expected.json": "1cd4710a6f1ac704b10d10a7140af03ff79e7d9a533c582a8b77a9925838f6a8",
+  "benchmarks/D01-ledger/README.md": "8955bfe46d7e0cadaf3a9584db2ae078d90427d2b014d94a24f7361c3d48eb12",
+  "judges/D01/rubric.md": "644451c41f4f55291674af9dfe2246a642a83f724048956ca973f10c664b466f"
+}

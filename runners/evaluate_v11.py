@@ -90,7 +90,7 @@ TERMINAL_STATUSES = {"scored", "unusable_response", "service_denied",
                      "budget_exceeded", "infrastructure_failure", "identity_mismatch"}
 
 
-def evaluate_once(directory, job, protocol, judge, submit, recover):
+def evaluate_once(directory, job, protocol, judge, submit, recover, *, validate=validate_score):
     """submit(key) executes once. recover(key) reads a durable receipt without a model request.
 
     The caller checks service access before dispatch. A lost, uncertain submission
@@ -111,7 +111,7 @@ def evaluate_once(directory, job, protocol, judge, submit, recover):
                 raise ValueError("existing checkpoint belongs to another request")
             if old["status"] in TERMINAL_STATUSES:
                 if old["status"] == "scored":
-                    validate_score(old["score"], job["alias"])
+                    validate(old["score"], job["alias"])
                 return old
             if old["status"] != "in_progress":
                 raise ValueError("invalid checkpoint state")
@@ -122,7 +122,7 @@ def evaluate_once(directory, job, protocol, judge, submit, recover):
             write_json(path, entry)
             result = submit(key)
         if result["status"] == "scored":
-            validate_score(result["score"], job["alias"])
+            validate(result["score"], job["alias"])
         if result["status"] not in TERMINAL_STATUSES:
             raise ValueError("invalid attempt status")
         if set(entry).intersection(result) - {"status"}:
