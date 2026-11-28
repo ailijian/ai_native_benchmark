@@ -40,6 +40,19 @@ exports.buildRecipe = function(s, ui) {
       const disabled=await submit.isDisabled();
       await s.check(Boolean(native||inline||disabled),'无效反馈：'+(inline||native||(disabled?'保存已禁用':'未观察到反馈')));
     },
+    correctField:field,
+    submitControl:()=>get(ui.submit),
+    async submitInvalid(key) {
+      const control=input(key), submit=get(ui.submit);
+      if(key==='date') await s.fill(control,'','清除日期');
+      const disabled=await submit.isDisabled();
+      if(!disabled) await s.click(submit,'尝试保存无效输入');
+      const native=await control.isVisible() ? await control.evaluate(el=>el.validationMessage||'') : '';
+      const selector=ui.errorFor?.[key] || ui.error;
+      const inline=selector && await get(selector).isVisible() ? await get(selector).innerText() : '';
+      s.log('feedback',native||inline||(disabled?'保存已禁用':'未定位到明确提示'));
+      return Boolean(native||inline.trim()||disabled);
+    },
     save:()=>s.click(get(ui.submit),'保存账单'),
   };
 };

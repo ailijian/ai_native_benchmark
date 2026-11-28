@@ -46,7 +46,11 @@ class Session {
     const b=await this.page.screenshot({path:path.join(this.out,name),timeout:8000});
     this.shots.push({task:this.task,label,file:name,sha256:digest(b)});
   }
-  log(action,detail) { this.events.push({task:this.task,action,detail}); }
+  log(action,detail) {
+    const event={task:this.task,action,detail};
+    if(this.purpose) event.purpose=this.purpose;
+    this.events.push(event);
+  }
   async click(locator,label) {
     await locator.click();
     this.log('click',label);
@@ -130,6 +134,15 @@ async function runViewport(browser,screen,root,recipe,out,control) {
   const member=async phase=>{await a.member('陈宇',month(phase).members['陈宇']);};
   const edited={amount:'58.36',date:'2026-11-03',category:'餐饮',member:'陈宇',note:'周二晚餐'};
   const added={amount:'23.47',date:'2026-11-27',category:'餐饮',member:'林岚',note:'校准晚餐'};
+  if(process.argv[6]==='v1') {
+    const suite=require('./suite_v1.cjs');
+    const facts=await suite.run(s,a,freshContext);
+    const result={version:'1.0',screen,origin,viewport:size,engine:browser.version(),blocked_requests:denied.length,
+      ...facts,results:s.results,events:s.events,screenshots:s.shots};
+    fs.writeFileSync(path.join(out,screen+'.json'),JSON.stringify(result,null,2)+'\n');
+    for(const ctx of contexts) await ctx.close();
+    return;
+  }
   await s.run('T01',async()=>{await home();await total('initial');await s.shot('overview');});
   await s.run('T02',async()=>{await home();for(const k of Object.keys(month('initial').categories)) await category('initial',k);await s.shot('categories');});
   await s.run('T03',async()=>{await home();await a.add();await s.shot('entry');await a.enter(added);await a.save();await home();await total('added');await a.verifyRow(added);await s.shot('added');});

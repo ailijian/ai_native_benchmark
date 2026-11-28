@@ -2,7 +2,9 @@
 
 AI Native Benchmark 用实际交付物比较 AI 编程助手、模型和工作流。你可以直接看作品，也可以查看它完成了哪些任务、花了多少时间。
 
-**D01 家庭记账本 · 首轮校准**　[看六件可操作的账本与手机截图](results/D01/README.md) · [看匿名界面](results/D01/human/README.md) · [用自己的 Agent 运行同一道题](benchmarks/D01-ledger/README.md)
+**D01 家庭记账本**　[进入 1.0 研究与完整计划](results/D01/v1/README.md)
+
+**首轮校准获限域验收 · ANB_D01_CALIBRATION_ACCEPTED**　[看六件可操作的账本与手机截图](results/D01/README.md) · [看匿名界面](results/D01/human/README.md) · [用自己的 Agent 运行同一道题](benchmarks/D01-ledger/README.md)
 
 **V1.0 首轮实验 · ANB_B1_V01_PARTIAL**　59 件正式作品可看，31 件有效交付已有两份评分。第二位裁判的既有服务访问受限。
 
