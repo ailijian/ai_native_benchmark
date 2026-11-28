@@ -14,6 +14,8 @@ MODELS = {'C-H':'GPT-6 Astra','C-L':'GPT-5.6 Sol','Q-H':'Qwen3.8-Max','Q-L':'Qwe
 FLOW = ('N0','L0','PB1')
 SCREENS = ('desktop','mobile')
 REQUIREMENTS = tuple(f'R{i:02}' for i in range(1,11))
+TASKS = tuple(f'T{i:02}' for i in range(1,8))
+COUNTED_ACTIONS = {'click', 'fill', 'select', 'key', 'reopen', 'fresh'}
 
 def read(path):
     return json.loads(path.read_text())
@@ -42,8 +44,13 @@ def cell(slot,snap):
         for side in SCREENS:
             actual=read(directory/'browser'/(side+'.json'))
             assert actual['screen']==side and set(actual['requirements'])==set(REQUIREMENTS)
+            action_counts = Counter((event['task'], event['purpose']) for event in actual['events']
+                                    if event['action'] in COUNTED_ACTIONS)
             row['viewports'][side]={'requirements':actual['requirements'],'actions':actual['actions'],
                                      'tasks':{k:z['status'] for k,z in actual['results'].items()},
+                                     'actions_by_task':{task:{purpose:action_counts[task,purpose]
+                                                        for purpose in ('task','verification','setup')}
+                                                        for task in TASKS if task in actual['results']},
                                      'screenshots':len(actual['screenshots'])}
         row['scoreable']=bool(snap.get('anonymous_evidence_available'))
         row['complete_function']=all(v=='pass' for s in row['viewports'].values() for v in s['requirements'].values())
@@ -76,6 +83,19 @@ def group(rows):
         if vals:costs[key]={**describe(vals),'sum':sum(vals)}
     by_req={side:{req:dict(Counter(r['viewports'][side]['requirements'][req] for r in evaluated))
                   for req in REQUIREMENTS} for side in SCREENS}
+    task_results = {}
+    for screen in SCREENS:
+        views = [r['viewports'][screen] for r in evaluated]
+        task_results[screen] = {}
+        for task in TASKS:
+            statuses = Counter(v['tasks'].get(task,'not_run') for v in views)
+            task_results[screen][task] = {
+                'status_counts':dict(statuses),
+                'actions_on_passed_replays':{
+                    purpose:describe([v['actions_by_task'][task][purpose] for v in views
+                                      if v['tasks'].get(task)=='pass'])
+                    for purpose in ('task','verification','setup')}
+            }
     return {'planned':len(rows),'started':sum(r['status']!='not_started' for r in rows),
             'generated':sum(r['status']=='generated' for r in rows),'status_counts':dict(Counter(r['status'] for r in rows)),
             'evaluated':len(evaluated),'both_screens_complete':sum(r['complete_function'] for r in evaluated),
@@ -85,7 +105,7 @@ def group(rows):
                       'dimensions':[describe([p['mean_dimensions'][i] for p in pairs]) for i in range(5)],
                       'score_disagreements':sum(p['score_disagreement'] for p in pairs),
                       'individual':{j:describe([r['judges'][j]['total'] for r in rows if r['judges'].get(j,{}).get('total') is not None]) for j in ('Astra','Terra')}},
-            'requirements':by_req,
+            'requirements':by_req,'task_results':task_results,
             'actions':{side:{kind:describe([r['viewports'][side]['actions'][kind] for r in evaluated])
                              for kind in ('task','verification','setup')} for side in SCREENS},
             'seconds':describe([r['seconds'] for r in rows if r.get('seconds') is not None]),'usage':costs}

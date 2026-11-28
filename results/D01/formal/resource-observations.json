@@ -1,5 +1,5 @@
 {
-  "reviewed_utc": "2026-11-28T07:53:44.497570+00:00",
+  "reviewed_utc": "2026-11-28T08:04:53.979327+00:00",
   "forecast": {
     "Q-H": {
       "sessions": 15,
@@ -88,6 +88,20 @@
       "plan_fields": [
         "Plan:Pro"
       ]
+    },
+    {
+      "utc": "2026-11-28T07:56:52.568574+00:00",
+      "PlanCreditsUsed": [
+        0,
+        2000
+      ],
+      "Add-onCreditsUsed": [
+        347,
+        400
+      ],
+      "plan_fields": [
+        "Plan:Pro"
+      ]
     }
   ],
   "flash_block_admissions": [
@@ -114,6 +128,12 @@
       "planned": 77.76,
       "remaining": 80,
       "release": true
+    },
+    {
+      "block": 5,
+      "planned": 77.76,
+      "remaining": 53,
+      "release": false
     }
   ],
   "actual_meter": {
@@ -125,9 +145,9 @@
     },
     "Q-L": {
       "started": 12,
-      "with_message_meter": 11,
-      "sum_visible_message_credits": 125.632382,
-      "with_final_credit_receipt": 11
+      "with_message_meter": 12,
+      "sum_visible_message_credits": 138.054681,
+      "with_final_credit_receipt": 12
     }
   },
   "full_resource_admission": false

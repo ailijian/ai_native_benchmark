@@ -1,0 +1,55 @@
+{
+  "id": "formal-048",
+  "phase": "formal",
+  "config": "Q-L",
+  "workflow": "L0",
+  "agent": "Qoder CN",
+  "requested_model": "Qwen3.8-Flash",
+  "client_model": "Qwen3.8-Flash",
+  "client_cli": "1.1.98",
+  "requested_effort": "medium",
+  "client_effort": null,
+  "provider_model_keys": [
+    "qfmodel"
+  ],
+  "limit_seconds": 900,
+  "started_utc": "2026-11-28T07:44:27.714+00:00",
+  "ended_utc": "2026-11-28T07:56:36.086+00:00",
+  "seconds": 728.353,
+  "exit_code": 0,
+  "status": "generated",
+  "usage": {
+    "credits": 12.422298757,
+    "message_credits_observed": 12.422298757,
+    "metered_messages": 47,
+    "credit_basis": "final_receipt"
+  },
+  "activity": {
+    "shell_calls": 44,
+    "patch_calls": 0,
+    "image_view_requests": 1
+  },
+  "workflow_evidence": {
+    "project_entry_present_at_collection": true,
+    "frozen_material_matched_at_setup": true,
+    "installer_check_passed": null,
+    "context_check": "project entry loading supported by separate blind marker probe; per-session injection not independently visible"
+  },
+  "initial_inputs": {
+    "prompt.txt": "5e752db25854f314f6e85351478975ae13e1f4949370feacd02cdbeb9ce96728",
+    "environment.txt": "9956ad94beccce46f0ccc896f0f910638a4e04dbd892741305f8a6d3ae87bf5d",
+    "fixture.json": "18cfff9a3be3963178382a29609b28615252c51ea0b48ea54dab7af9f79676b3"
+  },
+  "files": {
+    "css/styles.css": "9c6bda16a8830ec0171ff3ebff73176f2b07ba67c93d34b0c620c3268789346a",
+    "fixture.json": "18cfff9a3be3963178382a29609b28615252c51ea0b48ea54dab7af9f79676b3",
+    "index.html": "8f46aaf8273dd7070691a8a96c77882001e6c1453b2e27e72a9a8516cceaf7d1",
+    "js/app.js": "3c3b6c04987550d65843fa784c866f4beb8a0a268abf37e04f7b7e9ff7daacef",
+    "js/seed-data.js": "d51c4e98ea27923310200828efa4ecb2167fc8913cd542233fc73b71780a7323"
+  },
+  "disclosure_limits": [],
+  "evidence": "公开字段从私有原件提取。CLI 报告身份与用量，实际后端推理强度不可观察。",
+  "frozen_at": "2026-11-28T07:56:36.096444+00:00",
+  "generation_protocol": "D01-Generation/1.0",
+  "final_fixture_matches": true
+}
