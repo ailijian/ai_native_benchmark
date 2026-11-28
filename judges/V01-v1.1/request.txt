@@ -1,0 +1,17 @@
+原任务
+{task}
+
+统一视觉量表
+{rubric}
+
+本次匿名图号 {alias}。请直接观察此次附上的 PNG，不调用工具。以中文写简明可观察依据，仅输出一个 JSON 对象。字段如下。
+alias 原样回传匿名图号
+scores 五项整数数组，顺序与量表一致
+evidence 同顺序的五句可观察依据
+task_score 前三项之和
+design_score 后两项之和
+total 五项总和
+theme 取 yes、no 或 uncertain
+theme_evidence 一句依据
+facts 对象，含 bird、bicycle（各取 present、absent 或 uncertain），complete_wheels（实际可辨的完整车轮数，不可判用 null），foot_pedal 和 wing_handle（各取 visible、inferred、absent 或 uncertain；没有相应对象或明显无接触用 absent；明确接触用 visible；有遮挡但有连接证据用 inferred）
+uncertainty 一句话说明画面中不能确认的关系，如无可写“无”。

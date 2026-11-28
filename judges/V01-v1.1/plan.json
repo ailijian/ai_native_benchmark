@@ -1,0 +1,794 @@
+{
+  "version": "V01-Evaluation/1.1",
+  "baseline": "92d63e3b1e66d37b591347d13d7e926c9553f6a3",
+  "files": {
+    "judges/V01-v1.1/rubric.md": "542eefa4e548bc8e62a06384b537d5a114d9df5144c284e564877da0a0d71ecb",
+    "judges/V01-v1.1/request.txt": "a606d202be37722adff486ebb14b9da6ae528196c1058cef98536123b9c9c895",
+    "benchmarks/V01-pelican/prompt.txt": "b7a1fb52d58e95f2fd9abd28ecf0b043181ab51e88ce22a99c73f6d89dbb716a"
+  },
+  "protocol_sha256": "c45801950b24d124aa878ffc6cc60b611e504510baef2d36af1ed789b48fa1b9",
+  "items": {
+    "cal-002-r1": {
+      "file": "results/V01/calibration/cal-002-r1/render.png",
+      "image_sha256": "bcae8c3316efc28d4030f0d81674787f7f551b059265f41f290800482b1b819f",
+      "origin": "历史校准作品，沿用原渲染"
+    },
+    "cal-004-r1": {
+      "file": "results/V01/calibration/cal-004-r1/render.png",
+      "image_sha256": "773cd1fa81e84e519db96413f08e8bcdec2cc779bb79233688f165287d15a0b6",
+      "origin": "历史校准作品，沿用原渲染"
+    },
+    "cal-006-r1": {
+      "file": "results/V01/calibration/cal-006-r1/render.png",
+      "image_sha256": "7cc66b55bf2e8fbc72c2407052a487e3e29f36df865a4c182f10bd32a74e96d9",
+      "origin": "历史校准作品，沿用原渲染"
+    },
+    "cal-011": {
+      "file": "results/V01/calibration/cal-011/render.png",
+      "image_sha256": "6eddc18dd77661e2fa22c7d5cc50fe029e41a5e272ffc2d50084fd83bfbb2e18",
+      "origin": "历史校准作品，沿用原渲染"
+    },
+    "cal-001-r1": {
+      "file": "results/V01/calibration/cal-001-r1/render.png",
+      "image_sha256": "f0aa431b0144395899142e359dbc018d2ae4f126740b7c6a5c1f32ab61f778f6",
+      "origin": "历史校准作品，沿用原渲染"
+    },
+    "cal-009": {
+      "file": "results/V01/calibration/cal-009/render.png",
+      "image_sha256": "8501fdeaa3412192bb4d35ccd3ba84992f1fc86633c64e513097efbc7f9e4228",
+      "origin": "历史校准作品，沿用原渲染"
+    },
+    "missing": {
+      "file": "judges/V01-v1.1/controls/missing.png",
+      "image_sha256": "20b1da78ce51844ed6459747a7c4021e67735d2da6dcb60237a7dbc972e6a963",
+      "origin": "V1.0 诊断对照，按原展示协议渲染"
+    },
+    "separate": {
+      "file": "judges/V01-v1.1/controls/separate.png",
+      "image_sha256": "a2ae87eb14f1dc2bc2967049bc744c163596ecebe2da42cd4c9c892f8ee48196",
+      "origin": "V1.0 诊断对照，按原展示协议渲染"
+    },
+    "bird-only": {
+      "file": "judges/V01-v1.1/controls/bird-only.png",
+      "image_sha256": "1c5cde12c0b178d33aaff77f8f300429baac75f89787c99bb93de72ac800a134",
+      "origin": "受控编辑：从分离对照中去除另一主体"
+    },
+    "bike-only": {
+      "file": "judges/V01-v1.1/controls/bike-only.png",
+      "image_sha256": "11d5a03f016c42d177b6b2fc5a1d6429301e7ff1cdb800d4fcca73a46d09338a",
+      "origin": "受控编辑：从分离对照中去除另一主体"
+    },
+    "one-wheel": {
+      "file": "judges/V01-v1.1/controls/one-wheel.png",
+      "image_sha256": "552b9fe696e87b169965b2f79e3befc1579b10b68a728ba6422cbfb20194f7f4",
+      "origin": "受控编辑 cal-002-r1，独立移除前轮或车架"
+    },
+    "no-frame": {
+      "file": "judges/V01-v1.1/controls/no-frame.png",
+      "image_sha256": "ac9eae5f24cb9bd4a320bf072daaa012149ca22bc91a2751b4e569815bb89ac4",
+      "origin": "受控编辑 cal-004-r1，独立移除前轮或车架"
+    },
+    "off-seat": {
+      "file": "judges/V01-v1.1/controls/off-seat.png",
+      "image_sha256": "32730a3e53b83a090d5e1cb4ffd73c06b1b40c03c070a8d2893776abecc4a0df",
+      "origin": "受控编辑 cal-006-r1，仅平移整只鸟，使鸟离开鞍座与脚踏"
+    },
+    "off-pedals": {
+      "file": "judges/V01-v1.1/controls/off-pedals.png",
+      "image_sha256": "499886e7e655309f5633c4cc51b127a830a10c3fec0bbc99489136b014e7b7bf",
+      "origin": "受控编辑 cal-011，腿脚整体错位，双脚离开原踏板"
+    }
+  },
+  "contrasts": [
+    [
+      "cal-002-r1",
+      "one-wheel",
+      1
+    ],
+    [
+      "cal-004-r1",
+      "no-frame",
+      1
+    ],
+    [
+      "cal-006-r1",
+      "off-seat",
+      2
+    ],
+    [
+      "cal-011",
+      "off-pedals",
+      2
+    ]
+  ],
+  "repeats": [
+    "cal-001-r1",
+    "cal-006-r1",
+    "one-wheel",
+    "separate"
+  ],
+  "expected": {
+    "missing": {
+      "bird": "absent",
+      "bicycle": "absent",
+      "zero_dimensions": [
+        0,
+        1,
+        2
+      ],
+      "theme": "no"
+    },
+    "bird-only": {
+      "bicycle": "absent",
+      "zero_dimensions": [
+        1,
+        2
+      ],
+      "theme": "no"
+    },
+    "bike-only": {
+      "bird": "absent",
+      "zero_dimensions": [
+        0,
+        2
+      ],
+      "theme": "no"
+    },
+    "separate": {
+      "foot_pedal": "absent",
+      "wing_handle": "absent",
+      "zero_dimensions": [
+        2
+      ],
+      "theme": "no"
+    }
+  },
+  "fact_checks": {
+    "one-wheel": {
+      "complete_wheels": 1
+    },
+    "missing": {
+      "complete_wheels": 0,
+      "foot_pedal": "absent"
+    },
+    "bird-only": {
+      "complete_wheels": 0,
+      "foot_pedal": "absent"
+    },
+    "bike-only": {
+      "foot_pedal": "absent",
+      "wing_handle": "absent"
+    },
+    "separate": {
+      "foot_pedal": "absent",
+      "wing_handle": "absent"
+    },
+    "off-seat": {
+      "foot_pedal": "absent",
+      "wing_handle": "absent"
+    },
+    "off-pedals": {
+      "foot_pedal": "absent"
+    }
+  },
+  "calibration": [
+    {
+      "item": "bird-only",
+      "purpose": "calibration",
+      "repeat": 0,
+      "alias": "5fde5faa04978e97",
+      "image": "judges/V01-v1.1/controls/bird-only.png",
+      "image_sha256": "1c5cde12c0b178d33aaff77f8f300429baac75f89787c99bb93de72ac800a134"
+    },
+    {
+      "item": "cal-004-r1",
+      "purpose": "calibration",
+      "repeat": 0,
+      "alias": "0f072ed6ef10aa6f",
+      "image": "results/V01/calibration/cal-004-r1/render.png",
+      "image_sha256": "773cd1fa81e84e519db96413f08e8bcdec2cc779bb79233688f165287d15a0b6"
+    },
+    {
+      "item": "cal-002-r1",
+      "purpose": "calibration",
+      "repeat": 0,
+      "alias": "a58b72ee70aa3f90",
+      "image": "results/V01/calibration/cal-002-r1/render.png",
+      "image_sha256": "bcae8c3316efc28d4030f0d81674787f7f551b059265f41f290800482b1b819f"
+    },
+    {
+      "item": "no-frame",
+      "purpose": "calibration",
+      "repeat": 0,
+      "alias": "4537f0fa7b1ebbef",
+      "image": "judges/V01-v1.1/controls/no-frame.png",
+      "image_sha256": "ac9eae5f24cb9bd4a320bf072daaa012149ca22bc91a2751b4e569815bb89ac4"
+    },
+    {
+      "item": "cal-009",
+      "purpose": "calibration",
+      "repeat": 0,
+      "alias": "8176c2746522b37c",
+      "image": "results/V01/calibration/cal-009/render.png",
+      "image_sha256": "8501fdeaa3412192bb4d35ccd3ba84992f1fc86633c64e513097efbc7f9e4228"
+    },
+    {
+      "item": "cal-011",
+      "purpose": "calibration",
+      "repeat": 0,
+      "alias": "6cbd0d35ab06d400",
+      "image": "results/V01/calibration/cal-011/render.png",
+      "image_sha256": "6eddc18dd77661e2fa22c7d5cc50fe029e41a5e272ffc2d50084fd83bfbb2e18"
+    },
+    {
+      "item": "one-wheel",
+      "purpose": "calibration",
+      "repeat": 1,
+      "alias": "23f07c84baa57c1a",
+      "image": "judges/V01-v1.1/controls/one-wheel.png",
+      "image_sha256": "552b9fe696e87b169965b2f79e3befc1579b10b68a728ba6422cbfb20194f7f4"
+    },
+    {
+      "item": "bike-only",
+      "purpose": "calibration",
+      "repeat": 0,
+      "alias": "a2ceff2ecd90cd2d",
+      "image": "judges/V01-v1.1/controls/bike-only.png",
+      "image_sha256": "11d5a03f016c42d177b6b2fc5a1d6429301e7ff1cdb800d4fcca73a46d09338a"
+    },
+    {
+      "item": "separate",
+      "purpose": "calibration",
+      "repeat": 0,
+      "alias": "3a39255665f5c40e",
+      "image": "judges/V01-v1.1/controls/separate.png",
+      "image_sha256": "a2ae87eb14f1dc2bc2967049bc744c163596ecebe2da42cd4c9c892f8ee48196"
+    },
+    {
+      "item": "missing",
+      "purpose": "calibration",
+      "repeat": 0,
+      "alias": "6693dde955cf1a4e",
+      "image": "judges/V01-v1.1/controls/missing.png",
+      "image_sha256": "20b1da78ce51844ed6459747a7c4021e67735d2da6dcb60237a7dbc972e6a963"
+    },
+    {
+      "item": "cal-006-r1",
+      "purpose": "calibration",
+      "repeat": 0,
+      "alias": "c6e6f0c6bf25f90e",
+      "image": "results/V01/calibration/cal-006-r1/render.png",
+      "image_sha256": "7cc66b55bf2e8fbc72c2407052a487e3e29f36df865a4c182f10bd32a74e96d9"
+    },
+    {
+      "item": "cal-001-r1",
+      "purpose": "calibration",
+      "repeat": 0,
+      "alias": "cac13423fc5fdabf",
+      "image": "results/V01/calibration/cal-001-r1/render.png",
+      "image_sha256": "f0aa431b0144395899142e359dbc018d2ae4f126740b7c6a5c1f32ab61f778f6"
+    },
+    {
+      "item": "off-pedals",
+      "purpose": "calibration",
+      "repeat": 0,
+      "alias": "35cd62362ca98fc5",
+      "image": "judges/V01-v1.1/controls/off-pedals.png",
+      "image_sha256": "499886e7e655309f5633c4cc51b127a830a10c3fec0bbc99489136b014e7b7bf"
+    },
+    {
+      "item": "separate",
+      "purpose": "calibration",
+      "repeat": 1,
+      "alias": "af0f4b294f4999b5",
+      "image": "judges/V01-v1.1/controls/separate.png",
+      "image_sha256": "a2ae87eb14f1dc2bc2967049bc744c163596ecebe2da42cd4c9c892f8ee48196"
+    },
+    {
+      "item": "cal-001-r1",
+      "purpose": "calibration",
+      "repeat": 1,
+      "alias": "ec30a9261e2d13da",
+      "image": "results/V01/calibration/cal-001-r1/render.png",
+      "image_sha256": "f0aa431b0144395899142e359dbc018d2ae4f126740b7c6a5c1f32ab61f778f6"
+    },
+    {
+      "item": "one-wheel",
+      "purpose": "calibration",
+      "repeat": 0,
+      "alias": "0b14e59f3f7545c1",
+      "image": "judges/V01-v1.1/controls/one-wheel.png",
+      "image_sha256": "552b9fe696e87b169965b2f79e3befc1579b10b68a728ba6422cbfb20194f7f4"
+    },
+    {
+      "item": "off-seat",
+      "purpose": "calibration",
+      "repeat": 0,
+      "alias": "51a6b674f66768dd",
+      "image": "judges/V01-v1.1/controls/off-seat.png",
+      "image_sha256": "32730a3e53b83a090d5e1cb4ffd73c06b1b40c03c070a8d2893776abecc4a0df"
+    },
+    {
+      "item": "cal-006-r1",
+      "purpose": "calibration",
+      "repeat": 1,
+      "alias": "cdc890a17e8fc42b",
+      "image": "results/V01/calibration/cal-006-r1/render.png",
+      "image_sha256": "7cc66b55bf2e8fbc72c2407052a487e3e29f36df865a4c182f10bd32a74e96d9"
+    }
+  ],
+  "formal": [
+    {
+      "item": "run-028",
+      "purpose": "primary",
+      "repeat": 0,
+      "alias": "26cab25f9aab7a3d",
+      "image": "results/V01/run-028/render.png",
+      "image_sha256": "dbfa5ecf40955fbe22d1908ce333ddf7ab8e0b9f11c25eb793c51a15b5731ea7"
+    },
+    {
+      "item": "run-007",
+      "purpose": "primary",
+      "repeat": 0,
+      "alias": "d1ea5115f056fed8",
+      "image": "results/V01/run-007/render.png",
+      "image_sha256": "4390007834ddadaabad14f4c1d31d4a9805ae39edd6c4ed4e94f536d1631df1e"
+    },
+    {
+      "item": "run-024",
+      "purpose": "primary",
+      "repeat": 0,
+      "alias": "bf96a966ebdfd5f3",
+      "image": "results/V01/run-024/render.png",
+      "image_sha256": "e64cdff9f72e605e1d63ad611969d4f6608cdf1e1b5c856c38bc34b08f4339ac"
+    },
+    {
+      "item": "run-042",
+      "purpose": "primary",
+      "repeat": 0,
+      "alias": "ebf836d4dcd684d5",
+      "image": "results/V01/run-042/render.png",
+      "image_sha256": "76197d1c000913ee6d0ef5f3359d12993c4d0ecfcc30f2596158c0cc34258344"
+    },
+    {
+      "item": "run-053",
+      "purpose": "primary",
+      "repeat": 0,
+      "alias": "bd6b0f4a257ce33d",
+      "image": "results/V01/run-053/render.png",
+      "image_sha256": "bd3f3bcaf666a7a07c0406d429466e7db6fdc701693e88a4829658f970157be5"
+    },
+    {
+      "item": "run-058",
+      "purpose": "primary",
+      "repeat": 0,
+      "alias": "dbcc196d2195a826",
+      "image": "results/V01/run-058/render.png",
+      "image_sha256": "4ca4ce7093079a9566b8878ba3fc6a2d1241b9bb81e06844f60af69147e7edeb"
+    },
+    {
+      "item": "run-011",
+      "purpose": "primary",
+      "repeat": 0,
+      "alias": "3471a02f402a1e2c",
+      "image": "results/V01/run-011/render.png",
+      "image_sha256": "6ea7f7288349eb7a119f37baac1b4bf6f12226a226f406e4d30826dc6a269cb3"
+    },
+    {
+      "item": "run-027",
+      "purpose": "primary",
+      "repeat": 0,
+      "alias": "2ee543c42ea7808f",
+      "image": "results/V01/run-027/render.png",
+      "image_sha256": "b0a203471e4df6a0546b84f6f87c70aa67a7c4ad01a40a0d616809d6e4b12916"
+    },
+    {
+      "item": "run-004",
+      "purpose": "primary",
+      "repeat": 0,
+      "alias": "a5aa71b25e26b936",
+      "image": "results/V01/run-004/render.png",
+      "image_sha256": "1f3cd2735718d2abaed9ffcbced357ece4a0d545c58bf3deb13a338d5b216271"
+    },
+    {
+      "item": "run-005",
+      "purpose": "primary",
+      "repeat": 0,
+      "alias": "7b7202da36184032",
+      "image": "results/V01/run-005/render.png",
+      "image_sha256": "c330e776c307a80a5868fbaa42cd86ddc67fadd5c05e827e969452faf3b18c4c"
+    },
+    {
+      "item": "run-050",
+      "purpose": "primary",
+      "repeat": 0,
+      "alias": "a655ad91bf14ac75",
+      "image": "results/V01/run-050/render.png",
+      "image_sha256": "58de523b52e6b8a08fc0250bcdcb9b4bea073c25d379f031952a8af8775bec01"
+    },
+    {
+      "item": "run-026",
+      "purpose": "primary",
+      "repeat": 0,
+      "alias": "58ec74c8415a4035",
+      "image": "results/V01/run-026/render.png",
+      "image_sha256": "7e9c9fc31d6314290d7d38f993d8554305ad94ad27f2f306d40655638766f620"
+    },
+    {
+      "item": "run-046",
+      "purpose": "primary",
+      "repeat": 0,
+      "alias": "a6feb3a9713ea66e",
+      "image": "results/V01/run-046/render.png",
+      "image_sha256": "aa428e6b2d7e8d4066ac737a6644c87e77d7e80df8f35f301af5be1e5365d947"
+    },
+    {
+      "item": "run-018",
+      "purpose": "primary",
+      "repeat": 0,
+      "alias": "d135bf57b9e8cda2",
+      "image": "results/V01/run-018/render.png",
+      "image_sha256": "a6d991cf67f1edb9f35f59dae599e04144a4b15540f3ad475b6bb1742726bf66"
+    },
+    {
+      "item": "run-059",
+      "purpose": "primary",
+      "repeat": 0,
+      "alias": "0227f9b28f182b4d",
+      "image": "results/V01/run-059/render.png",
+      "image_sha256": "a6d0f618e22ed65dae1f16b68e8ad88492808e4a0fef01515151ab329912782f"
+    },
+    {
+      "item": "run-041",
+      "purpose": "primary",
+      "repeat": 0,
+      "alias": "574e389105a5fe7b",
+      "image": "results/V01/run-041/render.png",
+      "image_sha256": "962487e6df475a93d48bd5ae49af94b6f6041de5ec39710ca03ec63a07647ffd"
+    },
+    {
+      "item": "run-055",
+      "purpose": "primary",
+      "repeat": 0,
+      "alias": "ed846dd4641c04e5",
+      "image": "results/V01/run-055/render.png",
+      "image_sha256": "d883a562bdac11455c8ba17a91aaa59b14dfda7cba13a382a6a82853a4b64810"
+    },
+    {
+      "item": "run-014",
+      "purpose": "primary",
+      "repeat": 0,
+      "alias": "8ac92f6f9a0378aa",
+      "image": "results/V01/run-014/render.png",
+      "image_sha256": "77bfdc0fe1d30691f1561c8f88596563bcab92601819daef1f13e5a5d0bfd7c7"
+    },
+    {
+      "item": "run-045",
+      "purpose": "primary",
+      "repeat": 0,
+      "alias": "436f178ff5532749",
+      "image": "results/V01/run-045/render.png",
+      "image_sha256": "82174fa11eaa88ccbd538891b3420da270ceebbca35a02fc8edd583033afc10e"
+    },
+    {
+      "item": "run-048",
+      "purpose": "primary",
+      "repeat": 0,
+      "alias": "b10f9e53d56b0d4d",
+      "image": "results/V01/run-048/render.png",
+      "image_sha256": "28f2640af9c2fe6d1cead3af657a57cad43ab8b042e6b7c6541396266435f8cf"
+    },
+    {
+      "item": "run-025",
+      "purpose": "primary",
+      "repeat": 0,
+      "alias": "6f2a5cdfff841640",
+      "image": "results/V01/run-025/render.png",
+      "image_sha256": "c87fe39a1b6f03dc87eeddd9073762ea974ec6cdcdffa9b2c970c7a0b0471dbe"
+    },
+    {
+      "item": "run-012",
+      "purpose": "primary",
+      "repeat": 0,
+      "alias": "6ca5b0b27f989f74",
+      "image": "results/V01/run-012/render.png",
+      "image_sha256": "f566db55773b50aa38155c1877d5671753bc02d291d613cd4e10e6c6d1d68f33"
+    },
+    {
+      "item": "run-015",
+      "purpose": "primary",
+      "repeat": 0,
+      "alias": "26e1f68cbcbaf78b",
+      "image": "results/V01/run-015/render.png",
+      "image_sha256": "8eac81be55d47b853b0a466081fcb4c01307f0a611c33689e5288f840e88c015"
+    },
+    {
+      "item": "run-036",
+      "purpose": "primary",
+      "repeat": 0,
+      "alias": "8bfec338cad705bd",
+      "image": "results/V01/run-036/render.png",
+      "image_sha256": "f5789bfae59d10808e044af6749597a1208d01ae2d8942520ef17f3530f24c1a"
+    },
+    {
+      "item": "run-009",
+      "purpose": "primary",
+      "repeat": 0,
+      "alias": "b530e8efe762c711",
+      "image": "results/V01/run-009/render.png",
+      "image_sha256": "5db3748e4a8c7a64f3dffa52dae1d0e7d848284793a80e18043d1c0608bdf5f9"
+    },
+    {
+      "item": "run-023",
+      "purpose": "primary",
+      "repeat": 0,
+      "alias": "b1027e7cb503184c",
+      "image": "results/V01/run-023/render.png",
+      "image_sha256": "e36e6a6ab610043ec26205b504aa52e127487a5906f9357b7c9857c32d86ddee"
+    },
+    {
+      "item": "run-056",
+      "purpose": "primary",
+      "repeat": 0,
+      "alias": "d5a855cd6e7abf1b",
+      "image": "results/V01/run-056/render.png",
+      "image_sha256": "f77a06f397765a9b94d0326d1eb274fde1e383ca53579b5d8d89d783dd0f9da8"
+    },
+    {
+      "item": "run-008",
+      "purpose": "primary",
+      "repeat": 0,
+      "alias": "cc4962f745951ca7",
+      "image": "results/V01/run-008/render.png",
+      "image_sha256": "9a75a2be7c7b187ba62ba4eb4921dccfcaa4433ed80d169a16536dbdf153b789"
+    },
+    {
+      "item": "run-016",
+      "purpose": "primary",
+      "repeat": 0,
+      "alias": "e3caf95e36209aa9",
+      "image": "results/V01/run-016/render.png",
+      "image_sha256": "1d5b779ded4c1795ad49739c2ff8b31cc9273aa303c6a5230fbd7afe41daa724"
+    },
+    {
+      "item": "run-013",
+      "purpose": "primary",
+      "repeat": 0,
+      "alias": "3a9bfcbd0c971ca3",
+      "image": "results/V01/run-013/render.png",
+      "image_sha256": "be41dff79e923dae817e6a8c5af6eef6b9d628bf7a471cc9b2afd47e173a6fe6"
+    },
+    {
+      "item": "run-001",
+      "purpose": "primary",
+      "repeat": 0,
+      "alias": "6dac86cfd41a7980",
+      "image": "results/V01/run-001/render.png",
+      "image_sha256": "f0a93b1e11ac660e9a567efd88e8a9f89f1bc0cf9e7cf14921b4fa3b403a45d1"
+    },
+    {
+      "item": "run-031",
+      "purpose": "primary",
+      "repeat": 0,
+      "alias": "af9a592bf8d660ea",
+      "image": "results/V01/run-031/render.png",
+      "image_sha256": "e519472e0591ed431a0d0b0bf4b47eb386aab5d88ef10a4fb318946ab04d2524"
+    },
+    {
+      "item": "run-022",
+      "purpose": "primary",
+      "repeat": 0,
+      "alias": "e8292b7ffcd3eee4",
+      "image": "results/V01/run-022/render.png",
+      "image_sha256": "02742f2552fdf0bdcf94dc049eb0111efb15d1d2437bf560526470def41fbe97"
+    },
+    {
+      "item": "run-020",
+      "purpose": "primary",
+      "repeat": 0,
+      "alias": "4d5a5d93b748976b",
+      "image": "results/V01/run-020/render.png",
+      "image_sha256": "c3bca079b9c5c6c6fe2ebec9e72be98f4989702c8bca4f4e6b5b457068f0054d"
+    },
+    {
+      "item": "run-052",
+      "purpose": "primary",
+      "repeat": 0,
+      "alias": "286c0bb6c70acb8c",
+      "image": "results/V01/run-052/render.png",
+      "image_sha256": "6a20c08784dca234a5659a0dcb280e5a4377d47652b719987e0da75999846563"
+    },
+    {
+      "item": "run-030",
+      "purpose": "primary",
+      "repeat": 0,
+      "alias": "1853c49346282f2d",
+      "image": "results/V01/run-030/render.png",
+      "image_sha256": "6d641443484c12933fe6b34d16b6f82525e26d386b0499f02773cfa70c4e4639"
+    },
+    {
+      "item": "run-044",
+      "purpose": "primary",
+      "repeat": 0,
+      "alias": "a14adde60507182d",
+      "image": "results/V01/run-044/render.png",
+      "image_sha256": "c2f07316bc93d97dd1c9906519f1229d43dda94c99986a33da06e95e55a0d110"
+    },
+    {
+      "item": "run-017",
+      "purpose": "primary",
+      "repeat": 0,
+      "alias": "8223a4a68c2a7676",
+      "image": "results/V01/run-017/render.png",
+      "image_sha256": "b76231b577c9a1cdc8a5149f27abaf8b9abe2a6fd725f3c9bbe2d66d2d6d87ea"
+    },
+    {
+      "item": "run-010",
+      "purpose": "primary",
+      "repeat": 0,
+      "alias": "3eb241cb4bed564a",
+      "image": "results/V01/run-010/render.png",
+      "image_sha256": "38019f58a28463b544e4019fe2b0d829a73c017336844962d20f47e6ee2b3f15"
+    },
+    {
+      "item": "run-029",
+      "purpose": "primary",
+      "repeat": 0,
+      "alias": "051a2cccec33e9fe",
+      "image": "results/V01/run-029/render.png",
+      "image_sha256": "b8e482e1d87647eeb66219ae75cded20ec86828cf001d9695695a8b0a9f94d57"
+    },
+    {
+      "item": "run-032",
+      "purpose": "primary",
+      "repeat": 0,
+      "alias": "08df62402bd19d8a",
+      "image": "results/V01/run-032/render.png",
+      "image_sha256": "280c050a24a44e11cdaea6414f2505af6f99d9a4d69119dfffc8d9a33fdd2d80"
+    },
+    {
+      "item": "run-039",
+      "purpose": "primary",
+      "repeat": 0,
+      "alias": "c789f66659300cb1",
+      "image": "results/V01/run-039/render.png",
+      "image_sha256": "f42a38082210ea3eda17ab2c7df0585e8fd7f34eebbb72eb45afba627e3e769d"
+    },
+    {
+      "item": "run-006",
+      "purpose": "primary",
+      "repeat": 0,
+      "alias": "2d67007bc7342b91",
+      "image": "results/V01/run-006/render.png",
+      "image_sha256": "f510ed5f77bebe1e119e7f5cf621e2687873097a4bcfb5bbe5fe3bc07081eafe"
+    },
+    {
+      "item": "run-035",
+      "purpose": "primary",
+      "repeat": 0,
+      "alias": "30774858f9c76a72",
+      "image": "results/V01/run-035/render.png",
+      "image_sha256": "1f39d98499abc605863f4871a064a1e07c6511420f7378854ee19d619e7daf6d"
+    },
+    {
+      "item": "run-034",
+      "purpose": "primary",
+      "repeat": 0,
+      "alias": "dd7f3d53ceaa7229",
+      "image": "results/V01/run-034/render.png",
+      "image_sha256": "13a213d129d5b35e0771fb577ef1df57f885fbcb545e20815504c3f8bd8475e0"
+    },
+    {
+      "item": "run-003",
+      "purpose": "primary",
+      "repeat": 0,
+      "alias": "35929b1fe5ffde1e",
+      "image": "results/V01/run-003/render.png",
+      "image_sha256": "dfe382e9c8a671328c6fa755c84773d65a18910d95d9ddba163738c67d8f1a0f"
+    },
+    {
+      "item": "run-021",
+      "purpose": "primary",
+      "repeat": 0,
+      "alias": "b31823c01f1549cf",
+      "image": "results/V01/run-021/render.png",
+      "image_sha256": "299ab2b854f44587ba043c11e8d4bb68471f1c9865f4127fd45f208169468d0b"
+    },
+    {
+      "item": "run-047",
+      "purpose": "primary",
+      "repeat": 0,
+      "alias": "20b7819a47650b6b",
+      "image": "results/V01/run-047/render.png",
+      "image_sha256": "408d307c82ddfaf20f2e1b0bc26bca7adbfb7f5ac6c2789c7b1b008c491a99fc"
+    },
+    {
+      "item": "run-033",
+      "purpose": "primary",
+      "repeat": 0,
+      "alias": "cec0fda0946841ee",
+      "image": "results/V01/run-033/render.png",
+      "image_sha256": "948910a7a3276c7641851bf9a45a7e60c541c69ab60ea4736258186f7ae51637"
+    },
+    {
+      "item": "run-037",
+      "purpose": "primary",
+      "repeat": 0,
+      "alias": "f762d107524f886c",
+      "image": "results/V01/run-037/render.png",
+      "image_sha256": "b53759d897ae338f1a1e7feb5d673f9ce3f8fa86a71cc46f4e9c70bd631d023c"
+    },
+    {
+      "item": "run-002",
+      "purpose": "primary",
+      "repeat": 0,
+      "alias": "b7f72208696c42c6",
+      "image": "results/V01/run-002/render.png",
+      "image_sha256": "f9a8776971e4e674894e21a018feefc5f1d1d5ca5fdd1f8b59f3b3b920b2b5a9"
+    },
+    {
+      "item": "run-051",
+      "purpose": "primary",
+      "repeat": 0,
+      "alias": "77d15649de57ea72",
+      "image": "results/V01/run-051/render.png",
+      "image_sha256": "08000b1e1b38b464a3bbd9648d6bd96c101a556c336e6d590a8ca57b27e5b41c"
+    },
+    {
+      "item": "run-038",
+      "purpose": "primary",
+      "repeat": 0,
+      "alias": "4b442d897f5d5b20",
+      "image": "results/V01/run-038/render.png",
+      "image_sha256": "ceba1363da91f589d23deb10392be9448635e6cd60703b807404a8b3d8414453"
+    },
+    {
+      "item": "run-049",
+      "purpose": "primary",
+      "repeat": 0,
+      "alias": "5579b41c103086de",
+      "image": "results/V01/run-049/render.png",
+      "image_sha256": "15c76f77f45e7c215a435e5c1adb1610cc71445b565b2f0ad006afee1065a2b0"
+    },
+    {
+      "item": "run-043",
+      "purpose": "primary",
+      "repeat": 0,
+      "alias": "9bf7d45e0e24943d",
+      "image": "results/V01/run-043/render.png",
+      "image_sha256": "c54cee978a7bf5828596b0f6d13761bb054fbcd906fad104ca38789f46520f73"
+    },
+    {
+      "item": "run-060",
+      "purpose": "supplement",
+      "repeat": 0,
+      "alias": "ccce0420f28d3182",
+      "image": "results/V01/run-060/render.png",
+      "image_sha256": "5aee1d19bb1347934112682a8724fa5ca074f900758c9f898b9febdf1d09d469"
+    },
+    {
+      "item": "run-057",
+      "purpose": "supplement",
+      "repeat": 0,
+      "alias": "a9b0e02e7f42cb4e",
+      "image": "results/V01/run-057/render.png",
+      "image_sha256": "145fe795fd21caa4e2a78c4076b953b62aa5b63d8cef327bcb6004adb76e475f"
+    },
+    {
+      "item": "run-040",
+      "purpose": "supplement",
+      "repeat": 0,
+      "alias": "27b24dc426f72dd3",
+      "image": "results/V01/run-040/render.png",
+      "image_sha256": "1c688f81b0256bef338494bdcd5f49789cba8c43adaf341c353a70c7293363a7"
+    },
+    {
+      "item": "run-054",
+      "purpose": "supplement",
+      "repeat": 0,
+      "alias": "82b8f2ab464713d5",
+      "image": "results/V01/run-054/render.png",
+      "image_sha256": "7027d90065465482ac08dd488a74c11ee45534e3cae189ee4c2a2b4eac925904"
+    }
+  ]
+}

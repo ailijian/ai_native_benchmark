@@ -1,0 +1,112 @@
+{
+  "observed_utc": "2026-11-28T04:44:13.782+00:00",
+  "probes": [
+    {
+      "stimulus": "probe",
+      "judge": "gpt-6-astra",
+      "requested_effort": "medium",
+      "client_model": "gpt-6-astra",
+      "client_effort": "medium",
+      "seconds": 6.86,
+      "usage": {
+        "input_tokens": 11154,
+        "cached_input_tokens": 9088,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 21,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 11175
+      },
+      "answer": "On the left is a blue rectangle, and on the right are four green triangles.",
+      "status": "passed",
+      "note": null,
+      "cli": "0.171.0-alpha.13.2"
+    },
+    {
+      "stimulus": "probe",
+      "judge": "Qwen3.8-Max",
+      "requested_effort": "medium",
+      "client_model": "Qwen3.8-Max",
+      "client_effort": null,
+      "seconds": 3.616,
+      "usage": {
+        "credits": 0
+      },
+      "answer": null,
+      "status": "service_denied",
+      "note": "HTTP 403 / 112；返回定价页，停止请求。",
+      "cli": "1.1.98"
+    },
+    {
+      "stimulus": "probe",
+      "judge": "gpt-5.6-terra",
+      "requested_effort": "medium",
+      "client_model": "gpt-5.6-terra",
+      "client_effort": "medium",
+      "seconds": 6.882,
+      "usage": {
+        "input_tokens": 9988,
+        "cached_input_tokens": 2816,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 21,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 10009
+      },
+      "answer": "The left shape is a blue square, and on the right are four green triangles.",
+      "status": "shape_imprecise",
+      "note": null,
+      "cli": "0.171.0-alpha.13.2"
+    },
+    {
+      "stimulus": "probe2",
+      "judge": "gpt-6-astra",
+      "requested_effort": "medium",
+      "client_model": "gpt-6-astra",
+      "client_effort": "medium",
+      "seconds": 7.353,
+      "usage": {
+        "input_tokens": 11175,
+        "cached_input_tokens": 9088,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 21,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 11196
+      },
+      "answer": "On the left is a purple circle, and on the right are three orange rectangles.",
+      "status": "passed",
+      "note": null,
+      "cli": "0.171.0-alpha.13.2"
+    },
+    {
+      "stimulus": "probe2",
+      "judge": "gpt-5.6-terra",
+      "requested_effort": "medium",
+      "client_model": "gpt-5.6-terra",
+      "client_effort": "medium",
+      "seconds": 6.201,
+      "usage": {
+        "input_tokens": 10008,
+        "cached_input_tokens": 2816,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 22,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 10030
+      },
+      "answer": "The left shape is a purple circle, and on the right are three orange vertical rectangles.",
+      "status": "passed",
+      "note": null,
+      "cli": "0.171.0-alpha.13.2"
+    }
+  ],
+  "expected": {
+    "probe": "blue rectangle (45 × 60), four green triangles",
+    "probe2": "purple circle, three orange upright rectangles"
+  },
+  "authorized_resource": "已有 ChatGPT Pro；两个 Codex 探针后的 10080 分钟窗口回执使用 40%；绝对剩余请求数不可观察。Qoder 只有一次请求。GitHub Copilot 的 premium_interactions 剩余 0 且禁超额。未启用额外收费服务。",
+  "estimated_calls": {
+    "calibration": 36,
+    "formal_primary": 110,
+    "formal_supplement": 8,
+    "revision_if_needed": "仅失败项，最多一轮，另记调用数"
+  },
+  "model_overlap": "GPT-6 Astra 同时是被测模型；GPT-5.6 Terra 未生成本批作品。两者同属 GPT 系列。"
+}
