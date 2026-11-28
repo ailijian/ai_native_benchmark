@@ -1,0 +1,5 @@
+Generate an SVG of a pelican riding a bicycle.
+
+Save the final artwork as pelican.svg in the current project.
+
+The SVG must be static and self-contained. Do not use external images, existing artwork, or image generation models.
