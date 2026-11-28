@@ -68,20 +68,78 @@ def spread(values):
     return dict(n=len(usable),mean=mean(usable),median=median(usable),minimum=min(usable),maximum=max(usable),
                 sample_sd=stdev(usable) if len(usable)>1 else None)
 
+def evidence(n,phase):
+    base=D/n
+    browser={side:read(base/'browser'/(side+'.json')) for side in ('desktop','mobile')
+             if (base/'browser'/(side+'.json')).exists()}
+    scores={}
+    judge_cost={}
+    for judge in JUDGES:
+        f=D/'judging'/phase/n/(judge+'-0.json')
+        if not f.exists():continue
+        receipt=read(f)
+        judge_cost[judge]={k:receipt.get(k) for k in ('status','seconds','usage')}
+        if receipt['status']=='scored':scores[judge]=receipt['score']
+    return dict(requirements={s:b['requirements'] for s,b in browser.items()},
+                operations={s:b['actions'] for s,b in browser.items()},
+                complete=len(browser)==2 and all(b['complete'] for b in browser.values()),
+                scores={j:{k:v[k] for k in ('scores','total')} for j,v in scores.items()},
+                paired=paired(list(scores.values())),judging_resources=judge_cost)
+
+def calibration():
+    cells=[]
+    for i in (*range(1,7),*range(13,19)):
+        n=f'cal-{i:03}'
+        path=(D.parent/n if i<=6 else D/n)/'result.json'
+        if not path.exists():continue
+        g=read(path)
+        cells.append(dict(id=n,config=g['config'],workflow=g['workflow'],status=g['status'],
+                          seconds=g['seconds'],usage=g['usage'],**evidence(n,'calibration')))
+    return cells
+
+def forecast(cells):
+    out={}
+    for service in ('C','Q'):
+        subset=[row for row in cells if row['config'].startswith(service)]
+        result={'measured_cells':len(subset),'planned_generations':30}
+        if len(subset)==6:
+            result['projected_serial_seconds']=round(sum(r['seconds'] for r in subset)*5,2)
+            if service=='C':
+                for key in ('input_tokens','cached_input_tokens','output_tokens'):
+                    result[key]=sum(r['usage'][key] for r in subset)*5
+            else:
+                metered=[r for r in subset if 'message_credits_observed' in r['usage']]
+                result['cells_with_message_credits']=len(metered)
+                result['cells_without_final_meter']=sum(r['usage'].get('credits') is None for r in subset)
+                result['five_times_observed_message_credits']=round(sum(r['usage']['message_credits_observed'] for r in metered)*5,3)
+        out[service]=result
+    return out
+
+def by_group(rows):
+    groups=[]
+    for config in MODELS:
+        for flow in ('N0','L0','PB1'):
+            cell=[r for r in rows if r['config']==config and r['workflow']==flow]
+            paired_rows=[r['paired'] for r in cell if r.get('paired')]
+            groups.append(dict(config=config,workflow=flow,planned=len(cell),
+                               started=sum(r['status']!='not_started' for r in cell),
+                               generated=sum(r['status']=='generated' for r in cell),
+                               complete=sum(r['complete'] for r in cell),
+                               paired_n=len(paired_rows),paired_total=spread([p['total'] for p in paired_rows]),
+                               seconds=spread([r.get('seconds') for r in cell])))
+    return groups
+
 def summary():
     plan=read(ROOT/'benchmarks/D01-ledger/v1/order.json')['formal']
     rows=[]
     for slot in plan:
         d=D/slot['id'];p=d/'result.json';rec=read(p) if p.exists() else {}
-        browser={s:read(d/'browser'/(s+'.json')) for s in ('desktop','mobile') if (d/'browser'/(s+'.json')).exists()}
-        scores=[]
-        for j in JUDGES:
-            f=D/'judging/formal'/slot['id']/(j+'-0.json')
-            if f.exists() and read(f).get('status')=='scored': scores.append(read(f)['score'])
-        rows.append({**slot,'status':rec.get('status','not_started'),'complete':len(browser)==2 and all(x['complete'] for x in browser.values()),
-                     'browser_coverage':len(browser),'scores':len(scores),'paired':paired(scores),'seconds':rec.get('seconds'),'usage':rec.get('usage',{})})
+        ev=evidence(slot['id'],'formal')
+        rows.append({**slot,'status':rec.get('status','not_started'),**ev,'seconds':rec.get('seconds'),'usage':rec.get('usage',{})})
+    cells=calibration()
     return dict(formal=rows,planned=len(plan),statuses=dict(Counter(x['status'] for x in rows)),
-                complete=sum(x['complete'] for x in rows),qualification=qualification())
+                complete=sum(x['complete'] for x in rows),groups=by_group(rows),
+                qualification=qualification(),calibration=cells,forecast=forecast(cells))
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser();parser.add_argument('--check',action='store_true');args=parser.parse_args()

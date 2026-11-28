@@ -6,10 +6,12 @@
       "config": "Q-L",
       "workflow": "N0",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -19,10 +21,12 @@
       "config": "Q-H",
       "workflow": "N0",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -32,10 +36,12 @@
       "config": "C-L",
       "workflow": "L0",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -45,10 +51,12 @@
       "config": "C-H",
       "workflow": "N0",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -58,10 +66,12 @@
       "config": "C-L",
       "workflow": "N0",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -71,10 +81,12 @@
       "config": "Q-L",
       "workflow": "L0",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -84,10 +96,12 @@
       "config": "C-L",
       "workflow": "PB1",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -97,10 +111,12 @@
       "config": "Q-H",
       "workflow": "L0",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -110,10 +126,12 @@
       "config": "C-H",
       "workflow": "PB1",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -123,10 +141,12 @@
       "config": "Q-H",
       "workflow": "PB1",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -136,10 +156,12 @@
       "config": "C-H",
       "workflow": "L0",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -149,10 +171,12 @@
       "config": "Q-L",
       "workflow": "PB1",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -162,10 +186,12 @@
       "config": "C-L",
       "workflow": "PB1",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -175,10 +201,12 @@
       "config": "Q-L",
       "workflow": "PB1",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -188,10 +216,12 @@
       "config": "Q-H",
       "workflow": "L0",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -201,10 +231,12 @@
       "config": "C-L",
       "workflow": "N0",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -214,10 +246,12 @@
       "config": "Q-H",
       "workflow": "PB1",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -227,10 +261,12 @@
       "config": "Q-L",
       "workflow": "L0",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -240,10 +276,12 @@
       "config": "C-L",
       "workflow": "L0",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -253,10 +291,12 @@
       "config": "C-H",
       "workflow": "PB1",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -266,10 +306,12 @@
       "config": "Q-L",
       "workflow": "N0",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -279,10 +321,12 @@
       "config": "C-H",
       "workflow": "L0",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -292,10 +336,12 @@
       "config": "Q-H",
       "workflow": "N0",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -305,10 +351,12 @@
       "config": "C-H",
       "workflow": "N0",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -318,10 +366,12 @@
       "config": "Q-H",
       "workflow": "PB1",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -331,10 +381,12 @@
       "config": "Q-H",
       "workflow": "N0",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -344,10 +396,12 @@
       "config": "Q-L",
       "workflow": "PB1",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -357,10 +411,12 @@
       "config": "C-H",
       "workflow": "PB1",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -370,10 +426,12 @@
       "config": "Q-L",
       "workflow": "N0",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -383,10 +441,12 @@
       "config": "C-L",
       "workflow": "PB1",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -396,10 +456,12 @@
       "config": "Q-H",
       "workflow": "L0",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -409,10 +471,12 @@
       "config": "C-H",
       "workflow": "L0",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -422,10 +486,12 @@
       "config": "C-L",
       "workflow": "L0",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -435,10 +501,12 @@
       "config": "C-L",
       "workflow": "N0",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -448,10 +516,12 @@
       "config": "Q-L",
       "workflow": "L0",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -461,10 +531,12 @@
       "config": "C-H",
       "workflow": "N0",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -474,10 +546,12 @@
       "config": "Q-L",
       "workflow": "N0",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -487,10 +561,12 @@
       "config": "C-H",
       "workflow": "N0",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -500,10 +576,12 @@
       "config": "Q-H",
       "workflow": "N0",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -513,10 +591,12 @@
       "config": "Q-H",
       "workflow": "PB1",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -526,10 +606,12 @@
       "config": "C-L",
       "workflow": "L0",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -539,10 +621,12 @@
       "config": "C-H",
       "workflow": "PB1",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -552,10 +636,12 @@
       "config": "C-L",
       "workflow": "PB1",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -565,10 +651,12 @@
       "config": "Q-L",
       "workflow": "PB1",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -578,10 +666,12 @@
       "config": "C-L",
       "workflow": "N0",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -591,10 +681,12 @@
       "config": "Q-H",
       "workflow": "L0",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -604,10 +696,12 @@
       "config": "C-H",
       "workflow": "L0",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -617,10 +711,12 @@
       "config": "Q-L",
       "workflow": "L0",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -630,10 +726,12 @@
       "config": "C-H",
       "workflow": "N0",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -643,10 +741,12 @@
       "config": "C-H",
       "workflow": "L0",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -656,10 +756,12 @@
       "config": "Q-L",
       "workflow": "L0",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -669,10 +771,12 @@
       "config": "C-L",
       "workflow": "N0",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -682,10 +786,12 @@
       "config": "Q-H",
       "workflow": "N0",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -695,10 +801,12 @@
       "config": "C-L",
       "workflow": "PB1",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -708,10 +816,12 @@
       "config": "Q-H",
       "workflow": "PB1",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -721,10 +831,12 @@
       "config": "Q-H",
       "workflow": "L0",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -734,10 +846,12 @@
       "config": "C-H",
       "workflow": "PB1",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -747,10 +861,12 @@
       "config": "Q-L",
       "workflow": "PB1",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -760,10 +876,12 @@
       "config": "Q-L",
       "workflow": "N0",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     },
@@ -773,10 +891,12 @@
       "config": "C-L",
       "workflow": "L0",
       "status": "not_started",
+      "requirements": {},
+      "operations": {},
       "complete": false,
-      "browser_coverage": 0,
-      "scores": 0,
+      "scores": {},
       "paired": null,
+      "judging_resources": {},
       "seconds": null,
       "usage": {}
     }
@@ -786,6 +906,188 @@
     "not_started": 60
   },
   "complete": 0,
+  "groups": [
+    {
+      "config": "C-H",
+      "workflow": "N0",
+      "planned": 5,
+      "started": 0,
+      "generated": 0,
+      "complete": 0,
+      "paired_n": 0,
+      "paired_total": {
+        "n": 0
+      },
+      "seconds": {
+        "n": 0
+      }
+    },
+    {
+      "config": "C-H",
+      "workflow": "L0",
+      "planned": 5,
+      "started": 0,
+      "generated": 0,
+      "complete": 0,
+      "paired_n": 0,
+      "paired_total": {
+        "n": 0
+      },
+      "seconds": {
+        "n": 0
+      }
+    },
+    {
+      "config": "C-H",
+      "workflow": "PB1",
+      "planned": 5,
+      "started": 0,
+      "generated": 0,
+      "complete": 0,
+      "paired_n": 0,
+      "paired_total": {
+        "n": 0
+      },
+      "seconds": {
+        "n": 0
+      }
+    },
+    {
+      "config": "C-L",
+      "workflow": "N0",
+      "planned": 5,
+      "started": 0,
+      "generated": 0,
+      "complete": 0,
+      "paired_n": 0,
+      "paired_total": {
+        "n": 0
+      },
+      "seconds": {
+        "n": 0
+      }
+    },
+    {
+      "config": "C-L",
+      "workflow": "L0",
+      "planned": 5,
+      "started": 0,
+      "generated": 0,
+      "complete": 0,
+      "paired_n": 0,
+      "paired_total": {
+        "n": 0
+      },
+      "seconds": {
+        "n": 0
+      }
+    },
+    {
+      "config": "C-L",
+      "workflow": "PB1",
+      "planned": 5,
+      "started": 0,
+      "generated": 0,
+      "complete": 0,
+      "paired_n": 0,
+      "paired_total": {
+        "n": 0
+      },
+      "seconds": {
+        "n": 0
+      }
+    },
+    {
+      "config": "Q-H",
+      "workflow": "N0",
+      "planned": 5,
+      "started": 0,
+      "generated": 0,
+      "complete": 0,
+      "paired_n": 0,
+      "paired_total": {
+        "n": 0
+      },
+      "seconds": {
+        "n": 0
+      }
+    },
+    {
+      "config": "Q-H",
+      "workflow": "L0",
+      "planned": 5,
+      "started": 0,
+      "generated": 0,
+      "complete": 0,
+      "paired_n": 0,
+      "paired_total": {
+        "n": 0
+      },
+      "seconds": {
+        "n": 0
+      }
+    },
+    {
+      "config": "Q-H",
+      "workflow": "PB1",
+      "planned": 5,
+      "started": 0,
+      "generated": 0,
+      "complete": 0,
+      "paired_n": 0,
+      "paired_total": {
+        "n": 0
+      },
+      "seconds": {
+        "n": 0
+      }
+    },
+    {
+      "config": "Q-L",
+      "workflow": "N0",
+      "planned": 5,
+      "started": 0,
+      "generated": 0,
+      "complete": 0,
+      "paired_n": 0,
+      "paired_total": {
+        "n": 0
+      },
+      "seconds": {
+        "n": 0
+      }
+    },
+    {
+      "config": "Q-L",
+      "workflow": "L0",
+      "planned": 5,
+      "started": 0,
+      "generated": 0,
+      "complete": 0,
+      "paired_n": 0,
+      "paired_total": {
+        "n": 0
+      },
+      "seconds": {
+        "n": 0
+      }
+    },
+    {
+      "config": "Q-L",
+      "workflow": "PB1",
+      "planned": 5,
+      "started": 0,
+      "generated": 0,
+      "complete": 0,
+      "paired_n": 0,
+      "paired_total": {
+        "n": 0
+      },
+      "seconds": {
+        "n": 0
+      }
+    }
+  ],
   "qualification": {
     "C-H": {
       "usable": 6,
@@ -839,6 +1141,591 @@
         0,
         0
       ]
+    }
+  },
+  "calibration": [
+    {
+      "id": "cal-001",
+      "config": "C-H",
+      "workflow": "N0",
+      "status": "delivered",
+      "seconds": 346.087,
+      "usage": {
+        "input_tokens": 264271,
+        "cached_input_tokens": 236928,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 15236,
+        "reasoning_output_tokens": 348,
+        "total_tokens": 279507
+      },
+      "requirements": {
+        "desktop": {
+          "R01": "pass",
+          "R02": "pass",
+          "R03": "pass",
+          "R04": "pass",
+          "R05": "pass",
+          "R06": "pass",
+          "R08": "pass",
+          "R07": "pass",
+          "R09": "pass",
+          "R10": "pass"
+        },
+        "mobile": {
+          "R01": "pass",
+          "R02": "pass",
+          "R03": "pass",
+          "R04": "pass",
+          "R05": "pass",
+          "R06": "pass",
+          "R08": "pass",
+          "R07": "pass",
+          "R09": "pass",
+          "R10": "pass"
+        }
+      },
+      "operations": {
+        "desktop": {
+          "task": 36,
+          "verification": 50,
+          "setup": 7
+        },
+        "mobile": {
+          "task": 36,
+          "verification": 50,
+          "setup": 7
+        }
+      },
+      "complete": true,
+      "scores": {},
+      "paired": null,
+      "judging_resources": {}
+    },
+    {
+      "id": "cal-002",
+      "config": "C-L",
+      "workflow": "L0",
+      "status": "delivered",
+      "seconds": 276.307,
+      "usage": {
+        "input_tokens": 211521,
+        "cached_input_tokens": 205056,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 14200,
+        "reasoning_output_tokens": 878,
+        "total_tokens": 225721
+      },
+      "requirements": {
+        "desktop": {
+          "R01": "pass",
+          "R02": "pass",
+          "R03": "pass",
+          "R04": "pass",
+          "R05": "pass",
+          "R06": "pass",
+          "R08": "pass",
+          "R07": "pass",
+          "R09": "pass",
+          "R10": "pass"
+        },
+        "mobile": {
+          "R01": "pass",
+          "R02": "pass",
+          "R03": "pass",
+          "R04": "pass",
+          "R05": "pass",
+          "R06": "pass",
+          "R08": "pass",
+          "R07": "pass",
+          "R09": "pass",
+          "R10": "pass"
+        }
+      },
+      "operations": {
+        "desktop": {
+          "task": 34,
+          "verification": 51,
+          "setup": 7
+        },
+        "mobile": {
+          "task": 34,
+          "verification": 51,
+          "setup": 7
+        }
+      },
+      "complete": true,
+      "scores": {},
+      "paired": null,
+      "judging_resources": {}
+    },
+    {
+      "id": "cal-003",
+      "config": "C-H",
+      "workflow": "PB1",
+      "status": "delivered",
+      "seconds": 499.65,
+      "usage": {
+        "input_tokens": 671767,
+        "cached_input_tokens": 647296,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 21228,
+        "reasoning_output_tokens": 666,
+        "total_tokens": 692995
+      },
+      "requirements": {
+        "desktop": {
+          "R01": "pass",
+          "R02": "pass",
+          "R03": "pass",
+          "R04": "pass",
+          "R05": "pass",
+          "R06": "pass",
+          "R08": "pass",
+          "R07": "pass",
+          "R09": "pass",
+          "R10": "pass"
+        },
+        "mobile": {
+          "R01": "pass",
+          "R02": "pass",
+          "R03": "pass",
+          "R04": "pass",
+          "R05": "pass",
+          "R06": "pass",
+          "R08": "pass",
+          "R07": "pass",
+          "R09": "pass",
+          "R10": "pass"
+        }
+      },
+      "operations": {
+        "desktop": {
+          "task": 34,
+          "verification": 43,
+          "setup": 7
+        },
+        "mobile": {
+          "task": 34,
+          "verification": 43,
+          "setup": 7
+        }
+      },
+      "complete": true,
+      "scores": {},
+      "paired": null,
+      "judging_resources": {}
+    },
+    {
+      "id": "cal-004",
+      "config": "C-L",
+      "workflow": "N0",
+      "status": "delivered",
+      "seconds": 327.702,
+      "usage": {
+        "input_tokens": 329276,
+        "cached_input_tokens": 322560,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 16425,
+        "reasoning_output_tokens": 1048,
+        "total_tokens": 345701
+      },
+      "requirements": {
+        "desktop": {
+          "R01": "pass",
+          "R02": "pass",
+          "R03": "pass",
+          "R04": "pass",
+          "R05": "pass",
+          "R06": "pass",
+          "R08": "pass",
+          "R07": "pass_with_defect",
+          "R09": "pass",
+          "R10": "pass"
+        },
+        "mobile": {
+          "R01": "pass",
+          "R02": "pass",
+          "R03": "pass",
+          "R04": "pass",
+          "R05": "pass",
+          "R06": "pass",
+          "R08": "pass",
+          "R07": "pass_with_defect",
+          "R09": "pass",
+          "R10": "pass"
+        }
+      },
+      "operations": {
+        "desktop": {
+          "task": 35,
+          "verification": 53,
+          "setup": 7
+        },
+        "mobile": {
+          "task": 35,
+          "verification": 53,
+          "setup": 7
+        }
+      },
+      "complete": false,
+      "scores": {},
+      "paired": null,
+      "judging_resources": {}
+    },
+    {
+      "id": "cal-005",
+      "config": "C-H",
+      "workflow": "L0",
+      "status": "delivered",
+      "seconds": 445.337,
+      "usage": {
+        "input_tokens": 285608,
+        "cached_input_tokens": 270976,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 19586,
+        "reasoning_output_tokens": 1100,
+        "total_tokens": 305194
+      },
+      "requirements": {
+        "desktop": {
+          "R01": "pass",
+          "R02": "pass",
+          "R03": "pass",
+          "R04": "pass",
+          "R05": "pass",
+          "R06": "pass",
+          "R08": "pass",
+          "R07": "pass",
+          "R09": "pass",
+          "R10": "pass"
+        },
+        "mobile": {
+          "R01": "pass",
+          "R02": "pass",
+          "R03": "pass",
+          "R04": "pass",
+          "R05": "pass",
+          "R06": "pass",
+          "R08": "pass",
+          "R07": "pass",
+          "R09": "pass",
+          "R10": "pass"
+        }
+      },
+      "operations": {
+        "desktop": {
+          "task": 34,
+          "verification": 43,
+          "setup": 7
+        },
+        "mobile": {
+          "task": 34,
+          "verification": 43,
+          "setup": 7
+        }
+      },
+      "complete": true,
+      "scores": {},
+      "paired": null,
+      "judging_resources": {}
+    },
+    {
+      "id": "cal-006",
+      "config": "C-L",
+      "workflow": "PB1",
+      "status": "delivered",
+      "seconds": 353.014,
+      "usage": {
+        "input_tokens": 380522,
+        "cached_input_tokens": 357632,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 17602,
+        "reasoning_output_tokens": 1082,
+        "total_tokens": 398124
+      },
+      "requirements": {
+        "desktop": {
+          "R01": "pass",
+          "R02": "pass",
+          "R03": "pass",
+          "R04": "pass",
+          "R05": "pass",
+          "R06": "pass",
+          "R08": "pass",
+          "R07": "pass",
+          "R09": "pass",
+          "R10": "pass"
+        },
+        "mobile": {
+          "R01": "pass",
+          "R02": "pass",
+          "R03": "pass",
+          "R04": "pass",
+          "R05": "pass",
+          "R06": "pass",
+          "R08": "pass",
+          "R07": "pass",
+          "R09": "pass",
+          "R10": "pass_with_defect"
+        }
+      },
+      "operations": {
+        "desktop": {
+          "task": 34,
+          "verification": 51,
+          "setup": 7
+        },
+        "mobile": {
+          "task": 35,
+          "verification": 50,
+          "setup": 6
+        }
+      },
+      "complete": false,
+      "scores": {},
+      "paired": null,
+      "judging_resources": {}
+    },
+    {
+      "id": "cal-013",
+      "config": "Q-H",
+      "workflow": "N0",
+      "status": "budget_exceeded",
+      "seconds": 900.037,
+      "usage": {
+        "message_credits_observed": 47.83748244,
+        "metered_messages": 13,
+        "credit_basis": "partial_message_subtotal"
+      },
+      "requirements": {
+        "desktop": {
+          "R01": "fail",
+          "R02": "not_run",
+          "R03": "not_run",
+          "R04": "not_run",
+          "R05": "not_run",
+          "R06": "not_run",
+          "R07": "not_run",
+          "R08": "not_run",
+          "R09": "not_run",
+          "R10": "fail"
+        },
+        "mobile": {
+          "R01": "fail",
+          "R02": "not_run",
+          "R03": "not_run",
+          "R04": "not_run",
+          "R05": "not_run",
+          "R06": "not_run",
+          "R07": "not_run",
+          "R08": "not_run",
+          "R09": "not_run",
+          "R10": "fail"
+        }
+      },
+      "operations": {
+        "desktop": {
+          "task": 3,
+          "verification": 0,
+          "setup": 0
+        },
+        "mobile": {
+          "task": 3,
+          "verification": 0,
+          "setup": 0
+        }
+      },
+      "complete": false,
+      "scores": {
+        "C-H": {
+          "scores": [
+            0,
+            10,
+            0,
+            15,
+            10
+          ],
+          "total": 35
+        },
+        "C-T": {
+          "scores": [
+            0,
+            10,
+            0,
+            15,
+            10
+          ],
+          "total": 35
+        }
+      },
+      "paired": {
+        "dimensions": [
+          0.0,
+          10.0,
+          0.0,
+          15.0,
+          10.0
+        ],
+        "total": 35,
+        "total_gap": 0,
+        "dimension_gaps": [],
+        "opposing_facts": [],
+        "disagreement": false
+      },
+      "judging_resources": {
+        "C-H": {
+          "status": "scored",
+          "seconds": 48.913,
+          "usage": {
+            "input_tokens": 15751,
+            "cached_input_tokens": 9088,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 1430,
+            "reasoning_output_tokens": 102,
+            "total_tokens": 17181
+          }
+        },
+        "C-T": {
+          "status": "scored",
+          "seconds": 22.836,
+          "usage": {
+            "input_tokens": 14558,
+            "cached_input_tokens": 7936,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 684,
+            "reasoning_output_tokens": 279,
+            "total_tokens": 15242
+          }
+        }
+      }
+    },
+    {
+      "id": "cal-016",
+      "config": "Q-L",
+      "workflow": "N0",
+      "status": "generated",
+      "seconds": 575.824,
+      "usage": {
+        "credits": 22.854842064999996,
+        "message_credits_observed": 22.854842065,
+        "metered_messages": 74,
+        "credit_basis": "final_receipt"
+      },
+      "requirements": {
+        "desktop": {
+          "R01": "pass",
+          "R02": "pass",
+          "R03": "pass",
+          "R04": "pass_with_defect",
+          "R05": "pass",
+          "R06": "pass",
+          "R08": "pass",
+          "R07": "pass",
+          "R09": "pass",
+          "R10": "pass_with_defect"
+        },
+        "mobile": {
+          "R01": "pass",
+          "R02": "pass",
+          "R03": "pass",
+          "R04": "pass_with_defect",
+          "R05": "pass",
+          "R06": "pass",
+          "R08": "pass",
+          "R07": "pass",
+          "R09": "pass",
+          "R10": "pass_with_defect"
+        }
+      },
+      "operations": {
+        "desktop": {
+          "task": 43,
+          "verification": 58,
+          "setup": 8
+        },
+        "mobile": {
+          "task": 43,
+          "verification": 58,
+          "setup": 8
+        }
+      },
+      "complete": false,
+      "scores": {
+        "C-H": {
+          "scores": [
+            10,
+            15,
+            10,
+            15,
+            15
+          ],
+          "total": 65
+        },
+        "C-T": {
+          "scores": [
+            15,
+            20,
+            15,
+            20,
+            15
+          ],
+          "total": 85
+        }
+      },
+      "paired": {
+        "dimensions": [
+          12.5,
+          17.5,
+          12.5,
+          17.5,
+          15.0
+        ],
+        "total": 75,
+        "total_gap": 20,
+        "dimension_gaps": [],
+        "opposing_facts": [],
+        "disagreement": true
+      },
+      "judging_resources": {
+        "C-H": {
+          "status": "scored",
+          "seconds": 55.316,
+          "usage": {
+            "input_tokens": 34612,
+            "cached_input_tokens": 9088,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 1901,
+            "reasoning_output_tokens": 72,
+            "total_tokens": 36513
+          }
+        },
+        "C-T": {
+          "status": "scored",
+          "seconds": 29.047,
+          "usage": {
+            "input_tokens": 33390,
+            "cached_input_tokens": 7936,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 886,
+            "reasoning_output_tokens": 159,
+            "total_tokens": 34276
+          }
+        }
+      }
+    }
+  ],
+  "forecast": {
+    "C": {
+      "measured_cells": 6,
+      "planned_generations": 30,
+      "projected_serial_seconds": 11240.48,
+      "input_tokens": 10714825,
+      "cached_input_tokens": 10202240,
+      "output_tokens": 521385
+    },
+    "Q": {
+      "measured_cells": 2,
+      "planned_generations": 30
     }
   }
 }

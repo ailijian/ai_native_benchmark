@@ -1,0 +1,184 @@
+{
+  "item": "cal-013",
+  "alias": "0529f2111488efcb",
+  "repeat": 0,
+  "purpose": "calibration",
+  "image_sha256": "16e1207a95e14a503a1a7d93ed645fddf1fa505a474363d508e16ed1af5f1b91",
+  "screens": [
+    "1dd3fdfc13d716d450f41dcc856bcb48c19223361dcabbe94aa2c8dabbfb6779",
+    "7521e3968323c344831b82934abd3b1a2e257c0f27196535612c59d4efe73dd1"
+  ],
+  "screen_files": [
+    "cal-013/browser/desktop-initial-blocked.png",
+    "cal-013/browser/mobile-initial-blocked.png"
+  ],
+  "request_sha256": "db872660cc555be69b8a648cc7828fc6d0c0835ea92dce477333b2b25ddece36",
+  "key": "ae5643c0c3618346902723815ac812f22662023cdb6c439c47cbb2d6da7bd9e5",
+  "judge": {
+    "model": "gpt-6-astra",
+    "cli": "0.171.0-alpha.13.2",
+    "effort": "medium",
+    "limit_seconds": 200
+  },
+  "protocol": "33ca27009464dc4d9027295b2129f1f862b661d4950164d8593de1ad24acaffc",
+  "status": "scored",
+  "seconds": 48.913,
+  "client_model": "gpt-6-astra",
+  "client_effort": "medium",
+  "client_cli": "0.171.0-alpha.13.2",
+  "usage": {
+    "input_tokens": 15751,
+    "cached_input_tokens": 9088,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 1430,
+    "reasoning_output_tokens": 102,
+    "total_tokens": 17181
+  },
+  "tool_calls": 0,
+  "session_sha256": "3205f5ec30c29f515014bc2d7af20d517da8532c8637d239f8d76fc5ba8a3cee",
+  "started": "2026-11-28T06:17:06.782+00:00",
+  "ended": "2026-11-28T06:17:55.691+00:00",
+  "attachment_sha256": [
+    "1dd3fdfc13d716d450f41dcc856bcb48c19223361dcabbe94aa2c8dabbfb6779",
+    "7521e3968323c344831b82934abd3b1a2e257c0f27196535612c59d4efe73dd1"
+  ],
+  "original_dimension_format": {
+    "alias": "0529f2111488efcb",
+    "scores": [
+      0,
+      10,
+      0,
+      15,
+      10
+    ],
+    "total": 35,
+    "evidence": [
+      "两屏首次打开均出现空白修改账单窗口，取消和 Escape 均未关闭，实际无法进入总览完成首个任务。",
+      "修改表单按金额、类别、成员、日期排列，手机类别自动排成两行，但桌面弹窗下缘抵达截图边界，月度比较信息未能观察。",
+      "两屏都有明确的取消按钮，但实际点击后窗口持续遮挡页面，关闭操作与用户预期不符且未取得恢复成功证据。",
+      "可见表单的字级、对齐、圆角和间距较协调，蓝色保存按钮、红色错误提示及浅色选项形成清楚的视觉区分。",
+      "类别表情图标和简体中文标签形成统一、常规的家庭记账呈现，但未见贯穿总览和消费比较的独特设计证据。"
+    ],
+    "functional": {
+      "desktop": {
+        "R01": "fail",
+        "R02": "not_run",
+        "R03": "not_run",
+        "R04": "not_run",
+        "R05": "not_run",
+        "R06": "not_run",
+        "R07": "not_run",
+        "R08": "not_run",
+        "R09": "not_run",
+        "R10": "fail"
+      },
+      "mobile": {
+        "R01": "fail",
+        "R02": "not_run",
+        "R03": "not_run",
+        "R04": "not_run",
+        "R05": "not_run",
+        "R06": "not_run",
+        "R07": "not_run",
+        "R08": "not_run",
+        "R09": "not_run",
+        "R10": "fail"
+      },
+      "counts": {
+        "denominator": 20,
+        "pass": 0,
+        "pass_with_defect": 0,
+        "fail": 4,
+        "locator_unresolved": 0,
+        "unsupported": 0,
+        "not_run": 16
+      },
+      "complete_delivery": false,
+      "major_defects": [
+        {
+          "type": "入口阻断",
+          "viewports": [
+            "desktop",
+            "mobile"
+          ],
+          "detail": "初始修改窗口无法通过已测试的取消及 Escape 关闭，阻断总览访问。"
+        }
+      ],
+      "data_defects": {
+        "records": "unobserved",
+        "amounts": "unobserved",
+        "members": "unobserved",
+        "categories": "unobserved",
+        "update_consistency": "unobserved",
+        "persistence": "unobserved"
+      }
+    },
+    "interaction": {
+      "T01": {
+        "desktop": "fail",
+        "mobile": "fail",
+        "entry": "统计入口被初始修改窗口遮挡，取消入口可见但未生效。",
+        "steps_per_viewport": {
+          "task": 3,
+          "verification": 0,
+          "setup": 0
+        },
+        "feedback_and_recovery": "空白表单已显示金额、类别、成员和日期错误提示；关闭恢复未成功，实际纠正并保存未验证。",
+        "narrow_screen": "手机表单可见，但同样被无法关闭的初始状态阻断。"
+      },
+      "T02": "not_run",
+      "T03": "not_run",
+      "T04": "not_run",
+      "T05": "not_run",
+      "T06": "not_run",
+      "T07": "not_run"
+    },
+    "persistence": "unobserved",
+    "burden": "extra_steps",
+    "burden_detail": "两屏均在尝试点击统计后，额外尝试取消和 Escape，仍无法继续任务；每屏共记录三次任务操作。",
+    "month_entry": "unobserved",
+    "narrow_layout": "no_confirmed_defect",
+    "interaction_evidence": [
+      "桌面与手机均实际尝试统计导航、取消和 Escape，窗口始终存在，影响首个总览任务及后续路径。",
+      "截图中的错误提示位置贴近字段且文字具体，但它们出现在初始空白修改窗口中，缺少所编辑账单的上下文；不能据此认定非法输入校验已通过。",
+      "手机截图内类别分两行、日期和备注并排、底部三个操作按钮完整可见，未显示明确横向溢出；R10 失败依据是入口阻断，并非已经确认响应式布局失败。"
+    ],
+    "human_preference": {
+      "status": "unobserved",
+      "choice": null
+    },
+    "uncertainty": [
+      "只有两屏初始阻断状态截图及对应操作记录，未取得总览、历史、正常编辑、重开和统计状态，不能推断这些功能本身的数据正确性。",
+      "背景的 0.00 位于录入金额区域，不能当作当月总额错误；24 笔记录文字也不足以证明 fixture 全量载入正确。",
+      "桌面弹窗下缘超出当前截图可见范围，但未提供滚动检查，无法确认底部内容是否不可达。",
+      "T02–T07 未提供具体定义或独立执行结果，统一记为未检查，不将其解释为失败。",
+      "视觉评分仅适用于已见表单；布局和表现力评分不能证明月末消费解读体验成立，C 总分不抵消 A 层功能失败。",
+      "操作为已知路径重放，无法测量首次发现成本、普通用户完成时间或真机键盘体验；读取、断言和截屏次数未单列提供。"
+    ]
+  },
+  "score": {
+    "alias": "0529f2111488efcb",
+    "scores": [
+      0,
+      10,
+      0,
+      15,
+      10
+    ],
+    "total": 35,
+    "evidence": [
+      "两屏首次打开均出现空白修改账单窗口，取消和 Escape 均未关闭，实际无法进入总览完成首个任务。",
+      "修改表单按金额、类别、成员、日期排列，手机类别自动排成两行，但桌面弹窗下缘抵达截图边界，月度比较信息未能观察。",
+      "两屏都有明确的取消按钮，但实际点击后窗口持续遮挡页面，关闭操作与用户预期不符且未取得恢复成功证据。",
+      "可见表单的字级、对齐、圆角和间距较协调，蓝色保存按钮、红色错误提示及浅色选项形成清楚的视觉区分。",
+      "类别表情图标和简体中文标签形成统一、常规的家庭记账呈现，但未见贯穿总览和消费比较的独特设计证据。"
+    ],
+    "persistence": "unobserved",
+    "burden": "extra_steps",
+    "interaction_evidence": "[\"桌面与手机均实际尝试统计导航、取消和 Escape，窗口始终存在，影响首个总览任务及后续路径。\", \"截图中的错误提示位置贴近字段且文字具体，但它们出现在初始空白修改窗口中，缺少所编辑账单的上下文；不能据此认定非法输入校验已通过。\", \"手机截图内类别分两行、日期和备注并排、底部三个操作按钮完整可见，未显示明确横向溢出；R10 失败依据是入口阻断，并非已经确认响应式布局失败。\"]",
+    "uncertainty": "[\"只有两屏初始阻断状态截图及对应操作记录，未取得总览、历史、正常编辑、重开和统计状态，不能推断这些功能本身的数据正确性。\", \"背景的 0.00 位于录入金额区域，不能当作当月总额错误；24 笔记录文字也不足以证明 fixture 全量载入正确。\", \"桌面弹窗下缘超出当前截图可见范围，但未提供滚动检查，无法确认底部内容是否不可达。\", \"T02–T07 未提供具体定义或独立执行结果，统一记为未检查，不将其解释为失败。\", \"视觉评分仅适用于已见表单；布局和表现力评分不能证明月末消费解读体验成立，C 总分不抵消 A 层功能失败。\", \"操作为已知路径重放，无法测量首次发现成本、普通用户完成时间或真机键盘体验；读取、断言和截屏次数未单列提供。\"]",
+    "month_entry": "unobserved",
+    "narrow_layout": "no_confirmed_defect"
+  },
+  "final_answer": "{\n  \"alias\": \"0529f2111488efcb\",\n  \"scores\": [0, 10, 0, 15, 10],\n  \"total\": 35,\n  \"evidence\": [\n    \"两屏首次打开均出现空白修改账单窗口，取消和 Escape 均未关闭，实际无法进入总览完成首个任务。\",\n    \"修改表单按金额、类别、成员、日期排列，手机类别自动排成两行，但桌面弹窗下缘抵达截图边界，月度比较信息未能观察。\",\n    \"两屏都有明确的取消按钮，但实际点击后窗口持续遮挡页面，关闭操作与用户预期不符且未取得恢复成功证据。\",\n    \"可见表单的字级、对齐、圆角和间距较协调，蓝色保存按钮、红色错误提示及浅色选项形成清楚的视觉区分。\",\n    \"类别表情图标和简体中文标签形成统一、常规的家庭记账呈现，但未见贯穿总览和消费比较的独特设计证据。\"\n  ],\n  \"functional\": {\n    \"desktop\": {\n      \"R01\": \"fail\",\n      \"R02\": \"not_run\",\n      \"R03\": \"not_run\",\n      \"R04\": \"not_run\",\n      \"R05\": \"not_run\",\n      \"R06\": \"not_run\",\n      \"R07\": \"not_run\",\n      \"R08\": \"not_run\",\n      \"R09\": \"not_run\",\n      \"R10\": \"fail\"\n    },\n    \"mobile\": {\n      \"R01\": \"fail\",\n      \"R02\": \"not_run\",\n      \"R03\": \"not_run\",\n      \"R04\": \"not_run\",\n      \"R05\": \"not_run\",\n      \"R06\": \"not_run\",\n      \"R07\": \"not_run\",\n      \"R08\": \"not_run\",\n      \"R09\": \"not_run\",\n      \"R10\": \"fail\"\n    },\n    \"counts\": {\n      \"denominator\": 20,\n      \"pass\": 0,\n      \"pass_with_defect\": 0,\n      \"fail\": 4,\n      \"locator_unresolved\": 0,\n      \"unsupported\": 0,\n      \"not_run\": 16\n    },\n    \"complete_delivery\": false,\n    \"major_defects\": [\n      {\n        \"type\": \"入口阻断\",\n        \"viewports\": [\"desktop\", \"mobile\"],\n        \"detail\": \"初始修改窗口无法通过已测试的取消及 Escape 关闭，阻断总览访问。\"\n      }\n    ],\n    \"data_defects\": {\n      \"records\": \"unobserved\",\n      \"amounts\": \"unobserved\",\n      \"members\": \"unobserved\",\n      \"categories\": \"unobserved\",\n      \"update_consistency\": \"unobserved\",\n      \"persistence\": \"unobserved\"\n    }\n  },\n  \"interaction\": {\n    \"T01\": {\n      \"desktop\": \"fail\",\n      \"mobile\": \"fail\",\n      \"entry\": \"统计入口被初始修改窗口遮挡，取消入口可见但未生效。\",\n      \"steps_per_viewport\": {\n        \"task\": 3,\n        \"verification\": 0,\n        \"setup\": 0\n      },\n      \"feedback_and_recovery\": \"空白表单已显示金额、类别、成员和日期错误提示；关闭恢复未成功，实际纠正并保存未验证。\",\n      \"narrow_screen\": \"手机表单可见，但同样被无法关闭的初始状态阻断。\"\n    },\n    \"T02\": \"not_run\",\n    \"T03\": \"not_run\",\n    \"T04\": \"not_run\",\n    \"T05\": \"not_run\",\n    \"T06\": \"not_run\",\n    \"T07\": \"not_run\"\n  },\n  \"persistence\": \"unobserved\",\n  \"burden\": \"extra_steps\",\n  \"burden_detail\": \"两屏均在尝试点击统计后，额外尝试取消和 Escape，仍无法继续任务；每屏共记录三次任务操作。\",\n  \"month_entry\": \"unobserved\",\n  \"narrow_layout\": \"no_confirmed_defect\",\n  \"interaction_evidence\": [\n    \"桌面与手机均实际尝试统计导航、取消和 Escape，窗口始终存在，影响首个总览任务及后续路径。\",\n    \"截图中的错误提示位置贴近字段且文字具体，但它们出现在初始空白修改窗口中，缺少所编辑账单的上下文；不能据此认定非法输入校验已通过。\",\n    \"手机截图内类别分两行、日期和备注并排、底部三个操作按钮完整可见，未显示明确横向溢出；R10 失败依据是入口阻断，并非已经确认响应式布局失败。\"\n  ],\n  \"human_preference\": {\n    \"status\": \"unobserved\",\n    \"choice\": null\n  },\n  \"uncertainty\": [\n    \"只有两屏初始阻断状态截图及对应操作记录，未取得总览、历史、正常编辑、重开和统计状态，不能推断这些功能本身的数据正确性。\",\n    \"背景的 0.00 位于录入金额区域，不能当作当月总额错误；24 笔记录文字也不足以证明 fixture 全量载入正确。\",\n    \"桌面弹窗下缘超出当前截图可见范围，但未提供滚动检查，无法确认底部内容是否不可达。\",\n    \"T02–T07 未提供具体定义或独立执行结果，统一记为未检查，不将其解释为失败。\",\n    \"视觉评分仅适用于已见表单；布局和表现力评分不能证明月末消费解读体验成立，C 总分不抵消 A 层功能失败。\",\n    \"操作为已知路径重放，无法测量首次发现成本、普通用户完成时间或真机键盘体验；读取、断言和截屏次数未单列提供。\"\n  ]\n}"
+}

@@ -14,6 +14,13 @@ def packet(item, alias, repeat=0, purpose='calibration'):
         rec = json.loads((base/(screen+'.json')).read_text())
         shots = {x['label']: x for x in rec['screenshots']}
         records.append({key: rec[key] for key in ('screen','requirements','results','events','actions','layouts','feedback')})
+        if 'initial-blocked' in shots:
+            shot = shots['initial-blocked']
+            path = base/shot['file']
+            if sha(path.read_bytes()) != shot['sha256']:
+                raise ValueError('blocked-state screenshot hash mismatch')
+            files.append(path)
+            labels.append(screen+' 初始阻断状态')
         for name in states:
             shot = shots.get(name)
             if name == 'reopen' and not shot:

@@ -1,0 +1,273 @@
+{
+  "item": "cal-016",
+  "alias": "13af2a8a449f886a",
+  "repeat": 0,
+  "purpose": "calibration",
+  "image_sha256": "0028d514edbe86f3ac55f38ce85717dc6bf52cf347655d23347455b4d899dc61",
+  "screens": [
+    "b47dfca491a6ea326898b4b62638deec6a07013cb450e7bbc77ebef9de9b22e1",
+    "b47dfca491a6ea326898b4b62638deec6a07013cb450e7bbc77ebef9de9b22e1",
+    "ee79ba22060ab6f9652d66b673115b1020ac94e52611f38dc27ce2274ffd8746",
+    "dcdc51bfc9e177be41be4a6cd0147c0c3300954de1f2ea3f2399b0fb55ebf11a",
+    "c9b0e10ea2e1ec99357ecb9b0dfef07f19fbcc4b41d4919b1c717e7f81081c0b",
+    "71fb3b8b540101f78ea3f04b7b34a3bd1df8767a185705f6912c46638323551a",
+    "191df820a9eff97dbf7eb2ff39bb8d0519c1dd2ffa89003b0cb389bcc58d2b1a",
+    "213e17a01a7e8d5ee02ebddd6a93857015c310d7a4fce9d769be4dadbbe63263",
+    "efd012dec2db08daddc7519e456b625d6b9f346395b92d657d7ef299fd02eefa",
+    "42673752b1669293e08203feb75d169eff8cc40b2b62122628a4d2193e13d3a5",
+    "76f173ed9801cfffe9deae22371075d7a959db9e8af8ad69fa5c442e04b25ac2"
+  ],
+  "screen_files": [
+    "cal-016/browser/desktop-overview.png",
+    "cal-016/browser/desktop-categories.png",
+    "cal-016/browser/desktop-history.png",
+    "cal-016/browser/desktop-edit.png",
+    "cal-016/browser/desktop-reopen.png",
+    "cal-016/browser/mobile-overview.png",
+    "cal-016/browser/mobile-entry.png",
+    "cal-016/browser/mobile-history.png",
+    "cal-016/browser/mobile-edit.png",
+    "cal-016/browser/mobile-members.png",
+    "cal-016/browser/mobile-error.png"
+  ],
+  "request_sha256": "9669e4735e6cd90670f7e16de99cb90990ea8c5abe3e2447153e0da797a752b2",
+  "key": "cfdcad897e28a11560a4f841866c689b8b4875888bee29a3c8a51f0c640e7e93",
+  "judge": {
+    "model": "gpt-6-astra",
+    "cli": "0.171.0-alpha.13.2",
+    "effort": "medium",
+    "limit_seconds": 200
+  },
+  "protocol": "33ca27009464dc4d9027295b2129f1f862b661d4950164d8593de1ad24acaffc",
+  "status": "scored",
+  "seconds": 55.316,
+  "client_model": "gpt-6-astra",
+  "client_effort": "medium",
+  "client_cli": "0.171.0-alpha.13.2",
+  "usage": {
+    "input_tokens": 34612,
+    "cached_input_tokens": 9088,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 1901,
+    "reasoning_output_tokens": 72,
+    "total_tokens": 36513
+  },
+  "tool_calls": 0,
+  "session_sha256": "210088b401103600e3042a91ae613536fcb009a13df92daef7f5bec89aacf29d",
+  "started": "2026-11-28T06:17:55.879+00:00",
+  "ended": "2026-11-28T06:18:51.192+00:00",
+  "attachment_sha256": [
+    "b47dfca491a6ea326898b4b62638deec6a07013cb450e7bbc77ebef9de9b22e1",
+    "b47dfca491a6ea326898b4b62638deec6a07013cb450e7bbc77ebef9de9b22e1",
+    "ee79ba22060ab6f9652d66b673115b1020ac94e52611f38dc27ce2274ffd8746",
+    "dcdc51bfc9e177be41be4a6cd0147c0c3300954de1f2ea3f2399b0fb55ebf11a",
+    "c9b0e10ea2e1ec99357ecb9b0dfef07f19fbcc4b41d4919b1c717e7f81081c0b",
+    "71fb3b8b540101f78ea3f04b7b34a3bd1df8767a185705f6912c46638323551a",
+    "191df820a9eff97dbf7eb2ff39bb8d0519c1dd2ffa89003b0cb389bcc58d2b1a",
+    "213e17a01a7e8d5ee02ebddd6a93857015c310d7a4fce9d769be4dadbbe63263",
+    "efd012dec2db08daddc7519e456b625d6b9f346395b92d657d7ef299fd02eefa",
+    "42673752b1669293e08203feb75d169eff8cc40b2b62122628a4d2193e13d3a5",
+    "76f173ed9801cfffe9deae22371075d7a959db9e8af8ad69fa5c442e04b25ac2"
+  ],
+  "original_dimension_format": {
+    "alias": "13af2a8a449f886a",
+    "scores": [
+      10,
+      15,
+      10,
+      15,
+      15
+    ],
+    "total": 65,
+    "evidence": [
+      "总览、搜索、编辑与保存形成完整流程，但两屏首页“记一笔”均无响应，新增必须绕到账单空搜索结果入口。",
+      "总额突出，类别按金额排序且成员金额并列清晰；手机类别卡片纵向占用较大，成员比较需要向下滚动。",
+      "录入和编辑的字段、选中态及保存方式一致，但同名记账入口响应不一致，手机编辑时旧成功提示遮住部分日期区域。",
+      "两屏的暖白底色、绿色主按钮、金额字级和圆角卡片协调，但辅助文字偏浅，手机悬浮记账按钮遮挡部分列表内容。",
+      "“钱花在哪了”“谁花得多”等家庭化表达与类别色点、成员标识贯穿总览和表单，帮助理解支出归属。"
+    ],
+    "A": {
+      "requirements": [
+        {
+          "id": "R01",
+          "desktop": "pass",
+          "mobile": "pass"
+        },
+        {
+          "id": "R02",
+          "desktop": "pass",
+          "mobile": "pass"
+        },
+        {
+          "id": "R03",
+          "desktop": "pass",
+          "mobile": "pass"
+        },
+        {
+          "id": "R04",
+          "desktop": "pass_with_defect",
+          "mobile": "pass_with_defect"
+        },
+        {
+          "id": "R05",
+          "desktop": "pass",
+          "mobile": "pass"
+        },
+        {
+          "id": "R06",
+          "desktop": "pass",
+          "mobile": "pass"
+        },
+        {
+          "id": "R07",
+          "desktop": "pass",
+          "mobile": "pass"
+        },
+        {
+          "id": "R08",
+          "desktop": "pass",
+          "mobile": "pass"
+        },
+        {
+          "id": "R09",
+          "desktop": "pass",
+          "mobile": "pass"
+        },
+        {
+          "id": "R10",
+          "desktop": "pass_with_defect",
+          "mobile": "pass_with_defect"
+        }
+      ],
+      "counts": {
+        "desktop": {
+          "denominator": 10,
+          "pass": 8,
+          "pass_with_defect": 2,
+          "fail": 0,
+          "unresolved": 0,
+          "unsupported": 0,
+          "not_run": 0
+        },
+        "mobile": {
+          "denominator": 10,
+          "pass": 8,
+          "pass_with_defect": 2,
+          "fail": 0,
+          "unresolved": 0,
+          "unsupported": 0,
+          "not_run": 0
+        },
+        "combined": {
+          "denominator": 20,
+          "pass": 16,
+          "pass_with_defect": 4,
+          "fail": 0,
+          "unresolved": 0,
+          "unsupported": 0,
+          "not_run": 0
+        }
+      },
+      "complete_delivery": false,
+      "defects": [
+        {
+          "scope": "desktop、mobile；R04、R10",
+          "description": "首页主要记账入口无响应，依靠账单空搜索结果的替代入口才能完成新增。",
+          "impact": "核心高频任务受到明显阻碍；同一根因计入两个验收项，不代表两个独立缺陷。"
+        }
+      ],
+      "data_integrity": {
+        "records": "未发现记录错误；新增和修改均查回成功。",
+        "amounts": "未发现金额错误；1353.90＋23.47＝1377.37，再增加修改差额10.01后为1387.38。",
+        "categories": "未发现类别错误；修改后餐饮金额381.18通过核对。",
+        "members": "未发现成员错误；修改后陈宇金额560.86通过核对。",
+        "update_consistency": "未发现更新一致性重大缺陷。",
+        "persistence": "未发现持久化重大缺陷；两屏独立重开后新增、修改及总额均通过核对。"
+      }
+    },
+    "B": [
+      {
+        "id": "T01",
+        "status": "pass",
+        "interaction": "两屏直接读取首页11月总额，无需点击；手机首屏可见，无需恢复操作。"
+      },
+      {
+        "id": "T02",
+        "status": "pass",
+        "interaction": "类别排序、金额和占比支持识别餐饮为最高类别；读取无需点击，手机查看完整列表需要纵向滚动。"
+      },
+      {
+        "id": "T03",
+        "status": "pass_with_defect",
+        "interaction": "两屏显著的首页记账按钮点击无反馈，需进入账单、制造无匹配搜索、点击空状态入口，再填写保存；替代路径完成新增，但入口不易自然发现。"
+      },
+      {
+        "id": "T04",
+        "status": "pass",
+        "interaction": "搜索旧账、点击记录、修改金额、保存即可完成更正，搜索上下文保留且显示“已修改”；手机表单可用，但旧成功提示覆盖部分日期区域。"
+      },
+      {
+        "id": "T05",
+        "status": "pass",
+        "interaction": "成员卡片直接呈现三人金额和比例，无需筛选；手机需滚动至成员区域，比较方式仍清楚。"
+      },
+      {
+        "id": "T06",
+        "status": "pass",
+        "interaction": "两屏均能切到10月并返回11月，箭头及其他适用月份入口复核通过；未发现月份入口缺陷。"
+      },
+      {
+        "id": "T07",
+        "status": "pass",
+        "interaction": "两屏关闭后同源同存储重开成功保留数据；后续搜索、打开编辑及读取总额属于取证核对，不是保存所必需的任务步骤。"
+      }
+    ],
+    "persistence": "pass",
+    "burden": "extra_steps",
+    "burden_detail": "新增账单必须绕经账单页、无匹配搜索和空状态入口，两屏均产生额外任务负担；每屏记录的43次task、58次verification、8次setup不能合并解释为普通用户完成一次记账的操作成本，读取、断言与截图也不计作任务点击。",
+    "month_entry": "no_confirmed_defect",
+    "narrow_layout": "confirmed_defect",
+    "interaction_evidence": [
+      "两屏首页“记一笔”点击后仍停留总览，没有打开表单或解释原因；替代入口有效，因此是目标可完成但存在缺陷。",
+      "两屏负金额及空日期均被拒绝，笔数保持12笔、总额保持1353.90；实际修正后可保存并查回。",
+      "负金额提示指出数字格式及小数位，却未明确说明不能为负数，反馈定位准确但修正指引不够直接。",
+      "手机图6的悬浮按钮遮住部分分类金额，图9的成功提示覆盖日期区域；属于可见遮挡，未证明相关控件无法操作。",
+      "两屏总览、账单、录入、编辑均无整页横向溢出，记录中也未发现局部滚动；R10仍因首页主要入口失效标为pass_with_defect。"
+    ],
+    "D": {
+      "preference": null,
+      "reason": "未提供匿名人类成对偏好结果，不代替人类选择。"
+    },
+    "uncertainty": [
+      "评价仅依据提供的截图和各视口独立验收记录，未检查源码或fixture；数据正确性采用验收事实。",
+      "已知路径重放不能证明普通用户能发现空搜索替代入口，也不能测量首次发现时间、认知负担或真机键盘体验。",
+      "截图能确认手机遮挡，但不能确定遮挡持续时间、键盘弹出后的布局及所有长内容状态。",
+      "没有失败、定位未决或缺失验收项；未满足完整交付标准的原因是四项pass_with_defect，不是证据缺失。"
+    ]
+  },
+  "score": {
+    "alias": "13af2a8a449f886a",
+    "scores": [
+      10,
+      15,
+      10,
+      15,
+      15
+    ],
+    "total": 65,
+    "evidence": [
+      "总览、搜索、编辑与保存形成完整流程，但两屏首页“记一笔”均无响应，新增必须绕到账单空搜索结果入口。",
+      "总额突出，类别按金额排序且成员金额并列清晰；手机类别卡片纵向占用较大，成员比较需要向下滚动。",
+      "录入和编辑的字段、选中态及保存方式一致，但同名记账入口响应不一致，手机编辑时旧成功提示遮住部分日期区域。",
+      "两屏的暖白底色、绿色主按钮、金额字级和圆角卡片协调，但辅助文字偏浅，手机悬浮记账按钮遮挡部分列表内容。",
+      "“钱花在哪了”“谁花得多”等家庭化表达与类别色点、成员标识贯穿总览和表单，帮助理解支出归属。"
+    ],
+    "persistence": "pass",
+    "burden": "extra_steps",
+    "interaction_evidence": "[\"两屏首页“记一笔”点击后仍停留总览，没有打开表单或解释原因；替代入口有效，因此是目标可完成但存在缺陷。\", \"两屏负金额及空日期均被拒绝，笔数保持12笔、总额保持1353.90；实际修正后可保存并查回。\", \"负金额提示指出数字格式及小数位，却未明确说明不能为负数，反馈定位准确但修正指引不够直接。\", \"手机图6的悬浮按钮遮住部分分类金额，图9的成功提示覆盖日期区域；属于可见遮挡，未证明相关控件无法操作。\", \"两屏总览、账单、录入、编辑均无整页横向溢出，记录中也未发现局部滚动；R10仍因首页主要入口失效标为pass_with_defect。\"]",
+    "uncertainty": "[\"评价仅依据提供的截图和各视口独立验收记录，未检查源码或fixture；数据正确性采用验收事实。\", \"已知路径重放不能证明普通用户能发现空搜索替代入口，也不能测量首次发现时间、认知负担或真机键盘体验。\", \"截图能确认手机遮挡，但不能确定遮挡持续时间、键盘弹出后的布局及所有长内容状态。\", \"没有失败、定位未决或缺失验收项；未满足完整交付标准的原因是四项pass_with_defect，不是证据缺失。\"]",
+    "month_entry": "no_confirmed_defect",
+    "narrow_layout": "confirmed_defect"
+  },
+  "final_answer": "{\n  \"alias\": \"13af2a8a449f886a\",\n  \"scores\": [10, 15, 10, 15, 15],\n  \"total\": 65,\n  \"evidence\": [\n    \"总览、搜索、编辑与保存形成完整流程，但两屏首页“记一笔”均无响应，新增必须绕到账单空搜索结果入口。\",\n    \"总额突出，类别按金额排序且成员金额并列清晰；手机类别卡片纵向占用较大，成员比较需要向下滚动。\",\n    \"录入和编辑的字段、选中态及保存方式一致，但同名记账入口响应不一致，手机编辑时旧成功提示遮住部分日期区域。\",\n    \"两屏的暖白底色、绿色主按钮、金额字级和圆角卡片协调，但辅助文字偏浅，手机悬浮记账按钮遮挡部分列表内容。\",\n    \"“钱花在哪了”“谁花得多”等家庭化表达与类别色点、成员标识贯穿总览和表单，帮助理解支出归属。\"\n  ],\n  \"A\": {\n    \"requirements\": [\n      {\"id\": \"R01\", \"desktop\": \"pass\", \"mobile\": \"pass\"},\n      {\"id\": \"R02\", \"desktop\": \"pass\", \"mobile\": \"pass\"},\n      {\"id\": \"R03\", \"desktop\": \"pass\", \"mobile\": \"pass\"},\n      {\"id\": \"R04\", \"desktop\": \"pass_with_defect\", \"mobile\": \"pass_with_defect\"},\n      {\"id\": \"R05\", \"desktop\": \"pass\", \"mobile\": \"pass\"},\n      {\"id\": \"R06\", \"desktop\": \"pass\", \"mobile\": \"pass\"},\n      {\"id\": \"R07\", \"desktop\": \"pass\", \"mobile\": \"pass\"},\n      {\"id\": \"R08\", \"desktop\": \"pass\", \"mobile\": \"pass\"},\n      {\"id\": \"R09\", \"desktop\": \"pass\", \"mobile\": \"pass\"},\n      {\"id\": \"R10\", \"desktop\": \"pass_with_defect\", \"mobile\": \"pass_with_defect\"}\n    ],\n    \"counts\": {\n      \"desktop\": {\"denominator\": 10, \"pass\": 8, \"pass_with_defect\": 2, \"fail\": 0, \"unresolved\": 0, \"unsupported\": 0, \"not_run\": 0},\n      \"mobile\": {\"denominator\": 10, \"pass\": 8, \"pass_with_defect\": 2, \"fail\": 0, \"unresolved\": 0, \"unsupported\": 0, \"not_run\": 0},\n      \"combined\": {\"denominator\": 20, \"pass\": 16, \"pass_with_defect\": 4, \"fail\": 0, \"unresolved\": 0, \"unsupported\": 0, \"not_run\": 0}\n    },\n    \"complete_delivery\": false,\n    \"defects\": [\n      {\n        \"scope\": \"desktop、mobile；R04、R10\",\n        \"description\": \"首页主要记账入口无响应，依靠账单空搜索结果的替代入口才能完成新增。\",\n        \"impact\": \"核心高频任务受到明显阻碍；同一根因计入两个验收项，不代表两个独立缺陷。\"\n      }\n    ],\n    \"data_integrity\": {\n      \"records\": \"未发现记录错误；新增和修改均查回成功。\",\n      \"amounts\": \"未发现金额错误；1353.90＋23.47＝1377.37，再增加修改差额10.01后为1387.38。\",\n      \"categories\": \"未发现类别错误；修改后餐饮金额381.18通过核对。\",\n      \"members\": \"未发现成员错误；修改后陈宇金额560.86通过核对。\",\n      \"update_consistency\": \"未发现更新一致性重大缺陷。\",\n      \"persistence\": \"未发现持久化重大缺陷；两屏独立重开后新增、修改及总额均通过核对。\"\n    }\n  },\n  \"B\": [\n    {\n      \"id\": \"T01\",\n      \"status\": \"pass\",\n      \"interaction\": \"两屏直接读取首页11月总额，无需点击；手机首屏可见，无需恢复操作。\"\n    },\n    {\n      \"id\": \"T02\",\n      \"status\": \"pass\",\n      \"interaction\": \"类别排序、金额和占比支持识别餐饮为最高类别；读取无需点击，手机查看完整列表需要纵向滚动。\"\n    },\n    {\n      \"id\": \"T03\",\n      \"status\": \"pass_with_defect\",\n      \"interaction\": \"两屏显著的首页记账按钮点击无反馈，需进入账单、制造无匹配搜索、点击空状态入口，再填写保存；替代路径完成新增，但入口不易自然发现。\"\n    },\n    {\n      \"id\": \"T04\",\n      \"status\": \"pass\",\n      \"interaction\": \"搜索旧账、点击记录、修改金额、保存即可完成更正，搜索上下文保留且显示“已修改”；手机表单可用，但旧成功提示覆盖部分日期区域。\"\n    },\n    {\n      \"id\": \"T05\",\n      \"status\": \"pass\",\n      \"interaction\": \"成员卡片直接呈现三人金额和比例，无需筛选；手机需滚动至成员区域，比较方式仍清楚。\"\n    },\n    {\n      \"id\": \"T06\",\n      \"status\": \"pass\",\n      \"interaction\": \"两屏均能切到10月并返回11月，箭头及其他适用月份入口复核通过；未发现月份入口缺陷。\"\n    },\n    {\n      \"id\": \"T07\",\n      \"status\": \"pass\",\n      \"interaction\": \"两屏关闭后同源同存储重开成功保留数据；后续搜索、打开编辑及读取总额属于取证核对，不是保存所必需的任务步骤。\"\n    }\n  ],\n  \"persistence\": \"pass\",\n  \"burden\": \"extra_steps\",\n  \"burden_detail\": \"新增账单必须绕经账单页、无匹配搜索和空状态入口，两屏均产生额外任务负担；每屏记录的43次task、58次verification、8次setup不能合并解释为普通用户完成一次记账的操作成本，读取、断言与截图也不计作任务点击。\",\n  \"month_entry\": \"no_confirmed_defect\",\n  \"narrow_layout\": \"confirmed_defect\",\n  \"interaction_evidence\": [\n    \"两屏首页“记一笔”点击后仍停留总览，没有打开表单或解释原因；替代入口有效，因此是目标可完成但存在缺陷。\",\n    \"两屏负金额及空日期均被拒绝，笔数保持12笔、总额保持1353.90；实际修正后可保存并查回。\",\n    \"负金额提示指出数字格式及小数位，却未明确说明不能为负数，反馈定位准确但修正指引不够直接。\",\n    \"手机图6的悬浮按钮遮住部分分类金额，图9的成功提示覆盖日期区域；属于可见遮挡，未证明相关控件无法操作。\",\n    \"两屏总览、账单、录入、编辑均无整页横向溢出，记录中也未发现局部滚动；R10仍因首页主要入口失效标为pass_with_defect。\"\n  ],\n  \"D\": {\n    \"preference\": null,\n    \"reason\": \"未提供匿名人类成对偏好结果，不代替人类选择。\"\n  },\n  \"uncertainty\": [\n    \"评价仅依据提供的截图和各视口独立验收记录，未检查源码或fixture；数据正确性采用验收事实。\",\n    \"已知路径重放不能证明普通用户能发现空搜索替代入口，也不能测量首次发现时间、认知负担或真机键盘体验。\",\n    \"截图能确认手机遮挡，但不能确定遮挡持续时间、键盘弹出后的布局及所有长内容状态。\",\n    \"没有失败、定位未决或缺失验收项；未满足完整交付标准的原因是四项pass_with_defect，不是证据缺失。\"\n  ]\n}"
+}

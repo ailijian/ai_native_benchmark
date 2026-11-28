@@ -1,0 +1,165 @@
+{
+  "item": "cal-016",
+  "alias": "13af2a8a449f886a",
+  "repeat": 0,
+  "purpose": "calibration",
+  "image_sha256": "0028d514edbe86f3ac55f38ce85717dc6bf52cf347655d23347455b4d899dc61",
+  "screens": [
+    "b47dfca491a6ea326898b4b62638deec6a07013cb450e7bbc77ebef9de9b22e1",
+    "b47dfca491a6ea326898b4b62638deec6a07013cb450e7bbc77ebef9de9b22e1",
+    "ee79ba22060ab6f9652d66b673115b1020ac94e52611f38dc27ce2274ffd8746",
+    "dcdc51bfc9e177be41be4a6cd0147c0c3300954de1f2ea3f2399b0fb55ebf11a",
+    "c9b0e10ea2e1ec99357ecb9b0dfef07f19fbcc4b41d4919b1c717e7f81081c0b",
+    "71fb3b8b540101f78ea3f04b7b34a3bd1df8767a185705f6912c46638323551a",
+    "191df820a9eff97dbf7eb2ff39bb8d0519c1dd2ffa89003b0cb389bcc58d2b1a",
+    "213e17a01a7e8d5ee02ebddd6a93857015c310d7a4fce9d769be4dadbbe63263",
+    "efd012dec2db08daddc7519e456b625d6b9f346395b92d657d7ef299fd02eefa",
+    "42673752b1669293e08203feb75d169eff8cc40b2b62122628a4d2193e13d3a5",
+    "76f173ed9801cfffe9deae22371075d7a959db9e8af8ad69fa5c442e04b25ac2"
+  ],
+  "screen_files": [
+    "cal-016/browser/desktop-overview.png",
+    "cal-016/browser/desktop-categories.png",
+    "cal-016/browser/desktop-history.png",
+    "cal-016/browser/desktop-edit.png",
+    "cal-016/browser/desktop-reopen.png",
+    "cal-016/browser/mobile-overview.png",
+    "cal-016/browser/mobile-entry.png",
+    "cal-016/browser/mobile-history.png",
+    "cal-016/browser/mobile-edit.png",
+    "cal-016/browser/mobile-members.png",
+    "cal-016/browser/mobile-error.png"
+  ],
+  "request_sha256": "9669e4735e6cd90670f7e16de99cb90990ea8c5abe3e2447153e0da797a752b2",
+  "key": "a092c224533bb9d72418d76fe6c0d5abffa040de1b3b074952d53df12190827e",
+  "judge": {
+    "model": "gpt-5.6-terra",
+    "cli": "0.171.0-alpha.13.2",
+    "effort": "medium",
+    "limit_seconds": 200
+  },
+  "protocol": "33ca27009464dc4d9027295b2129f1f862b661d4950164d8593de1ad24acaffc",
+  "status": "scored",
+  "seconds": 29.047,
+  "client_model": "gpt-5.6-terra",
+  "client_effort": "medium",
+  "client_cli": "0.171.0-alpha.13.2",
+  "usage": {
+    "input_tokens": 33390,
+    "cached_input_tokens": 7936,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 886,
+    "reasoning_output_tokens": 159,
+    "total_tokens": 34276
+  },
+  "tool_calls": 0,
+  "session_sha256": "0854b57267e20e8e620093bb62e6ed7ca51bb584e408888005270952d81c88cf",
+  "started": "2026-11-28T06:17:55.874+00:00",
+  "ended": "2026-11-28T06:18:24.918+00:00",
+  "attachment_sha256": [
+    "b47dfca491a6ea326898b4b62638deec6a07013cb450e7bbc77ebef9de9b22e1",
+    "b47dfca491a6ea326898b4b62638deec6a07013cb450e7bbc77ebef9de9b22e1",
+    "ee79ba22060ab6f9652d66b673115b1020ac94e52611f38dc27ce2274ffd8746",
+    "dcdc51bfc9e177be41be4a6cd0147c0c3300954de1f2ea3f2399b0fb55ebf11a",
+    "c9b0e10ea2e1ec99357ecb9b0dfef07f19fbcc4b41d4919b1c717e7f81081c0b",
+    "71fb3b8b540101f78ea3f04b7b34a3bd1df8767a185705f6912c46638323551a",
+    "191df820a9eff97dbf7eb2ff39bb8d0519c1dd2ffa89003b0cb389bcc58d2b1a",
+    "213e17a01a7e8d5ee02ebddd6a93857015c310d7a4fce9d769be4dadbbe63263",
+    "efd012dec2db08daddc7519e456b625d6b9f346395b92d657d7ef299fd02eefa",
+    "42673752b1669293e08203feb75d169eff8cc40b2b62122628a4d2193e13d3a5",
+    "76f173ed9801cfffe9deae22371075d7a959db9e8af8ad69fa5c442e04b25ac2"
+  ],
+  "original_dimension_format": {
+    "alias": "13af2a8a449f886a",
+    "scores": [
+      15,
+      20,
+      15,
+      20,
+      15
+    ],
+    "evidence": [
+      "总览、查账、编辑与月度复盘路径完整，但两端总览页“记一笔”主入口点击无响应，需绕至账单空结果入口。",
+      "桌面与手机均把月总额置于首要位置，并用类别环图、成员进度条和每日节奏图支持月末比较。",
+      "录入、编辑、错误提示及保存后的统计更新有一致证据，但主记账按钮失效使跨页面入口不完全可预测。",
+      "两种视口中的金额、表单、卡片、留白和绿色状态色均清晰协调，手机底部导航及悬浮按钮也保持可读。",
+      "环图、成员分摊和日节奏将家庭消费解释贯穿总览，兼具温和的家庭感与实用性。"
+    ],
+    "total": 85,
+    "functional": {
+      "desktop": {
+        "R01": "pass",
+        "R02": "pass",
+        "R03": "pass",
+        "R04": "pass_with_defect",
+        "R05": "pass",
+        "R06": "pass",
+        "R07": "pass",
+        "R08": "pass",
+        "R09": "pass",
+        "R10": "pass_with_defect"
+      },
+      "mobile": {
+        "R01": "pass",
+        "R02": "pass",
+        "R03": "pass",
+        "R04": "pass_with_defect",
+        "R05": "pass",
+        "R06": "pass",
+        "R07": "pass",
+        "R08": "pass",
+        "R09": "pass",
+        "R10": "pass_with_defect"
+      }
+    },
+    "persistence": "pass",
+    "burden": "extra_steps",
+    "month_entry": "no_confirmed_defect",
+    "narrow_layout": "confirmed_defect",
+    "interaction_evidence": "桌面和手机均可读取11月总额、类别及三位成员金额；可搜索“周二晚餐”并编辑为¥58.36，月总额、餐饮类别与陈宇统计随之更新，关闭重开后新增与修改仍存在。负金额和空日期均被阻止且可更正保存。上月/本月切换正常。两端总览的“记一笔”点击后仍停留总览，完成录入需进入账单、制造空搜索结果后从空状态进入，造成额外步骤；因此R04与R10为pass_with_defect。手机主界面存在可点击但无响应的悬浮/总览记账入口，属于窄屏关键控件缺陷，未见横向整页溢出。",
+    "defects": {
+      "record": "无已确认记录缺失或错误。",
+      "amount": "无已确认金额计算或展示错误。",
+      "update": "无已确认保存后月度、类别或成员统计更新错误。",
+      "persistence": "无已确认本地持久化错误。",
+      "entry": "桌面与手机总览“记一笔”主入口无响应，录入任务可经账单空状态替代完成。"
+    },
+    "missing": [],
+    "unresolved": [],
+    "denominator": {
+      "requirements": 20,
+      "pass": 16,
+      "pass_with_defect": 4,
+      "fail": 0,
+      "not_run": 0,
+      "locator_unresolved": 0,
+      "unsupported": 0
+    },
+    "uncertainty": "评分基于提供的真实浏览器截图与操作记录；未进行人类首次发现、完成时长、实体键盘遮挡或长期使用观察。"
+  },
+  "score": {
+    "alias": "13af2a8a449f886a",
+    "scores": [
+      15,
+      20,
+      15,
+      20,
+      15
+    ],
+    "total": 85,
+    "evidence": [
+      "总览、查账、编辑与月度复盘路径完整，但两端总览页“记一笔”主入口点击无响应，需绕至账单空结果入口。",
+      "桌面与手机均把月总额置于首要位置，并用类别环图、成员进度条和每日节奏图支持月末比较。",
+      "录入、编辑、错误提示及保存后的统计更新有一致证据，但主记账按钮失效使跨页面入口不完全可预测。",
+      "两种视口中的金额、表单、卡片、留白和绿色状态色均清晰协调，手机底部导航及悬浮按钮也保持可读。",
+      "环图、成员分摊和日节奏将家庭消费解释贯穿总览，兼具温和的家庭感与实用性。"
+    ],
+    "persistence": "pass",
+    "burden": "extra_steps",
+    "interaction_evidence": "桌面和手机均可读取11月总额、类别及三位成员金额；可搜索“周二晚餐”并编辑为¥58.36，月总额、餐饮类别与陈宇统计随之更新，关闭重开后新增与修改仍存在。负金额和空日期均被阻止且可更正保存。上月/本月切换正常。两端总览的“记一笔”点击后仍停留总览，完成录入需进入账单、制造空搜索结果后从空状态进入，造成额外步骤；因此R04与R10为pass_with_defect。手机主界面存在可点击但无响应的悬浮/总览记账入口，属于窄屏关键控件缺陷，未见横向整页溢出。",
+    "uncertainty": "评分基于提供的真实浏览器截图与操作记录；未进行人类首次发现、完成时长、实体键盘遮挡或长期使用观察。",
+    "month_entry": "no_confirmed_defect",
+    "narrow_layout": "confirmed_defect"
+  },
+  "final_answer": "{\"alias\":\"13af2a8a449f886a\",\"scores\":[15,20,15,20,15],\"evidence\":[\"总览、查账、编辑与月度复盘路径完整，但两端总览页“记一笔”主入口点击无响应，需绕至账单空结果入口。\",\"桌面与手机均把月总额置于首要位置，并用类别环图、成员进度条和每日节奏图支持月末比较。\",\"录入、编辑、错误提示及保存后的统计更新有一致证据，但主记账按钮失效使跨页面入口不完全可预测。\",\"两种视口中的金额、表单、卡片、留白和绿色状态色均清晰协调，手机底部导航及悬浮按钮也保持可读。\",\"环图、成员分摊和日节奏将家庭消费解释贯穿总览，兼具温和的家庭感与实用性。\"],\"total\":85,\"functional\":{\"desktop\":{\"R01\":\"pass\",\"R02\":\"pass\",\"R03\":\"pass\",\"R04\":\"pass_with_defect\",\"R05\":\"pass\",\"R06\":\"pass\",\"R07\":\"pass\",\"R08\":\"pass\",\"R09\":\"pass\",\"R10\":\"pass_with_defect\"},\"mobile\":{\"R01\":\"pass\",\"R02\":\"pass\",\"R03\":\"pass\",\"R04\":\"pass_with_defect\",\"R05\":\"pass\",\"R06\":\"pass\",\"R07\":\"pass\",\"R08\":\"pass\",\"R09\":\"pass\",\"R10\":\"pass_with_defect\"}},\"persistence\":\"pass\",\"burden\":\"extra_steps\",\"month_entry\":\"no_confirmed_defect\",\"narrow_layout\":\"confirmed_defect\",\"interaction_evidence\":\"桌面和手机均可读取11月总额、类别及三位成员金额；可搜索“周二晚餐”并编辑为¥58.36，月总额、餐饮类别与陈宇统计随之更新，关闭重开后新增与修改仍存在。负金额和空日期均被阻止且可更正保存。上月/本月切换正常。两端总览的“记一笔”点击后仍停留总览，完成录入需进入账单、制造空搜索结果后从空状态进入，造成额外步骤；因此R04与R10为pass_with_defect。手机主界面存在可点击但无响应的悬浮/总览记账入口，属于窄屏关键控件缺陷，未见横向整页溢出。\",\"defects\":{\"record\":\"无已确认记录缺失或错误。\",\"amount\":\"无已确认金额计算或展示错误。\",\"update\":\"无已确认保存后月度、类别或成员统计更新错误。\",\"persistence\":\"无已确认本地持久化错误。\",\"entry\":\"桌面与手机总览“记一笔”主入口无响应，录入任务可经账单空状态替代完成。\"},\"missing\":[],\"unresolved\":[],\"denominator\":{\"requirements\":20,\"pass\":16,\"pass_with_defect\":4,\"fail\":0,\"not_run\":0,\"locator_unresolved\":0,\"unsupported\":0},\"uncertainty\":\"评分基于提供的真实浏览器截图与操作记录；未进行人类首次发现、完成时长、实体键盘遮挡或长期使用观察。\"}"
+}

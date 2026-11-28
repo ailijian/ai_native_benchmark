@@ -1,0 +1,82 @@
+{
+  "version": "1.0",
+  "screen": "mobile",
+  "origin": "http://localhost",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "engine": "158.0.8127.37",
+  "blocked_requests": 0,
+  "requirements": {
+    "R01": "fail",
+    "R02": "not_run",
+    "R03": "not_run",
+    "R04": "not_run",
+    "R05": "not_run",
+    "R06": "not_run",
+    "R07": "not_run",
+    "R08": "not_run",
+    "R09": "not_run",
+    "R10": "fail"
+  },
+  "complete": false,
+  "actions": {
+    "task": 3,
+    "verification": 0,
+    "setup": 0
+  },
+  "layouts": [],
+  "missing_layout_states": [
+    "overview",
+    "history",
+    "entry",
+    "edit"
+  ],
+  "feedback": {},
+  "month_paths": [],
+  "results": {
+    "T01": {
+      "status": "fail",
+      "reason": "首次打开即显示修改窗口。点击统计、取消及 Escape 后窗口继续遮挡统计入口，未能进入总览。其余业务路径未验证。"
+    },
+    "R10": {
+      "status": "fail",
+      "reason": "首次打开即显示修改窗口。点击统计、取消及 Escape 后窗口继续遮挡统计入口，未能进入总览。其余业务路径未验证。"
+    }
+  },
+  "events": [
+    {
+      "task": "T01",
+      "action": "click",
+      "detail": "尝试点击统计导航",
+      "purpose": "task"
+    },
+    {
+      "task": "T01",
+      "action": "click",
+      "detail": "尝试取消遮挡的修改窗口",
+      "purpose": "task"
+    },
+    {
+      "task": "T01",
+      "action": "key",
+      "detail": "尝试 Escape 关闭",
+      "purpose": "task"
+    },
+    {
+      "task": "T01",
+      "action": "stop",
+      "detail": "首次打开即显示修改窗口。点击统计、取消及 Escape 后窗口继续遮挡统计入口，未能进入总览。其余业务路径未验证。",
+      "purpose": "task"
+    }
+  ],
+  "screenshots": [
+    {
+      "task": "T01",
+      "label": "initial-blocked",
+      "file": "mobile-initial-blocked.png",
+      "sha256": "7521e3968323c344831b82934abd3b1a2e257c0f27196535612c59d4efe73dd1"
+    }
+  ]
+}

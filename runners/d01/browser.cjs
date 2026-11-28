@@ -67,9 +67,16 @@ class Session {
     }
   }
   async fill(locator,value,label) {
+    if(process.argv[6]==='v1') {
+      const nativeMonth=await locator.evaluate(el=>el.type==='month' && getComputedStyle(el).pointerEvents==='none');
+      if(!nativeMonth)await locator.click({trial:true});
+      else if(!/打开.*月份/.test(this.events.at(-1)?.detail||''))
+        throw new Finding('locator_unresolved','原生月份输入需要先通过可见入口打开');
+    }
     await locator.fill(value); this.log('fill',label+' = '+value);
   }
   async select(locator,value,label) {
+    if(process.argv[6]==='v1')await locator.click({trial:true});
     await locator.selectOption(value); this.log('select',label+' = '+(value.label||value));
   }
   async observed(locator,label) {

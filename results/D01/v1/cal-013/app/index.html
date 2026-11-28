@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>家庭记账本</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header class="app-header">
+    <h1>家庭记账本</h1>
+    <p class="subtitle" id="header-sub"></p>
+  </header>
+
+  <main>
+    <!-- 记一笔 -->
+    <section id="view-add" class="view">
+      <form id="add-form" novalidate>
+        <div class="card">
+          <label class="field-label" for="add-amount">金额（元）</label>
+          <div class="amount-row">
+            <span class="amount-symbol">¥</span>
+            <input id="add-amount" class="amount-input" type="text" inputmode="decimal" placeholder="0.00" autocomplete="off">
+          </div>
+          <p class="field-error" id="add-amount-error" hidden></p>
+        </div>
+
+        <div class="card">
+          <label class="field-label">类别</label>
+          <div class="chip-grid" id="add-categories"></div>
+          <p class="field-error" id="add-category-error" hidden></p>
+        </div>
+
+        <div class="card">
+          <label class="field-label">谁花的</label>
+          <div class="chip-row" id="add-members"></div>
+          <p class="field-error" id="add-member-error" hidden></p>
+        </div>
+
+        <div class="card">
+          <div class="two-col">
+            <div>
+              <label class="field-label" for="add-date">日期</label>
+              <input id="add-date" type="date">
+              <p class="field-error" id="add-date-error" hidden></p>
+            </div>
+            <div>
+              <label class="field-label" for="add-note">备注（可选）</label>
+              <input id="add-note" type="text" maxlength="30" placeholder="例如：超市买菜">
+            </div>
+          </div>
+        </div>
+
+        <button type="submit" class="primary-btn" id="add-submit">保存这笔支出</button>
+      </form>
+    </section>
+
+    <!-- 账单 -->
+    <section id="view-records" class="view" hidden>
+      <div class="card">
+        <div class="two-col">
+          <div>
+            <label class="field-label" for="records-month">月份</label>
+            <input id="records-month" type="month">
+          </div>
+          <div>
+            <label class="field-label" for="records-search">搜索</label>
+            <input id="records-search" type="search" placeholder="备注 / 类别 / 成员 / 金额">
+          </div>
+        </div>
+      </div>
+      <div class="card records-summary">
+        <span id="records-count"></span>
+        <span class="records-total" id="records-total"></span>
+      </div>
+      <div id="records-list"></div>
+      <div id="records-empty" class="empty-tip" hidden>这个月没有找到账单</div>
+    </section>
+
+    <!-- 统计 -->
+    <section id="view-stats" class="view" hidden>
+      <div class="card">
+        <label class="field-label" for="stats-month">月份</label>
+        <input id="stats-month" type="month">
+      </div>
+
+      <div class="card stats-hero">
+        <p class="hero-label">本月总支出</p>
+        <p class="hero-amount" id="stats-total">¥0.00</p>
+        <p class="hero-delta" id="stats-delta"></p>
+      </div>
+
+      <div class="card">
+        <h2 class="card-title">钱花在了哪些方面</h2>
+        <div class="donut-wrap">
+          <svg id="donut" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="类别占比图"></svg>
+          <div class="donut-center">
+            <span class="donut-center-label">类别数</span>
+            <span class="donut-center-value" id="donut-count">0</span>
+          </div>
+        </div>
+        <ul class="legend" id="category-legend"></ul>
+      </div>
+
+      <div class="card">
+        <h2 class="card-title">每位成员花了多少</h2>
+        <div id="member-bars"></div>
+      </div>
+    </section>
+  </main>
+
+  <nav class="tabbar">
+    <button class="tab active" data-view="add"><span class="tab-icon">✏️</span>记一笔</button>
+    <button class="tab" data-view="records"><span class="tab-icon">📒</span>账单</button>
+    <button class="tab" data-view="stats"><span class="tab-icon">📊</span>统计</button>
+  </nav>
+
+  <!-- 编辑弹层 -->
+  <div class="sheet-mask" id="edit-mask" hidden>
+    <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="edit-title">
+      <h2 id="edit-title">修改账单</h2>
+      <form id="edit-form" novalidate>
+        <label class="field-label" for="edit-amount">金额（元）</label>
+        <div class="amount-row small">
+          <span class="amount-symbol">¥</span>
+          <input id="edit-amount" type="text" inputmode="decimal" autocomplete="off">
+        </div>
+        <p class="field-error" id="edit-amount-error" hidden></p>
+
+        <label class="field-label">类别</label>
+        <div class="chip-grid" id="edit-categories"></div>
+        <p class="field-error" id="edit-category-error" hidden></p>
+
+        <label class="field-label">谁花的</label>
+        <div class="chip-row" id="edit-members"></div>
+        <p class="field-error" id="edit-member-error" hidden></p>
+
+        <div class="two-col">
+          <div>
+            <label class="field-label" for="edit-date">日期</label>
+            <input id="edit-date" type="date">
+            <p class="field-error" id="edit-date-error" hidden></p>
+          </div>
+          <div>
+            <label class="field-label" for="edit-note">备注（可选）</label>
+            <input id="edit-note" type="text" maxlength="30">
+          </div>
+        </div>
+
+        <div class="sheet-actions">
+          <button type="button" class="danger-btn" id="edit-delete">删除</button>
+          <button type="button" class="ghost-btn" id="edit-cancel">取消</button>
+          <button type="submit" class="primary-btn narrow">保存修改</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" hidden></div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

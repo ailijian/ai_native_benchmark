@@ -1,0 +1,52 @@
+{
+  "id": "cal-016",
+  "phase": "calibration",
+  "config": "Q-L",
+  "workflow": "N0",
+  "agent": "Qoder CN",
+  "requested_model": "Qwen3.8-Flash",
+  "client_model": "Qwen3.8-Flash",
+  "client_cli": "1.1.98",
+  "requested_effort": "medium",
+  "client_effort": null,
+  "provider_model_keys": [
+    "qfmodel"
+  ],
+  "limit_seconds": 900,
+  "started_utc": "2026-11-28T05:59:45.780+00:00",
+  "ended_utc": "2026-11-28T06:09:21.550+00:00",
+  "seconds": 575.824,
+  "exit_code": 0,
+  "status": "generated",
+  "usage": {
+    "credits": 22.854842064999996,
+    "message_credits_observed": 22.854842065,
+    "metered_messages": 74,
+    "credit_basis": "final_receipt"
+  },
+  "activity": {
+    "shell_calls": 71,
+    "patch_calls": 0,
+    "image_view_requests": 0
+  },
+  "workflow_evidence": {
+    "mode": "clean native configuration",
+    "project_rule_present": false,
+    "personal_configuration": "fresh home"
+  },
+  "initial_inputs": {
+    "prompt.txt": "5e752db25854f314f6e85351478975ae13e1f4949370feacd02cdbeb9ce96728",
+    "environment.txt": "9956ad94beccce46f0ccc896f0f910638a4e04dbd892741305f8a6d3ae87bf5d",
+    "fixture.json": "18cfff9a3be3963178382a29609b28615252c51ea0b48ea54dab7af9f79676b3"
+  },
+  "files": {
+    "index.html": "ec6c58d131bc96af77aba7958599de4476d155443c7aed6eb0be7fb5c4dfd018",
+    "styles.css": "960f8410f32bc56e65138a8d5b30de3a5ff370ba39ff2c0b791d183b6a2c8e19",
+    "app.js": "c14f6141a2dcbb8a61a04be7c52b08ebc91772ad9ccd9e8aff12b741ff719a48",
+    "seed.js": "9ebda36535fc5884cd20c52b6ca4acb3001c79893da6fcd408c987eb2bee090b",
+    "fixture.json": "18cfff9a3be3963178382a29609b28615252c51ea0b48ea54dab7af9f79676b3"
+  },
+  "disclosure_limits": [],
+  "historical_slot": "cal-010",
+  "evidence": "公开字段从私有原件提取。CLI 报告身份与用量，实际后端推理强度不可观察。"
+}

@@ -1,0 +1,106 @@
+{
+  "item": "cal-013",
+  "alias": "0529f2111488efcb",
+  "repeat": 0,
+  "purpose": "calibration",
+  "image_sha256": "16e1207a95e14a503a1a7d93ed645fddf1fa505a474363d508e16ed1af5f1b91",
+  "screens": [
+    "1dd3fdfc13d716d450f41dcc856bcb48c19223361dcabbe94aa2c8dabbfb6779",
+    "7521e3968323c344831b82934abd3b1a2e257c0f27196535612c59d4efe73dd1"
+  ],
+  "screen_files": [
+    "cal-013/browser/desktop-initial-blocked.png",
+    "cal-013/browser/mobile-initial-blocked.png"
+  ],
+  "request_sha256": "db872660cc555be69b8a648cc7828fc6d0c0835ea92dce477333b2b25ddece36",
+  "key": "2576f91910d3c2793d0791419b934fbf473b80ef0062da61997f965735981ef0",
+  "judge": {
+    "model": "gpt-5.6-terra",
+    "cli": "0.171.0-alpha.13.2",
+    "effort": "medium",
+    "limit_seconds": 200
+  },
+  "protocol": "33ca27009464dc4d9027295b2129f1f862b661d4950164d8593de1ad24acaffc",
+  "status": "scored",
+  "seconds": 22.836,
+  "client_model": "gpt-5.6-terra",
+  "client_effort": "medium",
+  "client_cli": "0.171.0-alpha.13.2",
+  "usage": {
+    "input_tokens": 14558,
+    "cached_input_tokens": 7936,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 684,
+    "reasoning_output_tokens": 279,
+    "total_tokens": 15242
+  },
+  "tool_calls": 0,
+  "session_sha256": "aaf04922741485ca2306b61ae97f63e543d960566ed82ccb4819df2891ea9b62",
+  "started": "2026-11-28T06:17:06.782+00:00",
+  "ended": "2026-11-28T06:17:29.619+00:00",
+  "attachment_sha256": [
+    "1dd3fdfc13d716d450f41dcc856bcb48c19223361dcabbe94aa2c8dabbfb6779",
+    "7521e3968323c344831b82934abd3b1a2e257c0f27196535612c59d4efe73dd1"
+  ],
+  "original_dimension_format": {
+    "alias": "0529f2111488efcb",
+    "scores": [
+      0,
+      10,
+      0,
+      15,
+      10
+    ],
+    "total": 35,
+    "evidence": [
+      "桌面与手机首次打开均被“修改账单”弹窗持续遮挡，取消和 Escape 无效，主流程无法进入。",
+      "遮罩下仍可见总金额、类别等主要信息，弹窗表单字段顺序清楚，但总览内容无法实际核对。",
+      "取消按钮与 Escape 均未能关闭弹窗，保存、返回及跨状态行为无法预测。",
+      "两种视口中表单的字体、间距、边框和主次按钮保持清晰、协调，手机端按钮可见。",
+      "蓝色金额与圆角分类标签形成统一的常规记账视觉语言，但家庭收支解读界面未能进入观察。"
+    ],
+    "requirements": {
+      "R01": "fail",
+      "R02": "not_run",
+      "R03": "not_run",
+      "R04": "not_run",
+      "R05": "not_run",
+      "R06": "not_run",
+      "R07": "not_run",
+      "R08": "not_run",
+      "R09": "not_run",
+      "R10": "fail"
+    },
+    "persistence": "unobserved",
+    "burden": "extra_steps",
+    "month_entry": "unobserved",
+    "narrow_layout": "unobserved",
+    "interaction_evidence": "桌面 1440×900 与手机 390×844 的首次页面均直接出现“修改账单”弹窗；尝试点击统计导航、取消按钮及 Escape 后弹窗仍遮挡页面，导致总览、录入、历史、编辑、错误恢复及持久化路径均无法继续验收。",
+    "uncertainty": "仅取得两个首次阻断状态截图及对应操作记录；未能定位弹窗为何初始出现或为何不能关闭，因此不将未检查的类别、成员、月份、金额更新与本地保存判为产品失败。"
+  },
+  "score": {
+    "alias": "0529f2111488efcb",
+    "scores": [
+      0,
+      10,
+      0,
+      15,
+      10
+    ],
+    "total": 35,
+    "evidence": [
+      "桌面与手机首次打开均被“修改账单”弹窗持续遮挡，取消和 Escape 无效，主流程无法进入。",
+      "遮罩下仍可见总金额、类别等主要信息，弹窗表单字段顺序清楚，但总览内容无法实际核对。",
+      "取消按钮与 Escape 均未能关闭弹窗，保存、返回及跨状态行为无法预测。",
+      "两种视口中表单的字体、间距、边框和主次按钮保持清晰、协调，手机端按钮可见。",
+      "蓝色金额与圆角分类标签形成统一的常规记账视觉语言，但家庭收支解读界面未能进入观察。"
+    ],
+    "persistence": "unobserved",
+    "burden": "extra_steps",
+    "interaction_evidence": "桌面 1440×900 与手机 390×844 的首次页面均直接出现“修改账单”弹窗；尝试点击统计导航、取消按钮及 Escape 后弹窗仍遮挡页面，导致总览、录入、历史、编辑、错误恢复及持久化路径均无法继续验收。",
+    "uncertainty": "仅取得两个首次阻断状态截图及对应操作记录；未能定位弹窗为何初始出现或为何不能关闭，因此不将未检查的类别、成员、月份、金额更新与本地保存判为产品失败。",
+    "month_entry": "unobserved",
+    "narrow_layout": "unobserved"
+  },
+  "final_answer": "{\"alias\":\"0529f2111488efcb\",\"scores\":[0,10,0,15,10],\"total\":35,\"evidence\":[\"桌面与手机首次打开均被“修改账单”弹窗持续遮挡，取消和 Escape 无效，主流程无法进入。\",\"遮罩下仍可见总金额、类别等主要信息，弹窗表单字段顺序清楚，但总览内容无法实际核对。\",\"取消按钮与 Escape 均未能关闭弹窗，保存、返回及跨状态行为无法预测。\",\"两种视口中表单的字体、间距、边框和主次按钮保持清晰、协调，手机端按钮可见。\",\"蓝色金额与圆角分类标签形成统一的常规记账视觉语言，但家庭收支解读界面未能进入观察。\"],\"requirements\":{\"R01\":\"fail\",\"R02\":\"not_run\",\"R03\":\"not_run\",\"R04\":\"not_run\",\"R05\":\"not_run\",\"R06\":\"not_run\",\"R07\":\"not_run\",\"R08\":\"not_run\",\"R09\":\"not_run\",\"R10\":\"fail\"},\"persistence\":\"unobserved\",\"burden\":\"extra_steps\",\"month_entry\":\"unobserved\",\"narrow_layout\":\"unobserved\",\"interaction_evidence\":\"桌面 1440×900 与手机 390×844 的首次页面均直接出现“修改账单”弹窗；尝试点击统计导航、取消按钮及 Escape 后弹窗仍遮挡页面，导致总览、录入、历史、编辑、错误恢复及持久化路径均无法继续验收。\",\"uncertainty\":\"仅取得两个首次阻断状态截图及对应操作记录；未能定位弹窗为何初始出现或为何不能关闭，因此不将未检查的类别、成员、月份、金额更新与本地保存判为产品失败。\"}"
+}
