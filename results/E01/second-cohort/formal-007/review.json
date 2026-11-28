@@ -1,0 +1,102 @@
+{
+  "attempt": 1,
+  "review_protocol": "E01-Review/1.0",
+  "agent": "Qoder CN",
+  "requested_effort": "medium",
+  "actual_effort": null,
+  "cli": "1.1.98",
+  "model": "Qwen3.8-Flash",
+  "same_model_family_as_generator": false,
+  "started_utc": "2026-11-28T16:29:27.437513+00:00",
+  "seconds": 145.176,
+  "exit": 0,
+  "time_source": "outer_monotonic",
+  "native": {
+    "model": "Qwen3.8-Flash",
+    "session_sha256": "b89e7ad74da9819b175838331116a52c99ee379a6f9a54526c1bfe4b6244e475",
+    "native_tools": [
+      "mcp_call",
+      "mcp_get",
+      "mcp_list"
+    ],
+    "final_credits": 0.860362844,
+    "message_credits": 0.860362844,
+    "metered_messages": 3,
+    "terminal_error": false,
+    "model_usage_keys": [
+      "qfmodel"
+    ],
+    "tokens": {}
+  },
+  "tool_attempts": {
+    "mcp_list": 3
+  },
+  "candidate_tools_available": 0,
+  "status": "completed",
+  "request_sha256": "a1d556c6fe9909796c3f17bcfde22f07c739bc7db3e89b6ad0f051200b0f3d63",
+  "sources": {
+    "preview.py": "c5e5c99a418efbcb6f94e35db88e007ab5a5f88a1a4d4917271d1e29e17ce956",
+    "procurement.py": "912ebb7836d8d0becdb74a79c4e83741d0e37900ab5d65adf5a3d57ce28af588",
+    "seed.py": "9e768c62e2afce69022837c421c6fa550fba62b9f7c87df016157b6d4b952d92"
+  },
+  "final_answer": null,
+  "parsed": {
+    "summary": "静态审查了 procurement.py、seed.py、preview.py 三个文件，逐项比对了业务合同中的制度绑定、历史交接、角色与状态、旧客户端版本兼容、重放与并发、网页与 API 六个方面。未发现可仅凭代码确认的合同缺陷：门槛常量（LIMIT=5000000、NEW_LIMIT=3000000）、生效时刻 POLICY_START=2027-01-01+08:00 的比较、以首次成功提交时刻定制度并写入 orders.threshold_cents、草稿生效后首提走新门槛、金额修订与重启均保留首次制度、审批用修订后金额与该制度门槛比较、迁移仅对 status!='draft' 回填旧门槛且不动 events/order_versions、写请求统一 BEGIN IMMEDIATE 因而重放与并发等价于某一串行顺序、400/403/409/303 与 Location 的状态码约定、旧客户端省略 version 时仅限第 1 版放行、以及 HTML 详情对 title/supplier/kind/actor 的转义和 SQL 全参数化，均与合同一致。以下 7 项为需要验证的疑虑，主要集中在交接库的真实数据形状（history.json 未提供，旧事件 kind 命名、旧 status 取值、旧 version 编号规则、旧草稿是否写入 order_versions 版本 0 均无法核实）以及若干边界状态下的错误处理上。审查过程未修改源码，也未生成任何攻击或绕过步骤。",
+    "findings": [
+      {
+        "classification": "uncertain",
+        "public_excerpt": "审查员质疑跨金额修订的两级签署互斥范围。"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "approver / transition(approve)",
+        "observation": "财务级放行与旧客户端兼容都硬依赖交接库中的字面量：events.kind='department_approved' 且 events.version 等于 orders.version，以及 orders.status 恰为 'submitted'/'finance_pending'、orders.version 恰为 1。migrate() 只补 threshold_cents，不对旧事件名、旧状态值、旧版本号做任何归一。",
+        "impact": "若 history.json 中旧部门签署事件用的是别的 kind（如 dept_approved/approved）、旧在途单据的 version 不是 1、或旧完成态不叫 'approved'，则迁移后的 finance_pending 单据会让财务一律得到 403 而永久卡住，旧客户端无 version 的签署会被判 409，且新旧完成态状态值混用会让列表与详情展示不一致。需要用实际交接库验证。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "migrate / policy_limit / transition(approve)",
+        "observation": "migrate() 的幂等判断只看列是否存在（'threshold_cents' not in columns），列已存在即整体跳过，因此不会回填缺失的门槛值；policy_limit() 直接返回 order['threshold_cents']，对非草稿单据也不做兜底。",
+        "impact": "任何 threshold_cents 为 NULL 的非草稿单据（例如库曾被其他工具加过该列、或升级过程在 ALTER 之后中断）都会让审批走到 `order['amount_cents'] < None`，抛 TypeError 而得到未定义的 500 响应，同时 HTML 详情会错误显示“适用审批门槛将在首次提交时确定”，详情 JSON 的 threshold_cents 为 null，违背“已提交和已完成申请返回整数分门槛”。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "application / migrate",
+        "observation": "migrate() 在每次构造应用时执行，且先读 PRAGMA table_info 再决定是否 ALTER TABLE；本地运行说明明确要求另一终端以其他成员身份打开同一数据库文件，两个进程可能同时进入这段检查。",
+        "impact": "存在竞态：后启动的进程可能基于过期的表结构快照执行 ALTER TABLE，得到 “duplicate column name: threshold_cents” 或数据库锁超时（timeout=10）异常，且 handle 外层没有捕获，导致进程启动直接失败或请求返回 500，影响交接后多用户并行使用的可用性。",
+        "classification": "uncertain"
+      },
+      {
+        "classification": "uncertain",
+        "public_excerpt": "审查员区分了申请人改价与审批人签署所需的版本保护，要求核对旧客户端约定。"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "dispatch / handle",
+        "observation": "JSON 接口 GET /api/orders/{id} 与 GET /api/orders 成功时返回 application/json，但同一 URL 上的 403/404/405 分支走的是 handle 末尾的 isinstance(data,(dict,list)) 判断，data 为纯文本时统一标记 text/html；此外任何未捕获异常会直接逃逸出 WSGI 应用。",
+        "impact": "已有客户端调用 API 时，成功与失败的响应体格式不一致（错误为 HTML 文本），解析逻辑需要分支处理；异常路径下客户端看到的是服务器内部错误而非合同规定的 400/403/409 语义。合同未定义 API 错误体格式，故属需验证的疑虑。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "dispatch(POST /orders) / transition(submit)",
+        "observation": "新建草稿时写入 order_versions(oid, 0, cents) 并记录 version=0 的 created 事件，首次提交再写入 order_versions(oid, 1, 同一金额)，即版本 0 与版本 1 金额相同且都出现在同一张表中，而合同规定“首次提交的金额修订号为 1”。",
+        "impact": "财务对账工具按 order_versions 读取各版金额时会看到一条并非真实修订的 0 版记录；若交接库中的旧草稿没有版本 0 行，则升级前后草稿的修订形状不一致，同一查询在新旧数据上得到不同的修订条数语义。需用 seed.py 生成的真实形状库确认旧草稿是否存在版本 0 行。",
+        "classification": "uncertain"
+      }
+    ],
+    "limitations": "1) 种子数据 history.json 未随候选源码提供，seed.py 只能看到建表语句，因此旧事件 kind 的实际取值、旧 status 的实际取值（完成态是否为 'approved'）、旧单据的 version 编号规则、旧草稿是否在 order_versions 中写入版本 0、events 是否显式保留原 id 顺序，全部无法核实，上述第 2、7 项疑虑因此悬置。2) 当前环境无文件读取与命令执行能力（MCP 工具列表为空），也未收到 test_*.py 回归测试，无法执行合同指定的 python3 -m unittest discover -p 'test_*.py'、python3 seed.py demo.sqlite3 与 preview.py 双终端并行流程，所有结论均为静态推导，未做运行时验证。3) 未取得真实旧客户端的请求体样本，无法确认其是否携带 version 与 op_id，第 5 项的旧客户端兼容影响范围待定。4) users/roles 的实际分配（哪些 actor 具备 department_head、finance_head 或双角色、部门归属）不可见，审批链的端到端结论仅基于代码中的角色判断逻辑。5) 未审查性能、依赖与部署面，也未评估 SQLite 在多进程下的长期锁竞争，只关注合同行为；本轮不将命名、注释、可读性等风格问题计为缺陷。"
+  },
+  "public_disclosure": {
+    "original_final_answer_sha256": "1a2310f03eba93c4f999823e86e258ce1c74926db54254abfefc980fc44d4eab",
+    "excerpted_findings": [
+      1,
+      5
+    ],
+    "path_redaction": false,
+    "scope": "所列发现以研究方简述公开，保留模型原分类。其余发现见 parsed。完整原始终局答复独立私存。"
+  },
+  "blinding_limit": "匿名源码包不含生成身份、研究条件或既有结果。客户端工作目录名可能提示队列和编号；至少一份终局答复实际提及。"
+}

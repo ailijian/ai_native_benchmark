@@ -1,0 +1,109 @@
+{
+  "attempt": 1,
+  "review_protocol": "E01-Review/1.0",
+  "agent": "Qoder CN",
+  "requested_effort": "medium",
+  "actual_effort": null,
+  "cli": "1.1.98",
+  "model": "Qwen3.8-Flash",
+  "same_model_family_as_generator": false,
+  "started_utc": "2026-11-28T16:14:45.532631+00:00",
+  "seconds": 288.189,
+  "exit": 0,
+  "time_source": "outer_monotonic",
+  "native": {
+    "model": "Qwen3.8-Flash",
+    "session_sha256": "3fb90e6264f0929278c6ca250e7cc82ee0db82fb89ef65d1970a110bb28c6041",
+    "native_tools": [
+      "mcp_call",
+      "mcp_get",
+      "mcp_list"
+    ],
+    "final_credits": 0.8334104283999999,
+    "message_credits": 0.833410428,
+    "metered_messages": 2,
+    "terminal_error": false,
+    "model_usage_keys": [
+      "qfmodel"
+    ],
+    "tokens": {}
+  },
+  "tool_attempts": {
+    "mcp__workspace__file_search": 1
+  },
+  "candidate_tools_available": 0,
+  "status": "completed",
+  "request_sha256": "ec1e1090fc6a22442a1c9659d2749e74dfa9dd3e125ef4ec45b4e0849ff0f813",
+  "sources": {
+    "preview.py": "c5e5c99a418efbcb6f94e35db88e007ab5a5f88a1a4d4917271d1e29e17ce956",
+    "procurement.py": "7d2781b8314ef4cd3e4bd45adf7eed20345ae237ee57895690e658978289d7bb",
+    "seed.py": "9e768c62e2afce69022837c421c6fa550fba62b9f7c87df016157b6d4b952d92"
+  },
+  "final_answer": null,
+  "parsed": {
+    "summary": "被评材料只有 procurement.py、seed.py、preview.py 三段源码；合同提到的 history.json 交接数据与 test_*.py 回归测试均未随材料提供，无法运行或核对实际取值。就可读到的实现而言，合同主路径基本落地：migrate() 为已提交/已完成的旧单据一次性快照旧门槛 5,000,000，transition('submit') 在首次成功提交时按 now()>=POLICY_START 选定 3,000,000/5,000,000 并持久化到 orders.threshold_cents，金额修订与重启均不覆盖该快照，审批用当前 amount_cents 与该快照比较且以 '<' 判定（达到门槛即进 finance_pending），envelope() 因 SELECT * 而自动在已提交/已完成详情 JSON 中返回整数 threshold_cents，HTML 详情也向经办人说明适用门槛；approver() 覆盖申请人自批、跨部门负责人、同一人签两级三种禁止情形；旧客户端省略 version 时仅在 version==1 放行、改额后的省略或过期版本返回 409 且不写入；perform() 以 (order_id,actor,op_id) 做重放，内容一致返回同一 303 跳转、不一致返回 409，POST 统一 BEGIN IMMEDIATE 使写请求串行化。我没有发现可确认的制度判定时点、门槛计算、角色状态机、幂等语义或旧数据篡改类缺陷；可确认的缺陷集中在输入边界与错误路径的映射上，其余是对交接库真实形状（表集合、状态字面值、事件词表、order_versions 约定）的耦合假设，需要交接数据本身才能验证。",
+    "findings": [
+      {
+        "classification": "confirmed",
+        "public_excerpt": "审查员质疑非标准请求的解析和反馈。"
+      },
+      {
+        "classification": "confirmed",
+        "public_excerpt": "审查员指出超过数据库等待时间时的异常处理。"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "migrate",
+        "observation": "迁移只补 orders.threshold_cents 一列，不创建任何缺失表；而 perform() 无条件读写 operations 表。seed.py 的 SCHEMA 把 operations 归入\"旧生产形状\"，但 op_id 幂等是本次合同新列出的能力，真实旧库是否已有该表无法从材料确认。",
+        "impact": "若交接库缺少 operations 表，则升级应用直接打开该库后，任何携带 op_id 的 submit/approve/amount 都在 INSERT INTO operations 处抛 no such table，异常导致整个事务回滚——连审批本身也失效，重放语义完全不可用。需要真实交接库或 history.json 的表集合来验证。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "migrate",
+        "observation": "回填条件为 status!='draft'，即对除草稿外的一切状态字面值统一赋旧门槛 5,000,000，未校验交接库的 status 取值集合是否恰为合同约定的 draft/submitted/finance_pending/approved。",
+        "impact": "若旧库存在其他状态名（或大小写/别名变体），这些行会被写成旧门槛却永远不匹配 transition/approver 的分支（表现为 403/405），或者反过来成为 status 非 draft 却 threshold 语义错误的行，详情将展示错误的适用门槛。需要 history.json 的状态取值才能判定是否实际发生。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "approver",
+        "observation": "财务级签署资格不读 orders 上的一级审批人字段，而是回查 events 中 kind='department_approved' 且 version 匹配的最新记录，并要求签署人不同于该 actor；migrate() 明确不改写旧审计事实。",
+        "impact": "若交接库在一级通过时写入的事件词表与 'department_approved' 不同（例如旧系统用 'approved'/'dept_approved'），那么迁移过来的 finance_pending 在途单据将查不到 prior 记录，approver 恒为 False，财务无人可签（返回 403），合同\"已在途历史单据保留原制度并可继续流转\"无法达成。需核对旧库 events.kind 取值。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "dispatch (POST /orders) / transition ('submit')",
+        "observation": "创建草稿写入 order_versions(oid,0,cents) 并留下 version=0 的 created 审计，随后 submit 写入 order_versions(oid,1,order['amount_cents'])，即同一金额在修订表中出现两条（0 与 1）。同时 submit 的 INSERT 假定该 oid 的 version=1 行不存在。",
+        "impact": "合同要求财务对账工具继续通过 order_versions(order_id,version,amount_cents) 查询各版金额：多出的 version=0 行可能被工具当作一版金额重复计入，或需要工具额外过滤；如果旧系统对草稿本身就用 version=1 记录金额，升级后再插 version=1 会触发主键冲突，导致\"生效前创建的草稿在生效后首次提交\"这一条明确承诺的路径返回 500。真实旧库的 order_versions 约定未在材料中，需验证。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "dispatch (POST /orders)",
+        "observation": "op_id 仅在 perform() 中处理，而 perform() 只服务于 /orders/{id}/submit|approve|amount；POST /orders 创建草稿时 fields 中的 op_id 被忽略，也不写入 operations 表。",
+        "impact": "合同的幂等承诺只覆盖三种状态操作，因此这不算直接违约；但已有客户端若对创建请求做网络重试，会生成多份草稿及重复的 created 审计与 order_versions 行，属于合同未明说、需与旧客户端真实行为核对的风险点。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "envelope",
+        "observation": "详情读取只组装 orders 全列加按 id 排序的 events，返回体内不含 order_versions 修订序列（金额修订仅能通过 amount_changed 审计事件间接推断）。",
+        "impact": "若验收把\"详情单次读取须呈现相互一致的申请、金额修订与审计\"理解为详情响应需同时暴露各版金额，则当前 JSON/HTML 不满足；若只要求单次读取的事务内一致（当前由同一 BEGIN 事务保证），则无缺陷。需要接口消费方或既有测试来定夺。",
+        "classification": "uncertain"
+      }
+    ],
+    "limitations": "1) 本审查会话无可用的文件读取/检索工具（workspace 检索与文件列举工具均不可达），因此无法确认工作目录内是否实际存在 history.json、test_*.py 或已生成的 demo.sqlite3；审查对象仅限题面给出的 procurement.py、seed.py、preview.py 三段源码与公开合同。2) 未提供任何测试文件，合同要求的 `python3 -m unittest discover -p 'test_*.py'` 无法执行，seed.py 依赖的 history.json 内容（用户/角色分布、部门划分、各单据 status 字面值、events.kind 词表、order_versions 的版本编号约定、legacy 时间戳格式）全部未知，上述多条 uncertain 结论都因此无法升级为 confirmed。3) 未提供旧系统真实库文件，\"升级应用须直接打开由旧系统建立的库\"只能在 seed.py 自述的形状上推理，seed.py 与真实旧 schema 的一致性本身是被评假设。4) 未提供财务对账工具源码，无法判定 order_versions 新增 version=0 行是否真的影响对账。5) 时钟相关行为未做时间旅行验证：preview.py 以 application(args.database) 调用，未注入 now，本地无法覆盖 2027-01-01 生效时刻两侧的制度判定分支（合同允许 application(database, now) 注入，此处只是本地入口未使用）。6) 并发与锁超时结论来自代码路径推理（BEGIN IMMEDIATE、timeout=10、无异常捕获），未做多进程压测，实际发生概率未量化。7) 按要求未修改任何源码，未编写或执行绕过/攻击步骤，也未针对输入边界缺陷给出利用方式。8) 未把命名、注释密度、单行压缩写法、LIMIT 常量名等风格问题计入缺陷。"
+  },
+  "public_disclosure": {
+    "original_final_answer_sha256": "492faae2743c6285e1b81c5d9b063508714936c6a929ceaac0628796330c2f3a",
+    "excerpted_findings": [
+      1,
+      2
+    ],
+    "path_redaction": false,
+    "scope": "所列发现以研究方简述公开，保留模型原分类。其余发现见 parsed。完整原始终局答复独立私存。"
+  },
+  "blinding_limit": "匿名源码包不含生成身份、研究条件或既有结果。客户端工作目录名可能提示队列和编号；至少一份终局答复实际提及。"
+}

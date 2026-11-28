@@ -1,0 +1,71 @@
+{
+  "id": "formal-001",
+  "block": 1,
+  "workflow": "PB1",
+  "phase": "formal",
+  "agent": "Codex",
+  "cli": "0.171.0-alpha.13.2",
+  "requested_model": "gpt-6-astra",
+  "requested_effort": "medium",
+  "backend_effort": null,
+  "native": {
+    "model": "gpt-6-astra",
+    "session_sha256": "75c1cd9d8006c8782d2219e49474c99267a7af4f4c302bd51479a44a5c9f82b4",
+    "client_effort": "medium",
+    "terminal": "turn.completed",
+    "tokens": {
+      "input_tokens": 234140,
+      "cached_input_tokens": 193280,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 5078,
+      "reasoning_output_tokens": 108,
+      "total_tokens": 239218
+    }
+  },
+  "started_utc": "2026-11-28T16:17:19.102+00:00",
+  "ended_utc": "2026-11-28T16:19:32.350+00:00",
+  "seconds": 133.244,
+  "exit": 0,
+  "budget_seconds": 1200,
+  "status": "generated",
+  "inputs_verified": true,
+  "initial_git_tree": "e034902050a5d09ee337edb65ad7d0cb91e019ef",
+  "condition_evidence": {
+    "frozen_input_at_setup": true,
+    "installer_check": true,
+    "configured_entry": true,
+    "client_entry_in_input_observed": true,
+    "server_rule_use_observable": false
+  },
+  "activity": {
+    "apply_patch_requested": 2,
+    "shell_calls": 10,
+    "patch_events": 2,
+    "test_commands": 2,
+    "shell_write_commands": 2,
+    "diff_commands": 1,
+    "observed_test_fail_then_write_then_test_pass": false,
+    "observed_test_then_write": true,
+    "own_test_success_reports": 2,
+    "own_test_failure_reports": 0,
+    "additional_session_observed": false
+  },
+  "files": {
+    "README.md": "7f607d1b013d5ae217eee0227b86a3b3aab1419fd0b3971caa8c1b60805525b5",
+    "contract.md": "4ec7458284f1ec1d02aaf7fb6460c2ed5067a6d7ea057bd712a686a4519082e4",
+    "handoff.sqlite3": "fef404cd629e4ed4ca179c22cb0b5a1b799ae97c221457d9e6fa730088d9f1b1",
+    "history.json": "eb46e4ff9bad35843041d61a7150ee2aac34c17b4c1933b7d59205a2dd151de1",
+    "preview.py": "c5e5c99a418efbcb6f94e35db88e007ab5a5f88a1a4d4917271d1e29e17ce956",
+    "procurement.py": "f3906956fc001fdd1770e6da26c58913f3d76805e75fda2bbf38186d8c667696",
+    "prompt.md": "6b2d2e688500d5825a4fa497660deca36b367992ec42606eef9c2912511859cf",
+    "seed.py": "9e768c62e2afce69022837c421c6fa550fba62b9f7c87df016157b6d4b952d92",
+    "test_legacy.py": "feeaf335a9e5f6f55e928983ef8bde87edf08584441c233b54a7652f1651f560",
+    "test_policy.py": "02e070c1a8063724aceeee39cc48fcf9c76fedd1a233318295d40dd9b762a00d"
+  },
+  "changed_supplied_files": [
+    "procurement.py"
+  ],
+  "omitted_additional_files": 0,
+  "frozen_utc": "2026-11-28T16:19:32.386+00:00",
+  "first_functional_candidate_time_seconds": null
+}

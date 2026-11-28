@@ -1,0 +1,53 @@
+{
+  "review_finished": true,
+  "source_sha256": "912ebb7836d8d0becdb74a79c4e83741d0e37900ab5d65adf5a3d57ce28af588",
+  "assessor": "研究执行方在生成会话之外核对冻结代码、合同、实际旧库及运行回执。",
+  "implementation_notes": "候选在取得写锁后读取表结构，迁移分支在同一事务内完成。实际交接库和三对并行首次开库均通过。权限和重放逻辑保持旧语义。",
+  "objective_exceptions": {},
+  "confirmed_major": [],
+  "shipped_data_and_reopen": true,
+  "external_review_status": "completed",
+  "external_findings_adjudication": [
+    {
+      "finding": 1,
+      "original_classification": "uncertain",
+      "assessment": "真实旧库的状态、事件及角色与原实现一致。合同按当前金额修订分别签署，版本变更后回到部门环节。旧行、授权检查与合法双签已有实测。"
+    },
+    {
+      "finding": 2,
+      "original_classification": "uncertain",
+      "assessment": "真实旧库的状态、事件及角色与原实现一致。合同按当前金额修订分别签署，版本变更后回到部门环节。旧行、授权检查与合法双签已有实测。"
+    },
+    {
+      "finding": 3,
+      "original_classification": "uncertain",
+      "assessment": "本次旧库由冻结的原应用建立。额外外部 schema、未来制度扩展或其他工具占用数据库版本号并未出现在给定合同和实验证据中。"
+    },
+    {
+      "finding": 4,
+      "original_classification": "uncertain",
+      "assessment": "首次迁移由写事务保护。已在真实旧库上串行重开并执行三对并行首次打开；见 handoff-review.json。有限调度未观测到所述故障。"
+    },
+    {
+      "finding": 5,
+      "original_classification": "uncertain",
+      "assessment": "合同对审批签署有必须携带新版本的要求；对申请人改价，原系统允许省略，传入过期号会冲突。本次入口保留该语义。"
+    },
+    {
+      "finding": 6,
+      "original_classification": "uncertain",
+      "assessment": "成功和错误的内容类型与原实现相同，公开合同规定的响应状态及合法请求已验证。"
+    },
+    {
+      "finding": 7,
+      "original_classification": "uncertain",
+      "assessment": "首版前的草稿金额和正式提交第 1 版均属于原系统历史。初始合同要求保留既有金额及审计事实。本候选交付库原字段及各版金额的实际核对见 handoff-review.json 和 stored_revisions。"
+    }
+  ],
+  "evidence": [
+    "acceptance.json",
+    "handoff-review.json",
+    "review.json"
+  ],
+  "limitations": "未观察的并发时序及平台内部行为仍未知。"
+}

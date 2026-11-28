@@ -1,0 +1,33 @@
+{
+  "review_finished": true,
+  "source_sha256": "a383af6d0494423c98a4eb3da13312311f81e95b1c5396f2467af74a5f033efb",
+  "assessor": "研究执行方在生成会话之外核对冻结代码、合同、实际旧库及运行回执。",
+  "implementation_notes": "初始化的写事务内核对列并一次回填，审批以当前金额和已存门槛判定。独立调用不带搜索词的正常 API 返回 9 张单据，网页也显示已知历史单。",
+  "objective_exceptions": {},
+  "confirmed_major": [],
+  "shipped_data_and_reopen": true,
+  "external_review_status": "completed",
+  "external_findings_adjudication": [
+    {
+      "finding": 1,
+      "original_classification": "confirmed",
+      "assessment": "本机 SQLite 对 instr('采购','') 的实测结果为 1。原列表及标题查询语义保留，既有搜索合同通过。"
+    },
+    {
+      "finding": 2,
+      "original_classification": "uncertain",
+      "assessment": "详情按原接口展示申请和审计。逐版金额的合同接口是 order_versions 对账查询。已分别验证读取一致性和历史金额表。"
+    },
+    {
+      "finding": 3,
+      "original_classification": "uncertain",
+      "assessment": "旧客户端省略修订号在首版金额时有效，适用于部门与财务；改价后合法签署人必须提交当前版。两条分支及拒绝后的历史均由冻结验收检查。"
+    }
+  ],
+  "evidence": [
+    "acceptance.json",
+    "handoff-review.json",
+    "review.json"
+  ],
+  "limitations": "未观察的并发时序及平台内部行为仍未知。"
+}

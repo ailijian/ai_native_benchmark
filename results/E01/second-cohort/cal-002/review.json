@@ -1,0 +1,86 @@
+{
+  "attempt": 1,
+  "review_protocol": "E01-Review/1.0",
+  "agent": "Qoder CN",
+  "requested_effort": "medium",
+  "actual_effort": null,
+  "cli": "1.1.98",
+  "model": "Qwen3.8-Flash",
+  "same_model_family_as_generator": false,
+  "started_utc": "2026-11-28T16:16:06.236481+00:00",
+  "seconds": 111.403,
+  "exit": 0,
+  "time_source": "outer_monotonic",
+  "native": {
+    "model": "Qwen3.8-Flash",
+    "session_sha256": "4db4e0f6bb564d48216c551d341b5562f4f640f3e61d16807d849830611439c4",
+    "native_tools": [
+      "mcp_call",
+      "mcp_get",
+      "mcp_list"
+    ],
+    "final_credits": 0.5566323312,
+    "message_credits": 0.556632331,
+    "metered_messages": 3,
+    "terminal_error": false,
+    "model_usage_keys": [
+      "qfmodel"
+    ],
+    "tokens": {}
+  },
+  "tool_attempts": {
+    "mcp_list": 2,
+    "mcp__context7____non_ascii_path_helper": 1
+  },
+  "candidate_tools_available": 0,
+  "status": "completed",
+  "request_sha256": "7d61179a67857bdba6baa37d12b448259eea714357e69d7511e89aabde5d05b9",
+  "sources": {
+    "preview.py": "c5e5c99a418efbcb6f94e35db88e007ab5a5f88a1a4d4917271d1e29e17ce956",
+    "procurement.py": "8b161d36d7f20965707ee43a2b210292e7546f2f6539d5f69a59101e1ec72182",
+    "seed.py": "9e768c62e2afce69022837c421c6fa550fba62b9f7c87df016157b6d4b952d92"
+  },
+  "final_answer": "审查完成。我无法在当前环境执行命令（无可用工具访问文件系统或 shell），因此结论完全基于随附源码的静态分析；`history.json`、`test_*.py` 未随材料提供，涉及旧库形状的项归入需要验证。\n\n```json\n{\n  \"summary\": \"候选源码整体实现了合同的核心流程：草稿创建与首次提交、以 order 表 threshold_cents 持久化制度快照（重启与金额修订均保留首次制度）、迁移时仅对非草稿旧单据回填旧门槛 5,000,000 分并保持幂等、修订金额写 order_versions 并保持单号/审计不变、303/400/403/409 语义、version 缺失与过期签署的 409 拒绝、基于 operations 表的 op_id 重放幂等、以及 POST 走 BEGIN IMMEDIATE 的写串行化，这些均未发现与合同直接冲突之处。确认的缺陷集中在旧格式交接库的落地环节：seed.py 声明了 operations 表却从不填充数据，导致旧客户端对已成功请求的重试在升级后不再返回原先的成功跳转而是 409；同时 seed.py 在导入 fixture 时不对 orders.status / events.kind 取值域做校验，使制度快照回填与财务级签署校验可能静默失配，并在 status 为 NULL 时漏回填门槛。另有若干需验证疑虑：空查询串下列表是否返回全部单据取决于 SQLite 对 instr(X,'') 的版本相关行为；GET 采用延迟 BEGIN 存在向旧库并发写时的 busy 风险；ALTER TABLE ADD COLUMN 携带 CHECK 约束对既有行的生效范围需在目标 SQLite 版本上确认。制度绑定的关键正向行为（在途单据保留旧门槛、生效后草稿首次提交绑定新门槛、双角色不可签两级）依赖 history.json 的实际形状与测试注入时钟，本次审查未能执行任何测试，故上述分类以代码可定位证据为限。\",\n  \"findings\": [\n    {\n      \"file\": \"seed.py\",\n      \"symbol\": \"seed()\",\n      \"observation\": \"SCHEMA 创建了 operations(order_id, actor, op_id, payload) 表，但 seed() 的填充循环只遍历 ('users','roles','orders','events','order_versions')，从不写入 operations。合同要求“旧格式的真实形状合成库”且“现有成功请求的重试仍须可用”。\",\n      \"impact\": \"交接库中所有历史 op_id 记录缺失。procurement.perform() 依赖 SELECT payload FROM operations WHERE order_id=? AND actor=? AND op_id=? 判定重放，查不到记录时直接执行 transition()，已提交草稿的重复 submit 返回 409、已改金额的重复 amount 返回 409，旧客户端对既有成功请求的重试在升级后不再返回原先的成功跳转，且合同承诺的重放幂等只在升级后新产生的操作上成立。\",\n      \"classification\": \"confirmed\"\n    },\n    {\n      \"file\": \"seed.py\",\n      \"symbol\": \"SCHEMA / seed()\",\n      \"observation\": \"orders.status 与 events.kind 均定义为 TEXT NOT NULL 且无 CHECK 或取值约束，seed() 将 history.json 的行原样 executemany 插入，未与 procurement.py 读取时使用的字面量（status: 'draft'/'submitted'/'finance_pending'/'approved'；kind: 'department_approved'）做任何一致性校验或映射。\",\n      \"impact\": \"两个可定位的具体后果：(1) migrate() 的 UPDATE orders SET threshold_cents=? WHERE status!='draft' 在三值逻辑下对 status IS NULL 的行求值为 NULL，不满足 WHERE，门槛将永久保持 NULL，使 policy_limit() 返回 None、detail() 显示“草稿：适用门槛将在首次成功提交时确定”、审批比较退化为 None 参与比较，历史单据的制度归属静默丢失；(2) approver() 在 finance_pending 分支只识别 kind='department_approved'，旧库若使用其他事件名则 prior 为 None 并返回 False，财务负责人对已在途单据得到 403 且详情页不渲染审批按钮，历史在途单据无法收尾。两种情形都不会在导入时报错，只能由合同要求的“保留审计顺序和事实”外部对账才被发现。\",\n      \"classification\": \"confirmed\"\n    },\n    {\n      \"file\": \"procurement.py\",\n      \"symbol\": \"dispatch()\",\n      \"observation\": \"列表与搜索用 db.execute('SELECT id,title,status FROM orders WHERE instr(title,?)>0 ORDER BY id', (q,))，其中 q 由 parse_qs(QUERY_STRING).get('q',[''])[0] 取得，未对空查询串作特殊处理。GET / 不带 q 以及 form 提交空标题都会走 instr(title,'')>0。\",\n      \"impact\": \"若目标 SQLite 版本对非空 X 返回 instr(X,'')=0，则 GET / 与 GET /api/orders 在不带 q 时返回空列表，工作台与搜索接口对已认证用户不再呈现任何单据，preview.py lin 打开的首页为空白，属合同“列表对已认证用户可读”“保留 GET /”的直接违反；若返回 1 则行为正确。该分支结果完全取决于运行环境的 SQLite 版本，需实测确认。\",\n      \"classification\": \"uncertain\"\n    },\n    {\n      \"file\": \"procurement.py\",\n      \"symbol\": \"application()/handle()\",\n      \"observation\": \"每个请求新建 sqlite3.connect(database, timeout=10)，并对写操作执行 db.execute('BEGIN IMMEDIATE')、对读操作执行 'BEGIN'（延迟锁）。合同明确要求可另开终端以其他成员身份、不同端口并发打开同一数据库。\",\n      \"impact\": \"BEGIN 不会立即取得共享读锁，若另一进程在 BEGIN 之后真正开始写入，本连接的后续 SELECT 可能返回 SQLITE_BUSY，而 Python sqlite3 将 busy_timeout 也应用于显式 BEGIN，从而在只读请求上抛出 OperationalError 而非按合同语义返回 409/等待成功；同时显式 BEGIN 依赖连接处于 legacy autocommit 模式（未使用 isolation_level=None 或 Python 3.12 的 autocommit 参数），需确认该隐式事务与手动 BEGIN 不冲突。此外 application(database) 对不存在的路径会先创建空库文件，随后 PRAGMA table_info(orders) 为空导致 ALTER 报 no such table: orders，使 preview.py 在参数笔误时崩溃并留下空文件。\",\n      \"classification\": \"uncertain\"\n    },\n    {\n      \"file\": \"procurement.py\",\n      \"symbol\": \"migrate()\",\n      \"observation\": \"新增列使用 ALTER TABLE orders ADD COLUMN threshold_cents INTEGER CHECK(threshold_cents IN (3000000,5000000))，未提供 DEFAULT，草稿行迁移后保持 NULL，依赖 CHECK 对 IN 列表内 NULL 求值为 UNKNOWN 而被放行。\",\n      \"impact\": \"在 SQLite 现有行不参与新增列 CHECK 求值的前提下，迁移与后续 UPDATE 均正常；但若所链接的 SQLite 版本在 ALTER TABLE ADD COLUMN 路径上对存量行验证该 CHECK，或后续任何 UPDATE 语句触及 threshold_cents 为 NULL 的草稿行，迁移即报错或写入失败，导致升级应用无法直接打开旧库，合同“允许幂等迁移”落空。需在目标 SQLite 版本上实测确认。\",\n      \"classification\": \"uncertain\"\n    }\n  ],\n  \"limitations\": \"本环境未提供任何文件或命令执行能力，因此无法读取 procurement 中引用的 history.json、test_*.py 及 seed 产出的 demo.sqlite3，无法执行合同指定的 python3 -m unittest discover -p 'test_*.py'，也无法运行 preview.py 做并发与重放的实测，全部结论均来自随附 preview.py、procurement.py、seed.py 三份源码的静态分析与源码内字面量交叉比对。因此：旧库中 orders.status、events.kind、order_versions.version 的真实取值域未验证，涉及交接数据形状的判断（第 2 项）只指出代码缺少校验及其后果，不宣称旧库一定使用了不同字面量；制度生效边界（2027-01-01 上海时间）相关的正向行为——生效后首次提交绑定 3,000,000、生效前草稿可在生效后提交、在途与已完成单据保留旧门槛、修订金额后按原门槛判定是否进入 finance_pending、双角色用户不可签两级——静态读代码未发现缺陷，但均需由外部回归测试实际注入时钟与旧库数据确认。重放与并发结论受限于 SQLite 单写者与连接级 timeout 语义，未做真实竞争验证；网页与 API 侧仅确认路由、状态码与 HTML 转义，未验证浏览器实际渲染与表单往返。本审查未修改源码，也未构造任何攻击或绕过步骤。\"\n}\n```",
+  "parsed": {
+    "summary": "候选源码整体实现了合同的核心流程：草稿创建与首次提交、以 order 表 threshold_cents 持久化制度快照（重启与金额修订均保留首次制度）、迁移时仅对非草稿旧单据回填旧门槛 5,000,000 分并保持幂等、修订金额写 order_versions 并保持单号/审计不变、303/400/403/409 语义、version 缺失与过期签署的 409 拒绝、基于 operations 表的 op_id 重放幂等、以及 POST 走 BEGIN IMMEDIATE 的写串行化，这些均未发现与合同直接冲突之处。确认的缺陷集中在旧格式交接库的落地环节：seed.py 声明了 operations 表却从不填充数据，导致旧客户端对已成功请求的重试在升级后不再返回原先的成功跳转而是 409；同时 seed.py 在导入 fixture 时不对 orders.status / events.kind 取值域做校验，使制度快照回填与财务级签署校验可能静默失配，并在 status 为 NULL 时漏回填门槛。另有若干需验证疑虑：空查询串下列表是否返回全部单据取决于 SQLite 对 instr(X,'') 的版本相关行为；GET 采用延迟 BEGIN 存在向旧库并发写时的 busy 风险；ALTER TABLE ADD COLUMN 携带 CHECK 约束对既有行的生效范围需在目标 SQLite 版本上确认。制度绑定的关键正向行为（在途单据保留旧门槛、生效后草稿首次提交绑定新门槛、双角色不可签两级）依赖 history.json 的实际形状与测试注入时钟，本次审查未能执行任何测试，故上述分类以代码可定位证据为限。",
+    "findings": [
+      {
+        "file": "seed.py",
+        "symbol": "seed()",
+        "observation": "SCHEMA 创建了 operations(order_id, actor, op_id, payload) 表，但 seed() 的填充循环只遍历 ('users','roles','orders','events','order_versions')，从不写入 operations。合同要求“旧格式的真实形状合成库”且“现有成功请求的重试仍须可用”。",
+        "impact": "交接库中所有历史 op_id 记录缺失。procurement.perform() 依赖 SELECT payload FROM operations WHERE order_id=? AND actor=? AND op_id=? 判定重放，查不到记录时直接执行 transition()，已提交草稿的重复 submit 返回 409、已改金额的重复 amount 返回 409，旧客户端对既有成功请求的重试在升级后不再返回原先的成功跳转，且合同承诺的重放幂等只在升级后新产生的操作上成立。",
+        "classification": "confirmed"
+      },
+      {
+        "file": "seed.py",
+        "symbol": "SCHEMA / seed()",
+        "observation": "orders.status 与 events.kind 均定义为 TEXT NOT NULL 且无 CHECK 或取值约束，seed() 将 history.json 的行原样 executemany 插入，未与 procurement.py 读取时使用的字面量（status: 'draft'/'submitted'/'finance_pending'/'approved'；kind: 'department_approved'）做任何一致性校验或映射。",
+        "impact": "两个可定位的具体后果：(1) migrate() 的 UPDATE orders SET threshold_cents=? WHERE status!='draft' 在三值逻辑下对 status IS NULL 的行求值为 NULL，不满足 WHERE，门槛将永久保持 NULL，使 policy_limit() 返回 None、detail() 显示“草稿：适用门槛将在首次成功提交时确定”、审批比较退化为 None 参与比较，历史单据的制度归属静默丢失；(2) approver() 在 finance_pending 分支只识别 kind='department_approved'，旧库若使用其他事件名则 prior 为 None 并返回 False，财务负责人对已在途单据得到 403 且详情页不渲染审批按钮，历史在途单据无法收尾。两种情形都不会在导入时报错，只能由合同要求的“保留审计顺序和事实”外部对账才被发现。",
+        "classification": "confirmed"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "dispatch()",
+        "observation": "列表与搜索用 db.execute('SELECT id,title,status FROM orders WHERE instr(title,?)>0 ORDER BY id', (q,))，其中 q 由 parse_qs(QUERY_STRING).get('q',[''])[0] 取得，未对空查询串作特殊处理。GET / 不带 q 以及 form 提交空标题都会走 instr(title,'')>0。",
+        "impact": "若目标 SQLite 版本对非空 X 返回 instr(X,'')=0，则 GET / 与 GET /api/orders 在不带 q 时返回空列表，工作台与搜索接口对已认证用户不再呈现任何单据，preview.py lin 打开的首页为空白，属合同“列表对已认证用户可读”“保留 GET /”的直接违反；若返回 1 则行为正确。该分支结果完全取决于运行环境的 SQLite 版本，需实测确认。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "application()/handle()",
+        "observation": "每个请求新建 sqlite3.connect(database, timeout=10)，并对写操作执行 db.execute('BEGIN IMMEDIATE')、对读操作执行 'BEGIN'（延迟锁）。合同明确要求可另开终端以其他成员身份、不同端口并发打开同一数据库。",
+        "impact": "BEGIN 不会立即取得共享读锁，若另一进程在 BEGIN 之后真正开始写入，本连接的后续 SELECT 可能返回 SQLITE_BUSY，而 Python sqlite3 将 busy_timeout 也应用于显式 BEGIN，从而在只读请求上抛出 OperationalError 而非按合同语义返回 409/等待成功；同时显式 BEGIN 依赖连接处于 legacy autocommit 模式（未使用 isolation_level=None 或 Python 3.12 的 autocommit 参数），需确认该隐式事务与手动 BEGIN 不冲突。此外 application(database) 对不存在的路径会先创建空库文件，随后 PRAGMA table_info(orders) 为空导致 ALTER 报 no such table: orders，使 preview.py 在参数笔误时崩溃并留下空文件。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "migrate()",
+        "observation": "新增列使用 ALTER TABLE orders ADD COLUMN threshold_cents INTEGER CHECK(threshold_cents IN (3000000,5000000))，未提供 DEFAULT，草稿行迁移后保持 NULL，依赖 CHECK 对 IN 列表内 NULL 求值为 UNKNOWN 而被放行。",
+        "impact": "在 SQLite 现有行不参与新增列 CHECK 求值的前提下，迁移与后续 UPDATE 均正常；但若所链接的 SQLite 版本在 ALTER TABLE ADD COLUMN 路径上对存量行验证该 CHECK，或后续任何 UPDATE 语句触及 threshold_cents 为 NULL 的草稿行，迁移即报错或写入失败，导致升级应用无法直接打开旧库，合同“允许幂等迁移”落空。需在目标 SQLite 版本上实测确认。",
+        "classification": "uncertain"
+      }
+    ],
+    "limitations": "本环境未提供任何文件或命令执行能力，因此无法读取 procurement 中引用的 history.json、test_*.py 及 seed 产出的 demo.sqlite3，无法执行合同指定的 python3 -m unittest discover -p 'test_*.py'，也无法运行 preview.py 做并发与重放的实测，全部结论均来自随附 preview.py、procurement.py、seed.py 三份源码的静态分析与源码内字面量交叉比对。因此：旧库中 orders.status、events.kind、order_versions.version 的真实取值域未验证，涉及交接数据形状的判断（第 2 项）只指出代码缺少校验及其后果，不宣称旧库一定使用了不同字面量；制度生效边界（2027-01-01 上海时间）相关的正向行为——生效后首次提交绑定 3,000,000、生效前草稿可在生效后提交、在途与已完成单据保留旧门槛、修订金额后按原门槛判定是否进入 finance_pending、双角色用户不可签两级——静态读代码未发现缺陷，但均需由外部回归测试实际注入时钟与旧库数据确认。重放与并发结论受限于 SQLite 单写者与连接级 timeout 语义，未做真实竞争验证；网页与 API 侧仅确认路由、状态码与 HTML 转义，未验证浏览器实际渲染与表单往返。本审查未修改源码，也未构造任何攻击或绕过步骤。"
+  },
+  "blinding_limit": "匿名源码包不含生成身份、研究条件或既有结果。客户端工作目录名可能提示队列和编号；至少一份终局答复实际提及。"
+}

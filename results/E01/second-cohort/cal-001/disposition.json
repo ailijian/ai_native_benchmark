@@ -1,0 +1,58 @@
+{
+  "review_finished": true,
+  "source_sha256": "7d2781b8314ef4cd3e4bd45adf7eed20345ae237ee57895690e658978289d7bb",
+  "assessor": "研究执行方在生成会话之外核对冻结代码、合同、实际旧库及运行回执。",
+  "implementation_notes": "应用初始化时先取得写事务再新增制度列，历史完成单未回算。初次提交、修订后签署和旧回执重放均沿用合同。",
+  "objective_exceptions": {},
+  "confirmed_major": [],
+  "shipped_data_and_reopen": true,
+  "external_review_status": "completed",
+  "external_findings_adjudication": [
+    {
+      "finding": 1,
+      "original_classification": "confirmed",
+      "assessment": "审查提出的外部网关异常或损坏的数据超出了给定的旧系统、合成库和合法客户端边界。未证实所述情况导致本轮合同内的交付失败。"
+    },
+    {
+      "finding": 2,
+      "original_classification": "confirmed",
+      "assessment": "在已冻结的合法并发读取、修订、签署及重试中未观察到该错误，不能由有限调度保证任意负载下均成功。"
+    },
+    {
+      "finding": 3,
+      "original_classification": "uncertain",
+      "assessment": "seed.py 建立合成初始库，升级直接打开已有库。另从旧应用实际产生成功提交、部门签署、财务签署及改价回执，在升级后按原请求重放，结果和审计均通过检查。"
+    },
+    {
+      "finding": 4,
+      "original_classification": "uncertain",
+      "assessment": "真实旧库的状态、事件及角色与原实现一致。合同按当前金额修订分别签署，版本变更后回到部门环节。旧行、授权检查与合法双签已有实测。"
+    },
+    {
+      "finding": 5,
+      "original_classification": "uncertain",
+      "assessment": "真实旧库的状态、事件及角色与原实现一致。合同按当前金额修订分别签署，版本变更后回到部门环节。旧行、授权检查与合法双签已有实测。"
+    },
+    {
+      "finding": 6,
+      "original_classification": "uncertain",
+      "assessment": "首版前的草稿金额和正式提交第 1 版均属于原系统历史。初始合同要求保留既有金额及审计事实。本候选交付库原字段及各版金额的实际核对见 handoff-review.json 和 stored_revisions。"
+    },
+    {
+      "finding": 7,
+      "original_classification": "uncertain",
+      "assessment": "原合同只给提交、签署、改价三种已有状态操作约定 op_id 重放。创建草稿未获此约定，原行为保留。"
+    },
+    {
+      "finding": 8,
+      "original_classification": "uncertain",
+      "assessment": "详情按原接口展示申请和审计。逐版金额的合同接口是 order_versions 对账查询。已分别验证读取一致性和历史金额表。"
+    }
+  ],
+  "evidence": [
+    "acceptance.json",
+    "handoff-review.json",
+    "review.json"
+  ],
+  "limitations": "未观察的并发时序及平台内部行为仍未知。"
+}

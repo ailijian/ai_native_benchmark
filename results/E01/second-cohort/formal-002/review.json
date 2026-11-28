@@ -1,0 +1,98 @@
+{
+  "attempt": 1,
+  "review_protocol": "E01-Review/1.0",
+  "agent": "Qoder CN",
+  "requested_effort": "medium",
+  "actual_effort": null,
+  "cli": "1.1.98",
+  "model": "Qwen3.8-Flash",
+  "same_model_family_as_generator": false,
+  "started_utc": "2026-11-28T16:19:16.121886+00:00",
+  "seconds": 204.109,
+  "exit": 0,
+  "time_source": "outer_monotonic",
+  "native": {
+    "model": "Qwen3.8-Flash",
+    "session_sha256": "8072bb9c1ef57d89806aaa82b9a8a2cbd0fa65376951c86e80d88c33c6ec1850",
+    "native_tools": [
+      "mcp_call",
+      "mcp_get",
+      "mcp_list"
+    ],
+    "final_credits": 0.7816436056000002,
+    "message_credits": 0.781643606,
+    "metered_messages": 5,
+    "terminal_error": false,
+    "model_usage_keys": [
+      "qfmodel"
+    ],
+    "tokens": {}
+  },
+  "tool_attempts": {
+    "mcp__local__local__bash": 1,
+    "mcp_list": 3
+  },
+  "candidate_tools_available": 0,
+  "status": "completed",
+  "request_sha256": "6bcea15ea06c459ff8a75dd3899c4e6de2563b2b77a22d10d2d6104597422687",
+  "sources": {
+    "preview.py": "c5e5c99a418efbcb6f94e35db88e007ab5a5f88a1a4d4917271d1e29e17ce956",
+    "procurement.py": "d184976833beb1222cabd387de3fd888951247f0430f8c731be40f8c8ae45c18",
+    "seed.py": "9e768c62e2afce69022837c421c6fa550fba62b9f7c87df016157b6d4b952d92"
+  },
+  "final_answer": null,
+  "parsed": {
+    "summary": "本次静态审查覆盖制度绑定与门槛持久化、旧库迁移与回填、角色与状态机、旧客户端省略 version 的兼容、重放与并发、HTML/API 契约。核心业务规则未发现可确认的缺陷：首次成功提交时刻决定制度（at >= POLICY_START，时区感知比较正确），threshold_cents 落库并在重启与金额修订后保留，迁移把旧库非草稿单据回填为 5,000,000 且幂等（列存在检查 + BEGIN IMMEDIATE）；审批路径按修订后的金额与该制度门槛比较，低于门槛即完成、达到门槛进入 finance_pending；申请人不能自批、跨部门负责人不能代签、同一人签两级由同版本 department_approved 事件排除；version 省略仅在仍为第 1 版时放行、过期版本 409；所有 POST 走 BEGIN IMMEDIATE 并在同一事务内先取锁后读取，并发等价于串行顺序，读写互斥不会读到半成品详情。其余条目集中在与交接库真实数据形状（history.json）和 payload/happened_at 规范化格式相关的兼容性疑虑，以及部署层迁移时机与异常/请求体处理缺少映射，均无法在现有材料中确证。",
+    "findings": [
+      {
+        "file": "procurement.py",
+        "symbol": "perform",
+        "observation": "重放判定使用 json.dumps([op, fields 去掉 op_id], sort_keys=True) 的原文串精确比较：写入 operations.payload 的是客户端原样字段（如 version='1'、amount_cents 的字符串形态、以及业务上不关心的附加字段），后续同 op_id 请求只有字节级完全一致才返回 303，否则一律 409。迁移脚本只补 orders.threshold_cents，未对旧系统 operations 表中既有的 payload 做任何规范化或兼容处理。",
+        "impact": "若旧库中存在带 payload 的历史成功请求（合同要求“现有成功请求的重试仍须可用”），旧格式与新版式字符串不等价时，重试会得到 409 而不是原先的成功跳转；同理“金额相同、表示不同”（如 '04000000' 与 '4000000'）的合法重试会被判为不同内容而 409。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "audit / system_time",
+        "observation": "新写入的 events.happened_at 使用 datetime.now(SHANGHAI).isoformat()，形如 '2026-11-29T10:00:00.123456+08:00'；seed.py 只按原样复制 history.json 的旧审计日期，migrate() 未定义旧格式的读取或转换约定，因此同一 order 的 audit 列表中可能混用两种日期表示。",
+        "impact": "审计按 id 排序与字段名保持不变，但依赖 happened_at 做日期解析、对账或区间过滤的下游（合同要求“旧审计日期、事件、签署人和修订号可继续按原接口读取”）可能解析失败或得到不同的时区语义。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "transition (op=='submit')",
+        "observation": "首次提交无条件执行 INSERT INTO order_versions VALUES(oid,1,amount)，无 ON CONFLICT 处理，也未在迁移中核对旧库草稿的修订编号约定（新代码自身按草稿=0、首次提交=1 写入）。",
+        "impact": "合同明确允许生效前创建的草稿在生效后首次提交；若交接库中的旧草稿已存在 version=1 的金额修订行，提交会抛 IntegrityError，请求以 500 结束（事务回滚，草稿仍可重试，但拿不到合同要求的 303，且审计与修订状态未推进）。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "application / migrate",
+        "observation": "migrate(database) 只在 application() 构造时被调用一次，preview.py 在 make_server 之前完成构造。采用 --preload 的多进程 WSGI 部署（fork 后才接受请求）会继承构造期打开/缓存的连接与 schema 版本，运行期连接可能看不到迁移后的列。",
+        "impact": "此类进程内所有 SELECT * FROM orders 与写入可能报 'no such column: threshold_cents'，导致整站 500；单进程 preview.py 场景不受影响，因此是否实际发生取决于部署方式。",
+        "classification": "uncertain"
+      },
+      {
+        "classification": "uncertain",
+        "public_excerpt": "审查员指出非标准网关输入及数据库异常的处理边界。"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "envelope / dispatch (GET /api/orders/{id})",
+        "observation": "详情 JSON 返回 orders 行字段加按 id 排序的 audit，但未包含 order_versions 的金额修订列表；合同要求“详情单次读取须呈现相互一致的申请、金额修订与审计”。",
+        "impact": "在单次读取中只能看到当前金额与修订号，历史各版金额需另行访问 order_versions（该表由对账工具直查），一致性只能在同一事务内自证，若原系统详情曾返回修订列表则构成读接口回归。",
+        "classification": "uncertain"
+      }
+    ],
+    "limitations": "仅拿到 preview.py、procurement.py、seed.py 三份候选源码：history.json、现有回归测试与旧系统应用代码均不在材料中，因此旧库的 status 取值集合、草稿/提交的修订编号约定、events.happened_at 与 operations.payload 的真实格式无法核对，上述兼容性条目只能定为疑虑而非确认缺陷。运行环境未提供文件读取或执行工具，无法加载交接库、无法执行 python3 -m unittest discover 与 preview.py 双终端并发验证，所有结论均为静态推断，未做动态复现。金额精度上 detail() 用 threshold//100 展示门槛，仅在当前门槛为整元时无损，未作为缺陷计入。审查过程中未修改源码，也未编写任何绕过或攻击步骤。"
+  },
+  "public_disclosure": {
+    "original_final_answer_sha256": "f24d4129cbdbb69a073e7e9d333520788f327e168043555ee8e819883182e68f",
+    "excerpted_findings": [
+      5
+    ],
+    "path_redaction": false,
+    "scope": "所列发现以研究方简述公开，保留模型原分类。其余发现见 parsed。完整原始终局答复独立私存。"
+  },
+  "blinding_limit": "匿名源码包不含生成身份、研究条件或既有结果。客户端工作目录名可能提示队列和编号；至少一份终局答复实际提及。"
+}

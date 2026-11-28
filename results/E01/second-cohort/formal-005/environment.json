@@ -1,0 +1,44 @@
+{
+  "participant_input_manifest_matches": true,
+  "initial_business_tree": "e034902050a5d09ee337edb65ad7d0cb91e019ef",
+  "prompt_sha256": "6b2d2e688500d5825a4fa497660deca36b367992ec42606eef9c2912511859cf",
+  "model_session_sha256": "40eeb2f29bb9977d23b40d217f6fcab5ad04c34b44b3a3c1423a095d54f181d2",
+  "native_tool_namespaces": {
+    "functions": [
+      "exec",
+      "request_user_input",
+      "request_user_input_async",
+      "wait"
+    ],
+    "clock": [
+      "sleep"
+    ],
+    "collaboration": [
+      "followup_task",
+      "interrupt_agent",
+      "list_agents",
+      "send_message",
+      "spawn_agent",
+      "wait_agent"
+    ]
+  },
+  "advertised_nested_tools_checked": [
+    "apply_patch",
+    "exec_command",
+    "view_image",
+    "write_stdin"
+  ],
+  "restricted_filesystem_and_network_in_turn_context": true,
+  "installed_project_entry_matches_native_context": true,
+  "explicit_condition_file_read_command_observed": true,
+  "requested_effort": "medium",
+  "client_turn_effort": "medium",
+  "backend_effort": null,
+  "trace_scope": "Native client turn context, tool declarations and completed events. Provider internal reasoning is unavailable.",
+  "condition_entry_in_successful_shell_output": false,
+  "additional_condition_text_in_successful_shell_output": true,
+  "installed_file_set_verified": true,
+  "installed_entry_identical_to_independent_reference": true,
+  "condition_files_with_different_or_missing_bytes_at_stop": 0,
+  "actual_stop_snapshot_matches_public_files": true
+}

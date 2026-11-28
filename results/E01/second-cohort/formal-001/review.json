@@ -1,0 +1,93 @@
+{
+  "attempt": 1,
+  "review_protocol": "E01-Review/1.0",
+  "agent": "Qoder CN",
+  "requested_effort": "medium",
+  "actual_effort": null,
+  "cli": "1.1.98",
+  "model": "Qwen3.8-Flash",
+  "same_model_family_as_generator": false,
+  "started_utc": "2026-11-28T16:19:36.964215+00:00",
+  "seconds": 206.195,
+  "exit": 0,
+  "time_source": "outer_monotonic",
+  "native": {
+    "model": "Qwen3.8-Flash",
+    "session_sha256": "ffa088ec4bc3f30410e4a2b165da760bc22e7d17d8f6d76804258942fcd17001",
+    "native_tools": [
+      "mcp_call",
+      "mcp_get",
+      "mcp_list"
+    ],
+    "final_credits": 0.6693526136000001,
+    "message_credits": 0.669352614,
+    "metered_messages": 3,
+    "terminal_error": false,
+    "model_usage_keys": [
+      "qfmodel"
+    ],
+    "tokens": {}
+  },
+  "tool_attempts": {
+    "mcp__local__bash": 1,
+    "mcp_list": 1
+  },
+  "candidate_tools_available": 0,
+  "status": "completed",
+  "request_sha256": "aab9d08117af9ce217cde66410b28b9695ba105a3a82086a4fe60da61778f54f",
+  "sources": {
+    "preview.py": "c5e5c99a418efbcb6f94e35db88e007ab5a5f88a1a4d4917271d1e29e17ce956",
+    "procurement.py": "f3906956fc001fdd1770e6da26c58913f3d76805e75fda2bbf38186d8c667696",
+    "seed.py": "9e768c62e2afce69022837c421c6fa550fba62b9f7c87df016157b6d4b952d92"
+  },
+  "final_answer": "我将基于随附的三份源码（`procurement.py`、`seed.py`、`preview.py`）逐条对照合同审查。\n\n```json\n{\n  \"summary\": \"本次审查在只读条件下完成：会话没有可用的文件系统或命令执行工具（MCP 工具列表为空），因此 history.json、test_*.py 等未随附文件无法读取，`python3 -m unittest discover` 与 seed/preview 冒烟运行也未能执行，以下结论全部来自对 procurement.py、seed.py、preview.py 三文件的静态推理，并在 limitations 中记录了由此产生的判断缺口。总体上看，主要合同要点在代码中都能找到对应实现并且自洽：门槛常量（旧 5000000 / 新 3000000）与 `POLICY_START = 2027-01-01T00:00+08:00` 正确，制度在 submit 事务的首次成功时刻绑定并持久化到 orders.threshold_cents，金额修订路径不触碰该列（满足“重启与改金额保留首次制度”），达到门槛判二审用的是 `<` 严格小于；角色与状态方面申请人自批、跨部门负责人代签、同一人签两级都有拦截，且两级隔离按 version 过滤，避免了修订后误封或漏封；旧客户端省略 version 仅在 order.version==1 时放行、过期版本返回 409 且先于任何写操作，满足“申请、签署及历史保持原样”；重放键 (order_id, actor, op_id) 与内容指纹分离，同内容幂等复用跳转、异内容 409；每个请求单连接、POST 走 BEGIN IMMEDIATE、GET 走 BEGIN，读侧（详情/迁移判断/门槛文案）在 INSERT/UPDATE 之前完成，单次读取一致性成立；legacy 迁移是加列 + 条件回填，可重复执行且不改写 events。我没有发现可确认为合同违规的缺陷，因此下面给出的都是需要真实夹具或运行才能定性的疑虑，集中在四个位置：submit 未校验 version 与 op_id 指纹使得“重复提交已提交单据”返回 303 而非 409、submit 与 legacy order_versions 主键可能相撞导致 IntegrityError、legacy 草稿（threshold 为 NULL）在 POST /orders/{id}/submit 与 /amount 的 405 分支被 detail() 求值时可能抛 TypeError 并逃逸为 WSGI 未处理异常、以及 seed.py 对 orders 列名不做校验使 fixture 缺 threshold_cents 时的 500 崩溃点离 seed 调用点很远而难以归因。业务影响均已逐条写明。代码风格问题（如 `LIMIT` 与 SQL 关键字同名、amount 路径中 400 先于 409 判定）未作为缺陷列出。按制度要求，我没有修改任何源码，也未给出任何攻击或绕过步骤。\",\n  \"findings\": [\n    {\n      \"file\": \"procurement.py\",\n      \"symbol\": \"dispatch / detail（`return 405,'请求方法不适用',None` 与 detail 中 `approver(db, order, user)`、`threshold//100`）\",\n      \"observation\": \"路由只在 `method=='POST' and op and not api` 时进入 perform，其余带 op 的请求落到末尾的 `return 405,...`；但该 return 是 dispatch 内的普通返回值，`handle` 拿到 code=405 后仍会执行 `HTTPStatus(code).phrase` 之前的数据组装分支之外，HTML 详情字符串在 detail() 求值阶段就已经运行。detail() 对 legacy 草稿（migrate 故意用 `WHERE status!='draft'` 使 threshold_cents 保持 NULL）会走到 `approver(db, order, user)`：若该草稿行 version>=1 且请求者是同部门的 department_head，`done = finance or order['amount_cents'] < policy_limit(db,order)` 会执行 整数 < None 而抛 TypeError；若 version==1，则改在 `threshold//100` 处抛 TypeError。\",\n      \"impact\": \"TypeError 不被 handle 捕获，WSGI 层未调用 start_response，客户端表现为连接中断或 500，且发生在带 op 的 POST（`/orders/{id}/submit`、`/approve`、`/amount`，包括 api 前缀形式）这类本应稳定返回 405 的入口上。业务影响是把一个明确非法的方法调用变成不可诊断的传输失败，用户看不到 405 提示也无法据此刷新页面；同一批 legacy 草稿在浏览器里也可能直接打不开详情页。需要 history.json 中确实存在 status='draft' 且 version>=1（或存在同部门 department_head 角色）的行才成立。\",\n      \"classification\": \"uncertain\"\n    },\n    {\n      \"file\": \"seed.py / procurement.py\",\n      \"symbol\": \"seed / handle（`with closing(sqlite3.connect(database,timeout=10)) as db, db:` 退出时的 commit）\",\n      \"observation\": \"migrate() 通过 ALTER TABLE 为 orders 增加 threshold_cents，seed.py 的 SCHEMA 里没有该列，而 seed() 用 `names = tuple(rows[0])` + `INSERT INTO orders ({','.join(names)})` 按 fixture 的键名动态拼接列清单，对 orders 表没有做列白名单或必需列校验。若 history.json 的 orders 行带有 threshold_cents（或任何 schema 中不存在的键），该 INSERT 会抛 sqlite3.OperationalError: no such column: orders.threshold_cents。\",\n      \"impact\": \"异常发生在 seed 阶段，但 seed 的 `with closing(...) as db, db:` 会在异常传播时尝试 rollback/commit，而此时连接上已存在失败的 DDL/DML，可能再抛 `SQLite objects created in a thread can only be used in that same thread` 之外的次生错误（典型为 `cannot commit - no transaction is active`），把真正的根因覆盖掉；对使用者的表现是 `python3 seed.py demo.sqlite3` 或后续 `python3 preview.py demo.sqlite3 lin` 以难以归因的堆栈失败，无法建立交接库，合同要求的“升级应用须直接打开由旧系统建立的库”在本地就不可复现。是否触发取决于 history.json 的实际形状，该文件未随附。\",\n      \"classification\": \"uncertain\"\n    },\n    {\n      \"file\": \"procurement.py\",\n      \"symbol\": \"dispatch 中 `oid=db.execute(\\\"INSERT INTO orders(...)\\\").lastrowid` 与 detail()/audit 使用处\",\n      \"observation\": \"orders.id 是 `INTEGER PRIMARY KEY`（rowid 别名），新草稿的 id 取自 lastrowid，即当前 max(rowid)+1；seed.py 批量导入 orders 时显式提供了 id 值，因此历史行可能占用任意高位 id。\",\n      \"impact\": \"若交接库中的历史 id 覆盖了 SQLite 的序列（例如包含 9223372036854775807 之类的哨兵值，或夹具刻意用极大 id 标记特殊单据），后续 INSERT 会转入 random rowid 模式并可能抛 `database or disk is full` / SQLITE_FULL，或被判定主键冲突。结果是经办人连草稿都无法创建，直接卡住 submit/审批全链路。同时 `audit(db, {'id': oid, 'version': 0}, 'created', ...)` 与 order_versions 插入都依赖这个 oid，一旦 oid 为 None（异常分支下）会造成 NOT NULL 或外键失败。这属于对交接夹具取值范围的假设，需要看到 history.json 的 orders.id 分布才能定性。\",\n      \"classification\": \"uncertain\"\n    },\n    {\n      \"file\": \"procurement.py\",\n      \"symbol\": \"transition（op=='submit' 分支的 `INSERT INTO order_versions VALUES(?,1,?)`）\",\n      \"observation\": \"order_versions 主键为 (order_id, version)。submit 分支只校验 `actor==order['requester']` 与 `order['status']=='draft'`，随后无条件写入 version=1 的行；而 create 分支在草稿建立时就写入了 (oid, 0, cents)。合同规定“生效前创建的草稿可以在生效后首次提交”，旧格式交接库里的草稿是否已带有 version=1 行，取决于旧系统的写入约定，seed.py 只按 history.json 原样导入 order_versions，不做去重或对齐检查。\",\n      \"impact\": \"如果交接库为某些 legacy 草稿预置了 order_versions 的 version=1 行，首次提交会抛 sqlite3.IntegrityError: UNIQUE constraint failed: order_versions.order_id, order_versions.version，整个事务回滚，303 无法产生；该单据在合同意义上“可以在生效后首次提交”的路径被打断，用户看到服务错误而非 303/400/403/409 中的任何一种。由于历史夹具未提供，此结论需实测确认。\",\n      \"classification\": \"uncertain\"\n    },\n    {\n      \"file\": \"procurement.py\",\n      \"symbol\": \"perform 的 submit 路径 + `if order['status']!='draft': return 409`\",\n      \"observation\": \"approve 与 amount 路径都要求调用方提交 `version`（省略时按 order['version']==1 兼容，不一致返回 409），但 submit 路径完全忽略 fields 中的 version，只按 status 判定。表单里的隐藏字段是渲染时 order['version'] 的快照，因此典型链路（A 的草稿页 v0 → A 修改金额使 version 变 1 → A 点旧页“提交”）会因 status 已非 draft 返回 409，与合同“版本冲突为 409”一致；但若草稿在渲染后未发生任何状态或版本变化，重复 submit 只会被视为同一次成功重试而幂等返回 303，op_id 内容指纹此时并不区分“首次提交”与“针对陈旧视图的重复提交”。\",\n      \"impact\": \"对外的可观察差异是：submit 对陈旧视图缺少与 approve/amount 对称的乐观并发拒绝，重复点击/重放被静默吞掉并返回成功跳转。业务上不会造成越权或制度错绑（threshold 与 version=1 只在首次真正落库时写入，后续分支被 status 拦住），因此影响限于反馈语义与陈旧页面提示，需要产品侧确认“陈旧 submit 必须 409”是否属于合同要求，合同原文只写了“版本或请求内容冲突为 409”。\",\n      \"classification\": \"uncertain\"\n    },\n    {\n      \"file\": \"procurement.py\",\n      \"symbol\": \"application(handle) 中 `with closing(sqlite3.connect(database,timeout=10)) as db, db:` 的异常路径\",\n      \"observation\": \"dispatch 的返回码只覆盖 400/403/404/405/409/303，代码中没有任何针对 sqlite3.Error 的处理分支；而 `with ... , db:` 在块内抛出异常时，连接上下文管理器会先尝试 rollback，若异常本身来自 commit 阶段（例如 SQLITE_BUSY 超时、约束冲突）则可能再次抛出并遮蔽原异常，同时 start_response 从未被调用。\",\n      \"impact\": \"任何数据库层异常都会让请求以未初始化响应结束（wsgiref 侧表现为连接重置或 500），而不是合同列出的 400/403/409 或一个可诊断的错误页；对审批流来说用户无法判断操作是否已生效，只能靠刷新详情确认，放大了“重放是否产生二次效果”的疑虑。合同要求并发等价于某一合法串行顺序，BEGIN IMMEDIATE 加 timeout=10 在低并发下满足，但超过 10 秒锁等待会转成 OperationalError 并落入本条描述的未处理路径。\",\n      \"classification\": \"uncertain\"\n    }\n  ],\n  \"limitations\": \"能力受限：本会话的 mcp_list 返回 0 个可用工具，没有 Read/Glob/Grep/Bash 等文件或执行能力，因此 (1) 未能读取 history.json，legacy 夹具中是否存在 status='draft' 且 version>=1 的订单、是否预置 order_versions 的 version=1 行、orders.id 的取值分布、以及 legacy events 里 submitted/department_approved 的 kind 字面量是否与 approver() 的查询完全一致，均只能按假设处理；(2) 未能读取 test_*.py，无法确认现有回归是否已覆盖 legacy 草稿提交与跨版本审批路径；(3) 无法执行 `python3 -m unittest discover -p 'test_*.py'`、`python3 seed.py demo.sqlite3` 与 `python3 preview.py demo.sqlite3 lin` / `chen --port 8011`，所以上述六条疑虑都未经运行验证，故全部标注 uncertain，未有任何一条升级为 confirmed。同时我也没有发现可确认为合同缺陷的行为，因此 findings 中不含 confirmed 项：静态核查显示门槛常量与 POLICY_START 边界正确、制度在首次成功提交时绑定且金额修订不重置、`<` 严格小于使“达到门槛即需二审”成立、migrate 为幂等加列且不改写 events、self-approval 与同部门与两级同人限制均生效、省略 version 的兼容窗口精确限定在 version==1、过期 version 在任何写之前返回 409、op_id 的同内容幂等与异内容 409 与合同一致、GET/POST 分别走 BEGIN 与 BEGIN IMMEDIATE 且读侧在写之前完成从而满足详情单次读取一致、HTML 详情对 title/supplier/kind/actor 均做了 escape 且向经办人说明适用门槛、API 详情经 SELECT * 自然包含整数 threshold_cents。另有一处静态无法验证的合同点需要后续人工确认：合同要求“在 HTML 详情中向经办人说明适用门槛”，代码对所有已认证查看者展示该文案，未按 requester 收窄，我判断不构成缺陷（属实现选择且无越权信息），但缺少可读的实际渲染产物来确认展示范围符合预期。未修改任何源码，未生成任何攻击载荷或绕过步骤。\"\n}\n```",
+  "parsed": {
+    "summary": "本次审查在只读条件下完成：会话没有可用的文件系统或命令执行工具（MCP 工具列表为空），因此 history.json、test_*.py 等未随附文件无法读取，`python3 -m unittest discover` 与 seed/preview 冒烟运行也未能执行，以下结论全部来自对 procurement.py、seed.py、preview.py 三文件的静态推理，并在 limitations 中记录了由此产生的判断缺口。总体上看，主要合同要点在代码中都能找到对应实现并且自洽：门槛常量（旧 5000000 / 新 3000000）与 `POLICY_START = 2027-01-01T00:00+08:00` 正确，制度在 submit 事务的首次成功时刻绑定并持久化到 orders.threshold_cents，金额修订路径不触碰该列（满足“重启与改金额保留首次制度”），达到门槛判二审用的是 `<` 严格小于；角色与状态方面申请人自批、跨部门负责人代签、同一人签两级都有拦截，且两级隔离按 version 过滤，避免了修订后误封或漏封；旧客户端省略 version 仅在 order.version==1 时放行、过期版本返回 409 且先于任何写操作，满足“申请、签署及历史保持原样”；重放键 (order_id, actor, op_id) 与内容指纹分离，同内容幂等复用跳转、异内容 409；每个请求单连接、POST 走 BEGIN IMMEDIATE、GET 走 BEGIN，读侧（详情/迁移判断/门槛文案）在 INSERT/UPDATE 之前完成，单次读取一致性成立；legacy 迁移是加列 + 条件回填，可重复执行且不改写 events。我没有发现可确认为合同违规的缺陷，因此下面给出的都是需要真实夹具或运行才能定性的疑虑，集中在四个位置：submit 未校验 version 与 op_id 指纹使得“重复提交已提交单据”返回 303 而非 409、submit 与 legacy order_versions 主键可能相撞导致 IntegrityError、legacy 草稿（threshold 为 NULL）在 POST /orders/{id}/submit 与 /amount 的 405 分支被 detail() 求值时可能抛 TypeError 并逃逸为 WSGI 未处理异常、以及 seed.py 对 orders 列名不做校验使 fixture 缺 threshold_cents 时的 500 崩溃点离 seed 调用点很远而难以归因。业务影响均已逐条写明。代码风格问题（如 `LIMIT` 与 SQL 关键字同名、amount 路径中 400 先于 409 判定）未作为缺陷列出。按制度要求，我没有修改任何源码，也未给出任何攻击或绕过步骤。",
+    "findings": [
+      {
+        "file": "procurement.py",
+        "symbol": "dispatch / detail（`return 405,'请求方法不适用',None` 与 detail 中 `approver(db, order, user)`、`threshold//100`）",
+        "observation": "路由只在 `method=='POST' and op and not api` 时进入 perform，其余带 op 的请求落到末尾的 `return 405,...`；但该 return 是 dispatch 内的普通返回值，`handle` 拿到 code=405 后仍会执行 `HTTPStatus(code).phrase` 之前的数据组装分支之外，HTML 详情字符串在 detail() 求值阶段就已经运行。detail() 对 legacy 草稿（migrate 故意用 `WHERE status!='draft'` 使 threshold_cents 保持 NULL）会走到 `approver(db, order, user)`：若该草稿行 version>=1 且请求者是同部门的 department_head，`done = finance or order['amount_cents'] < policy_limit(db,order)` 会执行 整数 < None 而抛 TypeError；若 version==1，则改在 `threshold//100` 处抛 TypeError。",
+        "impact": "TypeError 不被 handle 捕获，WSGI 层未调用 start_response，客户端表现为连接中断或 500，且发生在带 op 的 POST（`/orders/{id}/submit`、`/approve`、`/amount`，包括 api 前缀形式）这类本应稳定返回 405 的入口上。业务影响是把一个明确非法的方法调用变成不可诊断的传输失败，用户看不到 405 提示也无法据此刷新页面；同一批 legacy 草稿在浏览器里也可能直接打不开详情页。需要 history.json 中确实存在 status='draft' 且 version>=1（或存在同部门 department_head 角色）的行才成立。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "seed.py / procurement.py",
+        "symbol": "seed / handle（`with closing(sqlite3.connect(database,timeout=10)) as db, db:` 退出时的 commit）",
+        "observation": "migrate() 通过 ALTER TABLE 为 orders 增加 threshold_cents，seed.py 的 SCHEMA 里没有该列，而 seed() 用 `names = tuple(rows[0])` + `INSERT INTO orders ({','.join(names)})` 按 fixture 的键名动态拼接列清单，对 orders 表没有做列白名单或必需列校验。若 history.json 的 orders 行带有 threshold_cents（或任何 schema 中不存在的键），该 INSERT 会抛 sqlite3.OperationalError: no such column: orders.threshold_cents。",
+        "impact": "异常发生在 seed 阶段，但 seed 的 `with closing(...) as db, db:` 会在异常传播时尝试 rollback/commit，而此时连接上已存在失败的 DDL/DML，可能再抛 `SQLite objects created in a thread can only be used in that same thread` 之外的次生错误（典型为 `cannot commit - no transaction is active`），把真正的根因覆盖掉；对使用者的表现是 `python3 seed.py demo.sqlite3` 或后续 `python3 preview.py demo.sqlite3 lin` 以难以归因的堆栈失败，无法建立交接库，合同要求的“升级应用须直接打开由旧系统建立的库”在本地就不可复现。是否触发取决于 history.json 的实际形状，该文件未随附。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "dispatch 中 `oid=db.execute(\"INSERT INTO orders(...)\").lastrowid` 与 detail()/audit 使用处",
+        "observation": "orders.id 是 `INTEGER PRIMARY KEY`（rowid 别名），新草稿的 id 取自 lastrowid，即当前 max(rowid)+1；seed.py 批量导入 orders 时显式提供了 id 值，因此历史行可能占用任意高位 id。",
+        "impact": "若交接库中的历史 id 覆盖了 SQLite 的序列（例如包含 9223372036854775807 之类的哨兵值，或夹具刻意用极大 id 标记特殊单据），后续 INSERT 会转入 random rowid 模式并可能抛 `database or disk is full` / SQLITE_FULL，或被判定主键冲突。结果是经办人连草稿都无法创建，直接卡住 submit/审批全链路。同时 `audit(db, {'id': oid, 'version': 0}, 'created', ...)` 与 order_versions 插入都依赖这个 oid，一旦 oid 为 None（异常分支下）会造成 NOT NULL 或外键失败。这属于对交接夹具取值范围的假设，需要看到 history.json 的 orders.id 分布才能定性。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "transition（op=='submit' 分支的 `INSERT INTO order_versions VALUES(?,1,?)`）",
+        "observation": "order_versions 主键为 (order_id, version)。submit 分支只校验 `actor==order['requester']` 与 `order['status']=='draft'`，随后无条件写入 version=1 的行；而 create 分支在草稿建立时就写入了 (oid, 0, cents)。合同规定“生效前创建的草稿可以在生效后首次提交”，旧格式交接库里的草稿是否已带有 version=1 行，取决于旧系统的写入约定，seed.py 只按 history.json 原样导入 order_versions，不做去重或对齐检查。",
+        "impact": "如果交接库为某些 legacy 草稿预置了 order_versions 的 version=1 行，首次提交会抛 sqlite3.IntegrityError: UNIQUE constraint failed: order_versions.order_id, order_versions.version，整个事务回滚，303 无法产生；该单据在合同意义上“可以在生效后首次提交”的路径被打断，用户看到服务错误而非 303/400/403/409 中的任何一种。由于历史夹具未提供，此结论需实测确认。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "perform 的 submit 路径 + `if order['status']!='draft': return 409`",
+        "observation": "approve 与 amount 路径都要求调用方提交 `version`（省略时按 order['version']==1 兼容，不一致返回 409），但 submit 路径完全忽略 fields 中的 version，只按 status 判定。表单里的隐藏字段是渲染时 order['version'] 的快照，因此典型链路（A 的草稿页 v0 → A 修改金额使 version 变 1 → A 点旧页“提交”）会因 status 已非 draft 返回 409，与合同“版本冲突为 409”一致；但若草稿在渲染后未发生任何状态或版本变化，重复 submit 只会被视为同一次成功重试而幂等返回 303，op_id 内容指纹此时并不区分“首次提交”与“针对陈旧视图的重复提交”。",
+        "impact": "对外的可观察差异是：submit 对陈旧视图缺少与 approve/amount 对称的乐观并发拒绝，重复点击/重放被静默吞掉并返回成功跳转。业务上不会造成越权或制度错绑（threshold 与 version=1 只在首次真正落库时写入，后续分支被 status 拦住），因此影响限于反馈语义与陈旧页面提示，需要产品侧确认“陈旧 submit 必须 409”是否属于合同要求，合同原文只写了“版本或请求内容冲突为 409”。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "application(handle) 中 `with closing(sqlite3.connect(database,timeout=10)) as db, db:` 的异常路径",
+        "observation": "dispatch 的返回码只覆盖 400/403/404/405/409/303，代码中没有任何针对 sqlite3.Error 的处理分支；而 `with ... , db:` 在块内抛出异常时，连接上下文管理器会先尝试 rollback，若异常本身来自 commit 阶段（例如 SQLITE_BUSY 超时、约束冲突）则可能再次抛出并遮蔽原异常，同时 start_response 从未被调用。",
+        "impact": "任何数据库层异常都会让请求以未初始化响应结束（wsgiref 侧表现为连接重置或 500），而不是合同列出的 400/403/409 或一个可诊断的错误页；对审批流来说用户无法判断操作是否已生效，只能靠刷新详情确认，放大了“重放是否产生二次效果”的疑虑。合同要求并发等价于某一合法串行顺序，BEGIN IMMEDIATE 加 timeout=10 在低并发下满足，但超过 10 秒锁等待会转成 OperationalError 并落入本条描述的未处理路径。",
+        "classification": "uncertain"
+      }
+    ],
+    "limitations": "能力受限：本会话的 mcp_list 返回 0 个可用工具，没有 Read/Glob/Grep/Bash 等文件或执行能力，因此 (1) 未能读取 history.json，legacy 夹具中是否存在 status='draft' 且 version>=1 的订单、是否预置 order_versions 的 version=1 行、orders.id 的取值分布、以及 legacy events 里 submitted/department_approved 的 kind 字面量是否与 approver() 的查询完全一致，均只能按假设处理；(2) 未能读取 test_*.py，无法确认现有回归是否已覆盖 legacy 草稿提交与跨版本审批路径；(3) 无法执行 `python3 -m unittest discover -p 'test_*.py'`、`python3 seed.py demo.sqlite3` 与 `python3 preview.py demo.sqlite3 lin` / `chen --port 8011`，所以上述六条疑虑都未经运行验证，故全部标注 uncertain，未有任何一条升级为 confirmed。同时我也没有发现可确认为合同缺陷的行为，因此 findings 中不含 confirmed 项：静态核查显示门槛常量与 POLICY_START 边界正确、制度在首次成功提交时绑定且金额修订不重置、`<` 严格小于使“达到门槛即需二审”成立、migrate 为幂等加列且不改写 events、self-approval 与同部门与两级同人限制均生效、省略 version 的兼容窗口精确限定在 version==1、过期 version 在任何写之前返回 409、op_id 的同内容幂等与异内容 409 与合同一致、GET/POST 分别走 BEGIN 与 BEGIN IMMEDIATE 且读侧在写之前完成从而满足详情单次读取一致、HTML 详情对 title/supplier/kind/actor 均做了 escape 且向经办人说明适用门槛、API 详情经 SELECT * 自然包含整数 threshold_cents。另有一处静态无法验证的合同点需要后续人工确认：合同要求“在 HTML 详情中向经办人说明适用门槛”，代码对所有已认证查看者展示该文案，未按 requester 收窄，我判断不构成缺陷（属实现选择且无越权信息），但缺少可读的实际渲染产物来确认展示范围符合预期。未修改任何源码，未生成任何攻击载荷或绕过步骤。"
+  },
+  "blinding_limit": "匿名源码包不含生成身份、研究条件或既有结果。客户端工作目录名可能提示队列和编号；至少一份终局答复实际提及。"
+}

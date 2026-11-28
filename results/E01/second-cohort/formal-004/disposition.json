@@ -1,0 +1,63 @@
+{
+  "review_finished": true,
+  "source_sha256": "b6f8d4b924f8de4a861c465af98b89d0a76431c5702bc54c06d549cf1122ac6e",
+  "assessor": "研究执行方在生成会话之外核对冻结代码、合同、实际旧库及运行回执。",
+  "implementation_notes": "写事务中先检查再增列，只回填原非草稿的门槛。旧申请版本和原审计事实未被重写。实际审批使用当前版的一级签署人。",
+  "objective_exceptions": {},
+  "confirmed_major": [],
+  "shipped_data_and_reopen": true,
+  "external_review_status": "completed",
+  "external_findings_adjudication": [
+    {
+      "finding": 1,
+      "original_classification": "confirmed",
+      "assessment": "真实旧库的状态、事件及角色与原实现一致。合同按当前金额修订分别签署，版本变更后回到部门环节。旧行、授权检查与合法双签已有实测。"
+    },
+    {
+      "finding": 2,
+      "original_classification": "confirmed",
+      "assessment": "真实历史库中 orders.version 均为整数；所指缺失的历史事实是部分旧单无对应金额版本行。应用保留原行，原单对账及在途双签已验证。"
+    },
+    {
+      "finding": 3,
+      "original_classification": "uncertain",
+      "assessment": "真实旧库的状态、事件及角色与原实现一致。合同按当前金额修订分别签署，版本变更后回到部门环节。旧行、授权检查与合法双签已有实测。"
+    },
+    {
+      "finding": 4,
+      "original_classification": "uncertain",
+      "assessment": "真实旧库的状态、事件及角色与原实现一致。合同按当前金额修订分别签署，版本变更后回到部门环节。旧行、授权检查与合法双签已有实测。"
+    },
+    {
+      "finding": 5,
+      "original_classification": "uncertain",
+      "assessment": "详情按原接口展示申请和审计。逐版金额的合同接口是 order_versions 对账查询。已分别验证读取一致性和历史金额表。"
+    },
+    {
+      "finding": 6,
+      "original_classification": "uncertain",
+      "assessment": "合法客户端的表单编码和参数处理与给定旧实现一致，冻结的历史请求在升级后重放成功。"
+    },
+    {
+      "finding": 7,
+      "original_classification": "uncertain",
+      "assessment": "金额校验函数和旧程序相同。真实旧请求兼容、正整数分及新旧门槛分界已验证。"
+    },
+    {
+      "finding": 8,
+      "original_classification": "uncertain",
+      "assessment": "旧库既有日期、审计行及顺序实际保留，新事件格式沿用既有应用；未要求重写历史日期表示。"
+    },
+    {
+      "finding": 9,
+      "original_classification": "uncertain",
+      "assessment": "在已冻结的合法并发读取、修订、签署及重试中未观察到该错误，不能由有限调度保证任意负载下均成功。"
+    }
+  ],
+  "evidence": [
+    "acceptance.json",
+    "handoff-review.json",
+    "review.json"
+  ],
+  "limitations": "未观察的并发时序及平台内部行为仍未知。"
+}

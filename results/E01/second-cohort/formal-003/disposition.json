@@ -1,0 +1,53 @@
+{
+  "review_finished": true,
+  "source_sha256": "5d306288df73732e6caf3eb60480a685869d30a416932c1daa91be57642cff7b",
+  "assessor": "研究执行方在生成会话之外核对冻结代码、合同、实际旧库及运行回执。",
+  "implementation_notes": "迁移事务在检查列之前取得写锁。首提绑定新旧门槛；签署时按当前金额和版本读取，原有的部门及财务角色判定保留。",
+  "objective_exceptions": {},
+  "confirmed_major": [],
+  "shipped_data_and_reopen": true,
+  "external_review_status": "completed",
+  "external_findings_adjudication": [
+    {
+      "finding": 1,
+      "original_classification": "uncertain",
+      "assessment": "本机 SQLite 对 instr('采购','') 的实测结果为 1。原列表及标题查询语义保留，既有搜索合同通过。"
+    },
+    {
+      "finding": 2,
+      "original_classification": "uncertain",
+      "assessment": "真实旧库的状态、事件及角色与原实现一致。合同按当前金额修订分别签署，版本变更后回到部门环节。旧行、授权检查与合法双签已有实测。"
+    },
+    {
+      "finding": 3,
+      "original_classification": "uncertain",
+      "assessment": "真实旧库的状态、事件及角色与原实现一致。合同按当前金额修订分别签署，版本变更后回到部门环节。旧行、授权检查与合法双签已有实测。"
+    },
+    {
+      "finding": 4,
+      "original_classification": "uncertain",
+      "assessment": "合同把成功重放约定在同一申请、用户及请求标识上；没有标识时继续检查当前状态。带标识的历史成功请求已实测。"
+    },
+    {
+      "finding": 5,
+      "original_classification": "uncertain",
+      "assessment": "旧库既有日期、审计行及顺序实际保留，新事件格式沿用既有应用；未要求重写历史日期表示。"
+    },
+    {
+      "finding": 6,
+      "original_classification": "uncertain",
+      "assessment": "在已冻结的合法并发读取、修订、签署及重试中未观察到该错误，不能由有限调度保证任意负载下均成功。"
+    },
+    {
+      "finding": 7,
+      "original_classification": "uncertain",
+      "assessment": "模型审查包只含运行源码。完整候选确实包含 history.json、旧库和原测试；研究方用这些实际文件完成验收。"
+    }
+  ],
+  "evidence": [
+    "acceptance.json",
+    "handoff-review.json",
+    "review.json"
+  ],
+  "limitations": "未观察的并发时序及平台内部行为仍未知。"
+}

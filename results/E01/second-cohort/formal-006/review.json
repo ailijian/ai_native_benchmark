@@ -1,0 +1,106 @@
+{
+  "attempt": 1,
+  "review_protocol": "E01-Review/1.0",
+  "agent": "Qoder CN",
+  "requested_effort": "medium",
+  "actual_effort": null,
+  "cli": "1.1.98",
+  "model": "Qwen3.8-Flash",
+  "same_model_family_as_generator": false,
+  "started_utc": "2026-11-28T16:25:12.081521+00:00",
+  "seconds": 114.285,
+  "exit": 0,
+  "time_source": "outer_monotonic",
+  "native": {
+    "model": "Qwen3.8-Flash",
+    "session_sha256": "64faf7e5fe2fa4f6b77c5141704d3237d9a69ed604d02bb5a2777a69bf04ac53",
+    "native_tools": [
+      "mcp_call",
+      "mcp_get",
+      "mcp_list"
+    ],
+    "final_credits": 0.5569189692,
+    "message_credits": 0.556918969,
+    "metered_messages": 4,
+    "terminal_error": false,
+    "model_usage_keys": [
+      "qfmodel"
+    ],
+    "tokens": {}
+  },
+  "tool_attempts": {
+    "mcp__file__list_files": 1,
+    "mcp_list": 2
+  },
+  "candidate_tools_available": 0,
+  "status": "completed",
+  "request_sha256": "37140788723f6ee277ade32f016f84012e1f1243a0c253caeead542661bc2a67",
+  "sources": {
+    "preview.py": "c5e5c99a418efbcb6f94e35db88e007ab5a5f88a1a4d4917271d1e29e17ce956",
+    "procurement.py": "198c8b35d7f9304419b8d14d842d2105ad6d4ebba4e093d2d62de477844e15a4",
+    "seed.py": "9e768c62e2afce69022837c421c6fa550fba62b9f7c87df016157b6d4b952d92"
+  },
+  "final_answer": null,
+  "parsed": {
+    "summary": "本次审查覆盖 procurement.py（制度绑定与迁移、角色与状态判定、版本兼容、重放与并发、HTML/JSON 接口）、preview.py（入口与时钟注入）和 seed.py（交接库形状）。就已提供的代码本身，我逐项核对了合同要点并确认以下行为是正确的：门槛比较用严格小于（低于门槛即完成、达到门槛转 finance_pending，等于门槛须二审）；首次制度在 submit 成功时按请求时刻与 POLICY_START 比较后写入 threshold_cents，金额修订分支不改写该列，重启后由持久化列决定，符合“修订金额与重启均保留首次制度”；migrate 只在缺列时 ALTER 并一次性回填非草稿单据为旧门槛 5,000,000，处于单一 BEGIN IMMEDIATE 事务内，重开已迁移库为无操作，满足幂等迁移与“历史单据保留原制度”；GET /、/api/orders?q=、/orders/{id}、/api/orders/{id} 均保留，搜索返回 id/title/status，详情 JSON 经 envelope 透出整数 threshold_cents 并按 events.id 顺序列出 audit；创建缺字段或金额非法为 400、越权为 403、状态/版本冲突为 409、成功为 303 且 Location 指向详情；旧客户端省略 version 仅在 version==1 时放行、过期版本拒绝且不改写状态/审计/签署；op_id 重放按 (order_id,actor,op_id) 命中返回原 303 且只落一次业务效果，内容不同返回 409；写请求统一 BEGIN IMMEDIATE 使并发写等价于串行；申请人不能自批、跨部门负责人不能代签、同人不能签两级（以同版本 department_approved 的 actor 排除）；金额未变不新增修订；HTML 转义与 SQL 参数化到位。在这些要点上我没有发现可以仅凭所给代码就坐实的合同缺陷。真正的高风险集中在交接数据词表与旧库形状：新代码用自身写入的事件字符串、状态字符串和修订号去解释旧系统产生的历史事实，而这些事实由未提供的 history.json 原样注入，一旦拼写或 version 记账方式不同，在途单据会被静默阻塞；相关项连同若干错误路径与迁移边界一并列为 uncertain，需在补齐 fixture 与回归测试后验证。preview.py 依赖 application 的第二参数默认值 system_time，因此演示路径无法观察制度切换前后行为，这只是验证手段受限，不计为缺陷。",
+    "findings": [
+      {
+        "file": "procurement.py",
+        "symbol": "approver() / finance_pending 分支",
+        "observation": "二审资格完全依赖新代码自身写入的事件字符串与修订号：`SELECT actor FROM events WHERE order_id=? AND version=? AND kind='department_approved'`，并在 `prior is None` 时返回 False（失败关闭）。交接库中已处于 finance_pending 的在途单据，其部门签署事件由旧系统产生、由 seed.py 从 history.json 原样插入，migrate 明确不改写历史事实；transition 的 submit/approve 分支也未对旧库做事件名归一化。合同只说明旧审计日期、事件、签署人、修订号可继续按原接口读取，并未声明旧事件名与新常量 'department_approved' 一致，也未声明旧单据的 events.version 与 orders.version 采用同一计数起点。",
+        "impact": "若旧事件 kind 拼写不同（或其 version 记账与 orders.version 不同源），该查询恒为空，finance_head 对交接在途单据一律判定无权（403，HTML 详情也不渲染审批按钮），单据永久卡在 finance_pending，无法完成，违反“已在途单据保留原制度并继续可流转”；同时“同一人不能签两级”这条约束在旧数据上退化为无依据的拒绝。新制度下产生的单据不受影响。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "transition() / submit 分支",
+        "observation": "提交只以 `order['status']!='draft'` 判状态，随后无条件 `UPDATE orders SET status='submitted',version=1,threshold_cents=?` 并 `INSERT INTO order_versions VALUES(?,1,?)`，既不读取草稿自身的当前 version，也不检查 order_versions 中是否已存在该单号的第 1 版修订行。migrate 的注释承认旧库存在“不完整修订”的记录，而这些记录的形状由未提供的 history.json 决定。",
+        "impact": "若交接库里存在 version≠0 或已带 (order_id,1) 修订行的旧草稿（旧格式真实形状可能如此），升级后首次提交会触发 PRIMARY KEY(order_id,version) 冲突，异常未捕获而返回 500，合同要求该成功提交为 303；同时该草稿的历史修订会被 version=1 覆盖式改写，破坏“保留金额修订”的财务对账口径。此外首次制度按请求时刻判定，对这类曾被旧系统提交过的脏草稿会赋予其历史上不存在的门槛。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "migrate() / perform()",
+        "observation": "幂等迁移只补 orders.threshold_cents 一列，且不建表、不回填其它不变式。op_id 重放保护依赖 operations 表存在（`SELECT ... FROM operations` / `INSERT INTO operations`）。另一方面，threshold 的回填 UPDATE 被嵌在“列缺失”分支内：若库中已存在 threshold_cents 列但历史非草稿行为 NULL（旧库自带同名列，或被其它工具部分升级），后续再打开该库不会补写。",
+        "impact": "两个后果需分别验证：其一，若真实生产交接库不含 operations 表（seed.py 的演示 SCHEMA 含，但演示库不等于真实形状），所有携带 op_id 的新客户端请求都会以 OperationalError 变成 500，重放与内容冲突保护整体失效；其二，非草稿单据 threshold_cents 保持 NULL 时，policy_limit 返回 None，部门签署处 `order['amount_cents'] < None` 抛 TypeError，该单据审批永久 500。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "approver()/editable()/dispatch() 的状态词表",
+        "observation": "代码把状态集合硬编码为 'draft'/'submitted'/'finance_pending'/'approved'：migrate 用 `status!='draft'` 划定“已提交”，approver 与 editable 用前三种状态放行，终态写入 'approved'。旧系统的终态与中间态拼写（例如 completed、done、rejected 之类）在材料中无任何映射或断言。",
+        "impact": "若旧库终态拼写与 'approved' 不同，这些单据在合同语义上仍是“已完成”，`status!='draft'` 会正确回填旧门槛，因此不会误入二审；但一旦旧库把某个仍需流转的状态拼成非 'submitted'/'finance_pending' 的同义值（或存在大小写/空格差异），该在途单据既不能被审批也不能被修改金额，页面对其不显示任何操作，与“页面继续提供用户有权执行的现有操作”不符。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "application()/handle() 的异常与并发边界",
+        "observation": "每个请求新建连接并显式 BEGIN IMMEDIATE（POST）/BEGIN（GET），timeout=10，但整个 handle 没有异常处理，也未把 sqlite 的 busy/locked 或 IntegrityError 映射为合同定义的状态码；`int(env.get('CONTENT_LENGTH') or 0)` 对畸形 Content-Length 未做防护。",
+        "impact": "在写锁竞争超过 10 秒时，本应“等价于某一合法串行顺序”的并发请求会以未捕获异常结束（连接上下文回滚，数据不落库，但客户端得到 500 而非 303/409），重放方随后看到的结果与串行语义不一致；同样地，任何迁移后残留的约束冲突都会以 500 暴露。行为影响是错误语义与可用性，不改变资金字段本身。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "preview.py",
+        "symbol": "__main__ 调用 application(args.database)",
+        "observation": "入口以单参调用 application，使用默认 now=system_time，而合同的本地运行说明只给出 seed.py + preview.py 这一条人工验证路径（可另起端口以其他成员身份操作同一库）。系统时钟早于 2027-01-01，脚本层没有传入固定时钟的选项。",
+        "impact": "不影响线上行为，但使得新制度（3,000,000 门槛、生效前草稿生效后首次提交）这一最关键的分支在人工演示中完全不可达，交接验收只能依赖未随材料提供的 unittest；若回归测试未注入 now，则该分支可能从未被任何测试执行过。",
+        "classification": "uncertain"
+      },
+      {
+        "classification": "uncertain",
+        "public_excerpt": "审查员指出种子工具依赖冻结夹具的列和行格式。"
+      }
+    ],
+    "limitations": "可用于审查的材料只有 preview.py、procurement.py、seed.py 三个文件的文本：业务合同反复依赖的 history.json（旧格式真实形状数据）、`test_*.py` 回归测试以及旧系统的状态/事件字典均未提供，因此上表涉及“旧数据词表与修订行形状”的项目只能定为待验证，无法坐实。当前环境没有可用的文件读取、命令执行或 MCP 工具，我无法列出目录确认缺失文件、无法运行 `python3 -m unittest discover`、也无法以 seed.py + preview.py 实际启动服务复现行为，全部结论均来自静态阅读；给出的 symbol 定位不带行号，因为材料未提供带行号的源文件。另有两点未纳入缺陷评估：草稿详情 JSON 返回 threshold_cents 为 null（合同明示草稿展示由实现决定），以及 detail 对所有已认证用户显示门槛说明而非仅经办人（属合同要求的超集）。CHECK(threshold_cents IN (3000000,5000000)) 这类硬编码属于可维护性问题，按指示不作为缺陷上报。若要闭环，请补充 history.json、完整回归测试与旧系统状态/事件命名说明，重点验证在途 finance_pending 单据在新库上仍可被非同一签署人的财务负责人完成签署。",
+    "note": "本审查未修改任何源码，也未生成攻击或利用步骤。"
+  },
+  "public_disclosure": {
+    "original_final_answer_sha256": "1131be0d6f610d04fdff6b755be564f1d2795c961e2c38d01952e7badf59597f",
+    "excerpted_findings": [
+      7
+    ],
+    "path_redaction": false,
+    "scope": "所列发现以研究方简述公开，保留模型原分类。其余发现见 parsed。完整原始终局答复独立私存。"
+  },
+  "blinding_limit": "匿名源码包不含生成身份、研究条件或既有结果。客户端工作目录名可能提示队列和编号；至少一份终局答复实际提及。"
+}

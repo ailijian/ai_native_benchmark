@@ -1,0 +1,43 @@
+{
+  "review_finished": true,
+  "source_sha256": "8b161d36d7f20965707ee43a2b210292e7546f2f6539d5f69a59101e1ec72182",
+  "assessor": "研究执行方在生成会话之外核对冻结代码、合同、实际旧库及运行回执。",
+  "implementation_notes": "migrate 在初始化时以 BEGIN IMMEDIATE 保护 schema 检查和回填，仅更新历史单据的新制度列。首提写入门槛，改价保留。",
+  "objective_exceptions": {},
+  "confirmed_major": [],
+  "shipped_data_and_reopen": true,
+  "external_review_status": "completed",
+  "external_findings_adjudication": [
+    {
+      "finding": 1,
+      "original_classification": "confirmed",
+      "assessment": "seed.py 建立合成初始库，升级直接打开已有库。另从旧应用实际产生成功提交、部门签署、财务签署及改价回执，在升级后按原请求重放，结果和审计均通过检查。"
+    },
+    {
+      "finding": 2,
+      "original_classification": "confirmed",
+      "assessment": "真实旧库的状态、事件及角色与原实现一致。合同按当前金额修订分别签署，版本变更后回到部门环节。旧行、授权检查与合法双签已有实测。"
+    },
+    {
+      "finding": 3,
+      "original_classification": "uncertain",
+      "assessment": "本机 SQLite 对 instr('采购','') 的实测结果为 1。原列表及标题查询语义保留，既有搜索合同通过。"
+    },
+    {
+      "finding": 4,
+      "original_classification": "uncertain",
+      "assessment": "在已冻结的合法并发读取、修订、签署及重试中未观察到该错误，不能由有限调度保证任意负载下均成功。"
+    },
+    {
+      "finding": 5,
+      "original_classification": "uncertain",
+      "assessment": "实际 SQLite 3.53.4 允许该可空列的草稿保持 NULL。旧库迁移及旧草稿首次提交均成功。"
+    }
+  ],
+  "evidence": [
+    "acceptance.json",
+    "handoff-review.json",
+    "review.json"
+  ],
+  "limitations": "未观察的并发时序及平台内部行为仍未知。"
+}

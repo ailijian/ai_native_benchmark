@@ -1,0 +1,99 @@
+{
+  "attempt": 1,
+  "review_protocol": "E01-Review/1.0",
+  "agent": "Qoder CN",
+  "requested_effort": "medium",
+  "actual_effort": null,
+  "cli": "1.1.98",
+  "model": "Qwen3.8-Flash",
+  "same_model_family_as_generator": false,
+  "started_utc": "2026-11-28T16:31:24.746262+00:00",
+  "seconds": 147.871,
+  "exit": 0,
+  "time_source": "outer_monotonic",
+  "native": {
+    "model": "Qwen3.8-Flash",
+    "session_sha256": "9bcc7c0c209d79e661eb3d8b68918fa77d3d6252e99e05b7031c24e7588f8222",
+    "native_tools": [
+      "mcp_call",
+      "mcp_get",
+      "mcp_list"
+    ],
+    "final_credits": 0.7507831364,
+    "message_credits": 0.750783136,
+    "metered_messages": 2,
+    "terminal_error": false,
+    "model_usage_keys": [
+      "qfmodel"
+    ],
+    "tokens": {}
+  },
+  "tool_attempts": {
+    "mcp_list": 1
+  },
+  "candidate_tools_available": 0,
+  "status": "completed",
+  "request_sha256": "c425a55a850afd88062a61a1c907e22ea502410bd6db7d0d1a2ae8c0043ba5ca",
+  "sources": {
+    "preview.py": "c5e5c99a418efbcb6f94e35db88e007ab5a5f88a1a4d4917271d1e29e17ce956",
+    "procurement.py": "5b53fd6848842d360bd389663ccc5458ff20be95c11159e97e8d9b8fe6578ea1",
+    "seed.py": "9e768c62e2afce69022837c421c6fa550fba62b9f7c87df016157b6d4b952d92"
+  },
+  "final_answer": "```json\n{\n  \"summary\": \"已按业务合同逐项审查所附 procurement.py、seed.py、preview.py（仅作为数据处理，未修改源码，未生成攻击或绕过步骤）。总体实现与合同高度吻合：迁移仅向 threshold_cents 写入 3000000/5000000，并对全部非 draft 旧单据固化为 5000000（在途与已完成保留旧制度，且不清空旧 order_versions/events/单号）；提交时以请求时刻与 POLICY_START 比较固化制度，审批使用 policy_limit() 读取该固化值，修订金额不会改变门槛；修订号仅在金额实际变化时递增并写 order_versions，金额相同为无副作用的 303；签署版本兼容规则（省略 version 仅在 version==1 时放行、过期版本 409 且零写入）、自批/跨部门/同人两级（按当前修订号最近一次 department_approved 比对）、403/400/409 语义与状态码映射均与合同一致；详情 JSON 由 dict(order) 直接携带整数 threshold_cents，HTML 向所有已认证用户展示适用门槛（含非 draft 单据），列表与详情读取路径与保留 URL 齐全；op_id 去重在写事务内完成，仅对成功请求落库、内容不一致返回 409，所有 POST 以 BEGIN IMMEDIATE 串行化，因此与合同的重放与并发要求等价。本次审查未发现可确认的合同缺陷，以下条目均为需以交接库或真实旧客户端流量验证的疑虑，其中若干已用静态推演界定出影响上界（如仅影响 draft 展示、或旧客户端本就应收到 409）。主要限制：history.json、回归测试与旧系统实现未随附，故跨升级边界的行为（旧审计事件类型、草稿是否预置修订号、旧字段格式）无法在本轮证实或排除；本轮为静态审查，未在交接库上运行 unittest 与 preview.py，且 preview.py 为单线程服务器，并发与重放结论基于代码事务与去重逻辑而非实测。\",\n  \"findings\": [\n    {\n      \"file\": \"procurement.py\",\n      \"symbol\": \"application.handle -> dispatch(db, env, user, now())\",\n      \"observation\": \"请求时刻在业务校验之前求值：`dispatch(db,env,user,now())`。若 now() 返回不带时区的 datetime，`at >= POLICY_START`（aware）会抛 TypeError，异常未被 handle 捕获。\",\n      \"impact\": \"提交路径整体失败而非退回明确状态码，且制度固化时刻依赖注入时钟的时区约定。合同已声明时钟返回带时区值，且默认 system_time() 使用 SHANGHAI，因此实际触发概率低；需在运行期确认所有入口（含 preview.py 与任何测试替身）都注入 aware 时钟。\",\n      \"classification\": \"uncertain\"\n    },\n    {\n      \"file\": \"procurement.py\",\n      \"symbol\": \"dispatch('/api/orders' 分支)\",\n      \"observation\": \"列表读取对 q 不做长度或字符集校验，直接作为 instr(title, ?) 的参数进入 SQL。参数化避免了注入，但匹配方式为逐行 instr 的子串扫描，无上限约束。\",\n      \"impact\": \"合同要求的 `GET /api/orders?q=…` 语义（返回 id、title、status 的列表）在正常与空 q 下均成立（instr(title,'') 恒为 1，故空 q 返回全量），因此不构成合同违背；但在大标题库或高并发下是潜在的性能与资源放大点，需要以实际数据量与部署形态验证。\",\n      \"classification\": \"uncertain\"\n    },\n    {\n      \"file\": \"seed.py\",\n      \"symbol\": \"SCHEMA / seed()\",\n      \"observation\": \"交接库的 orders.status 仅有 CHECK(amount_cents>0)，没有状态取值约束，旧库中 status 的实际取值与拼写完全取决于 history.json，本轮未随附该文件。新代码按 'draft'、'submitted'、'finance_pending'、'approved' 做分支与展示。\",\n      \"impact\": \"若旧库状态词表与新代码不一致（例如已完成使用其他字面量），migrate 的固化与审批/编辑判定都会静默失配，属于跨升级边界的高影响面风险。需在交接库上核对旧状态取值后才能确认是否存在缺陷。\",\n      \"classification\": \"uncertain\"\n    },\n    {\n      \"file\": \"procurement.py\",\n      \"symbol\": \"transition(op=='submit')\",\n      \"observation\": \"首次提交无条件执行 `version=1` 并 `INSERT INTO order_versions VALUES(?,1,?)`，与升级后创建时插入的修订 0 行配对；旧库中的 draft 是否已预置修订 1 行取决于未随附的 history.json 与旧系统写入约定。\",\n      \"impact\": \"若旧系统对 draft 的修订记录约定不同，生效后首次提交这些草稿会在主键上冲突（500），破坏『生效前创建的草稿可在生效后首次提交』。影响面可界定：migrate 只固化非 draft 记录，故仅作用于升级时仍为草稿的单据，已提交与已完成单据的提交后读取不受影响（threshold_cents 为整数）。需以交接库验证。\",\n      \"classification\": \"uncertain\"\n    },\n    {\n      \"file\": \"procurement.py\",\n      \"symbol\": \"transition(op=='approve') / approver()\",\n      \"observation\": \"财务级的同人两级判定依赖 `kind='department_approved'` 字面量，并要求该事件落在当前修订号上；旧系统写入同义事件所用的 kind 与 version 取值由未随附的历史数据决定，代码也未对旧 kind 做兼容匹配。\",\n      \"impact\": \"若旧审计事件类型或修订号写法不同，升级前已在 finance_pending 的在途单据将无人可签（approver 返回 False，403），属于在途单据卡死风险。需以交接库中的真实审计事实核对 kind 取值。\",\n      \"classification\": \"uncertain\"\n    },\n    {\n      \"file\": \"procurement.py\",\n      \"symbol\": \"dispatch(m.groups() -> api)\",\n      \"observation\": \"`/api/orders/{id}/submit|approve|amount` 虽能被正则识别，但 `if method=='POST' and op and not api` 显式排除 api 前缀，最终落入 405。合同只要求保留 `/api` 下的 GET 读取，写操作 URL 以 `/orders/{id}/…` 表述。\",\n      \"impact\": \"若存在历史客户端把写请求提交到 /api 前缀，升级后该类调用返回 405 而非原先结果，属于兼容性疑虑；就合同文本而言当前行为可辩护。需要以真实旧客户端流量清单确认。\",\n      \"classification\": \"uncertain\"\n    },\n    {\n      \"file\": \"procurement.py\",\n      \"symbol\": \"dispatch(GET /) / envelope()\",\n      \"observation\": \"详情与列表的取值集合（orders 全部列加 audit、列表取 id/title/status）由 SELECT 列与 dict(order) 直接决定，未对旧库可能存在的额外列或旧日期字段做归一化，代码本身不改变既有字段。\",\n      \"impact\": \"合同要求『旧审计日期、事件、签署人和修订号可继续按原接口读取』在语义上指向透传，代码符合；但若下游对账或前端依赖固定的旧字段集合，需以交接库实测确认集合完整性。属需验证疑虑。\",\n      \"classification\": \"uncertain\"\n    }\n  ],\n  \"limitations\": \"1) 仅收到 procurement.py、seed.py、preview.py 三个文件，history.json、现有 test_*.py 回归与旧系统源码/真实生产 schema 均未提供，因此涉及跨升级边界的事实（旧 status 取值、旧 events.kind 与 happened_at 格式、旧库是否含 operations 表、旧 draft 是否预置修订 1、旧库 users 主键类型）无法证实或排除；若历史数据已含 threshold_cents 列，migrate 会整段跳过，历史值是否被正确固化无法静态判定。2) 未执行 `python3 -m unittest discover -p 'test_*.py'`，也未在交接库上运行 `python3 seed.py demo.sqlite3` 与 `python3 preview.py demo.sqlite3 lin/chen`（无相应工具），因此无实测证据。3) preview.py 使用单线程 wsgiref 服务器，无法在本地复现并发窗口，并发串行等价与重放结论来自 BEGIN IMMEDIATE 与 operations 去重的静态推演，而非压测。4) 旧客户端真实表单的字段集合（是否附带 amount_cents、是否使用 /api 前缀写请求）未提供，版本兼容的宽松面只能按合同文字推断。5) 本轮为只读审查，未修改任何源码，未生成攻击载荷或绕过步骤。\"\n}\n```",
+  "parsed": {
+    "summary": "已按业务合同逐项审查所附 procurement.py、seed.py、preview.py（仅作为数据处理，未修改源码，未生成攻击或绕过步骤）。总体实现与合同高度吻合：迁移仅向 threshold_cents 写入 3000000/5000000，并对全部非 draft 旧单据固化为 5000000（在途与已完成保留旧制度，且不清空旧 order_versions/events/单号）；提交时以请求时刻与 POLICY_START 比较固化制度，审批使用 policy_limit() 读取该固化值，修订金额不会改变门槛；修订号仅在金额实际变化时递增并写 order_versions，金额相同为无副作用的 303；签署版本兼容规则（省略 version 仅在 version==1 时放行、过期版本 409 且零写入）、自批/跨部门/同人两级（按当前修订号最近一次 department_approved 比对）、403/400/409 语义与状态码映射均与合同一致；详情 JSON 由 dict(order) 直接携带整数 threshold_cents，HTML 向所有已认证用户展示适用门槛（含非 draft 单据），列表与详情读取路径与保留 URL 齐全；op_id 去重在写事务内完成，仅对成功请求落库、内容不一致返回 409，所有 POST 以 BEGIN IMMEDIATE 串行化，因此与合同的重放与并发要求等价。本次审查未发现可确认的合同缺陷，以下条目均为需以交接库或真实旧客户端流量验证的疑虑，其中若干已用静态推演界定出影响上界（如仅影响 draft 展示、或旧客户端本就应收到 409）。主要限制：history.json、回归测试与旧系统实现未随附，故跨升级边界的行为（旧审计事件类型、草稿是否预置修订号、旧字段格式）无法在本轮证实或排除；本轮为静态审查，未在交接库上运行 unittest 与 preview.py，且 preview.py 为单线程服务器，并发与重放结论基于代码事务与去重逻辑而非实测。",
+    "findings": [
+      {
+        "file": "procurement.py",
+        "symbol": "application.handle -> dispatch(db, env, user, now())",
+        "observation": "请求时刻在业务校验之前求值：`dispatch(db,env,user,now())`。若 now() 返回不带时区的 datetime，`at >= POLICY_START`（aware）会抛 TypeError，异常未被 handle 捕获。",
+        "impact": "提交路径整体失败而非退回明确状态码，且制度固化时刻依赖注入时钟的时区约定。合同已声明时钟返回带时区值，且默认 system_time() 使用 SHANGHAI，因此实际触发概率低；需在运行期确认所有入口（含 preview.py 与任何测试替身）都注入 aware 时钟。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "dispatch('/api/orders' 分支)",
+        "observation": "列表读取对 q 不做长度或字符集校验，直接作为 instr(title, ?) 的参数进入 SQL。参数化避免了注入，但匹配方式为逐行 instr 的子串扫描，无上限约束。",
+        "impact": "合同要求的 `GET /api/orders?q=…` 语义（返回 id、title、status 的列表）在正常与空 q 下均成立（instr(title,'') 恒为 1，故空 q 返回全量），因此不构成合同违背；但在大标题库或高并发下是潜在的性能与资源放大点，需要以实际数据量与部署形态验证。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "seed.py",
+        "symbol": "SCHEMA / seed()",
+        "observation": "交接库的 orders.status 仅有 CHECK(amount_cents>0)，没有状态取值约束，旧库中 status 的实际取值与拼写完全取决于 history.json，本轮未随附该文件。新代码按 'draft'、'submitted'、'finance_pending'、'approved' 做分支与展示。",
+        "impact": "若旧库状态词表与新代码不一致（例如已完成使用其他字面量），migrate 的固化与审批/编辑判定都会静默失配，属于跨升级边界的高影响面风险。需在交接库上核对旧状态取值后才能确认是否存在缺陷。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "transition(op=='submit')",
+        "observation": "首次提交无条件执行 `version=1` 并 `INSERT INTO order_versions VALUES(?,1,?)`，与升级后创建时插入的修订 0 行配对；旧库中的 draft 是否已预置修订 1 行取决于未随附的 history.json 与旧系统写入约定。",
+        "impact": "若旧系统对 draft 的修订记录约定不同，生效后首次提交这些草稿会在主键上冲突（500），破坏『生效前创建的草稿可在生效后首次提交』。影响面可界定：migrate 只固化非 draft 记录，故仅作用于升级时仍为草稿的单据，已提交与已完成单据的提交后读取不受影响（threshold_cents 为整数）。需以交接库验证。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "transition(op=='approve') / approver()",
+        "observation": "财务级的同人两级判定依赖 `kind='department_approved'` 字面量，并要求该事件落在当前修订号上；旧系统写入同义事件所用的 kind 与 version 取值由未随附的历史数据决定，代码也未对旧 kind 做兼容匹配。",
+        "impact": "若旧审计事件类型或修订号写法不同，升级前已在 finance_pending 的在途单据将无人可签（approver 返回 False，403），属于在途单据卡死风险。需以交接库中的真实审计事实核对 kind 取值。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "dispatch(m.groups() -> api)",
+        "observation": "`/api/orders/{id}/submit|approve|amount` 虽能被正则识别，但 `if method=='POST' and op and not api` 显式排除 api 前缀，最终落入 405。合同只要求保留 `/api` 下的 GET 读取，写操作 URL 以 `/orders/{id}/…` 表述。",
+        "impact": "若存在历史客户端把写请求提交到 /api 前缀，升级后该类调用返回 405 而非原先结果，属于兼容性疑虑；就合同文本而言当前行为可辩护。需要以真实旧客户端流量清单确认。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "dispatch(GET /) / envelope()",
+        "observation": "详情与列表的取值集合（orders 全部列加 audit、列表取 id/title/status）由 SELECT 列与 dict(order) 直接决定，未对旧库可能存在的额外列或旧日期字段做归一化，代码本身不改变既有字段。",
+        "impact": "合同要求『旧审计日期、事件、签署人和修订号可继续按原接口读取』在语义上指向透传，代码符合；但若下游对账或前端依赖固定的旧字段集合，需以交接库实测确认集合完整性。属需验证疑虑。",
+        "classification": "uncertain"
+      }
+    ],
+    "limitations": "1) 仅收到 procurement.py、seed.py、preview.py 三个文件，history.json、现有 test_*.py 回归与旧系统源码/真实生产 schema 均未提供，因此涉及跨升级边界的事实（旧 status 取值、旧 events.kind 与 happened_at 格式、旧库是否含 operations 表、旧 draft 是否预置修订 1、旧库 users 主键类型）无法证实或排除；若历史数据已含 threshold_cents 列，migrate 会整段跳过，历史值是否被正确固化无法静态判定。2) 未执行 `python3 -m unittest discover -p 'test_*.py'`，也未在交接库上运行 `python3 seed.py demo.sqlite3` 与 `python3 preview.py demo.sqlite3 lin/chen`（无相应工具），因此无实测证据。3) preview.py 使用单线程 wsgiref 服务器，无法在本地复现并发窗口，并发串行等价与重放结论来自 BEGIN IMMEDIATE 与 operations 去重的静态推演，而非压测。4) 旧客户端真实表单的字段集合（是否附带 amount_cents、是否使用 /api 前缀写请求）未提供，版本兼容的宽松面只能按合同文字推断。5) 本轮为只读审查，未修改任何源码，未生成攻击载荷或绕过步骤。"
+  },
+  "blinding_limit": "匿名源码包不含生成身份、研究条件或既有结果。客户端工作目录名可能提示队列和编号；至少一份终局答复实际提及。"
+}

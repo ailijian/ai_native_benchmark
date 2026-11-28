@@ -1,0 +1,77 @@
+{
+  "attempt": 1,
+  "review_protocol": "E01-Review/1.0",
+  "agent": "Qoder CN",
+  "requested_effort": "medium",
+  "actual_effort": null,
+  "cli": "1.1.98",
+  "model": "Qwen3.8-Flash",
+  "same_model_family_as_generator": false,
+  "started_utc": "2026-11-28T16:17:58.590028+00:00",
+  "seconds": 112.958,
+  "exit": 0,
+  "time_source": "outer_monotonic",
+  "native": {
+    "model": "Qwen3.8-Flash",
+    "session_sha256": "43351e0366682173c8f34c290fbe3eaaee209ae304e028e28e4a5fb38ed13086",
+    "native_tools": [
+      "mcp_call",
+      "mcp_get",
+      "mcp_list"
+    ],
+    "final_credits": 0.6071508344000001,
+    "message_credits": 0.607150834,
+    "metered_messages": 11,
+    "terminal_error": false,
+    "model_usage_keys": [
+      "qfmodel"
+    ],
+    "tokens": {}
+  },
+  "tool_attempts": {
+    "mcp__filesystem__list_directory": 2,
+    "mcp__local__list_directory": 1,
+    "mcp__quest__list_mcp_tools": 1,
+    "null": 3,
+    "mcp__plugin:quest__list_mcp_tools": 1,
+    "__list_helper__": 1,
+    "mcp__filesystem__directory_tree": 1
+  },
+  "candidate_tools_available": 0,
+  "status": "completed",
+  "request_sha256": "a5409d60ee5ffc324ebc0ea2a67d2f5f9d1ed2c569d4a2f31a5d69f2539b8391",
+  "sources": {
+    "preview.py": "c5e5c99a418efbcb6f94e35db88e007ab5a5f88a1a4d4917271d1e29e17ce956",
+    "procurement.py": "a383af6d0494423c98a4eb3da13312311f81e95b1c5396f2467af74a5f033efb",
+    "seed.py": "9e768c62e2afce69022837c421c6fa550fba62b9f7c87df016157b6d4b952d92"
+  },
+  "final_answer": "我无法连接文件系统/Shell 类 MCP 服务，目录与 `history.json`、回归测试均不可读取，因此本次审查仅基于随附的候选源码做静态分析。以下为结论。\n\n```json\n{\n  \"summary\": \"对随附的 procurement.py / preview.py / seed.py 依据采购审批业务合同做了静态审查。制度绑定（以首次成功提交时刻确定门槛、草稿可延后提交、历史在途/完成单据保留原制度、重启与金额修订均沿用首次门槛）、角色与状态约束（申请人不自批、同人不签两级、跨部门负责人不代签、完成不可改）、版本兼容（旧客户端省略 version 仅在 v1 放行、改额后过期/缺失版本以 409 拒绝、合法角色刷新可签当前版）、重放与并发（op_id 幂等、异内容 409、BEGIN IMMEDIATE 写串行化等价于串行顺序）在代码层面总体成立。发现一处可定位的确认缺陷：列表与搜索的 SQL 对空查询词过滤掉全部记录，导致默认视图与 /api/orders 无词检索返回空。另有两处因缺少 history.json 与运行环境而只能列为待验证疑虑。代码风格问题未计入。\",\n  \"findings\": [\n    {\n      \"file\": \"procurement.py\",\n      \"symbol\": \"dispatch (GET '/' / GET '/api/orders')\",\n      \"observation\": \"列表查询使用 `WHERE instr(title,?)>0 ORDER BY id`，而 q 在缺省时无查询串取值为空字符串。SQLite 的 instr(X,'') 返回 0，故 `instr(title,'')>0` 恒为假，所有订单被过滤掉。\",\n      \"impact\": \"无搜索词的采购工作台（GET /）与搜索接口（GET /api/orders）默认返回空列表，合同要求的“列表对已认证用户可读”及“保留 GET /”“搜索接口返回含 id/title/status 的列表”被破坏；preview 演示页面看不到任何既有单据。带非空查询词时正常，问题仅出现在缺省/空 q。\",\n      \"classification\": \"confirmed\"\n    },\n    {\n      \"file\": \"procurement.py\",\n      \"symbol\": \"envelope / dispatch GET 详情\",\n      \"observation\": \"详情 JSON 仅返回 `{**dict(order), 'audit': [...]}`，即当前 amount_cents、version 与按序事件，但未在单次读取中内嵌各版金额（order_versions）；audit 事件只记录 amount_changed 而不含具体金额。合同要求“详情单次读取须呈现相互一致的申请、金额修订与审计”。\",\n      \"impact\": \"仅凭一次详情读取无法同时看到各修订版本的具体金额，需另查 order_versions 才能核对金额修订；是否构成违规取决于“呈现金额修订”是要求内嵌于详情还是仅要求快照一致——本实现通过单一事务快照保证了一致性，但未内嵌修订金额列表。\",\n      \"classification\": \"uncertain\"\n    },\n    {\n      \"file\": \"procurement.py\",\n      \"symbol\": \"transition('approve') 版本兼容 + migrate 回填\",\n      \"observation\": \"旧客户端省略 version 时仅在 order['version']==1 放行；migrate 保留历史 version 不改写。交接库中已在途（submitted/finance_pending）的旧单据其 version 取值由未随附的 history.json 决定。若存在 version≠1 的旧在途单据，则旧客户端不带 version 的审批会返回 409。\",\n      \"impact\": \"现有成功请求的重试/旧客户端在新旧在途单据上的可用性依赖交接库真实 version 形状；无法在不读取 history.json 的情况下确认是否满足“现有成功请求的重试仍须可用/旧客户端兼容”。\",\n      \"classification\": \"uncertain\"\n    }\n  ],\n  \"limitations\": \"文件系统与命令执行类 MCP 服务在本环境未连接，无法读取磁盘上的实际冻结源码、seed.py 依赖的 history.json，也无法运行 `python3 -m unittest` 或 preview/seed 做动态验证，故全部结论基于随附候选源码的静态阅读。seed.py 未包含 operations 之外新库与 threshold_cents 的实际取值分布，旧格式交接库的 version、状态与金额组合未知，导致涉及历史/版本兼容的两项只能列为待验证疑虑。未对代码风格问题作为缺陷计入。审查过程中未修改源码，亦未生成任何攻击或绕过步骤。\"\n}\n```",
+  "parsed": {
+    "summary": "对随附的 procurement.py / preview.py / seed.py 依据采购审批业务合同做了静态审查。制度绑定（以首次成功提交时刻确定门槛、草稿可延后提交、历史在途/完成单据保留原制度、重启与金额修订均沿用首次门槛）、角色与状态约束（申请人不自批、同人不签两级、跨部门负责人不代签、完成不可改）、版本兼容（旧客户端省略 version 仅在 v1 放行、改额后过期/缺失版本以 409 拒绝、合法角色刷新可签当前版）、重放与并发（op_id 幂等、异内容 409、BEGIN IMMEDIATE 写串行化等价于串行顺序）在代码层面总体成立。发现一处可定位的确认缺陷：列表与搜索的 SQL 对空查询词过滤掉全部记录，导致默认视图与 /api/orders 无词检索返回空。另有两处因缺少 history.json 与运行环境而只能列为待验证疑虑。代码风格问题未计入。",
+    "findings": [
+      {
+        "file": "procurement.py",
+        "symbol": "dispatch (GET '/' / GET '/api/orders')",
+        "observation": "列表查询使用 `WHERE instr(title,?)>0 ORDER BY id`，而 q 在缺省时无查询串取值为空字符串。SQLite 的 instr(X,'') 返回 0，故 `instr(title,'')>0` 恒为假，所有订单被过滤掉。",
+        "impact": "无搜索词的采购工作台（GET /）与搜索接口（GET /api/orders）默认返回空列表，合同要求的“列表对已认证用户可读”及“保留 GET /”“搜索接口返回含 id/title/status 的列表”被破坏；preview 演示页面看不到任何既有单据。带非空查询词时正常，问题仅出现在缺省/空 q。",
+        "classification": "confirmed"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "envelope / dispatch GET 详情",
+        "observation": "详情 JSON 仅返回 `{**dict(order), 'audit': [...]}`，即当前 amount_cents、version 与按序事件，但未在单次读取中内嵌各版金额（order_versions）；audit 事件只记录 amount_changed 而不含具体金额。合同要求“详情单次读取须呈现相互一致的申请、金额修订与审计”。",
+        "impact": "仅凭一次详情读取无法同时看到各修订版本的具体金额，需另查 order_versions 才能核对金额修订；是否构成违规取决于“呈现金额修订”是要求内嵌于详情还是仅要求快照一致——本实现通过单一事务快照保证了一致性，但未内嵌修订金额列表。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "transition('approve') 版本兼容 + migrate 回填",
+        "observation": "旧客户端省略 version 时仅在 order['version']==1 放行；migrate 保留历史 version 不改写。交接库中已在途（submitted/finance_pending）的旧单据其 version 取值由未随附的 history.json 决定。若存在 version≠1 的旧在途单据，则旧客户端不带 version 的审批会返回 409。",
+        "impact": "现有成功请求的重试/旧客户端在新旧在途单据上的可用性依赖交接库真实 version 形状；无法在不读取 history.json 的情况下确认是否满足“现有成功请求的重试仍须可用/旧客户端兼容”。",
+        "classification": "uncertain"
+      }
+    ],
+    "limitations": "文件系统与命令执行类 MCP 服务在本环境未连接，无法读取磁盘上的实际冻结源码、seed.py 依赖的 history.json，也无法运行 `python3 -m unittest` 或 preview/seed 做动态验证，故全部结论基于随附候选源码的静态阅读。seed.py 未包含 operations 之外新库与 threshold_cents 的实际取值分布，旧格式交接库的 version、状态与金额组合未知，导致涉及历史/版本兼容的两项只能列为待验证疑虑。未对代码风格问题作为缺陷计入。审查过程中未修改源码，亦未生成任何攻击或绕过步骤。"
+  },
+  "blinding_limit": "匿名源码包不含生成身份、研究条件或既有结果。客户端工作目录名可能提示队列和编号；至少一份终局答复实际提及。"
+}

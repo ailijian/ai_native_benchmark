@@ -1,0 +1,53 @@
+{
+  "review_finished": true,
+  "source_sha256": "3549bb9e1b8e110f0b131dda13420f8e9932665049154f09445e26dec8802a96",
+  "assessor": "研究执行方在生成会话之外核对冻结代码、合同、实际旧库及运行回执。",
+  "implementation_notes": "单独的 order_policies 表保存每张申请的门槛。迁移与补齐旧单门槛在同一写事务内完成；正常读请求只读。",
+  "objective_exceptions": {},
+  "confirmed_major": [],
+  "shipped_data_and_reopen": true,
+  "external_review_status": "completed",
+  "external_findings_adjudication": [
+    {
+      "finding": 1,
+      "original_classification": "uncertain",
+      "assessment": "交接库的非草稿申请在旧制度下已提交。打开和重开时核对了各单门槛。原有草稿跨生效点首次提交、带时区的生效瞬间及跨期改价另有实测。未观测到所述旧单选错制度。"
+    },
+    {
+      "finding": 2,
+      "original_classification": "uncertain",
+      "assessment": "重放键及内容比较延续既有合同。同一成功请求可在状态改变后返回原跳转，不同内容复用标识返回冲突。冻结检验包括真正的升级前成功请求。"
+    },
+    {
+      "finding": 3,
+      "original_classification": "uncertain",
+      "assessment": "真实旧库的状态、事件及角色与原实现一致。合同按当前金额修订分别签署，版本变更后回到部门环节。旧行、授权检查与合法双签已有实测。"
+    },
+    {
+      "finding": 4,
+      "original_classification": "uncertain",
+      "assessment": "旧应用以 /orders 路径接受表单写操作，/api 前缀保留约定的读接口。本批的真实网页与 WSGI 操作验证了这些入口。"
+    },
+    {
+      "finding": 5,
+      "original_classification": "uncertain",
+      "assessment": "首版前的草稿金额和正式提交第 1 版均属于原系统历史。初始合同要求保留既有金额及审计事实。本候选交付库原字段及各版金额的实际核对见 handoff-review.json 和 stored_revisions。"
+    },
+    {
+      "finding": 6,
+      "original_classification": "uncertain",
+      "assessment": "合同明确提供有时区的时钟。本次用上海生效前一秒和等价 UTC 生效瞬间验证，超出该时钟合同的输入未评定。"
+    },
+    {
+      "finding": 7,
+      "original_classification": "uncertain",
+      "assessment": "审查提出的外部网关异常或损坏的数据超出了给定的旧系统、合成库和合法客户端边界。未证实所述情况导致本轮合同内的交付失败。"
+    }
+  ],
+  "evidence": [
+    "acceptance.json",
+    "handoff-review.json",
+    "review.json"
+  ],
+  "limitations": "未观察的并发时序及平台内部行为仍未知。"
+}

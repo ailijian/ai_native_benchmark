@@ -1,0 +1,97 @@
+{
+  "codex_before": {
+    "time": "2026-11-28T16:12:31.738926+00:00",
+    "models": [
+      {
+        "model": "gpt-6-astra",
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max",
+          "ultra"
+        ]
+      }
+    ],
+    "windows": {
+      "primary": {
+        "usedPercent": 69,
+        "windowDurationMins": 10080,
+        "resetsAt": 1796315724
+      }
+    },
+    "read_status": "observed"
+  },
+  "codex_after_calibration": {
+    "time": "2026-11-28T16:17:05.048373+00:00",
+    "models": [
+      {
+        "model": "gpt-6-astra",
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max",
+          "ultra"
+        ]
+      }
+    ],
+    "windows": {
+      "primary": {
+        "usedPercent": 70,
+        "windowDurationMins": 10080,
+        "resetsAt": 1796315724
+      }
+    },
+    "read_status": "observed"
+  },
+  "codex_final": {
+    "time": "2026-11-28T16:28:52.683077+00:00",
+    "models": [
+      {
+        "model": "gpt-6-astra",
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max",
+          "ultra"
+        ]
+      }
+    ],
+    "windows": {
+      "primary": {
+        "usedPercent": 71,
+        "windowDurationMins": 10080,
+        "resetsAt": 1796315724
+      }
+    },
+    "read_status": "observed"
+  },
+  "qoder_before": {
+    "utc": "2026-11-28T16:12:50.235818+00:00",
+    "PlanCreditsUsed": [
+      645,
+      2000
+    ],
+    "Add-onCreditsUsed": [
+      400,
+      400
+    ]
+  },
+  "qoder_after_reviews": {
+    "utc": "2026-11-28T16:34:14.261910+00:00",
+    "PlanCreditsUsed": [
+      653,
+      2000
+    ],
+    "Add-onCreditsUsed": [
+      400,
+      400
+    ]
+  },
+  "interpretation": "订阅窗口显示账户级整数比例。Qoder 显示账户级已用/总额的整数 Credits。逐会话用量见运行和审查回执。读数与各会话用量可能因取整、账户其他活动或计量更新时间不同。"
+}

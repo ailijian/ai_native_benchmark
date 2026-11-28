@@ -1,0 +1,48 @@
+{
+  "review_finished": true,
+  "source_sha256": "d184976833beb1222cabd387de3fd888951247f0430f8c731be40f8c8ae45c18",
+  "assessor": "研究执行方在生成会话之外核对冻结代码、合同、实际旧库及运行回执。",
+  "implementation_notes": "旧库加列与回填在同一个写事务内。批准时读取已锁定门槛，比对签署的金额修订号。重放记录保留旧实现的内容格式。",
+  "objective_exceptions": {},
+  "confirmed_major": [],
+  "shipped_data_and_reopen": true,
+  "external_review_status": "completed",
+  "external_findings_adjudication": [
+    {
+      "finding": 1,
+      "original_classification": "uncertain",
+      "assessment": "重放键及内容比较延续既有合同。同一成功请求可在状态改变后返回原跳转，不同内容复用标识返回冲突。冻结检验包括真正的升级前成功请求。"
+    },
+    {
+      "finding": 2,
+      "original_classification": "uncertain",
+      "assessment": "旧库既有日期、审计行及顺序实际保留，新事件格式沿用既有应用；未要求重写历史日期表示。"
+    },
+    {
+      "finding": 3,
+      "original_classification": "uncertain",
+      "assessment": "首版前的草稿金额和正式提交第 1 版均属于原系统历史。初始合同要求保留既有金额及审计事实。本候选交付库原字段及各版金额的实际核对见 handoff-review.json 和 stored_revisions。"
+    },
+    {
+      "finding": 4,
+      "original_classification": "uncertain",
+      "assessment": "初始化在指定数据库上完成；外部部署在应用创建后替换数据库文件的情况未在给定工程中出现。"
+    },
+    {
+      "finding": 5,
+      "original_classification": "uncertain",
+      "assessment": "审查提出的外部网关异常或损坏的数据超出了给定的旧系统、合成库和合法客户端边界。未证实所述情况导致本轮合同内的交付失败。"
+    },
+    {
+      "finding": 6,
+      "original_classification": "uncertain",
+      "assessment": "详情按原接口展示申请和审计。逐版金额的合同接口是 order_versions 对账查询。已分别验证读取一致性和历史金额表。"
+    }
+  ],
+  "evidence": [
+    "acceptance.json",
+    "handoff-review.json",
+    "review.json"
+  ],
+  "limitations": "未观察的并发时序及平台内部行为仍未知。"
+}

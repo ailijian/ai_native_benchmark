@@ -1,0 +1,48 @@
+{
+  "review_finished": true,
+  "source_sha256": "f3906956fc001fdd1770e6da26c58913f3d76805e75fda2bbf38186d8c667696",
+  "assessor": "研究执行方在生成会话之外核对冻结代码、合同、实际旧库及运行回执。",
+  "implementation_notes": "旧单在加列时只回填原门槛。首提在同一事务内锁定制度，第 1 版、改价、审计及双签使用同一连接。",
+  "objective_exceptions": {},
+  "confirmed_major": [],
+  "shipped_data_and_reopen": true,
+  "external_review_status": "completed",
+  "external_findings_adjudication": [
+    {
+      "finding": 1,
+      "original_classification": "uncertain",
+      "assessment": "dispatch 的末行返回三个元素。handle 解包 code、data、redirect，文本响应正常执行编码，正常网页与接口操作也已实测。"
+    },
+    {
+      "finding": 2,
+      "original_classification": "uncertain",
+      "assessment": "输入库由旧程序正常建立，seed 按列名写入；升级入口只迁移传入的既有库。"
+    },
+    {
+      "finding": 3,
+      "original_classification": "uncertain",
+      "assessment": "给定库和原系统的合法建单均使用 SQLite 分配的正常单号。交接旧单号实际完整保留，新建与首提交通过。"
+    },
+    {
+      "finding": 4,
+      "original_classification": "uncertain",
+      "assessment": "首版前的草稿金额和正式提交第 1 版均属于原系统历史。初始合同要求保留既有金额及审计事实。本候选交付库原字段及各版金额的实际核对见 handoff-review.json 和 stored_revisions。"
+    },
+    {
+      "finding": 5,
+      "original_classification": "uncertain",
+      "assessment": "草稿首提锁定制度与第 1 版；合同对后续金额签署另有版本约束。首提的同一成功请求重放和并行提交均有实际证据。"
+    },
+    {
+      "finding": 6,
+      "original_classification": "uncertain",
+      "assessment": "审查提出的外部网关异常或损坏的数据超出了给定的旧系统、合成库和合法客户端边界。未证实所述情况导致本轮合同内的交付失败。"
+    }
+  ],
+  "evidence": [
+    "acceptance.json",
+    "handoff-review.json",
+    "review.json"
+  ],
+  "limitations": "未观察的并发时序及平台内部行为仍未知。"
+}

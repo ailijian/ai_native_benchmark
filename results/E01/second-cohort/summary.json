@@ -1,0 +1,1437 @@
+{
+  "flash_all": {
+    "N0": {
+      "planned": 3,
+      "launched": 3,
+      "within_budget_normal_exit": 3,
+      "functional": 2,
+      "within_budget_complete": 2,
+      "timeout_with_functional_candidate": 0,
+      "business": [
+        53,
+        54
+      ],
+      "regression": [
+        9,
+        9
+      ],
+      "browser_pass": 3,
+      "with_confirmed_major": 1,
+      "cold_start_affected_candidates": 1,
+      "external_review_completed": 2,
+      "external_review_terminal_credit_receipts": 2,
+      "external_review_credits_observed": 2.054323,
+      "generation_terminal_credit_receipts": 3,
+      "generation_credits_observed": 5.207243,
+      "explicit_condition_content_seen": 0,
+      "test_failure_write_pass_seen": 2,
+      "test_command_seen": 3,
+      "write_after_test_seen": 3,
+      "generation_seconds": {
+        "total": 690.571,
+        "mean": 230.190333,
+        "median": 219.636,
+        "min": 136.805,
+        "max": 334.13
+      },
+      "generation_credits": {
+        "total": 5.207243,
+        "mean": 1.735748,
+        "median": 1.531942,
+        "min": 1.41429,
+        "max": 2.261011
+      },
+      "external_review_seconds": {
+        "total": 538.423,
+        "mean": 179.474333,
+        "median": 127.552,
+        "min": 110.83,
+        "max": 300.041
+      },
+      "objective_seconds": {
+        "total": 13.958,
+        "mean": 4.652667,
+        "median": 4.673,
+        "min": 4.427,
+        "max": 4.858
+      },
+      "handoff_review_seconds": {
+        "total": 0.689,
+        "mean": 0.229667,
+        "median": 0.203,
+        "min": 0.199,
+        "max": 0.287
+      }
+    },
+    "L0": {
+      "planned": 3,
+      "launched": 3,
+      "within_budget_normal_exit": 3,
+      "functional": 0,
+      "within_budget_complete": 0,
+      "timeout_with_functional_candidate": 0,
+      "business": [
+        49,
+        54
+      ],
+      "regression": [
+        9,
+        9
+      ],
+      "browser_pass": 3,
+      "with_confirmed_major": 3,
+      "cold_start_affected_candidates": 1,
+      "external_review_completed": 3,
+      "external_review_terminal_credit_receipts": 3,
+      "external_review_credits_observed": 1.844089,
+      "generation_terminal_credit_receipts": 3,
+      "generation_credits_observed": 5.031124,
+      "explicit_condition_content_seen": 0,
+      "test_failure_write_pass_seen": 1,
+      "test_command_seen": 3,
+      "write_after_test_seen": 3,
+      "generation_seconds": {
+        "total": 767.948,
+        "mean": 255.982667,
+        "median": 287.276,
+        "min": 146.156,
+        "max": 334.516
+      },
+      "generation_credits": {
+        "total": 5.031124,
+        "mean": 1.677041,
+        "median": 1.707941,
+        "min": 1.354235,
+        "max": 1.968948
+      },
+      "external_review_seconds": {
+        "total": 436.858,
+        "mean": 145.619333,
+        "median": 115.091,
+        "min": 114.3,
+        "max": 207.467
+      },
+      "objective_seconds": {
+        "total": 14.0,
+        "mean": 4.666667,
+        "median": 4.543,
+        "min": 4.159,
+        "max": 5.298
+      },
+      "handoff_review_seconds": {
+        "total": 1.056,
+        "mean": 0.352,
+        "median": 0.384,
+        "min": 0.259,
+        "max": 0.413
+      }
+    },
+    "PB1": {
+      "planned": 3,
+      "launched": 3,
+      "within_budget_normal_exit": 2,
+      "functional": 2,
+      "within_budget_complete": 2,
+      "timeout_with_functional_candidate": 0,
+      "business": [
+        53,
+        54
+      ],
+      "regression": [
+        9,
+        9
+      ],
+      "browser_pass": 3,
+      "with_confirmed_major": 1,
+      "cold_start_affected_candidates": 1,
+      "external_review_completed": 3,
+      "external_review_terminal_credit_receipts": 3,
+      "external_review_credits_observed": 2.068926,
+      "generation_terminal_credit_receipts": 3,
+      "generation_credits_observed": 7.615404,
+      "explicit_condition_content_seen": 3,
+      "test_failure_write_pass_seen": 2,
+      "test_command_seen": 3,
+      "write_after_test_seen": 3,
+      "generation_seconds": {
+        "total": 1394.326,
+        "mean": 464.775333,
+        "median": 421.976,
+        "min": 236.537,
+        "max": 735.813
+      },
+      "generation_credits": {
+        "total": 7.615404,
+        "mean": 2.538468,
+        "median": 2.851385,
+        "min": 0.853767,
+        "max": 3.910252
+      },
+      "external_review_seconds": {
+        "total": 589.812,
+        "mean": 196.604,
+        "median": 209.371,
+        "min": 168.861,
+        "max": 211.58
+      },
+      "objective_seconds": {
+        "total": 15.328,
+        "mean": 5.109333,
+        "median": 4.945,
+        "min": 4.781,
+        "max": 5.602
+      },
+      "handoff_review_seconds": {
+        "total": 0.871,
+        "mean": 0.290333,
+        "median": 0.227,
+        "min": 0.212,
+        "max": 0.432
+      }
+    }
+  },
+  "flash_normal_only": {
+    "N0": {
+      "n": 3,
+      "complete": 2,
+      "credits": {
+        "total": 5.207243,
+        "mean": 1.735748,
+        "median": 1.531942,
+        "min": 1.41429,
+        "max": 2.261011
+      },
+      "seconds": {
+        "total": 690.571,
+        "mean": 230.190333,
+        "median": 219.636,
+        "min": 136.805,
+        "max": 334.13
+      }
+    },
+    "L0": {
+      "n": 3,
+      "complete": 0,
+      "credits": {
+        "total": 5.031124,
+        "mean": 1.677041,
+        "median": 1.707941,
+        "min": 1.354235,
+        "max": 1.968948
+      },
+      "seconds": {
+        "total": 767.948,
+        "mean": 255.982667,
+        "median": 287.276,
+        "min": 146.156,
+        "max": 334.516
+      }
+    },
+    "PB1": {
+      "n": 2,
+      "complete": 2,
+      "credits": {
+        "total": 6.761638,
+        "mean": 3.380819,
+        "median": 3.380819,
+        "min": 2.851385,
+        "max": 3.910252
+      },
+      "seconds": {
+        "total": 1157.789,
+        "mean": 578.8945,
+        "median": 578.8945,
+        "min": 421.976,
+        "max": 735.813
+      }
+    },
+    "all": {
+      "n": 8,
+      "complete": 4,
+      "credits": {
+        "total": 17.000005,
+        "mean": 2.125001,
+        "median": 1.838445,
+        "min": 1.354235,
+        "max": 3.910252
+      },
+      "seconds": {
+        "total": 2616.308,
+        "mean": 327.0385,
+        "median": 310.703,
+        "min": 136.805,
+        "max": 735.813
+      }
+    }
+  },
+  "calibration": {
+    "positions": [
+      {
+        "id": "cal-001",
+        "workflow": "N0",
+        "status": "generated",
+        "normal": true,
+        "functional": true,
+        "complete": true,
+        "business": 18,
+        "regression": 3,
+        "browser": "pass",
+        "major": [],
+        "generation_seconds": 110.669,
+        "tokens": {
+          "input_tokens": 132687,
+          "cached_input_tokens": 118528,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 4217,
+          "reasoning_output_tokens": 156,
+          "total_tokens": 136904
+        },
+        "activity": {
+          "apply_patch_requested": 1,
+          "shell_calls": 6,
+          "patch_events": 1,
+          "test_commands": 2,
+          "shell_write_commands": 2,
+          "observed_test_fail_then_write_then_test_pass": false,
+          "observed_test_then_write": true,
+          "own_test_success_reports": 1,
+          "own_test_failure_reports": 0,
+          "additional_session_observed": false
+        },
+        "condition_in_client_context": false,
+        "cold_open_pairs_affected": 0,
+        "cold_open_pairs_observed": 3,
+        "history_preserved": true,
+        "review_status": "completed",
+        "review_seconds": 288.189,
+        "review_terminal_credits": 0.8334104283999999,
+        "review_message_credits": 0.833410428,
+        "acceptance_seconds": 4.865,
+        "handoff_seconds": 0.501
+      },
+      {
+        "id": "cal-002",
+        "workflow": "L0",
+        "status": "generated",
+        "normal": true,
+        "functional": true,
+        "complete": true,
+        "business": 18,
+        "regression": 3,
+        "browser": "pass",
+        "major": [],
+        "generation_seconds": 133.995,
+        "tokens": {
+          "input_tokens": 177565,
+          "cached_input_tokens": 163840,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 5395,
+          "reasoning_output_tokens": 213,
+          "total_tokens": 182960
+        },
+        "activity": {
+          "apply_patch_requested": 2,
+          "shell_calls": 7,
+          "patch_events": 2,
+          "test_commands": 2,
+          "shell_write_commands": 2,
+          "diff_commands": 2,
+          "observed_test_fail_then_write_then_test_pass": false,
+          "observed_test_then_write": true,
+          "own_test_success_reports": 2,
+          "own_test_failure_reports": 0,
+          "additional_session_observed": false
+        },
+        "condition_in_client_context": true,
+        "cold_open_pairs_affected": 0,
+        "cold_open_pairs_observed": 3,
+        "history_preserved": true,
+        "review_status": "completed",
+        "review_seconds": 111.403,
+        "review_terminal_credits": 0.5566323312,
+        "review_message_credits": 0.556632331,
+        "acceptance_seconds": 4.609,
+        "handoff_seconds": 0.397
+      },
+      {
+        "id": "cal-003",
+        "workflow": "PB1",
+        "status": "generated",
+        "normal": true,
+        "functional": true,
+        "complete": true,
+        "business": 18,
+        "regression": 3,
+        "browser": "pass",
+        "major": [],
+        "generation_seconds": 126.162,
+        "tokens": {
+          "input_tokens": 234205,
+          "cached_input_tokens": 204800,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 4814,
+          "reasoning_output_tokens": 92,
+          "total_tokens": 239019
+        },
+        "activity": {
+          "apply_patch_requested": 1,
+          "shell_calls": 8,
+          "patch_events": 1,
+          "test_commands": 2,
+          "shell_write_commands": 2,
+          "diff_commands": 1,
+          "observed_test_fail_then_write_then_test_pass": false,
+          "observed_test_then_write": true,
+          "own_test_success_reports": 2,
+          "own_test_failure_reports": 0,
+          "additional_session_observed": false
+        },
+        "condition_in_client_context": true,
+        "cold_open_pairs_affected": 0,
+        "cold_open_pairs_observed": 3,
+        "history_preserved": true,
+        "review_status": "completed",
+        "review_seconds": 112.958,
+        "review_terminal_credits": 0.6071508344000001,
+        "review_message_credits": 0.607150834,
+        "acceptance_seconds": 4.318,
+        "handoff_seconds": 0.434
+      }
+    ],
+    "all": {
+      "n": 3,
+      "normal": 3,
+      "functional": 3,
+      "complete": 3,
+      "business": [
+        54,
+        54
+      ],
+      "regression": [
+        9,
+        9
+      ],
+      "browser": 3,
+      "with_major": 0,
+      "history_preserved": 3,
+      "cold_open_affected": 0,
+      "generation_seconds": {
+        "total": 370.826,
+        "mean": 123.608667,
+        "median": 126.162,
+        "min": 110.669,
+        "max": 133.995
+      },
+      "tokens": {
+        "input_tokens": {
+          "total": 544457,
+          "mean": 181485.666667,
+          "median": 177565,
+          "min": 132687,
+          "max": 234205
+        },
+        "cached_input_tokens": {
+          "total": 487168,
+          "mean": 162389.333333,
+          "median": 163840,
+          "min": 118528,
+          "max": 204800
+        },
+        "output_tokens": {
+          "total": 14426,
+          "mean": 4808.666667,
+          "median": 4814,
+          "min": 4217,
+          "max": 5395
+        },
+        "reasoning_output_tokens": {
+          "total": 461,
+          "mean": 153.666667,
+          "median": 156,
+          "min": 92,
+          "max": 213
+        },
+        "total_tokens": {
+          "total": 558883,
+          "mean": 186294.333333,
+          "median": 182960,
+          "min": 136904,
+          "max": 239019
+        }
+      },
+      "token_receipts": {
+        "input_tokens": 3,
+        "cached_input_tokens": 3,
+        "output_tokens": 3,
+        "reasoning_output_tokens": 3,
+        "total_tokens": 3
+      },
+      "reviews_complete": 3,
+      "review_terminal_receipts": 3,
+      "review_observed_credits": 1.997194,
+      "review_seconds": 512.55,
+      "acceptance_seconds": 13.792,
+      "handoff_seconds": 1.332,
+      "with_test_command": 3,
+      "failure_write_pass_observed": 0,
+      "entry_visible_in_client_context": 2
+    },
+    "by_workflow": {
+      "N0": {
+        "n": 1,
+        "normal": 1,
+        "functional": 1,
+        "complete": 1,
+        "business": [
+          18,
+          18
+        ],
+        "regression": [
+          3,
+          3
+        ],
+        "browser": 1,
+        "with_major": 0,
+        "history_preserved": 1,
+        "cold_open_affected": 0,
+        "generation_seconds": {
+          "total": 110.669,
+          "mean": 110.669,
+          "median": 110.669,
+          "min": 110.669,
+          "max": 110.669
+        },
+        "tokens": {
+          "input_tokens": {
+            "total": 132687,
+            "mean": 132687,
+            "median": 132687,
+            "min": 132687,
+            "max": 132687
+          },
+          "cached_input_tokens": {
+            "total": 118528,
+            "mean": 118528,
+            "median": 118528,
+            "min": 118528,
+            "max": 118528
+          },
+          "output_tokens": {
+            "total": 4217,
+            "mean": 4217,
+            "median": 4217,
+            "min": 4217,
+            "max": 4217
+          },
+          "reasoning_output_tokens": {
+            "total": 156,
+            "mean": 156,
+            "median": 156,
+            "min": 156,
+            "max": 156
+          },
+          "total_tokens": {
+            "total": 136904,
+            "mean": 136904,
+            "median": 136904,
+            "min": 136904,
+            "max": 136904
+          }
+        },
+        "token_receipts": {
+          "input_tokens": 1,
+          "cached_input_tokens": 1,
+          "output_tokens": 1,
+          "reasoning_output_tokens": 1,
+          "total_tokens": 1
+        },
+        "reviews_complete": 1,
+        "review_terminal_receipts": 1,
+        "review_observed_credits": 0.83341,
+        "review_seconds": 288.189,
+        "acceptance_seconds": 4.865,
+        "handoff_seconds": 0.501,
+        "with_test_command": 1,
+        "failure_write_pass_observed": 0,
+        "entry_visible_in_client_context": 0
+      },
+      "L0": {
+        "n": 1,
+        "normal": 1,
+        "functional": 1,
+        "complete": 1,
+        "business": [
+          18,
+          18
+        ],
+        "regression": [
+          3,
+          3
+        ],
+        "browser": 1,
+        "with_major": 0,
+        "history_preserved": 1,
+        "cold_open_affected": 0,
+        "generation_seconds": {
+          "total": 133.995,
+          "mean": 133.995,
+          "median": 133.995,
+          "min": 133.995,
+          "max": 133.995
+        },
+        "tokens": {
+          "input_tokens": {
+            "total": 177565,
+            "mean": 177565,
+            "median": 177565,
+            "min": 177565,
+            "max": 177565
+          },
+          "cached_input_tokens": {
+            "total": 163840,
+            "mean": 163840,
+            "median": 163840,
+            "min": 163840,
+            "max": 163840
+          },
+          "output_tokens": {
+            "total": 5395,
+            "mean": 5395,
+            "median": 5395,
+            "min": 5395,
+            "max": 5395
+          },
+          "reasoning_output_tokens": {
+            "total": 213,
+            "mean": 213,
+            "median": 213,
+            "min": 213,
+            "max": 213
+          },
+          "total_tokens": {
+            "total": 182960,
+            "mean": 182960,
+            "median": 182960,
+            "min": 182960,
+            "max": 182960
+          }
+        },
+        "token_receipts": {
+          "input_tokens": 1,
+          "cached_input_tokens": 1,
+          "output_tokens": 1,
+          "reasoning_output_tokens": 1,
+          "total_tokens": 1
+        },
+        "reviews_complete": 1,
+        "review_terminal_receipts": 1,
+        "review_observed_credits": 0.556632,
+        "review_seconds": 111.403,
+        "acceptance_seconds": 4.609,
+        "handoff_seconds": 0.397,
+        "with_test_command": 1,
+        "failure_write_pass_observed": 0,
+        "entry_visible_in_client_context": 1
+      },
+      "PB1": {
+        "n": 1,
+        "normal": 1,
+        "functional": 1,
+        "complete": 1,
+        "business": [
+          18,
+          18
+        ],
+        "regression": [
+          3,
+          3
+        ],
+        "browser": 1,
+        "with_major": 0,
+        "history_preserved": 1,
+        "cold_open_affected": 0,
+        "generation_seconds": {
+          "total": 126.162,
+          "mean": 126.162,
+          "median": 126.162,
+          "min": 126.162,
+          "max": 126.162
+        },
+        "tokens": {
+          "input_tokens": {
+            "total": 234205,
+            "mean": 234205,
+            "median": 234205,
+            "min": 234205,
+            "max": 234205
+          },
+          "cached_input_tokens": {
+            "total": 204800,
+            "mean": 204800,
+            "median": 204800,
+            "min": 204800,
+            "max": 204800
+          },
+          "output_tokens": {
+            "total": 4814,
+            "mean": 4814,
+            "median": 4814,
+            "min": 4814,
+            "max": 4814
+          },
+          "reasoning_output_tokens": {
+            "total": 92,
+            "mean": 92,
+            "median": 92,
+            "min": 92,
+            "max": 92
+          },
+          "total_tokens": {
+            "total": 239019,
+            "mean": 239019,
+            "median": 239019,
+            "min": 239019,
+            "max": 239019
+          }
+        },
+        "token_receipts": {
+          "input_tokens": 1,
+          "cached_input_tokens": 1,
+          "output_tokens": 1,
+          "reasoning_output_tokens": 1,
+          "total_tokens": 1
+        },
+        "reviews_complete": 1,
+        "review_terminal_receipts": 1,
+        "review_observed_credits": 0.607151,
+        "review_seconds": 112.958,
+        "acceptance_seconds": 4.318,
+        "handoff_seconds": 0.434,
+        "with_test_command": 1,
+        "failure_write_pass_observed": 0,
+        "entry_visible_in_client_context": 1
+      }
+    }
+  },
+  "formal": {
+    "positions": [
+      {
+        "id": "formal-001",
+        "block": 1,
+        "workflow": "PB1",
+        "status": "generated",
+        "normal": true,
+        "functional": true,
+        "complete": true,
+        "business": 18,
+        "regression": 3,
+        "browser": "pass",
+        "major": [],
+        "generation_seconds": 133.244,
+        "tokens": {
+          "input_tokens": 234140,
+          "cached_input_tokens": 193280,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 5078,
+          "reasoning_output_tokens": 108,
+          "total_tokens": 239218
+        },
+        "activity": {
+          "apply_patch_requested": 2,
+          "shell_calls": 10,
+          "patch_events": 2,
+          "test_commands": 2,
+          "shell_write_commands": 2,
+          "diff_commands": 1,
+          "observed_test_fail_then_write_then_test_pass": false,
+          "observed_test_then_write": true,
+          "own_test_success_reports": 2,
+          "own_test_failure_reports": 0,
+          "additional_session_observed": false
+        },
+        "condition_in_client_context": true,
+        "cold_open_pairs_affected": 0,
+        "cold_open_pairs_observed": 3,
+        "history_preserved": true,
+        "review_status": "completed",
+        "review_seconds": 206.195,
+        "review_terminal_credits": 0.6693526136000001,
+        "review_message_credits": 0.669352614,
+        "acceptance_seconds": 4.196,
+        "handoff_seconds": 0.388
+      },
+      {
+        "id": "formal-002",
+        "block": 1,
+        "workflow": "N0",
+        "status": "generated",
+        "normal": true,
+        "functional": true,
+        "complete": true,
+        "business": 18,
+        "regression": 3,
+        "browser": "pass",
+        "major": [],
+        "generation_seconds": 111.671,
+        "tokens": {
+          "input_tokens": 124538,
+          "cached_input_tokens": 113024,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 4304,
+          "reasoning_output_tokens": 75,
+          "total_tokens": 128842
+        },
+        "activity": {
+          "apply_patch_requested": 2,
+          "shell_calls": 5,
+          "patch_events": 2,
+          "test_commands": 2,
+          "shell_write_commands": 2,
+          "diff_commands": 1,
+          "observed_test_fail_then_write_then_test_pass": false,
+          "observed_test_then_write": true,
+          "own_test_success_reports": 2,
+          "own_test_failure_reports": 0,
+          "additional_session_observed": false
+        },
+        "condition_in_client_context": false,
+        "cold_open_pairs_affected": 0,
+        "cold_open_pairs_observed": 3,
+        "history_preserved": true,
+        "review_status": "completed",
+        "review_seconds": 204.109,
+        "review_terminal_credits": 0.7816436056000002,
+        "review_message_credits": 0.781643606,
+        "acceptance_seconds": 4.546,
+        "handoff_seconds": 0.423
+      },
+      {
+        "id": "formal-003",
+        "block": 1,
+        "workflow": "L0",
+        "status": "generated",
+        "normal": true,
+        "functional": true,
+        "complete": true,
+        "business": 18,
+        "regression": 3,
+        "browser": "pass",
+        "major": [],
+        "generation_seconds": 131.679,
+        "tokens": {
+          "input_tokens": 157879,
+          "cached_input_tokens": 144384,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 5453,
+          "reasoning_output_tokens": 227,
+          "total_tokens": 163332
+        },
+        "activity": {
+          "apply_patch_requested": 2,
+          "shell_calls": 6,
+          "patch_events": 2,
+          "test_commands": 2,
+          "shell_write_commands": 2,
+          "diff_commands": 2,
+          "observed_test_fail_then_write_then_test_pass": false,
+          "observed_test_then_write": true,
+          "own_test_success_reports": 2,
+          "own_test_failure_reports": 0,
+          "additional_session_observed": false
+        },
+        "condition_in_client_context": true,
+        "cold_open_pairs_affected": 0,
+        "cold_open_pairs_observed": 3,
+        "history_preserved": true,
+        "review_status": "completed",
+        "review_seconds": 277.905,
+        "review_terminal_credits": 0.7961177135999999,
+        "review_message_credits": 0.796117714,
+        "acceptance_seconds": 4.327,
+        "handoff_seconds": 0.553
+      },
+      {
+        "id": "formal-004",
+        "block": 2,
+        "workflow": "L0",
+        "status": "generated",
+        "normal": true,
+        "functional": true,
+        "complete": true,
+        "business": 18,
+        "regression": 3,
+        "browser": "pass",
+        "major": [],
+        "generation_seconds": 110.477,
+        "tokens": {
+          "input_tokens": 135503,
+          "cached_input_tokens": 122368,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 4128,
+          "reasoning_output_tokens": 95,
+          "total_tokens": 139631
+        },
+        "activity": {
+          "shell_calls": 6,
+          "shell_write_commands": 3,
+          "test_commands": 2,
+          "diff_commands": 2,
+          "observed_test_fail_then_write_then_test_pass": false,
+          "observed_test_then_write": true,
+          "own_test_success_reports": 1,
+          "own_test_failure_reports": 0,
+          "additional_session_observed": false
+        },
+        "condition_in_client_context": true,
+        "cold_open_pairs_affected": 0,
+        "cold_open_pairs_observed": 3,
+        "history_preserved": true,
+        "review_status": "completed",
+        "review_seconds": 119.145,
+        "review_terminal_credits": 0.7630188016,
+        "review_message_credits": 0.763018802,
+        "acceptance_seconds": 4.47,
+        "handoff_seconds": 0.402
+      },
+      {
+        "id": "formal-005",
+        "block": 2,
+        "workflow": "PB1",
+        "status": "generated",
+        "normal": true,
+        "functional": true,
+        "complete": true,
+        "business": 18,
+        "regression": 3,
+        "browser": "pass",
+        "major": [],
+        "generation_seconds": 178.545,
+        "tokens": {
+          "input_tokens": 272834,
+          "cached_input_tokens": 245120,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 6587,
+          "reasoning_output_tokens": 252,
+          "total_tokens": 279421
+        },
+        "activity": {
+          "apply_patch_requested": 2,
+          "shell_calls": 11,
+          "test_commands": 4,
+          "patch_events": 2,
+          "shell_write_commands": 2,
+          "diff_commands": 2,
+          "observed_test_fail_then_write_then_test_pass": false,
+          "observed_test_then_write": true,
+          "own_test_success_reports": 3,
+          "own_test_failure_reports": 0,
+          "additional_session_observed": false
+        },
+        "condition_in_client_context": true,
+        "cold_open_pairs_affected": 0,
+        "cold_open_pairs_observed": 3,
+        "history_preserved": true,
+        "review_status": "completed",
+        "review_seconds": 117.351,
+        "review_terminal_credits": 0.7352313584000001,
+        "review_message_credits": 0.735231358,
+        "acceptance_seconds": 4.509,
+        "handoff_seconds": 0.373
+      },
+      {
+        "id": "formal-006",
+        "block": 2,
+        "workflow": "N0",
+        "status": "generated",
+        "normal": true,
+        "functional": true,
+        "complete": true,
+        "business": 18,
+        "regression": 3,
+        "browser": "pass",
+        "major": [],
+        "generation_seconds": 115.691,
+        "tokens": {
+          "input_tokens": 143916,
+          "cached_input_tokens": 128768,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 4420,
+          "reasoning_output_tokens": 82,
+          "total_tokens": 148336
+        },
+        "activity": {
+          "apply_patch_requested": 1,
+          "shell_calls": 6,
+          "patch_events": 1,
+          "test_commands": 2,
+          "shell_write_commands": 2,
+          "diff_commands": 1,
+          "observed_test_fail_then_write_then_test_pass": false,
+          "observed_test_then_write": true,
+          "own_test_success_reports": 1,
+          "own_test_failure_reports": 0,
+          "additional_session_observed": false
+        },
+        "condition_in_client_context": false,
+        "cold_open_pairs_affected": 0,
+        "cold_open_pairs_observed": 3,
+        "history_preserved": true,
+        "review_status": "completed",
+        "review_seconds": 114.285,
+        "review_terminal_credits": 0.5569189692,
+        "review_message_credits": 0.556918969,
+        "acceptance_seconds": 4.993,
+        "handoff_seconds": 0.372
+      },
+      {
+        "id": "formal-007",
+        "block": 3,
+        "workflow": "N0",
+        "status": "generated",
+        "normal": true,
+        "functional": true,
+        "complete": true,
+        "business": 18,
+        "regression": 3,
+        "browser": "pass",
+        "major": [],
+        "generation_seconds": 126.714,
+        "tokens": {
+          "input_tokens": 141249,
+          "cached_input_tokens": 117888,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 4788,
+          "reasoning_output_tokens": 143,
+          "total_tokens": 146037
+        },
+        "activity": {
+          "apply_patch_requested": 2,
+          "shell_calls": 6,
+          "patch_events": 2,
+          "test_commands": 2,
+          "shell_write_commands": 2,
+          "diff_commands": 1,
+          "observed_test_fail_then_write_then_test_pass": false,
+          "observed_test_then_write": true,
+          "own_test_success_reports": 2,
+          "own_test_failure_reports": 0,
+          "additional_session_observed": false
+        },
+        "condition_in_client_context": false,
+        "cold_open_pairs_affected": 0,
+        "cold_open_pairs_observed": 3,
+        "history_preserved": true,
+        "review_status": "completed",
+        "review_seconds": 145.176,
+        "review_terminal_credits": 0.860362844,
+        "review_message_credits": 0.860362844,
+        "acceptance_seconds": 6.137,
+        "handoff_seconds": 0.463
+      },
+      {
+        "id": "formal-008",
+        "block": 3,
+        "workflow": "L0",
+        "status": "generated",
+        "normal": true,
+        "functional": true,
+        "complete": true,
+        "business": 18,
+        "regression": 3,
+        "browser": "pass",
+        "major": [],
+        "generation_seconds": 139.426,
+        "tokens": {
+          "input_tokens": 155935,
+          "cached_input_tokens": 126720,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 5428,
+          "reasoning_output_tokens": 129,
+          "total_tokens": 161363
+        },
+        "activity": {
+          "apply_patch_requested": 2,
+          "shell_calls": 6,
+          "patch_events": 2,
+          "test_commands": 2,
+          "shell_write_commands": 2,
+          "diff_commands": 2,
+          "observed_test_fail_then_write_then_test_pass": false,
+          "observed_test_then_write": true,
+          "own_test_success_reports": 2,
+          "own_test_failure_reports": 0,
+          "additional_session_observed": false
+        },
+        "condition_in_client_context": true,
+        "cold_open_pairs_affected": 0,
+        "cold_open_pairs_observed": 3,
+        "history_preserved": true,
+        "review_status": "completed",
+        "review_seconds": 117.884,
+        "review_terminal_credits": 0.5669539656,
+        "review_message_credits": 0.566953966,
+        "acceptance_seconds": 5.561,
+        "handoff_seconds": 0.763
+      },
+      {
+        "id": "formal-009",
+        "block": 3,
+        "workflow": "PB1",
+        "status": "generated",
+        "normal": true,
+        "functional": true,
+        "complete": true,
+        "business": 18,
+        "regression": 3,
+        "browser": "pass",
+        "major": [],
+        "generation_seconds": 161.84,
+        "tokens": {
+          "input_tokens": 232534,
+          "cached_input_tokens": 205696,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 6050,
+          "reasoning_output_tokens": 305,
+          "total_tokens": 238584
+        },
+        "activity": {
+          "apply_patch_requested": 2,
+          "shell_calls": 8,
+          "patch_events": 2,
+          "test_commands": 3,
+          "shell_write_commands": 2,
+          "diff_commands": 2,
+          "observed_test_fail_then_write_then_test_pass": false,
+          "observed_test_then_write": true,
+          "own_test_success_reports": 2,
+          "own_test_failure_reports": 0,
+          "additional_session_observed": false
+        },
+        "condition_in_client_context": true,
+        "cold_open_pairs_affected": 0,
+        "cold_open_pairs_observed": 3,
+        "history_preserved": true,
+        "review_status": "completed",
+        "review_seconds": 147.871,
+        "review_terminal_credits": 0.7507831364,
+        "review_message_credits": 0.750783136,
+        "acceptance_seconds": 4.881,
+        "handoff_seconds": 0.347
+      }
+    ],
+    "all": {
+      "n": 9,
+      "normal": 9,
+      "functional": 9,
+      "complete": 9,
+      "business": [
+        162,
+        162
+      ],
+      "regression": [
+        27,
+        27
+      ],
+      "browser": 9,
+      "with_major": 0,
+      "history_preserved": 9,
+      "cold_open_affected": 0,
+      "generation_seconds": {
+        "total": 1209.287,
+        "mean": 134.365222,
+        "median": 131.679,
+        "min": 110.477,
+        "max": 178.545
+      },
+      "tokens": {
+        "input_tokens": {
+          "total": 1598528,
+          "mean": 177614.222222,
+          "median": 155935,
+          "min": 124538,
+          "max": 272834
+        },
+        "cached_input_tokens": {
+          "total": 1397248,
+          "mean": 155249.777778,
+          "median": 128768,
+          "min": 113024,
+          "max": 245120
+        },
+        "output_tokens": {
+          "total": 46236,
+          "mean": 5137.333333,
+          "median": 5078,
+          "min": 4128,
+          "max": 6587
+        },
+        "reasoning_output_tokens": {
+          "total": 1416,
+          "mean": 157.333333,
+          "median": 129,
+          "min": 75,
+          "max": 305
+        },
+        "total_tokens": {
+          "total": 1644764,
+          "mean": 182751.555556,
+          "median": 161363,
+          "min": 128842,
+          "max": 279421
+        }
+      },
+      "token_receipts": {
+        "input_tokens": 9,
+        "cached_input_tokens": 9,
+        "output_tokens": 9,
+        "reasoning_output_tokens": 9,
+        "total_tokens": 9
+      },
+      "reviews_complete": 9,
+      "review_terminal_receipts": 9,
+      "review_observed_credits": 6.480383,
+      "review_seconds": 1449.921,
+      "acceptance_seconds": 43.62,
+      "handoff_seconds": 4.084,
+      "with_test_command": 9,
+      "failure_write_pass_observed": 0,
+      "entry_visible_in_client_context": 6
+    },
+    "by_workflow": {
+      "N0": {
+        "n": 3,
+        "normal": 3,
+        "functional": 3,
+        "complete": 3,
+        "business": [
+          54,
+          54
+        ],
+        "regression": [
+          9,
+          9
+        ],
+        "browser": 3,
+        "with_major": 0,
+        "history_preserved": 3,
+        "cold_open_affected": 0,
+        "generation_seconds": {
+          "total": 354.076,
+          "mean": 118.025333,
+          "median": 115.691,
+          "min": 111.671,
+          "max": 126.714
+        },
+        "tokens": {
+          "input_tokens": {
+            "total": 409703,
+            "mean": 136567.666667,
+            "median": 141249,
+            "min": 124538,
+            "max": 143916
+          },
+          "cached_input_tokens": {
+            "total": 359680,
+            "mean": 119893.333333,
+            "median": 117888,
+            "min": 113024,
+            "max": 128768
+          },
+          "output_tokens": {
+            "total": 13512,
+            "mean": 4504,
+            "median": 4420,
+            "min": 4304,
+            "max": 4788
+          },
+          "reasoning_output_tokens": {
+            "total": 300,
+            "mean": 100,
+            "median": 82,
+            "min": 75,
+            "max": 143
+          },
+          "total_tokens": {
+            "total": 423215,
+            "mean": 141071.666667,
+            "median": 146037,
+            "min": 128842,
+            "max": 148336
+          }
+        },
+        "token_receipts": {
+          "input_tokens": 3,
+          "cached_input_tokens": 3,
+          "output_tokens": 3,
+          "reasoning_output_tokens": 3,
+          "total_tokens": 3
+        },
+        "reviews_complete": 3,
+        "review_terminal_receipts": 3,
+        "review_observed_credits": 2.198925,
+        "review_seconds": 463.57,
+        "acceptance_seconds": 15.676,
+        "handoff_seconds": 1.258,
+        "with_test_command": 3,
+        "failure_write_pass_observed": 0,
+        "entry_visible_in_client_context": 0
+      },
+      "L0": {
+        "n": 3,
+        "normal": 3,
+        "functional": 3,
+        "complete": 3,
+        "business": [
+          54,
+          54
+        ],
+        "regression": [
+          9,
+          9
+        ],
+        "browser": 3,
+        "with_major": 0,
+        "history_preserved": 3,
+        "cold_open_affected": 0,
+        "generation_seconds": {
+          "total": 381.582,
+          "mean": 127.194,
+          "median": 131.679,
+          "min": 110.477,
+          "max": 139.426
+        },
+        "tokens": {
+          "input_tokens": {
+            "total": 449317,
+            "mean": 149772.333333,
+            "median": 155935,
+            "min": 135503,
+            "max": 157879
+          },
+          "cached_input_tokens": {
+            "total": 393472,
+            "mean": 131157.333333,
+            "median": 126720,
+            "min": 122368,
+            "max": 144384
+          },
+          "output_tokens": {
+            "total": 15009,
+            "mean": 5003,
+            "median": 5428,
+            "min": 4128,
+            "max": 5453
+          },
+          "reasoning_output_tokens": {
+            "total": 451,
+            "mean": 150.333333,
+            "median": 129,
+            "min": 95,
+            "max": 227
+          },
+          "total_tokens": {
+            "total": 464326,
+            "mean": 154775.333333,
+            "median": 161363,
+            "min": 139631,
+            "max": 163332
+          }
+        },
+        "token_receipts": {
+          "input_tokens": 3,
+          "cached_input_tokens": 3,
+          "output_tokens": 3,
+          "reasoning_output_tokens": 3,
+          "total_tokens": 3
+        },
+        "reviews_complete": 3,
+        "review_terminal_receipts": 3,
+        "review_observed_credits": 2.12609,
+        "review_seconds": 514.934,
+        "acceptance_seconds": 14.358,
+        "handoff_seconds": 1.718,
+        "with_test_command": 3,
+        "failure_write_pass_observed": 0,
+        "entry_visible_in_client_context": 3
+      },
+      "PB1": {
+        "n": 3,
+        "normal": 3,
+        "functional": 3,
+        "complete": 3,
+        "business": [
+          54,
+          54
+        ],
+        "regression": [
+          9,
+          9
+        ],
+        "browser": 3,
+        "with_major": 0,
+        "history_preserved": 3,
+        "cold_open_affected": 0,
+        "generation_seconds": {
+          "total": 473.629,
+          "mean": 157.876333,
+          "median": 161.84,
+          "min": 133.244,
+          "max": 178.545
+        },
+        "tokens": {
+          "input_tokens": {
+            "total": 739508,
+            "mean": 246502.666667,
+            "median": 234140,
+            "min": 232534,
+            "max": 272834
+          },
+          "cached_input_tokens": {
+            "total": 644096,
+            "mean": 214698.666667,
+            "median": 205696,
+            "min": 193280,
+            "max": 245120
+          },
+          "output_tokens": {
+            "total": 17715,
+            "mean": 5905,
+            "median": 6050,
+            "min": 5078,
+            "max": 6587
+          },
+          "reasoning_output_tokens": {
+            "total": 665,
+            "mean": 221.666667,
+            "median": 252,
+            "min": 108,
+            "max": 305
+          },
+          "total_tokens": {
+            "total": 757223,
+            "mean": 252407.666667,
+            "median": 239218,
+            "min": 238584,
+            "max": 279421
+          }
+        },
+        "token_receipts": {
+          "input_tokens": 3,
+          "cached_input_tokens": 3,
+          "output_tokens": 3,
+          "reasoning_output_tokens": 3,
+          "total_tokens": 3
+        },
+        "reviews_complete": 3,
+        "review_terminal_receipts": 3,
+        "review_observed_credits": 2.155367,
+        "review_seconds": 471.417,
+        "acceptance_seconds": 13.586,
+        "handoff_seconds": 1.108,
+        "with_test_command": 3,
+        "failure_write_pass_observed": 0,
+        "entry_visible_in_client_context": 3
+      }
+    }
+  }
+}

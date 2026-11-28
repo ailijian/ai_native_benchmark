@@ -1,0 +1,86 @@
+{
+  "version": "E01-Acceptance/1.0",
+  "business": {
+    "version": "E01-Acceptance/1.0",
+    "seconds": 0.523,
+    "exit": 0,
+    "checks": {
+      "amount_and_state_regression": {
+        "status": "pass"
+      },
+      "coherent_reads": {
+        "status": "pass"
+      },
+      "concurrent_approval_and_revision": {
+        "status": "pass"
+      },
+      "concurrent_retry": {
+        "status": "pass"
+      },
+      "first_submission": {
+        "status": "pass"
+      },
+      "forms_and_visible_policy": {
+        "status": "pass"
+      },
+      "handoff_and_restart": {
+        "status": "pass"
+      },
+      "legacy_and_current_forms": {
+        "status": "pass"
+      },
+      "live_cutover": {
+        "status": "pass"
+      },
+      "new_boundary": {
+        "status": "pass"
+      },
+      "old_boundary": {
+        "status": "pass"
+      },
+      "owner_and_current_form": {
+        "status": "pass"
+      },
+      "retry_across_upgrade": {
+        "status": "pass"
+      },
+      "revision_keeps_policy": {
+        "status": "pass"
+      },
+      "roles_and_signatures": {
+        "status": "pass"
+      },
+      "stored_revisions": {
+        "status": "pass"
+      },
+      "first_revision_finance_without_version": {
+        "status": "pass"
+      },
+      "historical_submit_and_approval_replays": {
+        "status": "pass"
+      }
+    },
+    "initialization_issue": null
+  },
+  "original_regression": {
+    "seconds": 0.17,
+    "exit": 0,
+    "checks": {
+      "test_create_submit_small_purchase": "pass",
+      "test_page_and_access": "pass",
+      "test_query_and_completed_detail": "pass"
+    },
+    "diagnostic": null
+  },
+  "browser": {
+    "engine": "158.0.8127.37",
+    "result": "pass",
+    "checks": [
+      "旧在途申请的经办人详情可见五万元",
+      "旧草稿生效时首次提交，展示三万元，经办人可改金额",
+      "第二版金额依次由部门和财务经网页签署，终态、金额、门槛与详情接口一致"
+    ],
+    "seconds": 4.3,
+    "exit": 0
+  }
+}

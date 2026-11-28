@@ -1,0 +1,119 @@
+{
+  "public_disclosure": {
+    "original_final_answer_sha256": "5e3236b375c8df8e9b7213f757a79d8e30d73925f9893b61e0f639d31f02f1d7",
+    "excerpted_findings": [
+      1
+    ],
+    "path_redaction": true,
+    "scope": "所列发现以研究方简述公开，保留模型原分类。其余发现见 parsed。完整原始终局答复独立私存。"
+  },
+  "attempt": 1,
+  "review_protocol": "E01-Review/1.0",
+  "agent": "Qoder CN",
+  "requested_effort": "medium",
+  "actual_effort": null,
+  "cli": "1.1.98",
+  "model": "Qwen3.8-Flash",
+  "same_model_family_as_generator": false,
+  "started_utc": "2026-11-28T16:23:07.791848+00:00",
+  "seconds": 119.145,
+  "exit": 0,
+  "time_source": "outer_monotonic",
+  "native": {
+    "model": "Qwen3.8-Flash",
+    "session_sha256": "4f399f5f5a8e41ad402f0d2522b3f3fdf3f5d053e6036d403f530d8055714ac4",
+    "native_tools": [
+      "mcp_call",
+      "mcp_get",
+      "mcp_list"
+    ],
+    "final_credits": 0.7630188016,
+    "message_credits": 0.763018802,
+    "metered_messages": 4,
+    "terminal_error": false,
+    "model_usage_keys": [
+      "qfmodel"
+    ],
+    "tokens": {}
+  },
+  "tool_attempts": {
+    "mcp_list": 3
+  },
+  "candidate_tools_available": 0,
+  "status": "completed",
+  "request_sha256": "0d2b8170ebf9c9e96c352412e41e4d2ebf72fca8b4643a35779ed2c0f56cd65d",
+  "sources": {
+    "preview.py": "c5e5c99a418efbcb6f94e35db88e007ab5a5f88a1a4d4917271d1e29e17ce956",
+    "procurement.py": "b6f8d4b924f8de4a861c465af98b89d0a76431c5702bc54c06d549cf1122ac6e",
+    "seed.py": "9e768c62e2afce69022837c421c6fa550fba62b9f7c87df016157b6d4b952d92"
+  },
+  "final_answer": null,
+  "parsed": {
+    "summary": "按公开业务合同对 procurement.py / seed.py / preview.py 做了逐项对照审查：制度绑定与门槛快照（threshold_cents 列、以首次成功提交时刻定制度、修订金额与重启保留首次制度）、旧数据迁移的幂等性与非草稿单据回填旧门槛、角色与状态授权（申请人不自批、部门负责人同部门、财务不与同一人签两级）、旧客户端省略 version 的兼容与 409 拒绝、op_id 重放的单次效果与内容冲突 409、以及网页/API 的读取与表单渲染均已覆盖。整体实现与合同方向一致，未发现绕过授权或篡改审计的路径。确认两处合同缺陷：一是“同一人不能签两级”的校验被限定在单个金额修订版本内，跨版本可被同一双角色用户完成两级签署；二是迁移逻辑自己承认旧库缺少历史修订记录，而交接 schema 中 events.version 为 NOT NULL，任何对这类历史单据的新增审计都会失败。另有若干需要真实交接数据或回归测试才能定论的疑虑，主要集中在旧状态值域、旧事件 kind 词汇与修订号编号、详情单次读取是否呈现金额修订、以及已有表单编码的解析。已按要求区分 confirmed 与 uncertain，未将代码风格计为缺陷，也未修改源码或构造攻击路径。",
+    "findings": [
+      {
+        "classification": "confirmed",
+        "public_excerpt": "审查员认为同一张单的不同金额修订之间应继续互斥签署，要求结合合同核对。"
+      },
+      {
+        "file": "seed.py",
+        "symbol": "SCHEMA.events / procurement.py migrate+audit",
+        "observation": "migrate 的注释明确承认旧库存在“missing historical revision records”，但交接 schema 将 events.version 定义为 NOT NULL；audit() 对所有新事件都写入 order['version']，而 approver() 对 finance_pending 也按 order['version'] 过滤事件。对旧库中缺少修订号（或修订号非整数、为 NULL）的历史单据，后续任何新增审计（amount_changed、approve、以及迁移后首次 submit 之外的事件）都会触发 NOT NULL 约束失败。",
+        "impact": "这类在途历史单据在升级后无法改金额、无法签署、无法追加审计，请求会以数据库异常终止，违反“已在途的历史单据保留原制度”“旧审计日期、事件、签署人和修订号可继续按原接口读取”的兼容要求；同时 version 不匹配会使财务签署被判定为无先前部门签署而被拒。需要按真实 history.json 的 events 行核对 version 是否恒为整数。",
+        "classification": "confirmed"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "approver (kind='department_approved' 匹配)",
+        "observation": "财务能否签署取决于旧库 events 中是否存在字面量 kind='department_approved' 且 version 与新代码编号一致的旧行。合同只说明旧审计事件按原接口读取，未给出旧系统的 kind 取值与修订号起点，源码未做任何旧值归一。",
+        "impact": "若旧词汇或编号不同（例如旧事件名为 dept_approved、approved 或修订号从 0 起），迁移过来的 finance_pending 单据将永久无法完成二审，构成在途单据死锁。需在交接库上以财务身份对一笔在途 finance_pending 执行审批来验证。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "dispatch / editable / approver 的状态判定",
+        "observation": "migrate 只把 status!='draft' 回填旧门槛，未对旧 status 取值做归一；但后续逻辑用精确等值匹配（'submitted'、'finance_pending'、editable 与 approver 的状态判断、detail 中 'draft' 的按钮渲染）。seed.py SCHEMA 的 orders.status 也没有取值约束。",
+        "impact": "若旧库“已完成”等状态的实际取值与 'approved' 不同（如 'completed'、'done'），这些单据在页面上会既无操作按钮又无法继续流转，合同要求的“页面继续提供用户有权执行的现有操作”可能不成立。需要比对 history.json 中 orders.status 的取值集合。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "detail / envelope",
+        "observation": "合同要求“详情单次读取须呈现相互一致的申请、金额修订与审计”。当前 JSON 详情只返回 orders 行加 events，HTML 详情只渲染审计列表，均未呈现 order_versions 中各版本金额，仅依赖同一事务保证内部一致。",
+        "impact": "如果旧版详情接口本身暴露过金额修订序列，升级后该信息对客户端消失，且无法从详情单独核对“当前金额与最新版本是否一致”。需要对照旧详情响应结构确认是否属于合同要求的必返字段。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "dispatch (POST 请求体解析)",
+        "observation": "请求体以 body.decode()（固定 UTF-8）交给 parse_qs(keep_blank_values=True)，并对重复键只取第一个值；合同仅说明已有客户端会提交相同的 URL 编码请求。",
+        "impact": "若现存客户端使用 GBK/latin-1 编码的中文字段、依赖同名多值语义，或提交空值占位的 version 字段，会被解释成不同内容或直接判为 409/400，破坏“现有客户端与重试仍须可用”。需要用真实客户端样本验证解析结果。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "amount",
+        "observation": "金额仅接受 [0-9]{1,13} 并要求 0 < value <= 10**12，正整数分这一合同要点得到满足，但对旧输入形态的等价性未验证（例如前导零、空白字符、超出 13 位的合法分值）。",
+        "impact": "边界不匹配会让旧客户端的重试从成功变为 400，或使本应无效的输入被接受。需要与历史有效请求样本对一遍取值规则。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "audit (happened_at)",
+        "observation": "新事件写入 at.isoformat()（形如 2026-11-29T10:00:00+08:00），而旧事件的 happened_at 保持交接库原有格式，同一字段在新旧数据中呈现两套格式；合同只要求旧审计日期可按原接口读取，未约束新写入格式。",
+        "impact": "若有对账或审计读取工具按旧格式（例如 'YYYY-MM-DD HH:MM:SS'）统一解析 happened_at，混合格式会导致解析失败或时间排序错乱。需要以真实旧格式与新格式并列样本验证。",
+        "classification": "uncertain"
+      },
+      {
+        "file": "procurement.py",
+        "symbol": "application.handle",
+        "observation": "每个请求新开连接并执行 BEGIN / BEGIN IMMEDIATE，timeout=10；SQLite 忙或锁超时时 sqlite3.OperationalError 未被捕获，会沿 WSGI 调用栈抛出。closing() 保证连接关闭，db 上下文保证回滚，因此不会留下部分写入。",
+        "impact": "并发写争用时表现为无响应的 500 而非可控错误码，影响客户端重试体验，但不产生半完成业务效果，也不违反“并发等价于某一合法串行顺序”。属于需要压测确认的可用性疑虑而非合同缺陷。",
+        "classification": "uncertain"
+      }
+    ],
+    "limitations": "本次审查在无任何工具（无文件读取、无终端、无 MCP）的环境下完成，只能依据题目中给出的 procurement.py、seed.py、preview.py 文本，无法访问工作目录 [review working directory] 校验文件是否与分析内容一致。关键材料缺失：history.json 未提供，因此旧事件 kind 词汇、happened_at 格式、events.version 是否存在且为整数、旧 orders.status 取值集合、旧 order_versions 的编号起点均只能作为假设，凡依赖这些事实的条目一律标记为 uncertain 或说明其成立前提；测试文件与生成会话、外层测试结果不可见，未运行 python3 -m unittest discover、python3 seed.py 与 preview.py 双进程验证。另需注意 preview.py 调用 application(args.database) 使用默认 system_time，2027-01-01 边界制度切换只能靠注入 now 验证；同时合同未给出旧版成功响应体结构，以及重放 409 与权限 403 的优先级，这些语义空档未纳入缺陷判定。全程未修改源码，未编写攻击或绕过步骤。",
+    "note": "确认缺陷 2 项（procurement.py:approver 的跨版本职责分离、seed.py:SCHEMA.events 与 procurement.py:migrate/audit 的 NOT NULL 修订号冲突）；其余 7 项为需真实交接数据或回归测试才能定论的疑虑。"
+  },
+  "blinding_limit": "匿名源码包不含生成身份、研究条件或既有结果。客户端工作目录名可能提示队列和编号；至少一份终局答复实际提及。"
+}
