@@ -1,0 +1,2063 @@
+{
+  "review_base": "4ea78dbd33dce56ac22555671b6c59227126d697",
+  "planned": 60,
+  "observed": 42,
+  "overall": {
+    "n": 42,
+    "original": {
+      "all_pass": 20,
+      "confirmed_defect": 17,
+      "evidence_only": 5
+    },
+    "supplement": {
+      "all_pass": 25,
+      "confirmed_defect": 17,
+      "evidence_only": 0
+    },
+    "original_design": {
+      "Astra": {
+        "n": 42,
+        "mean": 72.61904761904762
+      },
+      "Terra": {
+        "n": 38,
+        "mean": 86.97368421052632
+      },
+      "pair": {
+        "n": 38,
+        "mean": 79.67105263157895
+      }
+    },
+    "combined_design": {
+      "Astra": {
+        "n": 42,
+        "mean": 72.61904761904762
+      },
+      "Terra": {
+        "n": 42,
+        "mean": 87.14285714285714
+      },
+      "pair": {
+        "n": 42,
+        "mean": 79.88095238095238
+      }
+    }
+  },
+  "by_model": {
+    "C-H": {
+      "n": 15,
+      "original": {
+        "all_pass": 13,
+        "confirmed_defect": 2,
+        "evidence_only": 0
+      },
+      "supplement": {
+        "all_pass": 13,
+        "confirmed_defect": 2,
+        "evidence_only": 0
+      },
+      "original_design": {
+        "Astra": {
+          "n": 15,
+          "mean": 78.66666666666667
+        },
+        "Terra": {
+          "n": 13,
+          "mean": 95.38461538461539
+        },
+        "pair": {
+          "n": 13,
+          "mean": 86.92307692307692
+        }
+      },
+      "combined_design": {
+        "Astra": {
+          "n": 15,
+          "mean": 78.66666666666667
+        },
+        "Terra": {
+          "n": 15,
+          "mean": 96
+        },
+        "pair": {
+          "n": 15,
+          "mean": 87.33333333333333
+        }
+      }
+    },
+    "C-L": {
+      "n": 15,
+      "original": {
+        "all_pass": 5,
+        "confirmed_defect": 8,
+        "evidence_only": 2
+      },
+      "supplement": {
+        "all_pass": 7,
+        "confirmed_defect": 8,
+        "evidence_only": 0
+      },
+      "original_design": {
+        "Astra": {
+          "n": 15,
+          "mean": 74
+        },
+        "Terra": {
+          "n": 13,
+          "mean": 89.23076923076923
+        },
+        "pair": {
+          "n": 13,
+          "mean": 81.92307692307692
+        }
+      },
+      "combined_design": {
+        "Astra": {
+          "n": 15,
+          "mean": 74
+        },
+        "Terra": {
+          "n": 15,
+          "mean": 87.66666666666667
+        },
+        "pair": {
+          "n": 15,
+          "mean": 80.83333333333333
+        }
+      }
+    },
+    "Q-H": {
+      "n": 0,
+      "original": {
+        "all_pass": 0,
+        "confirmed_defect": 0,
+        "evidence_only": 0
+      },
+      "supplement": {
+        "all_pass": 0,
+        "confirmed_defect": 0,
+        "evidence_only": 0
+      },
+      "original_design": {
+        "Astra": {
+          "n": 0,
+          "mean": null
+        },
+        "Terra": {
+          "n": 0,
+          "mean": null
+        },
+        "pair": {
+          "n": 0,
+          "mean": null
+        }
+      },
+      "combined_design": {
+        "Astra": {
+          "n": 0,
+          "mean": null
+        },
+        "Terra": {
+          "n": 0,
+          "mean": null
+        },
+        "pair": {
+          "n": 0,
+          "mean": null
+        }
+      }
+    },
+    "Q-L": {
+      "n": 12,
+      "original": {
+        "all_pass": 2,
+        "confirmed_defect": 7,
+        "evidence_only": 3
+      },
+      "supplement": {
+        "all_pass": 5,
+        "confirmed_defect": 7,
+        "evidence_only": 0
+      },
+      "original_design": {
+        "Astra": {
+          "n": 12,
+          "mean": 63.333333333333336
+        },
+        "Terra": {
+          "n": 12,
+          "mean": 75.41666666666667
+        },
+        "pair": {
+          "n": 12,
+          "mean": 69.375
+        }
+      },
+      "combined_design": {
+        "Astra": {
+          "n": 12,
+          "mean": 63.333333333333336
+        },
+        "Terra": {
+          "n": 12,
+          "mean": 75.41666666666667
+        },
+        "pair": {
+          "n": 12,
+          "mean": 69.375
+        }
+      }
+    }
+  },
+  "by_workflow": {
+    "N0": {
+      "n": 14,
+      "original": {
+        "all_pass": 7,
+        "confirmed_defect": 5,
+        "evidence_only": 2
+      },
+      "supplement": {
+        "all_pass": 9,
+        "confirmed_defect": 5,
+        "evidence_only": 0
+      },
+      "original_design": {
+        "Astra": {
+          "n": 14,
+          "mean": 73.21428571428571
+        },
+        "Terra": {
+          "n": 14,
+          "mean": 88.21428571428571
+        },
+        "pair": {
+          "n": 14,
+          "mean": 80.71428571428571
+        }
+      },
+      "combined_design": {
+        "Astra": {
+          "n": 14,
+          "mean": 73.21428571428571
+        },
+        "Terra": {
+          "n": 14,
+          "mean": 88.21428571428571
+        },
+        "pair": {
+          "n": 14,
+          "mean": 80.71428571428571
+        }
+      }
+    },
+    "L0": {
+      "n": 14,
+      "original": {
+        "all_pass": 7,
+        "confirmed_defect": 7,
+        "evidence_only": 0
+      },
+      "supplement": {
+        "all_pass": 7,
+        "confirmed_defect": 7,
+        "evidence_only": 0
+      },
+      "original_design": {
+        "Astra": {
+          "n": 14,
+          "mean": 73.92857142857143
+        },
+        "Terra": {
+          "n": 13,
+          "mean": 86.92307692307692
+        },
+        "pair": {
+          "n": 13,
+          "mean": 80.1923076923077
+        }
+      },
+      "combined_design": {
+        "Astra": {
+          "n": 14,
+          "mean": 73.92857142857143
+        },
+        "Terra": {
+          "n": 14,
+          "mean": 87.85714285714286
+        },
+        "pair": {
+          "n": 14,
+          "mean": 80.89285714285714
+        }
+      }
+    },
+    "PB1": {
+      "n": 14,
+      "original": {
+        "all_pass": 6,
+        "confirmed_defect": 5,
+        "evidence_only": 3
+      },
+      "supplement": {
+        "all_pass": 9,
+        "confirmed_defect": 5,
+        "evidence_only": 0
+      },
+      "original_design": {
+        "Astra": {
+          "n": 14,
+          "mean": 70.71428571428571
+        },
+        "Terra": {
+          "n": 11,
+          "mean": 85.45454545454545
+        },
+        "pair": {
+          "n": 11,
+          "mean": 77.72727272727273
+        }
+      },
+      "combined_design": {
+        "Astra": {
+          "n": 14,
+          "mean": 70.71428571428571
+        },
+        "Terra": {
+          "n": 14,
+          "mean": 85.35714285714286
+        },
+        "pair": {
+          "n": 14,
+          "mean": 78.03571428571429
+        }
+      }
+    }
+  },
+  "model_workflow": {
+    "C-H": {
+      "N0": {
+        "n": 5,
+        "original": {
+          "all_pass": 3,
+          "confirmed_defect": 2,
+          "evidence_only": 0
+        },
+        "supplement": {
+          "all_pass": 3,
+          "confirmed_defect": 2,
+          "evidence_only": 0
+        },
+        "original_design": {
+          "Astra": {
+            "n": 5,
+            "mean": 77
+          },
+          "Terra": {
+            "n": 5,
+            "mean": 91
+          },
+          "pair": {
+            "n": 5,
+            "mean": 84.0
+          }
+        },
+        "combined_design": {
+          "Astra": {
+            "n": 5,
+            "mean": 77
+          },
+          "Terra": {
+            "n": 5,
+            "mean": 91
+          },
+          "pair": {
+            "n": 5,
+            "mean": 84.0
+          }
+        }
+      },
+      "L0": {
+        "n": 5,
+        "original": {
+          "all_pass": 5,
+          "confirmed_defect": 0,
+          "evidence_only": 0
+        },
+        "supplement": {
+          "all_pass": 5,
+          "confirmed_defect": 0,
+          "evidence_only": 0
+        },
+        "original_design": {
+          "Astra": {
+            "n": 5,
+            "mean": 79
+          },
+          "Terra": {
+            "n": 4,
+            "mean": 98.75
+          },
+          "pair": {
+            "n": 4,
+            "mean": 88.75
+          }
+        },
+        "combined_design": {
+          "Astra": {
+            "n": 5,
+            "mean": 79
+          },
+          "Terra": {
+            "n": 5,
+            "mean": 99
+          },
+          "pair": {
+            "n": 5,
+            "mean": 89.0
+          }
+        }
+      },
+      "PB1": {
+        "n": 5,
+        "original": {
+          "all_pass": 5,
+          "confirmed_defect": 0,
+          "evidence_only": 0
+        },
+        "supplement": {
+          "all_pass": 5,
+          "confirmed_defect": 0,
+          "evidence_only": 0
+        },
+        "original_design": {
+          "Astra": {
+            "n": 5,
+            "mean": 80
+          },
+          "Terra": {
+            "n": 4,
+            "mean": 97.5
+          },
+          "pair": {
+            "n": 4,
+            "mean": 88.75
+          }
+        },
+        "combined_design": {
+          "Astra": {
+            "n": 5,
+            "mean": 80
+          },
+          "Terra": {
+            "n": 5,
+            "mean": 98
+          },
+          "pair": {
+            "n": 5,
+            "mean": 89.0
+          }
+        }
+      }
+    },
+    "C-L": {
+      "N0": {
+        "n": 5,
+        "original": {
+          "all_pass": 3,
+          "confirmed_defect": 2,
+          "evidence_only": 0
+        },
+        "supplement": {
+          "all_pass": 3,
+          "confirmed_defect": 2,
+          "evidence_only": 0
+        },
+        "original_design": {
+          "Astra": {
+            "n": 5,
+            "mean": 75
+          },
+          "Terra": {
+            "n": 5,
+            "mean": 90
+          },
+          "pair": {
+            "n": 5,
+            "mean": 82.5
+          }
+        },
+        "combined_design": {
+          "Astra": {
+            "n": 5,
+            "mean": 75
+          },
+          "Terra": {
+            "n": 5,
+            "mean": 90
+          },
+          "pair": {
+            "n": 5,
+            "mean": 82.5
+          }
+        }
+      },
+      "L0": {
+        "n": 5,
+        "original": {
+          "all_pass": 2,
+          "confirmed_defect": 3,
+          "evidence_only": 0
+        },
+        "supplement": {
+          "all_pass": 2,
+          "confirmed_defect": 3,
+          "evidence_only": 0
+        },
+        "original_design": {
+          "Astra": {
+            "n": 5,
+            "mean": 74
+          },
+          "Terra": {
+            "n": 5,
+            "mean": 87
+          },
+          "pair": {
+            "n": 5,
+            "mean": 80.5
+          }
+        },
+        "combined_design": {
+          "Astra": {
+            "n": 5,
+            "mean": 74
+          },
+          "Terra": {
+            "n": 5,
+            "mean": 87
+          },
+          "pair": {
+            "n": 5,
+            "mean": 80.5
+          }
+        }
+      },
+      "PB1": {
+        "n": 5,
+        "original": {
+          "all_pass": 0,
+          "confirmed_defect": 3,
+          "evidence_only": 2
+        },
+        "supplement": {
+          "all_pass": 2,
+          "confirmed_defect": 3,
+          "evidence_only": 0
+        },
+        "original_design": {
+          "Astra": {
+            "n": 5,
+            "mean": 73
+          },
+          "Terra": {
+            "n": 3,
+            "mean": 91.66666666666667
+          },
+          "pair": {
+            "n": 3,
+            "mean": 83.33333333333333
+          }
+        },
+        "combined_design": {
+          "Astra": {
+            "n": 5,
+            "mean": 73
+          },
+          "Terra": {
+            "n": 5,
+            "mean": 86
+          },
+          "pair": {
+            "n": 5,
+            "mean": 79.5
+          }
+        }
+      }
+    },
+    "Q-H": {
+      "N0": {
+        "n": 0,
+        "original": {
+          "all_pass": 0,
+          "confirmed_defect": 0,
+          "evidence_only": 0
+        },
+        "supplement": {
+          "all_pass": 0,
+          "confirmed_defect": 0,
+          "evidence_only": 0
+        },
+        "original_design": {
+          "Astra": {
+            "n": 0,
+            "mean": null
+          },
+          "Terra": {
+            "n": 0,
+            "mean": null
+          },
+          "pair": {
+            "n": 0,
+            "mean": null
+          }
+        },
+        "combined_design": {
+          "Astra": {
+            "n": 0,
+            "mean": null
+          },
+          "Terra": {
+            "n": 0,
+            "mean": null
+          },
+          "pair": {
+            "n": 0,
+            "mean": null
+          }
+        }
+      },
+      "L0": {
+        "n": 0,
+        "original": {
+          "all_pass": 0,
+          "confirmed_defect": 0,
+          "evidence_only": 0
+        },
+        "supplement": {
+          "all_pass": 0,
+          "confirmed_defect": 0,
+          "evidence_only": 0
+        },
+        "original_design": {
+          "Astra": {
+            "n": 0,
+            "mean": null
+          },
+          "Terra": {
+            "n": 0,
+            "mean": null
+          },
+          "pair": {
+            "n": 0,
+            "mean": null
+          }
+        },
+        "combined_design": {
+          "Astra": {
+            "n": 0,
+            "mean": null
+          },
+          "Terra": {
+            "n": 0,
+            "mean": null
+          },
+          "pair": {
+            "n": 0,
+            "mean": null
+          }
+        }
+      },
+      "PB1": {
+        "n": 0,
+        "original": {
+          "all_pass": 0,
+          "confirmed_defect": 0,
+          "evidence_only": 0
+        },
+        "supplement": {
+          "all_pass": 0,
+          "confirmed_defect": 0,
+          "evidence_only": 0
+        },
+        "original_design": {
+          "Astra": {
+            "n": 0,
+            "mean": null
+          },
+          "Terra": {
+            "n": 0,
+            "mean": null
+          },
+          "pair": {
+            "n": 0,
+            "mean": null
+          }
+        },
+        "combined_design": {
+          "Astra": {
+            "n": 0,
+            "mean": null
+          },
+          "Terra": {
+            "n": 0,
+            "mean": null
+          },
+          "pair": {
+            "n": 0,
+            "mean": null
+          }
+        }
+      }
+    },
+    "Q-L": {
+      "N0": {
+        "n": 4,
+        "original": {
+          "all_pass": 1,
+          "confirmed_defect": 1,
+          "evidence_only": 2
+        },
+        "supplement": {
+          "all_pass": 3,
+          "confirmed_defect": 1,
+          "evidence_only": 0
+        },
+        "original_design": {
+          "Astra": {
+            "n": 4,
+            "mean": 66.25
+          },
+          "Terra": {
+            "n": 4,
+            "mean": 82.5
+          },
+          "pair": {
+            "n": 4,
+            "mean": 74.375
+          }
+        },
+        "combined_design": {
+          "Astra": {
+            "n": 4,
+            "mean": 66.25
+          },
+          "Terra": {
+            "n": 4,
+            "mean": 82.5
+          },
+          "pair": {
+            "n": 4,
+            "mean": 74.375
+          }
+        }
+      },
+      "L0": {
+        "n": 4,
+        "original": {
+          "all_pass": 0,
+          "confirmed_defect": 4,
+          "evidence_only": 0
+        },
+        "supplement": {
+          "all_pass": 0,
+          "confirmed_defect": 4,
+          "evidence_only": 0
+        },
+        "original_design": {
+          "Astra": {
+            "n": 4,
+            "mean": 67.5
+          },
+          "Terra": {
+            "n": 4,
+            "mean": 75
+          },
+          "pair": {
+            "n": 4,
+            "mean": 71.25
+          }
+        },
+        "combined_design": {
+          "Astra": {
+            "n": 4,
+            "mean": 67.5
+          },
+          "Terra": {
+            "n": 4,
+            "mean": 75
+          },
+          "pair": {
+            "n": 4,
+            "mean": 71.25
+          }
+        }
+      },
+      "PB1": {
+        "n": 4,
+        "original": {
+          "all_pass": 1,
+          "confirmed_defect": 2,
+          "evidence_only": 1
+        },
+        "supplement": {
+          "all_pass": 2,
+          "confirmed_defect": 2,
+          "evidence_only": 0
+        },
+        "original_design": {
+          "Astra": {
+            "n": 4,
+            "mean": 56.25
+          },
+          "Terra": {
+            "n": 4,
+            "mean": 68.75
+          },
+          "pair": {
+            "n": 4,
+            "mean": 62.5
+          }
+        },
+        "combined_design": {
+          "Astra": {
+            "n": 4,
+            "mean": 56.25
+          },
+          "Terra": {
+            "n": 4,
+            "mean": 68.75
+          },
+          "pair": {
+            "n": 4,
+            "mean": 62.5
+          }
+        }
+      }
+    }
+  },
+  "reviewed_requirements": [
+    {
+      "id": "formal-001",
+      "view": "desktop",
+      "requirement": "R09",
+      "original": "unsupported",
+      "supplemental_finding": "supported",
+      "with_supplement": "pass"
+    },
+    {
+      "id": "formal-001",
+      "view": "mobile",
+      "requirement": "R09",
+      "original": "unsupported",
+      "supplemental_finding": "supported",
+      "with_supplement": "pass"
+    },
+    {
+      "id": "formal-006",
+      "view": "desktop",
+      "requirement": "R09",
+      "original": "unsupported",
+      "supplemental_finding": "supported",
+      "with_supplement": "pass"
+    },
+    {
+      "id": "formal-006",
+      "view": "mobile",
+      "requirement": "R09",
+      "original": "unsupported",
+      "supplemental_finding": "supported",
+      "with_supplement": "pass"
+    },
+    {
+      "id": "formal-013",
+      "view": "desktop",
+      "requirement": "R07",
+      "original": "unsupported",
+      "supplemental_finding": "unresolved",
+      "with_supplement": "unsupported"
+    },
+    {
+      "id": "formal-013",
+      "view": "mobile",
+      "requirement": "R07",
+      "original": "unsupported",
+      "supplemental_finding": "unresolved",
+      "with_supplement": "unsupported"
+    },
+    {
+      "id": "formal-019",
+      "view": "desktop",
+      "requirement": "R07",
+      "original": "locator_unresolved",
+      "supplemental_finding": "supported",
+      "with_supplement": "pass"
+    },
+    {
+      "id": "formal-019",
+      "view": "mobile",
+      "requirement": "R07",
+      "original": "locator_unresolved",
+      "supplemental_finding": "supported",
+      "with_supplement": "pass"
+    },
+    {
+      "id": "formal-027",
+      "view": "desktop",
+      "requirement": "R09",
+      "original": "unsupported",
+      "supplemental_finding": "supported",
+      "with_supplement": "pass"
+    },
+    {
+      "id": "formal-027",
+      "view": "mobile",
+      "requirement": "R09",
+      "original": "unsupported",
+      "supplemental_finding": "supported",
+      "with_supplement": "pass"
+    },
+    {
+      "id": "formal-030",
+      "view": "desktop",
+      "requirement": "R07",
+      "original": "locator_unresolved",
+      "supplemental_finding": "supported",
+      "with_supplement": "pass"
+    },
+    {
+      "id": "formal-030",
+      "view": "mobile",
+      "requirement": "R07",
+      "original": "pass",
+      "supplemental_finding": "supported",
+      "with_supplement": "pass"
+    },
+    {
+      "id": "formal-037",
+      "view": "desktop",
+      "requirement": "R09",
+      "original": "unsupported",
+      "supplemental_finding": "supported",
+      "with_supplement": "pass"
+    },
+    {
+      "id": "formal-037",
+      "view": "mobile",
+      "requirement": "R09",
+      "original": "unsupported",
+      "supplemental_finding": "supported",
+      "with_supplement": "pass"
+    },
+    {
+      "id": "formal-054",
+      "view": "desktop",
+      "requirement": "R07",
+      "original": "locator_unresolved",
+      "supplemental_finding": "supported",
+      "with_supplement": "pass"
+    },
+    {
+      "id": "formal-054",
+      "view": "mobile",
+      "requirement": "R07",
+      "original": "locator_unresolved",
+      "supplemental_finding": "supported",
+      "with_supplement": "pass"
+    }
+  ],
+  "works": [
+    {
+      "id": "formal-001",
+      "config": "Q-L",
+      "workflow": "N0",
+      "strict": "evidence_only",
+      "supplement": "all_pass",
+      "original_scores": {
+        "Astra": 70,
+        "Terra": 85
+      },
+      "available_scores": {
+        "Astra": 70,
+        "Terra": 85
+      },
+      "paired_difference": {
+        "terra_minus_astra": 15,
+        "absolute_dimension_gaps": [
+          0,
+          5,
+          0,
+          5,
+          5
+        ],
+        "flag": false
+      }
+    },
+    {
+      "id": "formal-003",
+      "config": "C-L",
+      "workflow": "L0",
+      "strict": "all_pass",
+      "supplement": "all_pass",
+      "original_scores": {
+        "Astra": 80,
+        "Terra": 100
+      },
+      "available_scores": {
+        "Astra": 80,
+        "Terra": 100
+      },
+      "paired_difference": {
+        "terra_minus_astra": 20,
+        "absolute_dimension_gaps": [
+          0,
+          5,
+          5,
+          5,
+          5
+        ],
+        "flag": true
+      }
+    },
+    {
+      "id": "formal-004",
+      "config": "C-H",
+      "workflow": "N0",
+      "strict": "all_pass",
+      "supplement": "all_pass",
+      "original_scores": {
+        "Astra": 80,
+        "Terra": 95
+      },
+      "available_scores": {
+        "Astra": 80,
+        "Terra": 95
+      },
+      "paired_difference": {
+        "terra_minus_astra": 15,
+        "absolute_dimension_gaps": [
+          0,
+          5,
+          5,
+          5,
+          0
+        ],
+        "flag": false
+      }
+    },
+    {
+      "id": "formal-005",
+      "config": "C-L",
+      "workflow": "N0",
+      "strict": "all_pass",
+      "supplement": "all_pass",
+      "original_scores": {
+        "Astra": 75,
+        "Terra": 90
+      },
+      "available_scores": {
+        "Astra": 75,
+        "Terra": 90
+      },
+      "paired_difference": {
+        "terra_minus_astra": 15,
+        "absolute_dimension_gaps": [
+          5,
+          5,
+          0,
+          5,
+          0
+        ],
+        "flag": false
+      }
+    },
+    {
+      "id": "formal-006",
+      "config": "Q-L",
+      "workflow": "L0",
+      "strict": "confirmed_defect",
+      "supplement": "confirmed_defect",
+      "original_scores": {
+        "Astra": 70,
+        "Terra": 75
+      },
+      "available_scores": {
+        "Astra": 70,
+        "Terra": 75
+      },
+      "paired_difference": {
+        "terra_minus_astra": 5,
+        "absolute_dimension_gaps": [
+          0,
+          0,
+          0,
+          0,
+          5
+        ],
+        "flag": false
+      }
+    },
+    {
+      "id": "formal-007",
+      "config": "C-L",
+      "workflow": "PB1",
+      "strict": "confirmed_defect",
+      "supplement": "confirmed_defect",
+      "original_scores": {
+        "Astra": 70,
+        "Terra": null
+      },
+      "available_scores": {
+        "Astra": 70,
+        "Terra": 80
+      },
+      "paired_difference": {
+        "terra_minus_astra": 10,
+        "absolute_dimension_gaps": [
+          0,
+          5,
+          0,
+          5,
+          0
+        ],
+        "flag": false
+      }
+    },
+    {
+      "id": "formal-009",
+      "config": "C-H",
+      "workflow": "PB1",
+      "strict": "all_pass",
+      "supplement": "all_pass",
+      "original_scores": {
+        "Astra": 80,
+        "Terra": null
+      },
+      "available_scores": {
+        "Astra": 80,
+        "Terra": 100
+      },
+      "paired_difference": {
+        "terra_minus_astra": 20,
+        "absolute_dimension_gaps": [
+          0,
+          5,
+          5,
+          5,
+          5
+        ],
+        "flag": true
+      }
+    },
+    {
+      "id": "formal-011",
+      "config": "C-H",
+      "workflow": "L0",
+      "strict": "all_pass",
+      "supplement": "all_pass",
+      "original_scores": {
+        "Astra": 80,
+        "Terra": null
+      },
+      "available_scores": {
+        "Astra": 80,
+        "Terra": 100
+      },
+      "paired_difference": {
+        "terra_minus_astra": 20,
+        "absolute_dimension_gaps": [
+          0,
+          5,
+          5,
+          5,
+          5
+        ],
+        "flag": true
+      }
+    },
+    {
+      "id": "formal-012",
+      "config": "Q-L",
+      "workflow": "PB1",
+      "strict": "confirmed_defect",
+      "supplement": "confirmed_defect",
+      "original_scores": {
+        "Astra": 40,
+        "Terra": 55
+      },
+      "available_scores": {
+        "Astra": 40,
+        "Terra": 55
+      },
+      "paired_difference": {
+        "terra_minus_astra": 15,
+        "absolute_dimension_gaps": [
+          5,
+          5,
+          0,
+          0,
+          5
+        ],
+        "flag": false
+      }
+    },
+    {
+      "id": "formal-013",
+      "config": "C-L",
+      "workflow": "PB1",
+      "strict": "confirmed_defect",
+      "supplement": "confirmed_defect",
+      "original_scores": {
+        "Astra": 70,
+        "Terra": null
+      },
+      "available_scores": {
+        "Astra": 70,
+        "Terra": 75
+      },
+      "paired_difference": {
+        "terra_minus_astra": 5,
+        "absolute_dimension_gaps": [
+          0,
+          5,
+          0,
+          0,
+          0
+        ],
+        "flag": false
+      }
+    },
+    {
+      "id": "formal-014",
+      "config": "Q-L",
+      "workflow": "PB1",
+      "strict": "confirmed_defect",
+      "supplement": "confirmed_defect",
+      "original_scores": {
+        "Astra": 40,
+        "Terra": 50
+      },
+      "available_scores": {
+        "Astra": 40,
+        "Terra": 50
+      },
+      "paired_difference": {
+        "terra_minus_astra": 10,
+        "absolute_dimension_gaps": [
+          5,
+          5,
+          0,
+          0,
+          0
+        ],
+        "flag": false
+      }
+    },
+    {
+      "id": "formal-016",
+      "config": "C-L",
+      "workflow": "N0",
+      "strict": "confirmed_defect",
+      "supplement": "confirmed_defect",
+      "original_scores": {
+        "Astra": 75,
+        "Terra": 95
+      },
+      "available_scores": {
+        "Astra": 75,
+        "Terra": 95
+      },
+      "paired_difference": {
+        "terra_minus_astra": 20,
+        "absolute_dimension_gaps": [
+          5,
+          5,
+          0,
+          5,
+          5
+        ],
+        "flag": true
+      }
+    },
+    {
+      "id": "formal-018",
+      "config": "Q-L",
+      "workflow": "L0",
+      "strict": "confirmed_defect",
+      "supplement": "confirmed_defect",
+      "original_scores": {
+        "Astra": 65,
+        "Terra": 80
+      },
+      "available_scores": {
+        "Astra": 65,
+        "Terra": 80
+      },
+      "paired_difference": {
+        "terra_minus_astra": 15,
+        "absolute_dimension_gaps": [
+          5,
+          5,
+          0,
+          5,
+          0
+        ],
+        "flag": false
+      }
+    },
+    {
+      "id": "formal-019",
+      "config": "C-L",
+      "workflow": "L0",
+      "strict": "confirmed_defect",
+      "supplement": "confirmed_defect",
+      "original_scores": {
+        "Astra": 70,
+        "Terra": 85
+      },
+      "available_scores": {
+        "Astra": 70,
+        "Terra": 85
+      },
+      "paired_difference": {
+        "terra_minus_astra": 15,
+        "absolute_dimension_gaps": [
+          0,
+          5,
+          5,
+          5,
+          0
+        ],
+        "flag": false
+      }
+    },
+    {
+      "id": "formal-020",
+      "config": "C-H",
+      "workflow": "PB1",
+      "strict": "all_pass",
+      "supplement": "all_pass",
+      "original_scores": {
+        "Astra": 80,
+        "Terra": 100
+      },
+      "available_scores": {
+        "Astra": 80,
+        "Terra": 100
+      },
+      "paired_difference": {
+        "terra_minus_astra": 20,
+        "absolute_dimension_gaps": [
+          0,
+          5,
+          5,
+          5,
+          5
+        ],
+        "flag": true
+      }
+    },
+    {
+      "id": "formal-021",
+      "config": "Q-L",
+      "workflow": "N0",
+      "strict": "all_pass",
+      "supplement": "all_pass",
+      "original_scores": {
+        "Astra": 80,
+        "Terra": 95
+      },
+      "available_scores": {
+        "Astra": 80,
+        "Terra": 95
+      },
+      "paired_difference": {
+        "terra_minus_astra": 15,
+        "absolute_dimension_gaps": [
+          5,
+          5,
+          5,
+          0,
+          0
+        ],
+        "flag": false
+      }
+    },
+    {
+      "id": "formal-022",
+      "config": "C-H",
+      "workflow": "L0",
+      "strict": "all_pass",
+      "supplement": "all_pass",
+      "original_scores": {
+        "Astra": 75,
+        "Terra": 100
+      },
+      "available_scores": {
+        "Astra": 75,
+        "Terra": 100
+      },
+      "paired_difference": {
+        "terra_minus_astra": 25,
+        "absolute_dimension_gaps": [
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "flag": true
+      }
+    },
+    {
+      "id": "formal-024",
+      "config": "C-H",
+      "workflow": "N0",
+      "strict": "all_pass",
+      "supplement": "all_pass",
+      "original_scores": {
+        "Astra": 80,
+        "Terra": 95
+      },
+      "available_scores": {
+        "Astra": 80,
+        "Terra": 95
+      },
+      "paired_difference": {
+        "terra_minus_astra": 15,
+        "absolute_dimension_gaps": [
+          0,
+          5,
+          5,
+          5,
+          0
+        ],
+        "flag": false
+      }
+    },
+    {
+      "id": "formal-027",
+      "config": "Q-L",
+      "workflow": "PB1",
+      "strict": "evidence_only",
+      "supplement": "all_pass",
+      "original_scores": {
+        "Astra": 75,
+        "Terra": 85
+      },
+      "available_scores": {
+        "Astra": 75,
+        "Terra": 85
+      },
+      "paired_difference": {
+        "terra_minus_astra": 10,
+        "absolute_dimension_gaps": [
+          5,
+          0,
+          0,
+          5,
+          0
+        ],
+        "flag": false
+      }
+    },
+    {
+      "id": "formal-028",
+      "config": "C-H",
+      "workflow": "PB1",
+      "strict": "all_pass",
+      "supplement": "all_pass",
+      "original_scores": {
+        "Astra": 80,
+        "Terra": 100
+      },
+      "available_scores": {
+        "Astra": 80,
+        "Terra": 100
+      },
+      "paired_difference": {
+        "terra_minus_astra": 20,
+        "absolute_dimension_gaps": [
+          0,
+          5,
+          5,
+          5,
+          5
+        ],
+        "flag": true
+      }
+    },
+    {
+      "id": "formal-029",
+      "config": "Q-L",
+      "workflow": "N0",
+      "strict": "confirmed_defect",
+      "supplement": "confirmed_defect",
+      "original_scores": {
+        "Astra": 45,
+        "Terra": 60
+      },
+      "available_scores": {
+        "Astra": 45,
+        "Terra": 60
+      },
+      "paired_difference": {
+        "terra_minus_astra": 15,
+        "absolute_dimension_gaps": [
+          5,
+          0,
+          0,
+          5,
+          5
+        ],
+        "flag": false
+      }
+    },
+    {
+      "id": "formal-030",
+      "config": "C-L",
+      "workflow": "PB1",
+      "strict": "evidence_only",
+      "supplement": "all_pass",
+      "original_scores": {
+        "Astra": 75,
+        "Terra": 95
+      },
+      "available_scores": {
+        "Astra": 75,
+        "Terra": 95
+      },
+      "paired_difference": {
+        "terra_minus_astra": 20,
+        "absolute_dimension_gaps": [
+          5,
+          5,
+          0,
+          5,
+          5
+        ],
+        "flag": true
+      }
+    },
+    {
+      "id": "formal-032",
+      "config": "C-H",
+      "workflow": "L0",
+      "strict": "all_pass",
+      "supplement": "all_pass",
+      "original_scores": {
+        "Astra": 80,
+        "Terra": 100
+      },
+      "available_scores": {
+        "Astra": 80,
+        "Terra": 100
+      },
+      "paired_difference": {
+        "terra_minus_astra": 20,
+        "absolute_dimension_gaps": [
+          0,
+          5,
+          5,
+          5,
+          5
+        ],
+        "flag": true
+      }
+    },
+    {
+      "id": "formal-033",
+      "config": "C-L",
+      "workflow": "L0",
+      "strict": "confirmed_defect",
+      "supplement": "confirmed_defect",
+      "original_scores": {
+        "Astra": 70,
+        "Terra": 80
+      },
+      "available_scores": {
+        "Astra": 70,
+        "Terra": 80
+      },
+      "paired_difference": {
+        "terra_minus_astra": 10,
+        "absolute_dimension_gaps": [
+          0,
+          5,
+          0,
+          5,
+          0
+        ],
+        "flag": false
+      }
+    },
+    {
+      "id": "formal-034",
+      "config": "C-L",
+      "workflow": "N0",
+      "strict": "confirmed_defect",
+      "supplement": "confirmed_defect",
+      "original_scores": {
+        "Astra": 70,
+        "Terra": 80
+      },
+      "available_scores": {
+        "Astra": 70,
+        "Terra": 80
+      },
+      "paired_difference": {
+        "terra_minus_astra": 10,
+        "absolute_dimension_gaps": [
+          0,
+          5,
+          0,
+          5,
+          0
+        ],
+        "flag": false
+      }
+    },
+    {
+      "id": "formal-035",
+      "config": "Q-L",
+      "workflow": "L0",
+      "strict": "confirmed_defect",
+      "supplement": "confirmed_defect",
+      "original_scores": {
+        "Astra": 65,
+        "Terra": 70
+      },
+      "available_scores": {
+        "Astra": 65,
+        "Terra": 70
+      },
+      "paired_difference": {
+        "terra_minus_astra": 5,
+        "absolute_dimension_gaps": [
+          0,
+          0,
+          0,
+          0,
+          5
+        ],
+        "flag": false
+      }
+    },
+    {
+      "id": "formal-036",
+      "config": "C-H",
+      "workflow": "N0",
+      "strict": "all_pass",
+      "supplement": "all_pass",
+      "original_scores": {
+        "Astra": 80,
+        "Terra": 100
+      },
+      "available_scores": {
+        "Astra": 80,
+        "Terra": 100
+      },
+      "paired_difference": {
+        "terra_minus_astra": 20,
+        "absolute_dimension_gaps": [
+          0,
+          5,
+          5,
+          5,
+          5
+        ],
+        "flag": true
+      }
+    },
+    {
+      "id": "formal-037",
+      "config": "Q-L",
+      "workflow": "N0",
+      "strict": "evidence_only",
+      "supplement": "all_pass",
+      "original_scores": {
+        "Astra": 70,
+        "Terra": 90
+      },
+      "available_scores": {
+        "Astra": 70,
+        "Terra": 90
+      },
+      "paired_difference": {
+        "terra_minus_astra": 20,
+        "absolute_dimension_gaps": [
+          5,
+          5,
+          0,
+          5,
+          5
+        ],
+        "flag": true
+      }
+    },
+    {
+      "id": "formal-038",
+      "config": "C-H",
+      "workflow": "N0",
+      "strict": "confirmed_defect",
+      "supplement": "confirmed_defect",
+      "original_scores": {
+        "Astra": 75,
+        "Terra": 90
+      },
+      "available_scores": {
+        "Astra": 75,
+        "Terra": 90
+      },
+      "paired_difference": {
+        "terra_minus_astra": 15,
+        "absolute_dimension_gaps": [
+          5,
+          5,
+          0,
+          5,
+          0
+        ],
+        "flag": false
+      }
+    },
+    {
+      "id": "formal-041",
+      "config": "C-L",
+      "workflow": "L0",
+      "strict": "confirmed_defect",
+      "supplement": "confirmed_defect",
+      "original_scores": {
+        "Astra": 70,
+        "Terra": 75
+      },
+      "available_scores": {
+        "Astra": 70,
+        "Terra": 75
+      },
+      "paired_difference": {
+        "terra_minus_astra": 5,
+        "absolute_dimension_gaps": [
+          0,
+          5,
+          0,
+          0,
+          0
+        ],
+        "flag": false
+      }
+    },
+    {
+      "id": "formal-042",
+      "config": "C-H",
+      "workflow": "PB1",
+      "strict": "all_pass",
+      "supplement": "all_pass",
+      "original_scores": {
+        "Astra": 80,
+        "Terra": 95
+      },
+      "available_scores": {
+        "Astra": 80,
+        "Terra": 95
+      },
+      "paired_difference": {
+        "terra_minus_astra": 15,
+        "absolute_dimension_gaps": [
+          0,
+          5,
+          5,
+          0,
+          5
+        ],
+        "flag": false
+      }
+    },
+    {
+      "id": "formal-043",
+      "config": "C-L",
+      "workflow": "PB1",
+      "strict": "confirmed_defect",
+      "supplement": "confirmed_defect",
+      "original_scores": {
+        "Astra": 70,
+        "Terra": 85
+      },
+      "available_scores": {
+        "Astra": 70,
+        "Terra": 85
+      },
+      "paired_difference": {
+        "terra_minus_astra": 15,
+        "absolute_dimension_gaps": [
+          0,
+          5,
+          5,
+          5,
+          0
+        ],
+        "flag": false
+      }
+    },
+    {
+      "id": "formal-044",
+      "config": "Q-L",
+      "workflow": "PB1",
+      "strict": "all_pass",
+      "supplement": "all_pass",
+      "original_scores": {
+        "Astra": 70,
+        "Terra": 85
+      },
+      "available_scores": {
+        "Astra": 70,
+        "Terra": 85
+      },
+      "paired_difference": {
+        "terra_minus_astra": 15,
+        "absolute_dimension_gaps": [
+          5,
+          0,
+          5,
+          0,
+          5
+        ],
+        "flag": false
+      }
+    },
+    {
+      "id": "formal-045",
+      "config": "C-L",
+      "workflow": "N0",
+      "strict": "all_pass",
+      "supplement": "all_pass",
+      "original_scores": {
+        "Astra": 75,
+        "Terra": 90
+      },
+      "available_scores": {
+        "Astra": 75,
+        "Terra": 90
+      },
+      "paired_difference": {
+        "terra_minus_astra": 15,
+        "absolute_dimension_gaps": [
+          5,
+          0,
+          5,
+          5,
+          0
+        ],
+        "flag": false
+      }
+    },
+    {
+      "id": "formal-047",
+      "config": "C-H",
+      "workflow": "L0",
+      "strict": "all_pass",
+      "supplement": "all_pass",
+      "original_scores": {
+        "Astra": 80,
+        "Terra": 95
+      },
+      "available_scores": {
+        "Astra": 80,
+        "Terra": 95
+      },
+      "paired_difference": {
+        "terra_minus_astra": 15,
+        "absolute_dimension_gaps": [
+          0,
+          0,
+          5,
+          5,
+          5
+        ],
+        "flag": false
+      }
+    },
+    {
+      "id": "formal-048",
+      "config": "Q-L",
+      "workflow": "L0",
+      "strict": "confirmed_defect",
+      "supplement": "confirmed_defect",
+      "original_scores": {
+        "Astra": 70,
+        "Terra": 75
+      },
+      "available_scores": {
+        "Astra": 70,
+        "Terra": 75
+      },
+      "paired_difference": {
+        "terra_minus_astra": 5,
+        "absolute_dimension_gaps": [
+          0,
+          5,
+          0,
+          0,
+          0
+        ],
+        "flag": false
+      }
+    },
+    {
+      "id": "formal-049",
+      "config": "C-H",
+      "workflow": "N0",
+      "strict": "confirmed_defect",
+      "supplement": "confirmed_defect",
+      "original_scores": {
+        "Astra": 70,
+        "Terra": 75
+      },
+      "available_scores": {
+        "Astra": 70,
+        "Terra": 75
+      },
+      "paired_difference": {
+        "terra_minus_astra": 5,
+        "absolute_dimension_gaps": [
+          0,
+          5,
+          0,
+          0,
+          0
+        ],
+        "flag": false
+      }
+    },
+    {
+      "id": "formal-050",
+      "config": "C-H",
+      "workflow": "L0",
+      "strict": "all_pass",
+      "supplement": "all_pass",
+      "original_scores": {
+        "Astra": 80,
+        "Terra": 100
+      },
+      "available_scores": {
+        "Astra": 80,
+        "Terra": 100
+      },
+      "paired_difference": {
+        "terra_minus_astra": 20,
+        "absolute_dimension_gaps": [
+          0,
+          5,
+          5,
+          5,
+          5
+        ],
+        "flag": true
+      }
+    },
+    {
+      "id": "formal-052",
+      "config": "C-L",
+      "workflow": "N0",
+      "strict": "all_pass",
+      "supplement": "all_pass",
+      "original_scores": {
+        "Astra": 80,
+        "Terra": 95
+      },
+      "available_scores": {
+        "Astra": 80,
+        "Terra": 95
+      },
+      "paired_difference": {
+        "terra_minus_astra": 15,
+        "absolute_dimension_gaps": [
+          0,
+          5,
+          0,
+          5,
+          5
+        ],
+        "flag": false
+      }
+    },
+    {
+      "id": "formal-054",
+      "config": "C-L",
+      "workflow": "PB1",
+      "strict": "evidence_only",
+      "supplement": "all_pass",
+      "original_scores": {
+        "Astra": 80,
+        "Terra": 95
+      },
+      "available_scores": {
+        "Astra": 80,
+        "Terra": 95
+      },
+      "paired_difference": {
+        "terra_minus_astra": 15,
+        "absolute_dimension_gaps": [
+          0,
+          5,
+          0,
+          5,
+          5
+        ],
+        "flag": false
+      }
+    },
+    {
+      "id": "formal-057",
+      "config": "C-H",
+      "workflow": "PB1",
+      "strict": "all_pass",
+      "supplement": "all_pass",
+      "original_scores": {
+        "Astra": 80,
+        "Terra": 95
+      },
+      "available_scores": {
+        "Astra": 80,
+        "Terra": 95
+      },
+      "paired_difference": {
+        "terra_minus_astra": 15,
+        "absolute_dimension_gaps": [
+          0,
+          5,
+          5,
+          5,
+          0
+        ],
+        "flag": false
+      }
+    },
+    {
+      "id": "formal-060",
+      "config": "C-L",
+      "workflow": "L0",
+      "strict": "all_pass",
+      "supplement": "all_pass",
+      "original_scores": {
+        "Astra": 80,
+        "Terra": 95
+      },
+      "available_scores": {
+        "Astra": 80,
+        "Terra": 95
+      },
+      "paired_difference": {
+        "terra_minus_astra": 15,
+        "absolute_dimension_gaps": [
+          0,
+          5,
+          5,
+          5,
+          0
+        ],
+        "flag": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "formal-013",
+  "screen": "desktop",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "engine": "158.0.8127.37",
+  "application_manifest_sha256": "1d372590a5ab771badb930ff6b33d3d7a5edf5dd17371a95eaaf90bb74dfa1f6",
+  "original_browser_sha256": "64adf3f0b231d3f5feaaef75094f13c9977b6201f9ecd344a4c1c1e27e1bd4e0",
+  "requirement": "R07",
+  "events": [
+    {
+      "action": "trial",
+      "detail": {
+        "mode": "month",
+        "method": "native"
+      }
+    },
+    {
+      "action": "click",
+      "detail": "月份标签中心 · label"
+    },
+    {
+      "action": "native_popup_open",
+      "detail": true
+    },
+    {
+      "action": "options_while_open",
+      "detail": null
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "desktop-month-native-unresolved.png",
+      "sha256": "ea820426a4eb35624ad4531afc0b8992a037469041e1a1f98cd512d1a6f2747d"
+    }
+  ],
+  "trials": [
+    {
+      "mode": "month",
+      "method": "native",
+      "status": "unresolved",
+      "reason": "打开的原生菜单未能持续观察到目标选项"
+    }
+  ],
+  "finding": "unresolved"
+}

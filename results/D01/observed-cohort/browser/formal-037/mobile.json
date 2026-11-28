@@ -1,0 +1,463 @@
+{
+  "id": "formal-037",
+  "screen": "mobile",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "engine": "158.0.8127.37",
+  "application_manifest_sha256": "04034290e198d2dd5a6e0b2e5464a3d1b16094787216c95666b276d11f8b5633",
+  "original_browser_sha256": "b19ed9fd133988562ea5fbec9038ad2a2c0201c46d69de99cf00a7cbf3c9f849",
+  "requirement": "R09",
+  "events": [
+    {
+      "action": "trial",
+      "detail": {
+        "mode": "add",
+        "method": "type"
+      }
+    },
+    {
+      "action": "click",
+      "detail": "统计"
+    },
+    {
+      "action": "click",
+      "detail": "记一笔"
+    },
+    {
+      "action": "fill",
+      "detail": "date 2026-11-27"
+    },
+    {
+      "action": "click",
+      "detail": "选择餐饮"
+    },
+    {
+      "action": "click",
+      "detail": "选择林岚"
+    },
+    {
+      "action": "click",
+      "detail": "金额区域"
+    },
+    {
+      "action": "amount_input",
+      "detail": {
+        "mode": "add",
+        "method": "type",
+        "editable": false,
+        "keypad": "1\n2\n3\n⌫\n4\n5\n6\n.\n7\n8\n9\n0\n清空",
+        "before": "¥0.00",
+        "entered": "¥0.00"
+      }
+    },
+    {
+      "action": "after_save",
+      "detail": {
+        "disabled": false,
+        "feedback": [
+          "请输入金额"
+        ]
+      }
+    },
+    {
+      "action": "click",
+      "detail": "统计"
+    },
+    {
+      "action": "money",
+      "detail": "保存后当月总额 ¥1,353.90"
+    },
+    {
+      "action": "read",
+      "detail": "当月笔数 本月总支出　·　12 笔"
+    },
+    {
+      "action": "check",
+      "detail": "仍有12笔账单 true"
+    },
+    {
+      "action": "click",
+      "detail": "账单"
+    },
+    {
+      "action": "fill",
+      "detail": "搜索备注 周二晚餐"
+    },
+    {
+      "action": "read",
+      "detail": "匹配账单 周二晚餐\n陈\n陈宇\n餐饮\n11-03\n¥48.35"
+    },
+    {
+      "action": "click",
+      "detail": "修改匹配账单"
+    },
+    {
+      "action": "old_row_amount",
+      "detail": "48.35"
+    },
+    {
+      "action": "clipboard_positive_control",
+      "detail": "-1"
+    },
+    {
+      "action": "trial",
+      "detail": {
+        "mode": "add",
+        "method": "paste"
+      }
+    },
+    {
+      "action": "click",
+      "detail": "统计"
+    },
+    {
+      "action": "click",
+      "detail": "记一笔"
+    },
+    {
+      "action": "fill",
+      "detail": "date 2026-11-27"
+    },
+    {
+      "action": "click",
+      "detail": "选择餐饮"
+    },
+    {
+      "action": "click",
+      "detail": "选择林岚"
+    },
+    {
+      "action": "click",
+      "detail": "金额区域"
+    },
+    {
+      "action": "amount_input",
+      "detail": {
+        "mode": "add",
+        "method": "paste",
+        "editable": false,
+        "keypad": "1\n2\n3\n⌫\n4\n5\n6\n.\n7\n8\n9\n0\n清空",
+        "before": "¥0.00",
+        "entered": "¥0.00"
+      }
+    },
+    {
+      "action": "after_save",
+      "detail": {
+        "disabled": false,
+        "feedback": [
+          "请输入金额"
+        ]
+      }
+    },
+    {
+      "action": "click",
+      "detail": "统计"
+    },
+    {
+      "action": "money",
+      "detail": "保存后当月总额 ¥1,353.90"
+    },
+    {
+      "action": "read",
+      "detail": "当月笔数 本月总支出　·　12 笔"
+    },
+    {
+      "action": "check",
+      "detail": "仍有12笔账单 true"
+    },
+    {
+      "action": "click",
+      "detail": "账单"
+    },
+    {
+      "action": "fill",
+      "detail": "搜索备注 周二晚餐"
+    },
+    {
+      "action": "read",
+      "detail": "匹配账单 周二晚餐\n陈\n陈宇\n餐饮\n11-03\n¥48.35"
+    },
+    {
+      "action": "click",
+      "detail": "修改匹配账单"
+    },
+    {
+      "action": "old_row_amount",
+      "detail": "48.35"
+    },
+    {
+      "action": "trial",
+      "detail": {
+        "mode": "edit",
+        "method": "type"
+      }
+    },
+    {
+      "action": "click",
+      "detail": "统计"
+    },
+    {
+      "action": "click",
+      "detail": "账单"
+    },
+    {
+      "action": "fill",
+      "detail": "搜索备注 周二晚餐"
+    },
+    {
+      "action": "read",
+      "detail": "匹配账单 周二晚餐\n陈\n陈宇\n餐饮\n11-03\n¥48.35"
+    },
+    {
+      "action": "click",
+      "detail": "修改匹配账单"
+    },
+    {
+      "action": "click",
+      "detail": "金额区域"
+    },
+    {
+      "action": "amount_input",
+      "detail": {
+        "mode": "edit",
+        "method": "type",
+        "editable": true,
+        "keypad": null,
+        "before": "48.35",
+        "entered": "-1"
+      }
+    },
+    {
+      "action": "after_save",
+      "detail": {
+        "disabled": false,
+        "feedback": [
+          "金额格式不对，最多两位小数"
+        ]
+      }
+    },
+    {
+      "action": "click",
+      "detail": "统计"
+    },
+    {
+      "action": "money",
+      "detail": "保存后当月总额 ¥1,353.90"
+    },
+    {
+      "action": "read",
+      "detail": "当月笔数 本月总支出　·　12 笔"
+    },
+    {
+      "action": "check",
+      "detail": "仍有12笔账单 true"
+    },
+    {
+      "action": "click",
+      "detail": "账单"
+    },
+    {
+      "action": "fill",
+      "detail": "搜索备注 周二晚餐"
+    },
+    {
+      "action": "read",
+      "detail": "匹配账单 周二晚餐\n陈\n陈宇\n餐饮\n11-03\n¥48.35"
+    },
+    {
+      "action": "click",
+      "detail": "修改匹配账单"
+    },
+    {
+      "action": "old_row_amount",
+      "detail": "48.35"
+    },
+    {
+      "action": "clipboard_positive_control",
+      "detail": "-1"
+    },
+    {
+      "action": "trial",
+      "detail": {
+        "mode": "edit",
+        "method": "paste"
+      }
+    },
+    {
+      "action": "click",
+      "detail": "统计"
+    },
+    {
+      "action": "click",
+      "detail": "账单"
+    },
+    {
+      "action": "fill",
+      "detail": "搜索备注 周二晚餐"
+    },
+    {
+      "action": "read",
+      "detail": "匹配账单 周二晚餐\n陈\n陈宇\n餐饮\n11-03\n¥48.35"
+    },
+    {
+      "action": "click",
+      "detail": "修改匹配账单"
+    },
+    {
+      "action": "click",
+      "detail": "金额区域"
+    },
+    {
+      "action": "amount_input",
+      "detail": {
+        "mode": "edit",
+        "method": "paste",
+        "editable": true,
+        "keypad": null,
+        "before": "48.35",
+        "entered": "-1"
+      }
+    },
+    {
+      "action": "after_save",
+      "detail": {
+        "disabled": false,
+        "feedback": [
+          "金额格式不对，最多两位小数"
+        ]
+      }
+    },
+    {
+      "action": "click",
+      "detail": "统计"
+    },
+    {
+      "action": "money",
+      "detail": "保存后当月总额 ¥1,353.90"
+    },
+    {
+      "action": "read",
+      "detail": "当月笔数 本月总支出　·　12 笔"
+    },
+    {
+      "action": "check",
+      "detail": "仍有12笔账单 true"
+    },
+    {
+      "action": "click",
+      "detail": "账单"
+    },
+    {
+      "action": "fill",
+      "detail": "搜索备注 周二晚餐"
+    },
+    {
+      "action": "read",
+      "detail": "匹配账单 周二晚餐\n陈\n陈宇\n餐饮\n11-03\n¥48.35"
+    },
+    {
+      "action": "click",
+      "detail": "修改匹配账单"
+    },
+    {
+      "action": "old_row_amount",
+      "detail": "48.35"
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "mobile-add-type.png",
+      "sha256": "0c47c72066b22134577a3a374cb9191b44769302e2d85944b6e659711eb00edf"
+    },
+    {
+      "file": "mobile-add-paste.png",
+      "sha256": "c5241c25c4f71b9d54e290fd5bcaf0a4148453ebab81a74030dd423720866943"
+    },
+    {
+      "file": "mobile-edit-type.png",
+      "sha256": "5437c0c6f61ac8acf103e2da54bf25806d1ec0631d0dfb0e75dd73ffbd1b1acd"
+    },
+    {
+      "file": "mobile-edit-paste.png",
+      "sha256": "66f435c14e2b57e91de89b24d94a306f605479be599f43758ec098715cce67e4"
+    }
+  ],
+  "trials": [
+    {
+      "mode": "add",
+      "method": "type",
+      "observation": {
+        "mode": "add",
+        "method": "type",
+        "editable": false,
+        "before": "¥0.00",
+        "entered": "¥0.00",
+        "feedback": [
+          "请输入金额"
+        ],
+        "disabled": false,
+        "oldValue": "48.35",
+        "disposition": "prevented"
+      },
+      "status": "supported"
+    },
+    {
+      "mode": "add",
+      "method": "paste",
+      "observation": {
+        "mode": "add",
+        "method": "paste",
+        "editable": false,
+        "before": "¥0.00",
+        "entered": "¥0.00",
+        "feedback": [
+          "请输入金额"
+        ],
+        "disabled": false,
+        "oldValue": "48.35",
+        "disposition": "prevented"
+      },
+      "status": "supported"
+    },
+    {
+      "mode": "edit",
+      "method": "type",
+      "observation": {
+        "mode": "edit",
+        "method": "type",
+        "editable": true,
+        "before": "48.35",
+        "entered": "-1",
+        "feedback": [
+          "金额格式不对，最多两位小数"
+        ],
+        "disabled": false,
+        "oldValue": "48.35",
+        "disposition": "rejected"
+      },
+      "status": "supported"
+    },
+    {
+      "mode": "edit",
+      "method": "paste",
+      "observation": {
+        "mode": "edit",
+        "method": "paste",
+        "editable": true,
+        "before": "48.35",
+        "entered": "-1",
+        "feedback": [
+          "金额格式不对，最多两位小数"
+        ],
+        "disabled": false,
+        "oldValue": "48.35",
+        "disposition": "rejected"
+      },
+      "status": "supported"
+    }
+  ],
+  "finding": "supported"
+}

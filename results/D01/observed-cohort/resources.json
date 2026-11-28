@@ -1,0 +1,27 @@
+{
+  "utc": "2026-11-28T11:40:58.436726+00:00",
+  "PlanCreditsUsed": [
+    0,
+    2000
+  ],
+  "Add-onCreditsUsed": [
+    347,
+    400
+  ],
+  "plan_fields": [
+    "Plan:Pro"
+  ],
+  "confirmed_add_on_remaining": 53,
+  "model_specific_plan_entitlement": "unconfirmed",
+  "basis": "CLI 当前显示 Pro，没有可用于识别原灵码或全家桶的订单商品码。订阅页面本轮未能读取。已有终局消费实测从加购栏扣除。",
+  "remaining": {
+    "Qwen3.8-Flash": 3,
+    "Qwen3.8-Max": 15
+  },
+  "new_generation_calls": 0,
+  "official_sources": [
+    "https://docs.qoder.cn/product-overview/credits",
+    "https://docs.qoder.cn/product-overview/billing-description",
+    "https://docs.qoder.cn/cli/usage"
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "formal-054",
+  "screen": "desktop",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "engine": "158.0.8127.37",
+  "application_manifest_sha256": "f227b49ddc72fe3ec9249fde8ef1093391ff201fc66d0e275c280a0b16c2f6c8",
+  "original_browser_sha256": "1222a1fe25f67a919cab02704bcf96916c9188a16a0c76ce75bad6d753dca8ca",
+  "requirement": "R07",
+  "events": [
+    {
+      "action": "trial",
+      "detail": {
+        "mode": "month",
+        "method": "native"
+      }
+    },
+    {
+      "action": "click",
+      "detail": "月份标签中心 · label"
+    },
+    {
+      "action": "native_popup_open",
+      "detail": true
+    },
+    {
+      "action": "choose_open_native",
+      "detail": "2026-10"
+    },
+    {
+      "action": "money",
+      "detail": "2026-10 1,104.64"
+    },
+    {
+      "action": "click",
+      "detail": "月份标签中心 · label"
+    },
+    {
+      "action": "native_popup_open",
+      "detail": true
+    },
+    {
+      "action": "choose_open_native",
+      "detail": "2026-11"
+    },
+    {
+      "action": "money",
+      "detail": "2026-11 1,353.90"
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "desktop-2026-10.png",
+      "sha256": "eb46de27f99e99755672bdae05ce21723fb0b70f3743f536a12f355c37941563"
+    },
+    {
+      "file": "desktop-2026-11.png",
+      "sha256": "90b6711e69fea5ecb0547936d37bcccc124cc013036d903133d6c3c24141e753"
+    }
+  ],
+  "trials": [
+    {
+      "mode": "month",
+      "method": "native",
+      "status": "supported"
+    }
+  ],
+  "verified_original_routes": [
+    "T06",
+    "month-arrows",
+    "month-ledger"
+  ],
+  "finding": "supported"
+}

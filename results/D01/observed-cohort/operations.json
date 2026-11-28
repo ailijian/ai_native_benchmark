@@ -1,0 +1,2863 @@
+{
+  "formal-001": {
+    "desktop": {
+      "recorded": {
+        "task": 80,
+        "verification": 74,
+        "setup": 8
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 69,
+          "fill": 9,
+          "reopen": 1,
+          "other_key": 1
+        },
+        "verification": {
+          "click": 63,
+          "fill": 10,
+          "other_key": 1
+        },
+        "setup": {
+          "fresh": 8
+        }
+      }
+    },
+    "mobile": {
+      "recorded": {
+        "task": 80,
+        "verification": 74,
+        "setup": 8
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 69,
+          "fill": 9,
+          "reopen": 1,
+          "other_key": 1
+        },
+        "verification": {
+          "click": 63,
+          "fill": 10,
+          "other_key": 1
+        },
+        "setup": {
+          "fresh": 8
+        }
+      }
+    }
+  },
+  "formal-003": {
+    "desktop": {
+      "recorded": {
+        "task": 34,
+        "verification": 48,
+        "setup": 8
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 14,
+          "fill": 16,
+          "select": 3,
+          "reopen": 1
+        },
+        "verification": {
+          "click": 30,
+          "fill": 14,
+          "select": 4
+        },
+        "setup": {
+          "fresh": 8
+        }
+      }
+    },
+    "mobile": {
+      "recorded": {
+        "task": 34,
+        "verification": 48,
+        "setup": 8
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 14,
+          "fill": 16,
+          "select": 3,
+          "reopen": 1
+        },
+        "verification": {
+          "click": 30,
+          "fill": 14,
+          "select": 4
+        },
+        "setup": {
+          "fresh": 8
+        }
+      }
+    }
+  },
+  "formal-004": {
+    "desktop": {
+      "recorded": {
+        "task": 34,
+        "verification": 45,
+        "setup": 8
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 17,
+          "fill": 16,
+          "reopen": 1
+        },
+        "verification": {
+          "fill": 16,
+          "click": 27,
+          "other_key": 2
+        },
+        "setup": {
+          "fresh": 8
+        }
+      }
+    },
+    "mobile": {
+      "recorded": {
+        "task": 34,
+        "verification": 45,
+        "setup": 8
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 17,
+          "fill": 16,
+          "reopen": 1
+        },
+        "verification": {
+          "fill": 16,
+          "click": 27,
+          "other_key": 2
+        },
+        "setup": {
+          "fresh": 8
+        }
+      }
+    }
+  },
+  "formal-005": {
+    "desktop": {
+      "recorded": {
+        "task": 34,
+        "verification": 59,
+        "setup": 8
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 14,
+          "fill": 16,
+          "select": 3,
+          "reopen": 1
+        },
+        "verification": {
+          "click": 35,
+          "select": 6,
+          "fill": 16,
+          "other_key": 2
+        },
+        "setup": {
+          "fresh": 8
+        }
+      }
+    },
+    "mobile": {
+      "recorded": {
+        "task": 36,
+        "verification": 59,
+        "setup": 7
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 14,
+          "fill": 17,
+          "select": 3,
+          "reopen": 1,
+          "other_key": 1
+        },
+        "verification": {
+          "click": 33,
+          "select": 6,
+          "fill": 17,
+          "other_key": 3
+        },
+        "setup": {
+          "fresh": 7
+        }
+      }
+    }
+  },
+  "formal-006": {
+    "desktop": {
+      "recorded": {
+        "task": 63,
+        "verification": 65,
+        "setup": 10
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 52,
+          "fill": 9,
+          "reopen": 1,
+          "other_key": 1
+        },
+        "verification": {
+          "click": 54,
+          "fill": 10,
+          "other_key": 1
+        },
+        "setup": {
+          "fresh": 10
+        }
+      }
+    },
+    "mobile": {
+      "recorded": {
+        "task": 63,
+        "verification": 65,
+        "setup": 10
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 52,
+          "fill": 9,
+          "reopen": 1,
+          "other_key": 1
+        },
+        "verification": {
+          "click": 54,
+          "fill": 10,
+          "other_key": 1
+        },
+        "setup": {
+          "fresh": 10
+        }
+      }
+    }
+  },
+  "formal-007": {
+    "desktop": {
+      "recorded": {
+        "task": 39,
+        "verification": 44,
+        "setup": 9
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 16,
+          "fill": 18,
+          "select": 4,
+          "reopen": 1
+        },
+        "verification": {
+          "click": 27,
+          "fill": 13,
+          "select": 4
+        },
+        "setup": {
+          "fresh": 9
+        }
+      }
+    },
+    "mobile": {
+      "recorded": {
+        "task": 39,
+        "verification": 46,
+        "setup": 9
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 16,
+          "fill": 18,
+          "select": 4,
+          "reopen": 1
+        },
+        "verification": {
+          "click": 28,
+          "fill": 13,
+          "select": 5
+        },
+        "setup": {
+          "fresh": 9
+        }
+      }
+    }
+  },
+  "formal-009": {
+    "desktop": {
+      "recorded": {
+        "task": 34,
+        "verification": 51,
+        "setup": 8
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 14,
+          "fill": 16,
+          "select": 3,
+          "reopen": 1
+        },
+        "verification": {
+          "click": 31,
+          "fill": 16,
+          "other_key": 2,
+          "select": 2
+        },
+        "setup": {
+          "fresh": 8
+        }
+      }
+    },
+    "mobile": {
+      "recorded": {
+        "task": 34,
+        "verification": 51,
+        "setup": 8
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 14,
+          "fill": 16,
+          "select": 3,
+          "reopen": 1
+        },
+        "verification": {
+          "click": 31,
+          "fill": 16,
+          "other_key": 2,
+          "select": 2
+        },
+        "setup": {
+          "fresh": 8
+        }
+      }
+    }
+  },
+  "formal-011": {
+    "desktop": {
+      "recorded": {
+        "task": 34,
+        "verification": 45,
+        "setup": 8
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 14,
+          "fill": 16,
+          "select": 3,
+          "reopen": 1
+        },
+        "verification": {
+          "fill": 16,
+          "click": 25,
+          "other_key": 2,
+          "select": 2
+        },
+        "setup": {
+          "fresh": 8
+        }
+      }
+    },
+    "mobile": {
+      "recorded": {
+        "task": 34,
+        "verification": 45,
+        "setup": 8
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 14,
+          "fill": 16,
+          "select": 3,
+          "reopen": 1
+        },
+        "verification": {
+          "fill": 16,
+          "click": 25,
+          "other_key": 2,
+          "select": 2
+        },
+        "setup": {
+          "fresh": 8
+        }
+      }
+    }
+  },
+  "formal-012": {
+    "desktop": {
+      "recorded": {
+        "task": 772,
+        "verification": 613,
+        "setup": 11
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 12,
+          "other_key": 7,
+          "tab": 710,
+          "space": 43
+        },
+        "verification": {
+          "tab": 564,
+          "space": 42,
+          "click": 2,
+          "other_key": 5
+        },
+        "setup": {
+          "fresh": 11
+        }
+      },
+      "by_subtask": {
+        "T01": {
+          "task": {
+            "click": 1,
+            "other_key": 1,
+            "tab": 29,
+            "space": 1
+          },
+          "verification": {},
+          "setup": {}
+        },
+        "T03": {
+          "task": {
+            "tab": 1,
+            "space": 1
+          },
+          "verification": {},
+          "setup": {}
+        },
+        "R05": {
+          "task": {
+            "tab": 1,
+            "space": 1
+          },
+          "verification": {},
+          "setup": {
+            "fresh": 1
+          }
+        },
+        "T04": {
+          "task": {
+            "tab": 48,
+            "space": 2,
+            "click": 11
+          },
+          "verification": {
+            "tab": 57,
+            "space": 3,
+            "click": 1
+          },
+          "setup": {
+            "fresh": 1
+          }
+        },
+        "T06": {
+          "task": {
+            "tab": 1,
+            "space": 1
+          },
+          "verification": {
+            "tab": 2,
+            "space": 1
+          },
+          "setup": {
+            "fresh": 1
+          }
+        },
+        "month-inspection": {
+          "task": {},
+          "verification": {},
+          "setup": {
+            "fresh": 1
+          }
+        },
+        "month-arrows": {
+          "task": {},
+          "verification": {
+            "tab": 3,
+            "space": 2
+          },
+          "setup": {
+            "fresh": 1
+          }
+        },
+        "month-today": {
+          "task": {},
+          "verification": {
+            "tab": 4,
+            "space": 2
+          },
+          "setup": {
+            "fresh": 1
+          }
+        },
+        "month-ledger": {
+          "task": {},
+          "verification": {
+            "tab": 25,
+            "space": 3
+          },
+          "setup": {
+            "fresh": 1
+          }
+        },
+        "month-ledgerToday": {
+          "task": {},
+          "verification": {
+            "tab": 26,
+            "space": 3
+          },
+          "setup": {
+            "fresh": 1
+          }
+        },
+        "reject-amount": {
+          "task": {},
+          "verification": {
+            "tab": 221,
+            "space": 15,
+            "other_key": 2
+          },
+          "setup": {
+            "fresh": 1
+          }
+        },
+        "recover-amount": {
+          "task": {
+            "tab": 377,
+            "space": 25,
+            "other_key": 3
+          },
+          "verification": {},
+          "setup": {
+            "fresh": 1
+          }
+        },
+        "reject-date": {
+          "task": {},
+          "verification": {
+            "tab": 189,
+            "space": 11,
+            "other_key": 3
+          },
+          "setup": {
+            "fresh": 1
+          }
+        },
+        "recover-date": {
+          "task": {
+            "tab": 253,
+            "space": 12,
+            "other_key": 3
+          },
+          "verification": {
+            "tab": 37,
+            "space": 2,
+            "click": 1
+          },
+          "setup": {}
+        }
+      }
+    },
+    "mobile": {
+      "recorded": {
+        "task": 762,
+        "verification": 613,
+        "setup": 11
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 12,
+          "other_key": 7,
+          "tab": 701,
+          "space": 42
+        },
+        "verification": {
+          "tab": 564,
+          "space": 42,
+          "click": 2,
+          "other_key": 5
+        },
+        "setup": {
+          "fresh": 11
+        }
+      },
+      "by_subtask": {
+        "T01": {
+          "task": {
+            "click": 1,
+            "other_key": 1
+          },
+          "verification": {},
+          "setup": {}
+        },
+        "T03": {
+          "task": {
+            "tab": 21,
+            "space": 1
+          },
+          "verification": {},
+          "setup": {}
+        },
+        "R05": {
+          "task": {
+            "tab": 1,
+            "space": 1
+          },
+          "verification": {},
+          "setup": {
+            "fresh": 1
+          }
+        },
+        "T04": {
+          "task": {
+            "tab": 48,
+            "space": 2,
+            "click": 11
+          },
+          "verification": {
+            "tab": 57,
+            "space": 3,
+            "click": 1
+          },
+          "setup": {
+            "fresh": 1
+          }
+        },
+        "T06": {
+          "task": {
+            "tab": 1,
+            "space": 1
+          },
+          "verification": {
+            "tab": 2,
+            "space": 1
+          },
+          "setup": {
+            "fresh": 1
+          }
+        },
+        "month-inspection": {
+          "task": {},
+          "verification": {},
+          "setup": {
+            "fresh": 1
+          }
+        },
+        "month-arrows": {
+          "task": {},
+          "verification": {
+            "tab": 3,
+            "space": 2
+          },
+          "setup": {
+            "fresh": 1
+          }
+        },
+        "month-today": {
+          "task": {},
+          "verification": {
+            "tab": 4,
+            "space": 2
+          },
+          "setup": {
+            "fresh": 1
+          }
+        },
+        "month-ledger": {
+          "task": {},
+          "verification": {
+            "tab": 25,
+            "space": 3
+          },
+          "setup": {
+            "fresh": 1
+          }
+        },
+        "month-ledgerToday": {
+          "task": {},
+          "verification": {
+            "tab": 26,
+            "space": 3
+          },
+          "setup": {
+            "fresh": 1
+          }
+        },
+        "reject-amount": {
+          "task": {},
+          "verification": {
+            "tab": 221,
+            "space": 15,
+            "other_key": 2
+          },
+          "setup": {
+            "fresh": 1
+          }
+        },
+        "recover-amount": {
+          "task": {
+            "tab": 377,
+            "space": 25,
+            "other_key": 3
+          },
+          "verification": {},
+          "setup": {
+            "fresh": 1
+          }
+        },
+        "reject-date": {
+          "task": {},
+          "verification": {
+            "tab": 189,
+            "space": 11,
+            "other_key": 3
+          },
+          "setup": {
+            "fresh": 1
+          }
+        },
+        "recover-date": {
+          "task": {
+            "tab": 253,
+            "space": 12,
+            "other_key": 3
+          },
+          "verification": {
+            "tab": 37,
+            "space": 2,
+            "click": 1
+          },
+          "setup": {}
+        }
+      }
+    }
+  },
+  "formal-013": {
+    "desktop": {
+      "recorded": {
+        "task": 34,
+        "verification": 49,
+        "setup": 8
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 14,
+          "fill": 16,
+          "select": 3,
+          "reopen": 1
+        },
+        "verification": {
+          "click": 29,
+          "fill": 14,
+          "other_key": 2,
+          "select": 4
+        },
+        "setup": {
+          "fresh": 8
+        }
+      }
+    },
+    "mobile": {
+      "recorded": {
+        "task": 34,
+        "verification": 49,
+        "setup": 8
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 14,
+          "fill": 16,
+          "select": 3,
+          "reopen": 1
+        },
+        "verification": {
+          "click": 29,
+          "fill": 14,
+          "other_key": 2,
+          "select": 4
+        },
+        "setup": {
+          "fresh": 8
+        }
+      }
+    }
+  },
+  "formal-014": {
+    "desktop": {
+      "recorded": {
+        "task": 389,
+        "verification": 429,
+        "setup": 9
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 2,
+          "other_key": 21,
+          "tab": 347,
+          "space": 19
+        },
+        "verification": {
+          "tab": 384,
+          "space": 27,
+          "other_key": 18
+        },
+        "setup": {
+          "fresh": 9
+        }
+      },
+      "by_subtask": {
+        "T01": {
+          "task": {
+            "click": 2,
+            "other_key": 1,
+            "tab": 5,
+            "space": 1
+          },
+          "verification": {},
+          "setup": {}
+        },
+        "T03": {
+          "task": {
+            "tab": 5,
+            "space": 1
+          },
+          "verification": {},
+          "setup": {}
+        },
+        "R05": {
+          "task": {
+            "tab": 1,
+            "space": 1
+          },
+          "verification": {},
+          "setup": {
+            "fresh": 1
+          }
+        },
+        "T04": {
+          "task": {
+            "tab": 19,
+            "space": 2
+          },
+          "verification": {},
+          "setup": {
+            "fresh": 1
+          }
+        },
+        "T05": {
+          "task": {
+            "tab": 3,
+            "space": 1
+          },
+          "verification": {},
+          "setup": {}
+        },
+        "T06": {
+          "task": {
+            "tab": 2,
+            "space": 1
+          },
+          "verification": {
+            "tab": 1,
+            "space": 1
+          },
+          "setup": {
+            "fresh": 1
+          }
+        },
+        "month-inspection": {
+          "task": {},
+          "verification": {
+            "tab": 3,
+            "space": 1
+          },
+          "setup": {
+            "fresh": 1
+          }
+        },
+        "month-arrows": {
+          "task": {},
+          "verification": {
+            "tab": 6,
+            "space": 3
+          },
+          "setup": {
+            "fresh": 1
+          }
+        },
+        "month-bills": {
+          "task": {},
+          "verification": {
+            "tab": 14,
+            "space": 2,
+            "other_key": 3
+          },
+          "setup": {
+            "fresh": 1
+          }
+        },
+        "reject-amount": {
+          "task": {},
+          "verification": {
+            "tab": 133,
+            "space": 6,
+            "other_key": 7
+          },
+          "setup": {
+            "fresh": 1
+          }
+        },
+        "recover-amount": {
+          "task": {
+            "tab": 158,
+            "space": 6,
+            "other_key": 9
+          },
+          "verification": {
+            "tab": 48,
+            "space": 4
+          },
+          "setup": {
+            "fresh": 1
+          }
+        },
+        "reject-date": {
+          "task": {},
+          "verification": {
+            "tab": 131,
+            "space": 6,
+            "other_key": 8
+          },
+          "setup": {
+            "fresh": 1
+          }
+        },
+        "recover-date": {
+          "task": {
+            "tab": 154,
+            "space": 6,
+            "other_key": 11
+          },
+          "verification": {
+            "tab": 48,
+            "space": 4
+          },
+          "setup": {}
+        }
+      }
+    },
+    "mobile": {
+      "recorded": {
+        "task": 524,
+        "verification": 561,
+        "setup": 9
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 2,
+          "other_key": 21,
+          "tab": 482,
+          "space": 19
+        },
+        "verification": {
+          "tab": 516,
+          "space": 27,
+          "other_key": 18
+        },
+        "setup": {
+          "fresh": 9
+        }
+      },
+      "by_subtask": {
+        "T01": {
+          "task": {
+            "click": 2,
+            "other_key": 1,
+            "tab": 30,
+            "space": 1
+          },
+          "verification": {},
+          "setup": {}
+        },
+        "T03": {
+          "task": {
+            "tab": 5,
+            "space": 1
+          },
+          "verification": {},
+          "setup": {}
+        },
+        "R05": {
+          "task": {
+            "tab": 1,
+            "space": 1
+          },
+          "verification": {},
+          "setup": {
+            "fresh": 1
+          }
+        },
+        "T04": {
+          "task": {
+            "tab": 47,
+            "space": 2
+          },
+          "verification": {},
+          "setup": {
+            "fresh": 1
+          }
+        },
+        "T05": {
+          "task": {
+            "tab": 28,
+            "space": 1
+          },
+          "verification": {},
+          "setup": {}
+        },
+        "T06": {
+          "task": {
+            "tab": 5,
+            "space": 1
+          },
+          "verification": {
+            "tab": 1,
+            "space": 1
+          },
+          "setup": {
+            "fresh": 1
+          }
+        },
+        "month-inspection": {
+          "task": {},
+          "verification": {
+            "tab": 28,
+            "space": 1
+          },
+          "setup": {
+            "fresh": 1
+          }
+        },
+        "month-arrows": {
+          "task": {},
+          "verification": {
+            "tab": 34,
+            "space": 3
+          },
+          "setup": {
+            "fresh": 1
+          }
+        },
+        "month-bills": {
+          "task": {},
+          "verification": {
+            "tab": 41,
+            "space": 2,
+            "other_key": 3
+          },
+          "setup": {
+            "fresh": 1
+          }
+        },
+        "reject-amount": {
+          "task": {},
+          "verification": {
+            "tab": 158,
+            "space": 6,
+            "other_key": 7
+          },
+          "setup": {
+            "fresh": 1
+          }
+        },
+        "recover-amount": {
+          "task": {
+            "tab": 185,
+            "space": 6,
+            "other_key": 9
+          },
+          "verification": {
+            "tab": 49,
+            "space": 4
+          },
+          "setup": {
+            "fresh": 1
+          }
+        },
+        "reject-date": {
+          "task": {},
+          "verification": {
+            "tab": 156,
+            "space": 6,
+            "other_key": 8
+          },
+          "setup": {
+            "fresh": 1
+          }
+        },
+        "recover-date": {
+          "task": {
+            "tab": 181,
+            "space": 6,
+            "other_key": 11
+          },
+          "verification": {
+            "tab": 49,
+            "space": 4
+          },
+          "setup": {}
+        }
+      }
+    }
+  },
+  "formal-016": {
+    "desktop": {
+      "recorded": {
+        "task": 34,
+        "verification": 50,
+        "setup": 9
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 14,
+          "fill": 16,
+          "select": 3,
+          "reopen": 1
+        },
+        "verification": {
+          "click": 32,
+          "fill": 14,
+          "select": 4
+        },
+        "setup": {
+          "fresh": 9
+        }
+      }
+    },
+    "mobile": {
+      "recorded": {
+        "task": 34,
+        "verification": 50,
+        "setup": 9
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 14,
+          "fill": 16,
+          "select": 3,
+          "reopen": 1
+        },
+        "verification": {
+          "click": 32,
+          "fill": 14,
+          "select": 4
+        },
+        "setup": {
+          "fresh": 9
+        }
+      }
+    }
+  },
+  "formal-018": {
+    "desktop": {
+      "recorded": {
+        "task": 63,
+        "verification": 68,
+        "setup": 10
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 47,
+          "other_key": 5,
+          "fill": 10,
+          "reopen": 1
+        },
+        "verification": {
+          "click": 54,
+          "fill": 9,
+          "select": 2,
+          "other_key": 3
+        },
+        "setup": {
+          "fresh": 10
+        }
+      }
+    },
+    "mobile": {
+      "recorded": {
+        "task": 63,
+        "verification": 68,
+        "setup": 10
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 47,
+          "other_key": 5,
+          "fill": 10,
+          "reopen": 1
+        },
+        "verification": {
+          "click": 54,
+          "fill": 9,
+          "select": 2,
+          "other_key": 3
+        },
+        "setup": {
+          "fresh": 10
+        }
+      }
+    }
+  },
+  "formal-019": {
+    "desktop": {
+      "recorded": {
+        "task": 39,
+        "verification": 46,
+        "setup": 8
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 16,
+          "fill": 18,
+          "select": 4,
+          "reopen": 1
+        },
+        "verification": {
+          "click": 27,
+          "fill": 15,
+          "other_key": 2,
+          "select": 2
+        },
+        "setup": {
+          "fresh": 8
+        }
+      }
+    },
+    "mobile": {
+      "recorded": {
+        "task": 41,
+        "verification": 54,
+        "setup": 7
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 16,
+          "fill": 19,
+          "select": 4,
+          "reopen": 1,
+          "other_key": 1
+        },
+        "verification": {
+          "click": 29,
+          "select": 6,
+          "fill": 16,
+          "other_key": 3
+        },
+        "setup": {
+          "fresh": 7
+        }
+      }
+    }
+  },
+  "formal-020": {
+    "desktop": {
+      "recorded": {
+        "task": 34,
+        "verification": 43,
+        "setup": 7
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 14,
+          "fill": 16,
+          "select": 3,
+          "reopen": 1
+        },
+        "verification": {
+          "fill": 16,
+          "click": 23,
+          "other_key": 2,
+          "select": 2
+        },
+        "setup": {
+          "fresh": 7
+        }
+      }
+    },
+    "mobile": {
+      "recorded": {
+        "task": 34,
+        "verification": 43,
+        "setup": 7
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 14,
+          "fill": 16,
+          "select": 3,
+          "reopen": 1
+        },
+        "verification": {
+          "fill": 16,
+          "click": 23,
+          "other_key": 2,
+          "select": 2
+        },
+        "setup": {
+          "fresh": 7
+        }
+      }
+    }
+  },
+  "formal-021": {
+    "desktop": {
+      "recorded": {
+        "task": 39,
+        "verification": 59,
+        "setup": 9
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 23,
+          "fill": 15,
+          "reopen": 1
+        },
+        "verification": {
+          "click": 43,
+          "fill": 13,
+          "select": 3
+        },
+        "setup": {
+          "fresh": 9
+        }
+      }
+    },
+    "mobile": {
+      "recorded": {
+        "task": 39,
+        "verification": 59,
+        "setup": 9
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 23,
+          "fill": 15,
+          "reopen": 1
+        },
+        "verification": {
+          "click": 43,
+          "fill": 13,
+          "select": 3
+        },
+        "setup": {
+          "fresh": 9
+        }
+      }
+    }
+  },
+  "formal-022": {
+    "desktop": {
+      "recorded": {
+        "task": 34,
+        "verification": 43,
+        "setup": 7
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 11,
+          "fill": 16,
+          "select": 6,
+          "reopen": 1
+        },
+        "verification": {
+          "fill": 16,
+          "click": 21,
+          "other_key": 2,
+          "select": 4
+        },
+        "setup": {
+          "fresh": 7
+        }
+      }
+    },
+    "mobile": {
+      "recorded": {
+        "task": 34,
+        "verification": 43,
+        "setup": 7
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 11,
+          "fill": 16,
+          "select": 6,
+          "reopen": 1
+        },
+        "verification": {
+          "fill": 16,
+          "click": 21,
+          "other_key": 2,
+          "select": 4
+        },
+        "setup": {
+          "fresh": 7
+        }
+      }
+    }
+  },
+  "formal-024": {
+    "desktop": {
+      "recorded": {
+        "task": 34,
+        "verification": 45,
+        "setup": 8
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 17,
+          "fill": 16,
+          "reopen": 1
+        },
+        "verification": {
+          "fill": 16,
+          "click": 27,
+          "other_key": 2
+        },
+        "setup": {
+          "fresh": 8
+        }
+      }
+    },
+    "mobile": {
+      "recorded": {
+        "task": 34,
+        "verification": 45,
+        "setup": 8
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 17,
+          "fill": 16,
+          "reopen": 1
+        },
+        "verification": {
+          "fill": 16,
+          "click": 27,
+          "other_key": 2
+        },
+        "setup": {
+          "fresh": 8
+        }
+      }
+    }
+  },
+  "formal-027": {
+    "desktop": {
+      "recorded": {
+        "task": 68,
+        "verification": 72,
+        "setup": 9
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 57,
+          "fill": 9,
+          "reopen": 1,
+          "other_key": 1
+        },
+        "verification": {
+          "click": 61,
+          "fill": 10,
+          "other_key": 1
+        },
+        "setup": {
+          "fresh": 9
+        }
+      }
+    },
+    "mobile": {
+      "recorded": {
+        "task": 68,
+        "verification": 72,
+        "setup": 9
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 57,
+          "fill": 9,
+          "reopen": 1,
+          "other_key": 1
+        },
+        "verification": {
+          "click": 61,
+          "fill": 10,
+          "other_key": 1
+        },
+        "setup": {
+          "fresh": 9
+        }
+      }
+    }
+  },
+  "formal-028": {
+    "desktop": {
+      "recorded": {
+        "task": 34,
+        "verification": 51,
+        "setup": 8
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 14,
+          "fill": 16,
+          "select": 3,
+          "reopen": 1
+        },
+        "verification": {
+          "click": 31,
+          "fill": 16,
+          "other_key": 2,
+          "select": 2
+        },
+        "setup": {
+          "fresh": 8
+        }
+      }
+    },
+    "mobile": {
+      "recorded": {
+        "task": 34,
+        "verification": 51,
+        "setup": 8
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 14,
+          "fill": 16,
+          "select": 3,
+          "reopen": 1
+        },
+        "verification": {
+          "click": 31,
+          "fill": 16,
+          "other_key": 2,
+          "select": 2
+        },
+        "setup": {
+          "fresh": 8
+        }
+      }
+    }
+  },
+  "formal-029": {
+    "desktop": {
+      "recorded": {
+        "task": 235,
+        "verification": 172,
+        "setup": 9
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 3,
+          "other_key": 20,
+          "tab": 198,
+          "space": 14
+        },
+        "verification": {
+          "tab": 138,
+          "space": 19,
+          "other_key": 15
+        },
+        "setup": {
+          "fresh": 9
+        }
+      },
+      "by_subtask": {
+        "T01": {
+          "task": {
+            "click": 2,
+            "other_key": 1
+          },
+          "verification": {},
+          "setup": {}
+        },
+        "T03": {
+          "task": {
+            "tab": 4,
+            "space": 1
+          },
+          "verification": {},
+          "setup": {}
+        },
+        "R05": {
+          "task": {
+            "tab": 1,
+            "space": 1
+          },
+          "verification": {},
+          "setup": {
+            "fresh": 1
+          }
+        },
+        "T04": {
+          "task": {
+            "tab": 42,
+            "space": 1,
+            "click": 1
+          },
+          "verification": {},
+          "setup": {
+            "fresh": 1
+          }
+        },
+        "T06": {
+          "task": {
+            "tab": 1,
+            "space": 1
+          },
+          "verification": {
+            "tab": 2,
+            "space": 1
+          },
+          "setup": {
+            "fresh": 1
+          }
+        },
+        "month-inspection": {
+          "task": {},
+          "verification": {},
+          "setup": {
+            "fresh": 1
+          }
+        },
+        "month-bills": {
+          "task": {},
+          "verification": {
+            "tab": 8,
+            "space": 3
+          },
+          "setup": {
+            "fresh": 1
+          }
+        },
+        "month-all": {
+          "task": {},
+          "verification": {
+            "tab": 11,
+            "space": 4
+          },
+          "setup": {
+            "fresh": 1
+          }
+        },
+        "reject-amount": {
+          "task": {},
+          "verification": {
+            "tab": 59,
+            "space": 5,
+            "other_key": 7
+          },
+          "setup": {
+            "fresh": 1
+          }
+        },
+        "recover-amount": {
+          "task": {
+            "tab": 77,
+            "space": 5,
+            "other_key": 8
+          },
+          "verification": {
+            "tab": 1,
+            "space": 1
+          },
+          "setup": {
+            "fresh": 1
+          }
+        },
+        "reject-date": {
+          "task": {},
+          "verification": {
+            "tab": 57,
+            "space": 5,
+            "other_key": 8
+          },
+          "setup": {
+            "fresh": 1
+          }
+        },
+        "recover-date": {
+          "task": {
+            "tab": 73,
+            "space": 5,
+            "other_key": 11
+          },
+          "verification": {},
+          "setup": {}
+        }
+      }
+    },
+    "mobile": {
+      "recorded": {
+        "task": 235,
+        "verification": 172,
+        "setup": 9
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 3,
+          "other_key": 20,
+          "tab": 198,
+          "space": 14
+        },
+        "verification": {
+          "tab": 138,
+          "space": 19,
+          "other_key": 15
+        },
+        "setup": {
+          "fresh": 9
+        }
+      },
+      "by_subtask": {
+        "T01": {
+          "task": {
+            "click": 2,
+            "other_key": 1
+          },
+          "verification": {},
+          "setup": {}
+        },
+        "T03": {
+          "task": {
+            "tab": 4,
+            "space": 1
+          },
+          "verification": {},
+          "setup": {}
+        },
+        "R05": {
+          "task": {
+            "tab": 1,
+            "space": 1
+          },
+          "verification": {},
+          "setup": {
+            "fresh": 1
+          }
+        },
+        "T04": {
+          "task": {
+            "tab": 42,
+            "space": 1,
+            "click": 1
+          },
+          "verification": {},
+          "setup": {
+            "fresh": 1
+          }
+        },
+        "T06": {
+          "task": {
+            "tab": 1,
+            "space": 1
+          },
+          "verification": {
+            "tab": 2,
+            "space": 1
+          },
+          "setup": {
+            "fresh": 1
+          }
+        },
+        "month-inspection": {
+          "task": {},
+          "verification": {},
+          "setup": {
+            "fresh": 1
+          }
+        },
+        "month-bills": {
+          "task": {},
+          "verification": {
+            "tab": 8,
+            "space": 3
+          },
+          "setup": {
+            "fresh": 1
+          }
+        },
+        "month-all": {
+          "task": {},
+          "verification": {
+            "tab": 11,
+            "space": 4
+          },
+          "setup": {
+            "fresh": 1
+          }
+        },
+        "reject-amount": {
+          "task": {},
+          "verification": {
+            "tab": 59,
+            "space": 5,
+            "other_key": 7
+          },
+          "setup": {
+            "fresh": 1
+          }
+        },
+        "recover-amount": {
+          "task": {
+            "tab": 77,
+            "space": 5,
+            "other_key": 8
+          },
+          "verification": {
+            "tab": 1,
+            "space": 1
+          },
+          "setup": {
+            "fresh": 1
+          }
+        },
+        "reject-date": {
+          "task": {},
+          "verification": {
+            "tab": 57,
+            "space": 5,
+            "other_key": 8
+          },
+          "setup": {
+            "fresh": 1
+          }
+        },
+        "recover-date": {
+          "task": {
+            "tab": 73,
+            "space": 5,
+            "other_key": 11
+          },
+          "verification": {},
+          "setup": {}
+        }
+      }
+    }
+  },
+  "formal-030": {
+    "desktop": {
+      "recorded": {
+        "task": 50,
+        "verification": 80,
+        "setup": 8
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 29,
+          "select": 4,
+          "fill": 16,
+          "reopen": 1
+        },
+        "verification": {
+          "click": 55,
+          "select": 7,
+          "fill": 16,
+          "other_key": 2
+        },
+        "setup": {
+          "fresh": 8
+        }
+      }
+    },
+    "mobile": {
+      "recorded": {
+        "task": 52,
+        "verification": 84,
+        "setup": 7
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 29,
+          "select": 4,
+          "fill": 17,
+          "reopen": 1,
+          "other_key": 1
+        },
+        "verification": {
+          "click": 53,
+          "select": 7,
+          "fill": 19,
+          "other_key": 5
+        },
+        "setup": {
+          "fresh": 7
+        }
+      }
+    }
+  },
+  "formal-032": {
+    "desktop": {
+      "recorded": {
+        "task": 34,
+        "verification": 45,
+        "setup": 8
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 11,
+          "fill": 16,
+          "select": 6,
+          "reopen": 1
+        },
+        "verification": {
+          "fill": 16,
+          "click": 23,
+          "other_key": 2,
+          "select": 4
+        },
+        "setup": {
+          "fresh": 8
+        }
+      }
+    },
+    "mobile": {
+      "recorded": {
+        "task": 34,
+        "verification": 45,
+        "setup": 8
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 11,
+          "fill": 16,
+          "select": 6,
+          "reopen": 1
+        },
+        "verification": {
+          "fill": 16,
+          "click": 23,
+          "other_key": 2,
+          "select": 4
+        },
+        "setup": {
+          "fresh": 8
+        }
+      }
+    }
+  },
+  "formal-033": {
+    "desktop": {
+      "recorded": {
+        "task": 39,
+        "verification": 38,
+        "setup": 6
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 15,
+          "fill": 18,
+          "select": 5,
+          "reopen": 1
+        },
+        "verification": {
+          "click": 22,
+          "fill": 13,
+          "select": 3
+        },
+        "setup": {
+          "fresh": 6
+        }
+      }
+    },
+    "mobile": {
+      "recorded": {
+        "task": 39,
+        "verification": 38,
+        "setup": 6
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 15,
+          "fill": 18,
+          "select": 5,
+          "reopen": 1
+        },
+        "verification": {
+          "click": 22,
+          "fill": 13,
+          "select": 3
+        },
+        "setup": {
+          "fresh": 6
+        }
+      }
+    }
+  },
+  "formal-034": {
+    "desktop": {
+      "recorded": {
+        "task": 39,
+        "verification": 47,
+        "setup": 9
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 20,
+          "fill": 18,
+          "reopen": 1
+        },
+        "verification": {
+          "click": 31,
+          "fill": 13,
+          "select": 3
+        },
+        "setup": {
+          "fresh": 9
+        }
+      }
+    },
+    "mobile": {
+      "recorded": {
+        "task": 39,
+        "verification": 47,
+        "setup": 9
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 20,
+          "fill": 18,
+          "reopen": 1
+        },
+        "verification": {
+          "click": 31,
+          "fill": 13,
+          "select": 3
+        },
+        "setup": {
+          "fresh": 9
+        }
+      }
+    }
+  },
+  "formal-035": {
+    "desktop": {
+      "recorded": {
+        "task": 38,
+        "verification": 55,
+        "setup": 9
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 22,
+          "fill": 15,
+          "reopen": 1
+        },
+        "verification": {
+          "click": 35,
+          "fill": 12,
+          "other_key": 5,
+          "select": 3
+        },
+        "setup": {
+          "fresh": 9
+        }
+      }
+    },
+    "mobile": {
+      "recorded": {
+        "task": 38,
+        "verification": 55,
+        "setup": 9
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 22,
+          "fill": 15,
+          "reopen": 1
+        },
+        "verification": {
+          "click": 35,
+          "fill": 12,
+          "other_key": 5,
+          "select": 3
+        },
+        "setup": {
+          "fresh": 9
+        }
+      }
+    }
+  },
+  "formal-036": {
+    "desktop": {
+      "recorded": {
+        "task": 34,
+        "verification": 43,
+        "setup": 7
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 17,
+          "fill": 16,
+          "reopen": 1
+        },
+        "verification": {
+          "fill": 16,
+          "click": 25,
+          "other_key": 2
+        },
+        "setup": {
+          "fresh": 7
+        }
+      }
+    },
+    "mobile": {
+      "recorded": {
+        "task": 34,
+        "verification": 43,
+        "setup": 7
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 17,
+          "fill": 16,
+          "reopen": 1
+        },
+        "verification": {
+          "fill": 16,
+          "click": 25,
+          "other_key": 2
+        },
+        "setup": {
+          "fresh": 7
+        }
+      }
+    }
+  },
+  "formal-037": {
+    "desktop": {
+      "recorded": {
+        "task": 55,
+        "verification": 64,
+        "setup": 8
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 43,
+          "fill": 10,
+          "reopen": 1,
+          "other_key": 1
+        },
+        "verification": {
+          "click": 51,
+          "fill": 10,
+          "select": 2,
+          "other_key": 1
+        },
+        "setup": {
+          "fresh": 8
+        }
+      }
+    },
+    "mobile": {
+      "recorded": {
+        "task": 55,
+        "verification": 64,
+        "setup": 8
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 43,
+          "fill": 10,
+          "reopen": 1,
+          "other_key": 1
+        },
+        "verification": {
+          "click": 51,
+          "fill": 10,
+          "select": 2,
+          "other_key": 1
+        },
+        "setup": {
+          "fresh": 8
+        }
+      }
+    }
+  },
+  "formal-038": {
+    "desktop": {
+      "recorded": {
+        "task": 34,
+        "verification": 48,
+        "setup": 9
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 17,
+          "fill": 16,
+          "reopen": 1
+        },
+        "verification": {
+          "fill": 16,
+          "click": 28,
+          "other_key": 4
+        },
+        "setup": {
+          "fresh": 9
+        }
+      }
+    },
+    "mobile": {
+      "recorded": {
+        "task": 34,
+        "verification": 48,
+        "setup": 9
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 17,
+          "fill": 16,
+          "reopen": 1
+        },
+        "verification": {
+          "fill": 16,
+          "click": 28,
+          "other_key": 4
+        },
+        "setup": {
+          "fresh": 9
+        }
+      }
+    }
+  },
+  "formal-041": {
+    "desktop": {
+      "recorded": {
+        "task": 39,
+        "verification": 81,
+        "setup": 9
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 16,
+          "select": 6,
+          "fill": 16,
+          "reopen": 1
+        },
+        "verification": {
+          "click": 44,
+          "select": 22,
+          "fill": 15
+        },
+        "setup": {
+          "fresh": 9
+        }
+      }
+    },
+    "mobile": {
+      "recorded": {
+        "task": 39,
+        "verification": 81,
+        "setup": 9
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 16,
+          "select": 6,
+          "fill": 16,
+          "reopen": 1
+        },
+        "verification": {
+          "click": 44,
+          "select": 22,
+          "fill": 15
+        },
+        "setup": {
+          "fresh": 9
+        }
+      }
+    }
+  },
+  "formal-042": {
+    "desktop": {
+      "recorded": {
+        "task": 34,
+        "verification": 43,
+        "setup": 7
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 14,
+          "fill": 16,
+          "select": 3,
+          "reopen": 1
+        },
+        "verification": {
+          "fill": 16,
+          "click": 23,
+          "other_key": 2,
+          "select": 2
+        },
+        "setup": {
+          "fresh": 7
+        }
+      }
+    },
+    "mobile": {
+      "recorded": {
+        "task": 34,
+        "verification": 43,
+        "setup": 7
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 14,
+          "fill": 16,
+          "select": 3,
+          "reopen": 1
+        },
+        "verification": {
+          "fill": 16,
+          "click": 23,
+          "other_key": 2,
+          "select": 2
+        },
+        "setup": {
+          "fresh": 7
+        }
+      }
+    }
+  },
+  "formal-043": {
+    "desktop": {
+      "recorded": {
+        "task": 39,
+        "verification": 45,
+        "setup": 7
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 15,
+          "fill": 19,
+          "select": 4,
+          "reopen": 1
+        },
+        "verification": {
+          "click": 23,
+          "fill": 16,
+          "other_key": 2,
+          "select": 4
+        },
+        "setup": {
+          "fresh": 7
+        }
+      }
+    },
+    "mobile": {
+      "recorded": {
+        "task": 39,
+        "verification": 45,
+        "setup": 7
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 15,
+          "fill": 19,
+          "select": 4,
+          "reopen": 1
+        },
+        "verification": {
+          "click": 23,
+          "fill": 16,
+          "other_key": 2,
+          "select": 4
+        },
+        "setup": {
+          "fresh": 7
+        }
+      }
+    }
+  },
+  "formal-044": {
+    "desktop": {
+      "recorded": {
+        "task": 33,
+        "verification": 47,
+        "setup": 8
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 17,
+          "fill": 15,
+          "reopen": 1
+        },
+        "verification": {
+          "click": 32,
+          "fill": 13,
+          "select": 2
+        },
+        "setup": {
+          "fresh": 8
+        }
+      }
+    },
+    "mobile": {
+      "recorded": {
+        "task": 33,
+        "verification": 47,
+        "setup": 8
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 17,
+          "fill": 15,
+          "reopen": 1
+        },
+        "verification": {
+          "click": 32,
+          "fill": 13,
+          "select": 2
+        },
+        "setup": {
+          "fresh": 8
+        }
+      }
+    }
+  },
+  "formal-045": {
+    "desktop": {
+      "recorded": {
+        "task": 34,
+        "verification": 52,
+        "setup": 9
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 14,
+          "fill": 16,
+          "select": 3,
+          "reopen": 1
+        },
+        "verification": {
+          "click": 34,
+          "fill": 14,
+          "select": 4
+        },
+        "setup": {
+          "fresh": 9
+        }
+      }
+    },
+    "mobile": {
+      "recorded": {
+        "task": 34,
+        "verification": 52,
+        "setup": 9
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 14,
+          "fill": 16,
+          "select": 3,
+          "reopen": 1
+        },
+        "verification": {
+          "click": 34,
+          "fill": 14,
+          "select": 4
+        },
+        "setup": {
+          "fresh": 9
+        }
+      }
+    }
+  },
+  "formal-047": {
+    "desktop": {
+      "recorded": {
+        "task": 34,
+        "verification": 49,
+        "setup": 7
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 14,
+          "fill": 16,
+          "select": 3,
+          "reopen": 1
+        },
+        "verification": {
+          "click": 29,
+          "fill": 16,
+          "other_key": 2,
+          "select": 2
+        },
+        "setup": {
+          "fresh": 7
+        }
+      }
+    },
+    "mobile": {
+      "recorded": {
+        "task": 34,
+        "verification": 49,
+        "setup": 7
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 14,
+          "fill": 16,
+          "select": 3,
+          "reopen": 1
+        },
+        "verification": {
+          "click": 29,
+          "fill": 16,
+          "other_key": 2,
+          "select": 2
+        },
+        "setup": {
+          "fresh": 7
+        }
+      }
+    }
+  },
+  "formal-048": {
+    "desktop": {
+      "recorded": {
+        "task": 41,
+        "verification": 72,
+        "setup": 10
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 24,
+          "fill": 15,
+          "other_key": 1,
+          "reopen": 1
+        },
+        "verification": {
+          "click": 59,
+          "fill": 13
+        },
+        "setup": {
+          "fresh": 10
+        }
+      }
+    },
+    "mobile": {
+      "recorded": {
+        "task": 41,
+        "verification": 72,
+        "setup": 10
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 24,
+          "fill": 15,
+          "other_key": 1,
+          "reopen": 1
+        },
+        "verification": {
+          "click": 59,
+          "fill": 13
+        },
+        "setup": {
+          "fresh": 10
+        }
+      }
+    }
+  },
+  "formal-049": {
+    "desktop": {
+      "recorded": {
+        "task": 34,
+        "verification": 43,
+        "setup": 7
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 11,
+          "fill": 16,
+          "select": 6,
+          "reopen": 1
+        },
+        "verification": {
+          "fill": 16,
+          "click": 21,
+          "other_key": 2,
+          "select": 4
+        },
+        "setup": {
+          "fresh": 7
+        }
+      }
+    },
+    "mobile": {
+      "recorded": {
+        "task": 34,
+        "verification": 43,
+        "setup": 7
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 11,
+          "fill": 16,
+          "select": 6,
+          "reopen": 1
+        },
+        "verification": {
+          "fill": 16,
+          "click": 21,
+          "other_key": 2,
+          "select": 4
+        },
+        "setup": {
+          "fresh": 7
+        }
+      }
+    }
+  },
+  "formal-050": {
+    "desktop": {
+      "recorded": {
+        "task": 34,
+        "verification": 43,
+        "setup": 7
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 17,
+          "fill": 16,
+          "reopen": 1
+        },
+        "verification": {
+          "fill": 16,
+          "click": 25,
+          "other_key": 2
+        },
+        "setup": {
+          "fresh": 7
+        }
+      }
+    },
+    "mobile": {
+      "recorded": {
+        "task": 34,
+        "verification": 43,
+        "setup": 7
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 17,
+          "fill": 16,
+          "reopen": 1
+        },
+        "verification": {
+          "fill": 16,
+          "click": 25,
+          "other_key": 2
+        },
+        "setup": {
+          "fresh": 7
+        }
+      }
+    }
+  },
+  "formal-052": {
+    "desktop": {
+      "recorded": {
+        "task": 35,
+        "verification": 46,
+        "setup": 6
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 15,
+          "fill": 16,
+          "select": 3,
+          "reopen": 1
+        },
+        "verification": {
+          "click": 30,
+          "fill": 14,
+          "select": 2
+        },
+        "setup": {
+          "fresh": 6
+        }
+      }
+    },
+    "mobile": {
+      "recorded": {
+        "task": 35,
+        "verification": 46,
+        "setup": 6
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 15,
+          "fill": 16,
+          "select": 3,
+          "reopen": 1
+        },
+        "verification": {
+          "click": 30,
+          "fill": 14,
+          "select": 2
+        },
+        "setup": {
+          "fresh": 6
+        }
+      }
+    }
+  },
+  "formal-054": {
+    "desktop": {
+      "recorded": {
+        "task": 34,
+        "verification": 56,
+        "setup": 9
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 17,
+          "fill": 16,
+          "reopen": 1
+        },
+        "verification": {
+          "click": 36,
+          "fill": 16,
+          "other_key": 2,
+          "select": 2
+        },
+        "setup": {
+          "fresh": 9
+        }
+      }
+    },
+    "mobile": {
+      "recorded": {
+        "task": 34,
+        "verification": 56,
+        "setup": 9
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 17,
+          "fill": 16,
+          "reopen": 1
+        },
+        "verification": {
+          "click": 36,
+          "fill": 16,
+          "other_key": 2,
+          "select": 2
+        },
+        "setup": {
+          "fresh": 9
+        }
+      }
+    }
+  },
+  "formal-057": {
+    "desktop": {
+      "recorded": {
+        "task": 34,
+        "verification": 45,
+        "setup": 8
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 17,
+          "fill": 16,
+          "reopen": 1
+        },
+        "verification": {
+          "fill": 16,
+          "click": 27,
+          "other_key": 2
+        },
+        "setup": {
+          "fresh": 8
+        }
+      }
+    },
+    "mobile": {
+      "recorded": {
+        "task": 34,
+        "verification": 45,
+        "setup": 8
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 17,
+          "fill": 16,
+          "reopen": 1
+        },
+        "verification": {
+          "fill": 16,
+          "click": 27,
+          "other_key": 2
+        },
+        "setup": {
+          "fresh": 8
+        }
+      }
+    }
+  },
+  "formal-060": {
+    "desktop": {
+      "recorded": {
+        "task": 35,
+        "verification": 44,
+        "setup": 6
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 15,
+          "fill": 16,
+          "select": 3,
+          "reopen": 1
+        },
+        "verification": {
+          "click": 28,
+          "fill": 14,
+          "select": 2
+        },
+        "setup": {
+          "fresh": 6
+        }
+      }
+    },
+    "mobile": {
+      "recorded": {
+        "task": 35,
+        "verification": 44,
+        "setup": 6
+      },
+      "method_by_purpose": {
+        "task": {
+          "click": 15,
+          "fill": 16,
+          "select": 3,
+          "reopen": 1
+        },
+        "verification": {
+          "click": 28,
+          "fill": 14,
+          "select": 2
+        },
+        "setup": {
+          "fresh": 6
+        }
+      }
+    }
+  }
+}

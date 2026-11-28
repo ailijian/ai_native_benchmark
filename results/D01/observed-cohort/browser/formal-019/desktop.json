@@ -1,0 +1,83 @@
+{
+  "id": "formal-019",
+  "screen": "desktop",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "engine": "158.0.8127.37",
+  "application_manifest_sha256": "1432e880196a3b66e5ed8afb6c505209afd52f69148d145ecc84d5b3a5284059",
+  "original_browser_sha256": "b8d4a475b40c88b7eed63ef066611dafbe1a6c0f8f447a3e75ce6af8b457b09d",
+  "requirement": "R07",
+  "events": [
+    {
+      "action": "trial",
+      "detail": {
+        "mode": "month",
+        "method": "native"
+      }
+    },
+    {
+      "action": "click",
+      "detail": "月份标签中心 · input"
+    },
+    {
+      "action": "click",
+      "detail": "月份输入区域的日历端"
+    },
+    {
+      "action": "native_popup_open",
+      "detail": true
+    },
+    {
+      "action": "choose_open_native",
+      "detail": "2026-10"
+    },
+    {
+      "action": "money",
+      "detail": "2026-10 1,104.64"
+    },
+    {
+      "action": "click",
+      "detail": "月份标签中心 · input"
+    },
+    {
+      "action": "click",
+      "detail": "月份输入区域的日历端"
+    },
+    {
+      "action": "native_popup_open",
+      "detail": true
+    },
+    {
+      "action": "choose_open_native",
+      "detail": "2026-11"
+    },
+    {
+      "action": "money",
+      "detail": "2026-11 1,353.90"
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "desktop-2026-10.png",
+      "sha256": "03a9fce7e46cf7af713e0f776e5c42e816bdc6fb6fe7e11df664955fb4823ba5"
+    },
+    {
+      "file": "desktop-2026-11.png",
+      "sha256": "2bde1622b9a698c25624be6384e17054e7f7fbfaf47ca21a21232af2707368f2"
+    }
+  ],
+  "trials": [
+    {
+      "mode": "month",
+      "method": "native",
+      "status": "supported"
+    }
+  ],
+  "verified_original_routes": [
+    "T06",
+    "month-arrows"
+  ],
+  "finding": "supported"
+}

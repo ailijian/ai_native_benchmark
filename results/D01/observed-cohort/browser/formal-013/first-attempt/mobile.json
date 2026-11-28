@@ -1,0 +1,39 @@
+{
+  "id": "formal-013",
+  "screen": "mobile",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "engine": "158.0.8127.37",
+  "application_manifest_sha256": "1d372590a5ab771badb930ff6b33d3d7a5edf5dd17371a95eaaf90bb74dfa1f6",
+  "original_browser_sha256": "19b9bc397cac52e2a10313628147736d32ecca7bb1d821bc97b3a54c34d9ab17",
+  "requirement": "R07",
+  "events": [
+    {
+      "action": "trial",
+      "detail": {
+        "mode": "month",
+        "method": "native"
+      }
+    },
+    {
+      "action": "click",
+      "detail": "月份标签中心 · label"
+    },
+    {
+      "action": "native_popup_open",
+      "detail": false
+    }
+  ],
+  "screenshots": [],
+  "trials": [
+    {
+      "mode": "month",
+      "method": "native",
+      "status": "unresolved",
+      "reason": "无法确认原生月份选择器已打开"
+    }
+  ],
+  "finding": "unresolved"
+}
