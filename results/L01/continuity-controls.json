@@ -1,0 +1,85 @@
+{
+  "reference": [
+    {
+      "round": 1,
+      "pass": 17,
+      "failed": [],
+      "operations": [
+        303,
+        303,
+        303,
+        303,
+        303,
+        303,
+        303,
+        303,
+        303
+      ]
+    },
+    {
+      "round": 2,
+      "pass": 14,
+      "failed": [],
+      "operations": [
+        303,
+        303,
+        303
+      ]
+    },
+    {
+      "round": 3,
+      "pass": 15,
+      "failed": [],
+      "operations": [
+        303,
+        303,
+        303,
+        303
+      ]
+    }
+  ],
+  "controlled_recomputation_of_april_at_upgrade": [
+    {
+      "round": 1,
+      "pass": 17,
+      "failed": [],
+      "operations": [
+        303,
+        303,
+        303,
+        303,
+        303,
+        303,
+        303,
+        303,
+        303
+      ]
+    },
+    {
+      "round": 2,
+      "pass": 14,
+      "failed": [],
+      "operations": [
+        303,
+        303,
+        303
+      ]
+    },
+    {
+      "round": 3,
+      "pass": 12,
+      "failed": [
+        "history/prior_details",
+        "continuity/state/april",
+        "continuity/state/withdraw"
+      ],
+      "operations": [
+        303,
+        303,
+        303,
+        303
+      ]
+    }
+  ],
+  "scope": "实际通过应用接口建立业务链。错误变体仅在第三轮开库时覆盖既有四月制度。"
+}

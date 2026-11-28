@@ -2,9 +2,11 @@
 
 AI Native Benchmark 用实际交付物比较 AI 编程助手、模型和工作流。你可以直接看作品，也可以查看它完成了哪些任务、花了多少时间。
 
+**L01 持续研发实验**　同一套采购系统经过三轮业务变更，每轮由新会话接手。可以按研发链核对历史有没有保住、问题有没有修复，以及累计成本。[查看 L01 研究记录](results/L01/README.md)
+
 **D01 家庭记账本 · 60/60 次正式实验已验收 · ANB_D01_FORMAL_ACCEPTED**　48 件在 900 秒内完成生成。两屏严格全过 33 件，补充证据支持全过 38 件，其中 29 件同时满足生成预算。60 件均有两位裁判的可复算评分。[看全部账本、逐组质量与成本](results/D01/continuation/README.md) · [看六组匿名盲评](results/D01/formal/human/README.md)
 
-**E01 采购审批升级 · Astra 对照待评审**　Codex / GPT-6 Astra 的 N0、L0、PB1 各完整交付 3/3 件。三组质量指标持平，生成耗时和 Token 用量有差异。[看九件工程与两批对照](results/E01/second-cohort/README.md)
+**E01 采购审批升级 · 两批正式实验已验收 · `ANB_E01_FORMAL_ACCEPTED`**　第二批已获 `ANB_E01_SECOND_COHORT_ACCEPTED`。Codex / GPT-6 Astra 的 N0、L0、PB1 各完整交付 3/3 件。三组质量指标持平，生成耗时和 Token 用量有差异。[看九件工程与两批对照](results/E01/second-cohort/README.md)
 
 **E01 采购审批升级 · 首批已验收 · `ANB_E01_FIRST_COHORT_ACCEPTED`**　九件候选都能走完浏览器双签流程，四件在预算内完整交付。真实旧库和并发操作揭示了两类网页演示看不到的问题。[浏览九件工程、缺陷和成本](results/E01/first-cohort/README.md) · [查看题面和初始工程](benchmarks/E01-procurement/README.md)
 

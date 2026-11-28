@@ -1,0 +1,125 @@
+{
+  "seed": 2026112902,
+  "calibration": [
+    {
+      "id": "cal-001",
+      "agent": "Codex",
+      "workflow": "PB1"
+    },
+    {
+      "id": "cal-002",
+      "agent": "Qoder CN",
+      "workflow": "PB1"
+    }
+  ],
+  "formal": [
+    {
+      "id": "chain-001",
+      "block": 1,
+      "agent": "Codex",
+      "workflow": "N0"
+    },
+    {
+      "id": "chain-002",
+      "block": 1,
+      "agent": "Codex",
+      "workflow": "PB1"
+    },
+    {
+      "id": "chain-003",
+      "block": 1,
+      "agent": "Codex",
+      "workflow": "L0"
+    },
+    {
+      "id": "chain-004",
+      "block": 1,
+      "agent": "Qoder CN",
+      "workflow": "L0"
+    },
+    {
+      "id": "chain-005",
+      "block": 1,
+      "agent": "Qoder CN",
+      "workflow": "PB1"
+    },
+    {
+      "id": "chain-006",
+      "block": 1,
+      "agent": "Qoder CN",
+      "workflow": "N0"
+    },
+    {
+      "id": "chain-007",
+      "block": 2,
+      "agent": "Codex",
+      "workflow": "N0"
+    },
+    {
+      "id": "chain-008",
+      "block": 2,
+      "agent": "Codex",
+      "workflow": "L0"
+    },
+    {
+      "id": "chain-009",
+      "block": 2,
+      "agent": "Codex",
+      "workflow": "PB1"
+    },
+    {
+      "id": "chain-010",
+      "block": 2,
+      "agent": "Qoder CN",
+      "workflow": "PB1"
+    },
+    {
+      "id": "chain-011",
+      "block": 2,
+      "agent": "Qoder CN",
+      "workflow": "L0"
+    },
+    {
+      "id": "chain-012",
+      "block": 2,
+      "agent": "Qoder CN",
+      "workflow": "N0"
+    },
+    {
+      "id": "chain-013",
+      "block": 3,
+      "agent": "Codex",
+      "workflow": "PB1"
+    },
+    {
+      "id": "chain-014",
+      "block": 3,
+      "agent": "Codex",
+      "workflow": "N0"
+    },
+    {
+      "id": "chain-015",
+      "block": 3,
+      "agent": "Codex",
+      "workflow": "L0"
+    },
+    {
+      "id": "chain-016",
+      "block": 3,
+      "agent": "Qoder CN",
+      "workflow": "N0"
+    },
+    {
+      "id": "chain-017",
+      "block": 3,
+      "agent": "Qoder CN",
+      "workflow": "L0"
+    },
+    {
+      "id": "chain-018",
+      "block": 3,
+      "agent": "Qoder CN",
+      "workflow": "PB1"
+    }
+  ]
+}

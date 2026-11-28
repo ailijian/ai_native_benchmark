@@ -1,0 +1,14 @@
+{
+  "registered_utc": "2026-11-28T16:46:07.777077+00:00",
+  "files": {
+    "benchmarks/L01-procurement/events.json": "e60df93c02a372a325a1dc5fa41e8cf01c117c2e819b82b49854da7dc4a97f38",
+    "benchmarks/L01-procurement/starter.json": "e4493274f1c11dce39d4515a275f6d2e3c4a06cb23c31841e7a1aa994afc37fd",
+    "benchmarks/L01-procurement/order.json": "304539c14dcbd0c496afc7fe2277746126c15e924b44e611fa67e2623195e975",
+    "benchmarks/L01-procurement/protocol.md": "43142f505e66c4982befcbf275fe2a417f11b50d007698f1ab79f0a394e3dbad",
+    "benchmarks/L01-procurement/rounds/R2.md": "123847c933bbf58f5afe14647423aed37c2a42dcfe3819721d435469874ee901",
+    "benchmarks/L01-procurement/rounds/R3.md": "9468677aac172a38a2e5dee89e42333dd97a1b0507c48f446d65f6aa9e7e91ec",
+    "benchmarks/L01-procurement/rounds/R1.md": "e4cf62911de2a79fa9712f18802731a10127c7ec6de14a426a8c14c1fb691dcb",
+    "results/L01/baseline.json": "471d571fb49c472166fff5b603cb038621964fb2f180dee6a3486b71b5f8e639",
+    "results/L01/preflight.json": "1ffa6fcc6b25be3278e5890f7adb378595c1966ac93d5f48cb1b4993256c5b72"
+  }
+}

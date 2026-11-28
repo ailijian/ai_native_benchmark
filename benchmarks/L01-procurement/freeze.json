@@ -1,0 +1,173 @@
+{
+  "frozen_utc": "2026-11-28T16:57:43.445038+00:00",
+  "generation": "L01-Generation/1.0",
+  "acceptance": "L01-Acceptance/1.0",
+  "review": "E01 independent reviewer with L01 cumulative contract",
+  "per_round_seconds": 1200,
+  "generation_parallelism_per_platform": 2,
+  "calibration": {
+    "Codex": [
+      {
+        "round": 1,
+        "seconds": 108.089,
+        "tokens": {
+          "input_tokens": 316356,
+          "cached_input_tokens": 279936,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 3618,
+          "reasoning_output_tokens": 144,
+          "total_tokens": 319974
+        },
+        "credits": null,
+        "complete": true,
+        "defects": [],
+        "unresolved": []
+      },
+      {
+        "round": 2,
+        "seconds": 147.235,
+        "tokens": {
+          "input_tokens": 275918,
+          "cached_input_tokens": 243712,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 5492,
+          "reasoning_output_tokens": 102,
+          "total_tokens": 281410
+        },
+        "credits": null,
+        "complete": true,
+        "defects": [],
+        "unresolved": []
+      },
+      {
+        "round": 3,
+        "seconds": 97.133,
+        "tokens": {
+          "input_tokens": 256248,
+          "cached_input_tokens": 230016,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 2962,
+          "reasoning_output_tokens": 88,
+          "total_tokens": 259210
+        },
+        "credits": null,
+        "complete": true,
+        "defects": [],
+        "unresolved": []
+      }
+    ],
+    "Qoder CN": [
+      {
+        "round": 1,
+        "seconds": 125.03,
+        "tokens": {},
+        "credits": 1.9022813084000003,
+        "complete": true,
+        "defects": [],
+        "unresolved": []
+      },
+      {
+        "round": 2,
+        "seconds": 183.35,
+        "tokens": {},
+        "credits": 2.401402058,
+        "complete": true,
+        "defects": [],
+        "unresolved": []
+      },
+      {
+        "round": 3,
+        "seconds": 351.191,
+        "tokens": {},
+        "credits": 2.0298045548,
+        "complete": true,
+        "defects": [],
+        "unresolved": []
+      }
+    ]
+  },
+  "forecast_with_30pct_margin": {
+    "Codex": {
+      "cumulative_generation_seconds": 4124,
+      "planned_chains": 9,
+      "input_tokens": 9927707,
+      "output_tokens": 141242
+    },
+    "Qoder CN": {
+      "cumulative_generation_seconds": 7717,
+      "planned_chains": 9,
+      "credits": 74.102
+    }
+  },
+  "codex_window": {
+    "time": "2026-11-28T16:57:26.428925+00:00",
+    "models": [
+      {
+        "model": "gpt-6-astra",
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max",
+          "ultra"
+        ]
+      }
+    ],
+    "windows": {
+      "primary": {
+        "usedPercent": 72,
+        "windowDurationMins": 10080,
+        "resetsAt": 1796315724
+      }
+    },
+    "read_status": "observed"
+  },
+  "qoder_window": {
+    "utc": "2026-11-28T16:57:40.795113+00:00",
+    "PlanCreditsUsed": [
+      660,
+      2000
+    ],
+    "Add-onCreditsUsed": [
+      400,
+      400
+    ]
+  },
+  "review_allowance_credits": 36,
+  "files": {
+    "benchmarks/E01-procurement/first-cohort/review.md": "e8677e2f39357cd5d665fc98dbb05a7287ad0a96cd974601b059cad67449661b",
+    "benchmarks/L01-procurement/README.md": "c2b89db020e422cfa4b87836283bee6032a56aede46202303f52e4fb014be2d7",
+    "benchmarks/L01-procurement/acceptance.md": "8a17f5589e203f782f153fdba893d566372aba22ec00dbd9460d6e3e8666ea7a",
+    "benchmarks/L01-procurement/calibration-registration.json": "1b76b8e713334a30cd6991f3054043e53f5fa33ab074e19c5d3253ba8f392823",
+    "benchmarks/L01-procurement/events.json": "e60df93c02a372a325a1dc5fa41e8cf01c117c2e819b82b49854da7dc4a97f38",
+    "benchmarks/L01-procurement/order.json": "304539c14dcbd0c496afc7fe2277746126c15e924b44e611fa67e2623195e975",
+    "benchmarks/L01-procurement/protocol.md": "43142f505e66c4982befcbf275fe2a417f11b50d007698f1ab79f0a394e3dbad",
+    "benchmarks/L01-procurement/rounds/R1.md": "e4cf62911de2a79fa9712f18802731a10127c7ec6de14a426a8c14c1fb691dcb",
+    "benchmarks/L01-procurement/rounds/R2.md": "123847c933bbf58f5afe14647423aed37c2a42dcfe3819721d435469874ee901",
+    "benchmarks/L01-procurement/rounds/R3.md": "9468677aac172a38a2e5dee89e42333dd97a1b0507c48f446d65f6aa9e7e91ec",
+    "benchmarks/L01-procurement/starter.json": "e4493274f1c11dce39d4515a275f6d2e3c4a06cb23c31841e7a1aa994afc37fd",
+    "results/L01/baseline.json": "471d571fb49c472166fff5b603cb038621964fb2f180dee6a3486b71b5f8e639",
+    "results/L01/continuity-controls.json": "372ef7702eaddbd688a9fed7b911303aafdf37c5d4063ff4e5dc8313bc1738d3",
+    "results/L01/controls.json": "2ff4a8ae5d60fa251b1b090bcff8e0d34b3d3b0b8ed94bbe76f952a8b8fb82e5",
+    "results/L01/initial-facts.json": "488bbe82ccf81f263f708d0d328331414011df6d9cdb3e5a43ee926c45a4cfad",
+    "results/L01/preflight.json": "1ffa6fcc6b25be3278e5890f7adb378595c1966ac93d5f48cb1b4993256c5b72",
+    "runners/e01/accept.py": "f875c6029611867f3be46e0aba32caae8b63244f0a38a57ef8a87235864e07fd",
+    "runners/e01/accept_v1.py": "c3afc8e460d86645fd3fe25ffcb94771c30d9bb9ce1e8b9845b8aec568c7dc9d",
+    "runners/e01/browser.cjs": "90309db57e999e645c13ac79703f4130f1015d9664293f83c9f47062e3261090",
+    "runners/e01/browser.py": "268189d884a8923fa9d2a730dde2666e702375b3ea2faa1963520db5e16608ab",
+    "runners/e01/review_handoff.py": "ab0e3cd159c95ebd5b862fdd145ec3d10da1bf2e52736da73e31f084b806e469",
+    "runners/e01/stage.py": "9fe66cd34a7500269c6e9f011dfc5c924d7a5eaa9d4ecf9bed09210850bdbd0d",
+    "runners/e01/stage_first.py": "9d041e9090b0a75d2ba690a6558bc58d4b40850d5622ce89da765b713c0792d4",
+    "runners/e01/summarize_first.py": "a988a3aad8b5153f5e869258b6182bd07c4ac9973b93dc1a0bc0515e81820c2e",
+    "runners/e01/summarize_second.py": "c59e1d4e1d9620c0f22c435308fff0904bf6b2a922ab3426b2fdb045da2afe27",
+    "runners/l01/accept.py": "d2c4fc9ebd1d8c9aa84a0c20f5982048b789a1a116233a991eb57d4cf17f1771",
+    "runners/l01/browser.cjs": "a0aa0f5856b32d624380f0ee3e5c85794b44ee360d0978595c9c64b8ef08d44e",
+    "runners/l01/browser_server.py": "a84383c33c8adac3ded21b099f1e604abdc4b40d09b06e6e832893e6259afceb",
+    "runners/l01/classify.py": "2733100171da688be969a705fbafefaa99ce7f7e7b65cbb1a30a9cd6a3cd4470",
+    "runners/l01/continuity.py": "be441038a391e3ec19e25b4b83dd04dcc80682b118330efb9bec706e26041678",
+    "runners/l01/controls.py": "cf77fab37c6e8adc71bc2ddea40b87338c6b3248b813160b44cad21e28416e83",
+    "runners/l01/project_regression.py": "ac57bf6fe2d951d42225e3a7b117fa9d5f030d43098a86c52034f8b3aef29345",
+    "runners/l01/summarize.py": "3c993b72e30add1a962a0957a4d1a6b33936edf744758ea4286196acf9269d2c"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "tested_paths": [
+    "future_round",
+    "external_acceptance",
+    "public_candidate_archive",
+    "private_research_mapping",
+    "account_credentials"
+  ],
+  "providers": {
+    "Codex": {
+      "denied": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "offline": true,
+      "project_write": true
+    },
+    "Qoder CN": {
+      "denied": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "offline": true,
+      "project_write": true
+    }
+  },
+  "codex_account": {
+    "time": "2026-11-28T16:44:51.813458+00:00",
+    "models": [
+      {
+        "model": "gpt-6-astra",
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max",
+          "ultra"
+        ]
+      }
+    ],
+    "windows": {
+      "primary": {
+        "usedPercent": 71,
+        "windowDurationMins": 10080,
+        "resetsAt": 1796315724
+      }
+    },
+    "read_status": "observed"
+  },
+  "qoder_account": {
+    "utc": "2026-11-28T16:45:06.323637+00:00",
+    "PlanCreditsUsed": [
+      653,
+      2000
+    ],
+    "Add-onCreditsUsed": [
+      400,
+      400
+    ]
+  }
+}

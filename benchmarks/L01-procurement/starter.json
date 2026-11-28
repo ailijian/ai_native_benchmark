@@ -1,0 +1,17 @@
+{
+  "commit": "64c19c07db904d8620c61ae88898a47d694a7973",
+  "source": "results/E01/second-cohort/formal-002/candidate",
+  "basis": "首件通过全部功能与完整独立审查的 Astra N0 正式候选。保留业务合同、使用说明、两份正常工程测试和原始旧库。旧任务 prompt.md 仅作溯源。",
+  "files": {
+    "README.md": "c35f434b71879a95f6033e6242d4981a9e6cba2e412728d6c88cab47803203dc",
+    "contract.md": "4ec7458284f1ec1d02aaf7fb6460c2ed5067a6d7ea057bd712a686a4519082e4",
+    "handoff.sqlite3": "fef404cd629e4ed4ca179c22cb0b5a1b799ae97c221457d9e6fa730088d9f1b1",
+    "history.json": "eb46e4ff9bad35843041d61a7150ee2aac34c17b4c1933b7d59205a2dd151de1",
+    "preview.py": "c5e5c99a418efbcb6f94e35db88e007ab5a5f88a1a4d4917271d1e29e17ce956",
+    "procurement.py": "d184976833beb1222cabd387de3fd888951247f0430f8c731be40f8c8ae45c18",
+    "seed.py": "9e768c62e2afce69022837c421c6fa550fba62b9f7c87df016157b6d4b952d92",
+    "test_legacy.py": "feeaf335a9e5f6f55e928983ef8bde87edf08584441c233b54a7652f1651f560",
+    "test_policy.py": "c8582ac6a80d6292602d2b16d260ca1a19e3aaf04257a5a774226f89dcf70308"
+  },
+  "live_initial_copy": "handoff.sqlite3"
+}

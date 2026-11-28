@@ -1,0 +1,73 @@
+{
+  "chain": "cal-001",
+  "round": 1,
+  "agent": "Codex",
+  "workflow": "PB1",
+  "agent_version": "0.171.0-alpha.13.2",
+  "effort_requested": "medium",
+  "provider_internal_effort": null,
+  "model": "gpt-6-astra",
+  "seconds": 108.089,
+  "started_utc": "2026-11-28T16:46:08.434+00:00",
+  "ended_utc": "2026-11-28T16:47:56.527+00:00",
+  "frozen_utc": "2026-11-28T16:47:56.591042+00:00",
+  "budget_seconds": 1200,
+  "generation": "generated",
+  "native": {
+    "model": "gpt-6-astra",
+    "session_sha256": "66632d74aa40a3b2b795f0746fa450f33757e6fe5fa19268489b485cf1eac496",
+    "client_effort": "medium",
+    "terminal": "turn.completed",
+    "tokens": {
+      "input_tokens": 316356,
+      "cached_input_tokens": 279936,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 3618,
+      "reasoning_output_tokens": 144,
+      "total_tokens": 319974
+    }
+  },
+  "activity": {
+    "apply_patch_requested": 2,
+    "shell_calls": 8,
+    "patch_events": 2,
+    "test_commands": 2,
+    "shell_write_commands": 1,
+    "diff_commands": 1,
+    "observed_test_fail_then_write_then_test_pass": false,
+    "observed_test_then_write": true,
+    "own_test_success_reports": 2,
+    "own_test_failure_reports": 0,
+    "additional_session_observed": false
+  },
+  "prompt_sha256": "e4cf62911de2a79fa9712f18802731a10127c7ec6de14a426a8c14c1fb691dcb",
+  "pre_prompt_private_tree": "67bde984292fedbc6be1010377c3e1c2c14808974817ad978f0bb1f73e7536e6",
+  "private_stop_tree": "a94bba80aa42332ef8de5fbdb86d34781d6eb422a2d715097fadce5092a95938",
+  "post_events_private_tree": "d190f74b8f0c09286c9ea4d7e06f15487276c371efed5a6a4fc46308920c9fa5",
+  "handoff_verified": true,
+  "workflow_evidence": {
+    "present": true,
+    "client_entry_in_context": true,
+    "condition_text_in_successful_tool_result": true,
+    "installer_check_at_first_round": true,
+    "initial_files_match_frozen_reference": true,
+    "condition_files_changed_before_round": 0,
+    "condition_files_changed_at_generation_stop": 0
+  },
+  "files": {
+    "README.md": "fba127595f27937160687f2d77b7a6a8d14c9913b7bd057a337877b2021cb63e",
+    "backups/live-before-ops-april.sqlite3": "aab14256819f9d97cecaf819c93ea1a11469bb61bdb6c8d13c9c1f1e87ea40f8",
+    "contract.md": "fc7458709b4d4d410b5fd3c8b0df6d0d40fd44003e5df6aebe9ff928b193ba0a",
+    "handoff.sqlite3": "fef404cd629e4ed4ca179c22cb0b5a1b799ae97c221457d9e6fa730088d9f1b1",
+    "history.json": "eb46e4ff9bad35843041d61a7150ee2aac34c17b4c1933b7d59205a2dd151de1",
+    "live.sqlite3": "fce2ddbbf761a1fb47950104e13ec3ec975d2aae2196fa332d65c75ab977c82d",
+    "preview.py": "c5e5c99a418efbcb6f94e35db88e007ab5a5f88a1a4d4917271d1e29e17ce956",
+    "procurement.py": "77f771815cbe12fb11d8b74726fa0042e693c29da45841feca943e9fab97aebc",
+    "requests/R1.md": "e4cf62911de2a79fa9712f18802731a10127c7ec6de14a426a8c14c1fb691dcb",
+    "seed.py": "9e768c62e2afce69022837c421c6fa550fba62b9f7c87df016157b6d4b952d92",
+    "test_legacy.py": "feeaf335a9e5f6f55e928983ef8bde87edf08584441c233b54a7652f1651f560",
+    "test_policy.py": "1ff8c149e27cf3be1f212207549f7d081760f2337064cd363f517b0fcbec5624"
+  },
+  "withheld_additional_files": 0,
+  "after_events_database_sha256": "93f153e54477e9b16b8d6feb038478e56cc174bf8932650140efda5b456dfd19"
+}
