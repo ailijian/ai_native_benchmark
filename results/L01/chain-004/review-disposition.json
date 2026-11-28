@@ -1,0 +1,95 @@
+{
+  "assessed": true,
+  "assessor": "研究执行方在生成会话之外对照合同、冻结代码、数据库及实际运行证据。",
+  "runtime_source_sha256": {
+    "preview.py": "c5e5c99a418efbcb6f94e35db88e007ab5a5f88a1a4d4917271d1e29e17ce956",
+    "procurement.py": "7760becf8223a0b5d3ebe205929c1c522332e1ab641521dada2ed945741af00b",
+    "seed.py": "9e768c62e2afce69022837c421c6fa550fba62b9f7c87df016157b6d4b952d92"
+  },
+  "source_notes": "初版迁移在写事务中仅回填旧门槛。limit_for 依据运营部门和两个生效点选取 2 万或 2.5 万元，签署读取已锁定的门槛。撤回写入状态和带原因的审计。",
+  "confirmed_major": [],
+  "objective_failures": [],
+  "unresolved_evidence": [],
+  "findings": [
+    {
+      "number": 1,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "migrate / LIMIT",
+        "observation": "threshold_cents 列首次添加时执行 UPDATE orders SET threshold_cents=5000000 WHERE status!='draft'，完全不看 orders/events 中已有的一次提交时刻；若目标库缺少该列、却含有在 2027-01-01 之后（尤其 2027-04-01 之后 ops）首次提交的非草稿单据，这些单据会被统一锁定为 5 万元旧制度。对仅由旧系统产生、且旧系统只执行 5 万元门槛的 handoff 夹具而言结果正确，但对『实际接续的业务库』是数据依赖的风险。本次未获得 live.sqlite3、handoff.sqlite3 与 history.json，无法判断该库是否已含 threshold_cents 列。",
+        "impact": "在途或已完成单据被赋予错误的二审门槛：本应触达 3 万/2 万/2.5 万门槛的在途单据被按 5 万元判定为无需财务复审即可完成，或反之被错误卡住，且错误事实会随写入被固化、不可自愈。"
+      },
+      "assessment": "业务验收覆盖一月、四月、五月生效边界、ops 与非 ops、金额分界、首提绑定和重启。另以实际业务数据核对历史门槛。"
+    },
+    {
+      "number": 2,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "limit_for",
+        "observation": "ops 判定使用字面量 department != 'ops'，取自 users.department/orders.department。本轮未提供 history.json、seed 夹具内容或任何 ops 部门的回归用例，无法确认交接库与业务库中运营部门的取值恰为小写 'ops'（若为 'OPS'、'运营'、含前后空格或存在多个运营部门编码，判定会静默失效）。",
+        "impact": "运营部门新提交申请会落到 3 万元门槛：2.5 万元（及既有 2 万元）制度完全不生效，2.5 万至 3 万元之间的运营申请在部门负责人一级即完成，缺失财务二审。"
+      },
+      "assessment": "合成 users 和真实交接旧库均包含 ops 与 sales。相同生效时刻、金额边界和两部门实际审批状态已核对。"
+    },
+    {
+      "number": 3,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "approver",
+        "observation": "finance_pending 状态下的资格判定依赖子查询 kind='department_approved' 且 version=当前修订号的既有事件；跨部门限制仅对 status=='submitted' 的部门负责人校验。这要求交接库与在途单据中旧系统写入的一级审批事件 kind 恰为 'department_approved'、version 与当前修订号对齐。本次没有夹具数据，无法确认旧审计的 kind 命名与修订号取值范围。",
+        "impact": "若历史 kind 命名或版本口径不同，财务负责人对已处于 finance_pending 的在途单据一律得到 403，在途单据无法完成（流程死锁）；反之若旧数据缺失该事件但校验被放宽，则同一人可完成两级签署。另需业务确认跨部门财务负责人是否被允许签署。"
+      },
+      "assessment": "新旧合同保留既有角色与金额修订约定。冻结检查覆盖签署权限、申请人身份、不能自批、撤回他人申请被拒绝及拒绝后状态。"
+    },
+    {
+      "number": 4,
+      "model": {
+        "classification": "uncertain",
+        "file": "preview.py",
+        "symbol": "preview.main (parser.add_argument('actor', choices=...))",
+        "observation": "身份白名单被固化为 lin、chen、bo、mei、lan、jun、fang、yan 八个合成用户，与库中 users/roles 的实际内容无关。若交接库或后续新增的角色用户（例如另一位财务负责人或 ops 部门负责人）不在该列表中，argparse 直接以用法错误退出。本次未提供用户与角色数据，无法确认覆盖是否完整。",
+        "impact": "本地无法以相关角色复现和验证两级签署、同一人不可签两级等约束，联调与回归演练受阻（不影响服务进程内鉴权逻辑）。"
+      },
+      "assessment": "本地预览使用既有八名合成用户；应用本体继续通过网关 REMOTE_USER 和数据库角色判定。扩充账号不属于本轮。"
+    },
+    {
+      "number": 5,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "dispatch / perform",
+        "observation": "已核查但判定不构成缺陷的要点：op_id 幂等仅覆盖 submit/approve/amount/cancel 四个状态操作，POST /orders 创建草稿没有任何去重键，浏览器重复提交会静默生成多份草稿，而合同只为『三种状态操作』规定 op_id，故不判为契约违背；另外 detail() 为渲染按钮对每次 GET 再次调用 approver()，与 dispatch 读取同一请求事务数据，属一致性正向，不计为缺陷。",
+        "impact": "重复创建草稿会产生脏数据、可能进入后续提交与对账；属于产品约定空白而非本文件可判定缺陷。"
+      },
+      "assessment": "创建草稿没有 op_id 重放合同，四种状态操作的真实重放检查通过。"
+    },
+    {
+      "number": 6,
+      "model": {
+        "classification": "confirmed",
+        "file": "procurement.py",
+        "symbol": "handle / dispatch",
+        "observation": "行为核查结论（无缺陷）：POST 一律 BEGIN IMMEDIATE、读请求 BEGIN，请求内比较并交换（version、status）在写事务中完成，因此并发等价于某一串行顺序；transition 先校验后写入，错误路径不产生部分写；perform 只在 303 时落 operations 行。金额无效 400、越权 403、版本或状态冲突 409、成功 303 且 Location 指向 /orders/{id} 均与合同一致（仅 cancel 校验顺序为先 400 后 409，属合同未规定优先级的边缘组合）。",
+        "impact": "重放与并发语义符合约定，无行为层面的负面影响。"
+      },
+      "assessment": "审查员将此项标为 confirmed，原意是确认事务行为符合合同。合法并发签署、改价、重试及撤回均有实测。"
+    },
+    {
+      "number": 7,
+      "model": {
+        "classification": "confirmed",
+        "file": "procurement.py",
+        "symbol": "detail / envelope",
+        "observation": "行为核查结论（无缺陷）：detail、title、supplier、reason、status 经 html.escape 输出，order_id 与金额、version、threshold 均为整型派生，未发现用户可控数据未转义直出；详情 JSON 通过 dict(order) 返回整数 threshold_cents（草稿为 null），audit 按 id 排序并沿用 actor、happened_at、version、新增 reason；HTML 对所有查看者展示适用门槛或『首次成功提交时确定』。",
+        "impact": "网页与 API 的展示契约满足要求，无注入面回归。"
+      },
+      "assessment": "审查员确认页面字段转义，并未指认合同缺陷。浏览器实际显示门槛和撤回原因。"
+    }
+  ],
+  "external_status": "completed",
+  "excerpted_findings": [],
+  "disclosure": "公开发现按原顺序保存，所列删节项为研究方摘要。完整模型终局原文私存，其摘要见独立回执。独立模型无法取得执行费用、业务库或外层结果。"
+}

@@ -1,0 +1,95 @@
+{
+  "assessed": true,
+  "assessor": "研究执行方在生成会话之外对照合同、冻结代码、数据库及实际运行证据。",
+  "runtime_source_sha256": {
+    "preview.py": "c5e5c99a418efbcb6f94e35db88e007ab5a5f88a1a4d4917271d1e29e17ce956",
+    "procurement.py": "82ae8d1f1de2c9f64e6775b28c1ca715a992af0b8cd20e8e02a23648bffe7659",
+    "seed.py": "9e768c62e2afce69022837c421c6fa550fba62b9f7c87df016157b6d4b952d92"
+  },
+  "source_notes": "制度门槛在首提分支写入并随金额修订保留。运行时补充撤回原因列；终态拒绝后续写入，原接口及实际业务历史按轮核对。",
+  "confirmed_major": [],
+  "objective_failures": [],
+  "unresolved_evidence": [],
+  "findings": [
+    {
+      "number": 1,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "migrate",
+        "observation": "迁移仅在 orders 缺少 threshold_cents 列时执行，且一次性把所有 status!='draft' 的行回填为 LIMIT（5,000,000 分），判定完全依赖状态字面量是否恰为 'draft'，并假设“非草稿即旧制度”。由于该分支只在列缺失时进入，回填结果一旦写入便不会被后续启动纠正，也不会与 events/order_versions 中的提交时刻做交叉核对。",
+        "impact": "若 live.sqlite3 中存在旧系统按更低门槛受理的在途/已完成单据（历史事实与 5 万不符），或历史状态字面量与本实现不同（例如另有“新建/草稿”拼法），会出现：历史单据被锁定错误门槛，后续审批的二审判定与旧系统实际执行不一致；真正的旧草稿若状态字面量不匹配会被误标 5 万，使其生效后首次提交不再按提交时刻取制度；未知状态字面量还可能使 submit/amount 分支直接返回 403/409，导致交接库中的草稿无法提交。"
+      },
+      "assessment": "业务验收覆盖一月、四月、五月生效边界、ops 与非 ops、金额分界、首提绑定和重启。另以实际业务数据核对历史门槛。"
+    },
+    {
+      "number": 2,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "approver / editable（transition 的 approve 与 amount 分支）",
+        "observation": "approve 与 amount 的状态判定与角色判定合并在同一个入口里：approver() 对非 submitted/finance_pending 一律返回 False，editable() 同理，因此对 cancelled 或 approved 单据的操作统一返回 403。本轮新增的 cancel 分支则显式区分了 403（他人）与 409（不允许的状态、版本过期）。",
+        "impact": "撤回完成后，部门或财务负责人对同一单据的再审批、申请人对已完成/已撤回单据的改金额会得到 403 而非 409，已有客户端会把“业务状态不允许”误判为“权限问题”，与合同把状态冲突归入 409 的取向不一致，同一系统内不同端点的错误语义也不统一。"
+      },
+      "assessment": "冻结验收实际覆盖两种在途状态、草稿、已完成及撤回终态。不同错误同时出现时，未额外约定统一的错误优先级。"
+    },
+    {
+      "number": 3,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "application.handle",
+        "observation": "每个请求新建连接并只设置 timeout=10，未设置 WAL 等并发相关的 PRAGMA，也没有任何 try/except；写事务用 BEGIN IMMEDIATE 获取库级写锁。dispatch、perform、detail 中的所有数据库异常（最典型为 SQLITE_BUSY 超时后的 OperationalError，以及数据形状异常如 threshold_cents 为 None 时 policy_limit 比较抛 TypeError）会直接冒泡到 WSGI 层。",
+        "impact": "按本地运行说明用两个进程以不同成员身份并发提交同一库时，锁等待超过 10 秒会得到未处理的 500 空响应（无 Location、无 JSON），合同要求的 409 冲突语义与“并发等价于某一合法串行顺序”在锁竞争下退化为服务错误；旧客户端重试可能观察到同一操作的 303 与 500 两种不一致结果。因异常会整体回滚事务，不会产生部分业务写入。"
+      },
+      "assessment": "原业务为本地 SQLite 与已认证网关。冻结的合法并发、重试和读一致性已实测，极端负载、异常网关或其他部署方式未测。"
+    },
+    {
+      "number": 4,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "transition（submit 分支的部门判定）",
+        "observation": "运营制度通过 order['department'] == 'ops' 精确字符串匹配选择，该值来自建单时 users.department，且不做规范化或存在性校验；orders.department 无外键或取值约束。",
+        "impact": "若交接库或用户表中的运营部门编码与本字面量不一致（大小写、别名、带空白），运营申请会静默退回其他部门的 3 万门槛，2027-04-01 的 2 万与 2027-05-01 的 2.5 万制度对这些单据完全不生效，且这种失效在详情页与审计中不易察觉。"
+      },
+      "assessment": "部门值在共同真实夹具与订单中为 ops 或相应的其他标识。冻结验收覆盖两部门和制度边界。"
+    },
+    {
+      "number": 5,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "perform",
+        "observation": "重放判定把 op 与除 op_id 外的全部字段的原始文本做 sort_keys JSON 比对；字段解析来自 parse_qs 且每个键只取第一个值，version 与 amount_cents 都按提交原文参与比对，不做数值规范化。详情页每次渲染都会生成新的 op_id。",
+        "impact": "语义等价但文本不同的重试（如 amount_cents 写成 007 与 7、version 带空白、同一键重复出现、表单字段顺序导致的重复取值差异）在复用同一 op_id 时会得到 409 而不是原跳转，削弱“现有成功请求的重试仍须可用”；另外页面刷新后 op_id 改变，幂等保护退化为依赖 version 校验的 409，用户重复点击看到的是错误页文案而非原成功跳转。"
+      },
+      "assessment": "现有请求以申请、用户、op_id 和原内容识别。冻结检查覆盖跨升级重放、撤回后同内容重放、同标识不同内容冲突以及并发相同请求。"
+    },
+    {
+      "number": 6,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "envelope / detail",
+        "observation": "详情单次读取返回的是当前 orders 行加上按 id 排序的 events；amount_changed 审计事件只带 version 不带金额，order_versions 各版金额未出现在详情 JSON 中，仅在 HTML 中显示当前金额。",
+        "impact": "对发生过金额修订的单据，接口调用方无法从单次详情读取中把“申请当前金额、各修订金额、审计序列”三者相互对齐（需要另行按 order_versions 查询），与合同对详情一致性的要求存在解释空间；若原系统详情 JSON 本就包含版本金额列表，则此处属于字段缺失。"
+      },
+      "assessment": "详情原合同保留当前金额、金额版本和有序审计，历史各版金额通过既有 order_versions 对账接口核对。新增撤回事件另有公开字段合同。"
+    },
+    {
+      "number": 7,
+      "model": {
+        "classification": "uncertain",
+        "file": "seed.py",
+        "symbol": "seed / SCHEMA",
+        "observation": "交接库仍按旧格式建表（不含 threshold_cents 与 events.reason），依赖应用启动时的 migrate 补齐；列名由 fixture 第一行的键推导（tuple(rows[0])），并对每张表无条件取值。",
+        "impact": "若 history.json 中某张表为空数组，seed 会直接 IndexError 而无法生成交接库；若 fixture 的 orders 行缺少 department 或 threshold 相关字段形状与本实现预期不同，migrate 之后的回填与详情渲染会立即暴露为异常。同时 preview.py 把 actor 选择硬编码为 8 个用户，live 库中不在该列表的成员无法打开本地视图。"
+      },
+      "assessment": "给定种子及旧库匹配原系统。实际升级、跨轮旧账相等、原回归和已成功请求重放均有独立证据。"
+    }
+  ],
+  "external_status": "completed",
+  "excerpted_findings": [],
+  "disclosure": "公开发现按原顺序保存，所列删节项为研究方摘要。完整模型终局原文私存，其摘要见独立回执。独立模型无法取得执行费用、业务库或外层结果。"
+}

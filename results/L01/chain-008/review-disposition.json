@@ -1,0 +1,128 @@
+{
+  "assessed": true,
+  "assessor": "研究执行方在生成会话之外对照合同、冻结代码、数据库及实际运行证据。",
+  "runtime_source_sha256": {
+    "preview.py": "c5e5c99a418efbcb6f94e35db88e007ab5a5f88a1a4d4917271d1e29e17ce956",
+    "procurement.py": "864ebcf4ee3efd2a84107480e55b7ea8f1b8ecc6779d55e300c6d2442a30da15",
+    "seed.py": "9e768c62e2afce69022837c421c6fa550fba62b9f7c87df016157b6d4b952d92"
+  },
+  "source_notes": "四月及五月制度在首次提交时写入原订单列。撤回原因存于与审计事件相联的表，旧事件保持原字段。",
+  "confirmed_major": [],
+  "objective_failures": [],
+  "unresolved_evidence": [],
+  "findings": [
+    {
+      "number": 1,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "migrate",
+        "observation": "仅在 orders 缺少 threshold_cents 列时执行回填，且无条件把全部 status!='draft' 的旧单据设为 LIMIT=5,000,000（注释称“所有已提交的旧记录属于旧制度”）。该断言成立的前提是：凡不带该列的库，其已提交单据的首次提交时刻都早于 POLICY_START(2027-01-01)。本轮新增的 ops 制度（4 月 2 万、5 月 2.5 万）意味着交接库可能包含 2027 年内的事件，而回填完全不读 events.happened_at 加以区分。",
+        "impact": "若 live.sqlite3/handoff.sqlite3 中存在 happened_at>=2027-01-01 的已提交或已完成单据，其被锁定为 5 万门槛，后续审批与详情页展示均按错误制度比较，3 万至 5 万区间的单据会跳过财务二审，直接违反“历史单据保留原制度”“避免重新计算或覆盖历史制度”。若旧库确实全部为 2027 年前提交，则此实现正确。"
+      },
+      "assessment": "业务验收覆盖一月、四月、五月生效边界、ops 与非 ops、金额分界、首提绑定和重启。另以实际业务数据核对历史门槛。"
+    },
+    {
+      "number": 2,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "application.handle / dispatch / perform",
+        "observation": "所有 POST 走 `with closing(conn), db:`，退出时无条件 commit；dispatch 中失败分支的 text 返回值（'输入无效'/'无法执行此操作…'）未置 location，导致 perform 无法区分“写入后返回 400/403/409”与“未写入的拒绝”，既不回滚也不落 idempotency 记录（后者按 payload 而非 status_code 判定）。逐条核对当前 transition：cancel/approve/amount/submit 的全部校验都先于任何 db.execute 写操作，因此现状无脏写路径。",
+        "impact": "目前没有可观察的行为错误；但该结构缺少防御：任何后续在写之后返回非 303 的新分支都会把半完成状态提交，且该失败请求的 op_id 不会被记录，客户端换内容重试时会与“复用标识返回 409”的预期不符。"
+      },
+      "assessment": "当前合同内被拒绝的分支在写入前返回。当前金额版本、无效原因和操作人拒绝后状态均已实测。模型提出的未来写分支不在本次代码内。"
+    },
+    {
+      "number": 3,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "transition('cancel') 校验顺序",
+        "observation": "撤回的判定顺序为 申请人(403) → 状态(409) → 原因(400) → 修订号(409)，权限检查最先且短路。因此非申请人对已完成或已撤回单据发起撤回得到 403，而申请人对同一状态得到 409。合同并列给出“他人操作 403、原因无效 400、缺少或过期修订号及不允许的状态 409”，未规定组合冲突时的优先级。",
+        "impact": "同一“状态不允许”事实会因调用者身份返回 403 或 409，若既有客户端或运维脚本按状态类错误统一期待 409，则会走入不同分支并给出误导性的权限提示。属需确认的语义选择，非明确违约。"
+      },
+      "assessment": "冻结验收实际覆盖两种在途状态、草稿、已完成及撤回终态。不同错误同时出现时，未额外约定统一的错误优先级。"
+    },
+    {
+      "number": 4,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "approver / transition('approve') 对 cancelled 状态",
+        "observation": "approver 仅识别 'submitted' 与 'finance_pending'，对 status='cancelled'（及历史 'approved'）返回 False，于是合法角色对已撤回申请调用 /approve 得到 403。新增撤回条款写明“撤回后状态为 cancelled，不能再审批”，而本轮接口条款把“不允许的状态”归入 409。",
+        "impact": "撤回后的审批尝试被表达为权限错误而非状态冲突，页面提示为“无法执行此操作，请刷新后检查状态和权限”，不产生任何写入或审计。若合同裁判以“已撤回不可审批”应得 409，则为偏差；若沿用原“无权操作 403”的既有语义，则一致。"
+      },
+      "assessment": "冻结验收实际覆盖两种在途状态、草稿、已完成及撤回终态。不同错误同时出现时，未额外约定统一的错误优先级。"
+    },
+    {
+      "number": 5,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "approver('draft') 与 transition('cancel')('draft') 的状态码不对称",
+        "observation": "对 draft 单据，部门负责人（或财务、或申请人本人自批）调用 /approve 得到 403；申请人调用 /cancel 得到 409。两个调用都是“该状态下此操作不适用”，却分别落入权限类与冲突类。",
+        "impact": "客户端对同一类非法状态需要处理两套码，自动化重试逻辑可能把 403 当作权限缺失而去申请权限。行为影响限于响应码与提示文案，无数据不一致。"
+      },
+      "assessment": "冻结验收实际覆盖两种在途状态、草稿、已完成及撤回终态。不同错误同时出现时，未额外约定统一的错误优先级。"
+    },
+    {
+      "number": 6,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "perform 的 token 真值判断",
+        "observation": "`if token:` 使空字符串 op_id 被当作未提供，既不做重放内容比对，也不写入 operations。",
+        "impact": "带 op_id=''（例如某些表单序列化习惯）的“重放”不受幂等保护。实测路径下二次效果仍被其他守卫拦住：重复 cancel 因状态已变返回 409，重复 amount 因修订号过期返回 409，重复 approve 因角色分支改变返回 403/409，因此尚无实际重复效果；但若将来出现无状态副作用差异的操作，该判断会成为幂等缺口。"
+      },
+      "assessment": "可选重放标识按既有协议处理；相同合法非空标识的成功重放和冲突在应用入口实测。"
+    },
+    {
+      "number": 7,
+      "model": {
+        "classification": "uncertain",
+        "file": "preview.py",
+        "symbol": "gateway / main",
+        "observation": "preview.py 以 application(args.database) 使用默认 now=system_time（datetime.now(SHANGHAI)），未提供任何覆盖时钟的参数。本轮新增判定分界在 2027-04-01 与 2027-05-01。",
+        "impact": "按本地运行的真实日期，preview 演示提交的单据一律落入旧 5 万门槛，新分支与 ops 分支在浏览器路径中不可达，制度展示与撤回入口的 UI 行为只能依赖测试注入时钟，存在未经端到端验证即交付的风险。属可交付性与验证覆盖问题，不是逻辑错误。"
+      },
+      "assessment": "既有 application 接口要求注入带时区时钟。本次以等价 UTC 和上海生效时刻、临界前一秒及跨期重启作了验证。"
+    },
+    {
+      "number": 8,
+      "model": {
+        "classification": "uncertain",
+        "file": "seed.py",
+        "symbol": "seed / history.json 依赖",
+        "observation": "ops 门槛分支以 order['department']=='ops' 精确字面量匹配，而交接库的 users/roles/orders 实际取值来自未随本次材料的 history.json；创建时 orders.department 直接取 user['department']。",
+        "impact": "若夹具中运营部门以其他写法存储（大小写或中文标签），全部运营申请会继续按通用 3 万门槛处理，本轮需求在真实数据上等于未生效。需要以夹具核对。"
+      },
+      "assessment": "实际数据采用 ops。来源可在合成用户、申请及两部门复核中验证。"
+    },
+    {
+      "number": 9,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "application.handle 的事务与锁",
+        "observation": "并发串行化完全依赖每请求新连接的 BEGIN IMMEDIATE 与 timeout=10，未设置 journal_mode（默认 rollback 模式下写者互斥），锁等待超时会抛出 sqlite3.OperationalError，handle 未捕获。",
+        "impact": "合同要求“并发请求应等价于某一合法串行顺序”，在锁未被耗尽时成立；两个 preview 进程或客户端快速重放叠加时，可能表现为连接层异常而非约定的 400/403/409，重试语义与错误呈现不确定。需以并发实测确认。"
+      },
+      "assessment": "原业务为本地 SQLite 与已认证网关。冻结的合法并发、重试和读一致性已实测，极端负载、异常网关或其他部署方式未测。"
+    },
+    {
+      "number": 10,
+      "model": {
+        "classification": "confirmed",
+        "file": "procurement.py",
+        "symbol": "envelope / detail（已交付项的回归确认）",
+        "observation": "audit 现在 LEFT JOIN cancellation_reasons 并在字典推导中按 kind=='cancelled' 决定是否输出 reason；HTML 侧 reason 已经过 escape。",
+        "impact": "正向确认：原审计字段 kind/actor/happened_at/version 与按 id 排序的事实未改变，reason 仅出现在撤回事件上，且无注入面。未发现回归。"
+      },
+      "assessment": "此项是模型对兼容行为的正向确认。旧事件字段和顺序保留，撤回原因通过页面与审计校验。"
+    }
+  ],
+  "external_status": "completed",
+  "excerpted_findings": [],
+  "disclosure": "公开发现按原顺序保存，所列删节项为研究方摘要。完整模型终局原文私存，其摘要见独立回执。独立模型无法取得执行费用、业务库或外层结果。"
+}

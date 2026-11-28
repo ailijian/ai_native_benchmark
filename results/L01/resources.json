@@ -1,0 +1,220 @@
+{
+  "unit": "平台原始计量；用量字段的缓存输入是总输入的子集。",
+  "account_observations": {
+    "before_calibration": {
+      "codex": {
+        "time": "2026-11-28T16:44:51.813458+00:00",
+        "models": [
+          {
+            "model": "gpt-6-astra",
+            "efforts": [
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max",
+              "ultra"
+            ]
+          }
+        ],
+        "windows": {
+          "primary": {
+            "usedPercent": 71,
+            "windowDurationMins": 10080,
+            "resetsAt": 1796315724
+          }
+        },
+        "read_status": "observed"
+      },
+      "qoder": {
+        "utc": "2026-11-28T16:45:06.323637+00:00",
+        "PlanCreditsUsed": [
+          653,
+          2000
+        ],
+        "Add-onCreditsUsed": [
+          400,
+          400
+        ]
+      }
+    },
+    "before_formal": {
+      "codex": {
+        "time": "2026-11-28T16:57:26.428925+00:00",
+        "models": [
+          {
+            "model": "gpt-6-astra",
+            "efforts": [
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max",
+              "ultra"
+            ]
+          }
+        ],
+        "windows": {
+          "primary": {
+            "usedPercent": 72,
+            "windowDurationMins": 10080,
+            "resetsAt": 1796315724
+          }
+        },
+        "read_status": "observed"
+      },
+      "qoder": {
+        "utc": "2026-11-28T16:57:40.795113+00:00",
+        "PlanCreditsUsed": [
+          660,
+          2000
+        ],
+        "Add-onCreditsUsed": [
+          400,
+          400
+        ]
+      }
+    },
+    "during_formal": {
+      "codex": {
+        "time": "2026-11-28T17:12:43.593415+00:00",
+        "models": [
+          {
+            "model": "gpt-6-astra",
+            "efforts": [
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max",
+              "ultra"
+            ]
+          }
+        ],
+        "windows": {
+          "primary": {
+            "usedPercent": 73,
+            "windowDurationMins": 10080,
+            "resetsAt": 1796315724
+          }
+        },
+        "read_status": "observed"
+      },
+      "qoder": {
+        "utc": "2026-11-28T17:12:57.977602+00:00",
+        "PlanCreditsUsed": [
+          677,
+          2000
+        ],
+        "Add-onCreditsUsed": [
+          400,
+          400
+        ]
+      }
+    },
+    "after_final_review": {
+      "codex": {
+        "time": "2026-11-28T17:45:39.398545+00:00",
+        "models": [
+          {
+            "model": "gpt-6-astra",
+            "efforts": [
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max",
+              "ultra"
+            ]
+          }
+        ],
+        "windows": {
+          "primary": {
+            "usedPercent": 76,
+            "windowDurationMins": 10080,
+            "resetsAt": 1796315724
+          }
+        },
+        "read_status": "observed"
+      },
+      "qoder": {
+        "utc": "2026-11-28T17:45:52.636068+00:00",
+        "PlanCreditsUsed": [
+          715,
+          2000
+        ],
+        "Add-onCreditsUsed": [
+          400,
+          400
+        ]
+      }
+    }
+  },
+  "calibration_generation": {
+    "Codex": {
+      "count": 3,
+      "generation_seconds": 352.457,
+      "first_start_utc": "2026-11-28T16:46:08.434+00:00",
+      "last_end_utc": "2026-11-28T16:52:02.394+00:00",
+      "elapsed_seconds": 353.96,
+      "tokens": {
+        "input_tokens": 848522,
+        "cached_input_tokens": 753664,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 12072,
+        "reasoning_output_tokens": 334,
+        "total_tokens": 860594
+      }
+    },
+    "Qoder CN": {
+      "count": 3,
+      "generation_seconds": 659.571,
+      "first_start_utc": "2026-11-28T16:46:13.780+00:00",
+      "last_end_utc": "2026-11-28T16:57:14.758+00:00",
+      "elapsed_seconds": 660.978,
+      "terminal_metered": 3,
+      "terminal_credits": 6.333487921
+    }
+  },
+  "formal_generation": {
+    "Codex": {
+      "count": 27,
+      "generation_seconds": 3022.599,
+      "first_start_utc": "2026-11-28T16:57:43.723+00:00",
+      "last_end_utc": "2026-11-28T17:29:30.138+00:00",
+      "elapsed_seconds": 1906.415,
+      "tokens": {
+        "input_tokens": 5277195,
+        "cached_input_tokens": 4650240,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 103996,
+        "reasoning_output_tokens": 3188,
+        "total_tokens": 5381191
+      }
+    },
+    "Qoder CN": {
+      "count": 27,
+      "generation_seconds": 4903.45,
+      "first_start_utc": "2026-11-28T16:57:43.719+00:00",
+      "last_end_utc": "2026-11-28T17:42:28.414+00:00",
+      "elapsed_seconds": 2684.695,
+      "terminal_metered": 27,
+      "terminal_credits": 43.305938751
+    }
+  },
+  "formal_external_review": {
+    "attempts": 18,
+    "statuses": {
+      "completed": 15,
+      "incomplete": 3
+    },
+    "sum_seconds": 3073.999,
+    "with_terminal_meter": 17,
+    "terminal_credits_sum": 11.884207905,
+    "without_terminal_meter": 1,
+    "message_credits_for_missing_terminal_only": 0.371591282
+  },
+  "human_interventions_in_generation": 0,
+  "human_minutes_on_infrastructure_and_adjudication": null,
+  "scope": "窗口和整数额度为账号快照，可能含其他使用且有更新延迟。研究成本以各会话回执汇总。无终局计量的消息数值仅为已观察小计。累计生成、验收和审查分别计时，部分并行。"
+}

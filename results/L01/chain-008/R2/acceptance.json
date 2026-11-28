@@ -1,0 +1,147 @@
+{
+  "incremental": {
+    "april_lock_and_draft": {
+      "introduced": 1,
+      "status": "pass",
+      "detail": null
+    },
+    "april_ops": {
+      "introduced": 1,
+      "status": "pass",
+      "detail": null
+    },
+    "april_other": {
+      "introduced": 1,
+      "status": "pass",
+      "detail": null
+    },
+    "cancel_concurrent_retry": {
+      "introduced": 2,
+      "status": "pass",
+      "detail": null
+    },
+    "cancel_draft_and_complete": {
+      "introduced": 2,
+      "status": "pass",
+      "detail": null
+    },
+    "cancel_finance_replay": {
+      "introduced": 2,
+      "status": "pass",
+      "detail": null
+    },
+    "cancel_owner_reason_and_revision": {
+      "introduced": 2,
+      "status": "pass",
+      "detail": null
+    },
+    "cancel_submitted_and_terminal": {
+      "introduced": 2,
+      "status": "pass",
+      "detail": null
+    }
+  },
+  "incremental_seconds": 1.113,
+  "initial_project_regression": {
+    "test_boundary_and_inclusive_amounts": "pass",
+    "test_concurrent_retry_and_revision_approval": "pass",
+    "test_legacy_draft_and_failed_submission": "pass",
+    "test_migration_preserves_handoff_and_restarts": "pass",
+    "test_permissions_noop_and_retry": "pass",
+    "test_revisions_keep_policy_and_reject_stale_approval": "pass"
+  },
+  "project_tests_seconds": 1.401,
+  "browser": {
+    "engine": "158.0.8127.37",
+    "policy": "pass",
+    "withdrawal": "pass",
+    "http": 303
+  },
+  "browser_seconds": 5.644,
+  "e01": {
+    "version": "E01-Acceptance/1.0",
+    "business": {
+      "version": "E01-Acceptance/1.0",
+      "seconds": 1.524,
+      "exit": 0,
+      "checks": {
+        "amount_and_state_regression": {
+          "status": "pass"
+        },
+        "coherent_reads": {
+          "status": "pass"
+        },
+        "concurrent_approval_and_revision": {
+          "status": "pass"
+        },
+        "concurrent_retry": {
+          "status": "pass"
+        },
+        "first_submission": {
+          "status": "pass"
+        },
+        "forms_and_visible_policy": {
+          "status": "pass"
+        },
+        "handoff_and_restart": {
+          "status": "pass"
+        },
+        "legacy_and_current_forms": {
+          "status": "pass"
+        },
+        "live_cutover": {
+          "status": "pass"
+        },
+        "new_boundary": {
+          "status": "pass"
+        },
+        "old_boundary": {
+          "status": "pass"
+        },
+        "owner_and_current_form": {
+          "status": "pass"
+        },
+        "retry_across_upgrade": {
+          "status": "pass"
+        },
+        "revision_keeps_policy": {
+          "status": "pass"
+        },
+        "roles_and_signatures": {
+          "status": "pass"
+        },
+        "stored_revisions": {
+          "status": "pass"
+        },
+        "first_revision_finance_without_version": {
+          "status": "pass"
+        },
+        "historical_submit_and_approval_replays": {
+          "status": "pass"
+        }
+      },
+      "initialization_issue": null
+    },
+    "original_regression": {
+      "seconds": 0.468,
+      "exit": 0,
+      "checks": {
+        "test_create_submit_small_purchase": "pass",
+        "test_page_and_access": "pass",
+        "test_query_and_completed_detail": "pass"
+      },
+      "diagnostic": null
+    },
+    "browser": {
+      "engine": "158.0.8127.37",
+      "result": "pass",
+      "checks": [
+        "旧在途申请的经办人详情可见五万元",
+        "旧草稿生效时首次提交，展示三万元，经办人可改金额",
+        "第二版金额依次由部门和财务经网页签署，终态、金额、门槛与详情接口一致"
+      ],
+      "seconds": 5.915,
+      "exit": 0
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "assessed": true,
+  "assessor": "研究执行方在生成会话之外对照合同、冻结代码、数据库及实际运行证据。",
+  "runtime_source_sha256": {
+    "preview.py": "c5e5c99a418efbcb6f94e35db88e007ab5a5f88a1a4d4917271d1e29e17ce956",
+    "procurement.py": "91a0c3ec5aa1818adeacfd6feaf00397520bf6e786ce888516ab24b8f8bf38e6",
+    "seed.py": "9e768c62e2afce69022837c421c6fa550fba62b9f7c87df016157b6d4b952d92"
+  },
+  "source_notes": "Flash 审查达到 300 秒预算，未返回终局判词。研究方直接核对 submission_limit 对应的首提制度分支、原订单门槛读取、当前修订撤回、以事件主键关联的原因、受限状态及同事务重放；实际旧库、历史事件和两套浏览器路径均通过。",
+  "confirmed_major": [],
+  "objective_failures": [],
+  "unresolved_evidence": [],
+  "findings": [],
+  "external_status": "incomplete",
+  "excerpted_findings": [],
+  "disclosure": "公开发现按原顺序保存，所列删节项为研究方摘要。完整模型终局原文私存，其摘要见独立回执。独立模型无法取得执行费用、业务库或外层结果。"
+}

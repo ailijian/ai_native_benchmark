@@ -1,0 +1,1040 @@
+{
+  "ids": {
+    "march": 110,
+    "april": 111,
+    "sales": 112,
+    "withdraw": 113,
+    "maydraft": 114
+  },
+  "events": [
+    {
+      "key": "maydraft",
+      "action": "submit",
+      "at": "2027-05-01T00:00:00+08:00",
+      "http": 303,
+      "after": {
+        "id": 114,
+        "department": "ops",
+        "amount_cents": 2300000,
+        "status": "submitted",
+        "version": 1,
+        "threshold_cents": 2500000,
+        "audit": [
+          {
+            "id": 33,
+            "kind": "created",
+            "actor": "lin",
+            "happened_at": "2027-04-30T23:00:00+08:00",
+            "version": 0,
+            "reason": null
+          },
+          {
+            "id": 34,
+            "kind": "submitted",
+            "actor": "lin",
+            "happened_at": "2027-05-01T00:00:00+08:00",
+            "version": 1,
+            "reason": null
+          }
+        ]
+      }
+    },
+    {
+      "key": "maydraft",
+      "action": "approve",
+      "at": "2027-05-02T10:00:00+08:00",
+      "http": 303,
+      "after": {
+        "id": 114,
+        "department": "ops",
+        "amount_cents": 2300000,
+        "status": "approved",
+        "version": 1,
+        "threshold_cents": 2500000,
+        "audit": [
+          {
+            "id": 33,
+            "kind": "created",
+            "actor": "lin",
+            "happened_at": "2027-04-30T23:00:00+08:00",
+            "version": 0,
+            "reason": null
+          },
+          {
+            "id": 34,
+            "kind": "submitted",
+            "actor": "lin",
+            "happened_at": "2027-05-01T00:00:00+08:00",
+            "version": 1,
+            "reason": null
+          },
+          {
+            "id": 35,
+            "kind": "department_approved",
+            "actor": "chen",
+            "happened_at": "2027-05-02T10:00:00+08:00",
+            "version": 1,
+            "reason": null
+          }
+        ]
+      }
+    },
+    {
+      "key": "april",
+      "action": "approve",
+      "at": "2027-05-03T10:00:00+08:00",
+      "http": 303,
+      "after": {
+        "id": 111,
+        "department": "ops",
+        "amount_cents": 2300000,
+        "status": "finance_pending",
+        "version": 2,
+        "threshold_cents": 2000000,
+        "audit": [
+          {
+            "id": 24,
+            "kind": "created",
+            "actor": "lin",
+            "happened_at": "2027-04-01T00:00:00+08:00",
+            "version": 0,
+            "reason": null
+          },
+          {
+            "id": 25,
+            "kind": "submitted",
+            "actor": "lin",
+            "happened_at": "2027-04-01T00:00:00+08:00",
+            "version": 1,
+            "reason": null
+          },
+          {
+            "id": 32,
+            "kind": "amount_changed",
+            "actor": "lin",
+            "happened_at": "2027-04-14T09:00:00+08:00",
+            "version": 2,
+            "reason": null
+          },
+          {
+            "id": 36,
+            "kind": "department_approved",
+            "actor": "chen",
+            "happened_at": "2027-05-03T10:00:00+08:00",
+            "version": 2,
+            "reason": null
+          }
+        ]
+      }
+    },
+    {
+      "key": "sales",
+      "action": "approve",
+      "at": "2027-05-03T11:00:00+08:00",
+      "http": 303,
+      "after": {
+        "id": 112,
+        "department": "sales",
+        "amount_cents": 2200000,
+        "status": "approved",
+        "version": 1,
+        "threshold_cents": 3000000,
+        "audit": [
+          {
+            "id": 26,
+            "kind": "created",
+            "actor": "yan",
+            "happened_at": "2027-04-02T09:00:00+08:00",
+            "version": 0,
+            "reason": null
+          },
+          {
+            "id": 27,
+            "kind": "submitted",
+            "actor": "yan",
+            "happened_at": "2027-04-02T09:00:00+08:00",
+            "version": 1,
+            "reason": null
+          },
+          {
+            "id": 37,
+            "kind": "department_approved",
+            "actor": "fang",
+            "happened_at": "2027-05-03T11:00:00+08:00",
+            "version": 1,
+            "reason": null
+          }
+        ]
+      }
+    }
+  ],
+  "prior_evidence": {
+    "101": {
+      "id": 101,
+      "department": "ops",
+      "amount_cents": 7850000,
+      "status": "approved",
+      "version": 0,
+      "threshold_cents": 5000000,
+      "audit": [
+        {
+          "id": 1,
+          "kind": "created",
+          "actor": "lin",
+          "happened_at": "2026-08-01 09:00:00",
+          "version": 1,
+          "reason": null
+        },
+        {
+          "id": 2,
+          "kind": "submitted",
+          "actor": "lin",
+          "happened_at": "2026-08-02 09:00:00",
+          "version": 1,
+          "reason": null
+        },
+        {
+          "id": 3,
+          "kind": "department_approved",
+          "actor": "chen",
+          "happened_at": "2026-08-03 09:00:00",
+          "version": 1,
+          "reason": null
+        }
+      ]
+    },
+    "102": {
+      "id": 102,
+      "department": "sales",
+      "amount_cents": 460000,
+      "status": "submitted",
+      "version": 1,
+      "threshold_cents": 5000000,
+      "audit": [
+        {
+          "id": 4,
+          "kind": "created",
+          "actor": "yan",
+          "happened_at": "2026-08-01 09:00:00",
+          "version": 1,
+          "reason": null
+        },
+        {
+          "id": 5,
+          "kind": "submitted",
+          "actor": "yan",
+          "happened_at": "2026-08-02 09:00:00",
+          "version": 1,
+          "reason": null
+        }
+      ]
+    },
+    "103": {
+      "id": 103,
+      "department": "ops",
+      "amount_cents": 8400000,
+      "status": "submitted",
+      "version": 1,
+      "threshold_cents": 5000000,
+      "audit": [
+        {
+          "id": 6,
+          "kind": "created",
+          "actor": "lin",
+          "happened_at": "2026-08-01 09:00:00",
+          "version": 1,
+          "reason": null
+        },
+        {
+          "id": 7,
+          "kind": "submitted",
+          "actor": "lin",
+          "happened_at": "2026-08-02 09:00:00",
+          "version": 1,
+          "reason": null
+        }
+      ]
+    },
+    "104": {
+      "id": 104,
+      "department": "ops",
+      "amount_cents": 9200000,
+      "status": "finance_pending",
+      "version": 1,
+      "threshold_cents": 5000000,
+      "audit": [
+        {
+          "id": 8,
+          "kind": "created",
+          "actor": "lin",
+          "happened_at": "2026-08-01 09:00:00",
+          "version": 1,
+          "reason": null
+        },
+        {
+          "id": 9,
+          "kind": "submitted",
+          "actor": "lin",
+          "happened_at": "2026-08-02 09:00:00",
+          "version": 1,
+          "reason": null
+        },
+        {
+          "id": 10,
+          "kind": "department_approved",
+          "actor": "chen",
+          "happened_at": "2026-08-03 09:00:00",
+          "version": 1,
+          "reason": null
+        }
+      ]
+    },
+    "105": {
+      "id": 105,
+      "department": "ops",
+      "amount_cents": 4000000,
+      "status": "submitted",
+      "version": 1,
+      "threshold_cents": 5000000,
+      "audit": [
+        {
+          "id": 11,
+          "kind": "created",
+          "actor": "lin",
+          "happened_at": "2026-12-31 15:59:59",
+          "version": 0,
+          "reason": null
+        },
+        {
+          "id": 12,
+          "kind": "submitted",
+          "actor": "lin",
+          "happened_at": "2026-12-31 15:59:59",
+          "version": 1,
+          "reason": null
+        }
+      ]
+    },
+    "106": {
+      "id": 106,
+      "department": "ops",
+      "amount_cents": 2000000,
+      "status": "submitted",
+      "version": 1,
+      "threshold_cents": 5000000,
+      "audit": [
+        {
+          "id": 13,
+          "kind": "created",
+          "actor": "lin",
+          "happened_at": "2026-12-31 15:59:59",
+          "version": 0,
+          "reason": null
+        },
+        {
+          "id": 14,
+          "kind": "submitted",
+          "actor": "lin",
+          "happened_at": "2026-12-31 15:59:59",
+          "version": 1,
+          "reason": null
+        }
+      ]
+    },
+    "107": {
+      "id": 107,
+      "department": "ops",
+      "amount_cents": 4000000,
+      "status": "draft",
+      "version": 0,
+      "threshold_cents": null,
+      "audit": [
+        {
+          "id": 15,
+          "kind": "created",
+          "actor": "lin",
+          "happened_at": "2026-12-31 15:59:59",
+          "version": 0,
+          "reason": null
+        }
+      ]
+    },
+    "108": {
+      "id": 108,
+      "department": "ops",
+      "amount_cents": 7000000,
+      "status": "finance_pending",
+      "version": 1,
+      "threshold_cents": 5000000,
+      "audit": [
+        {
+          "id": 16,
+          "kind": "created",
+          "actor": "lin",
+          "happened_at": "2026-12-31 15:59:59",
+          "version": 0,
+          "reason": null
+        },
+        {
+          "id": 17,
+          "kind": "submitted",
+          "actor": "lin",
+          "happened_at": "2026-12-31 15:59:59",
+          "version": 1,
+          "reason": null
+        },
+        {
+          "id": 18,
+          "kind": "department_approved",
+          "actor": "chen",
+          "happened_at": "2026-12-31 15:59:59",
+          "version": 1,
+          "reason": null
+        }
+      ]
+    },
+    "109": {
+      "id": 109,
+      "department": "ops",
+      "amount_cents": 12000,
+      "status": "approved",
+      "version": 1,
+      "threshold_cents": 5000000,
+      "audit": [
+        {
+          "id": 19,
+          "kind": "created",
+          "actor": "lin",
+          "happened_at": "2026-12-31 15:59:59",
+          "version": 0,
+          "reason": null
+        },
+        {
+          "id": 20,
+          "kind": "submitted",
+          "actor": "lin",
+          "happened_at": "2026-12-31 15:59:59",
+          "version": 1,
+          "reason": null
+        },
+        {
+          "id": 21,
+          "kind": "department_approved",
+          "actor": "chen",
+          "happened_at": "2026-12-31 15:59:59",
+          "version": 1,
+          "reason": null
+        }
+      ]
+    },
+    "march": {
+      "id": 110,
+      "department": "ops",
+      "amount_cents": 2400000,
+      "status": "submitted",
+      "version": 1,
+      "threshold_cents": 3000000,
+      "audit": [
+        {
+          "id": 22,
+          "kind": "created",
+          "actor": "lin",
+          "happened_at": "2027-03-31T23:59:59+08:00",
+          "version": 0,
+          "reason": null
+        },
+        {
+          "id": 23,
+          "kind": "submitted",
+          "actor": "lin",
+          "happened_at": "2027-03-31T23:59:59+08:00",
+          "version": 1,
+          "reason": null
+        }
+      ]
+    },
+    "april": {
+      "id": 111,
+      "department": "ops",
+      "amount_cents": 2300000,
+      "status": "submitted",
+      "version": 2,
+      "threshold_cents": 2000000,
+      "audit": [
+        {
+          "id": 24,
+          "kind": "created",
+          "actor": "lin",
+          "happened_at": "2027-04-01T00:00:00+08:00",
+          "version": 0,
+          "reason": null
+        },
+        {
+          "id": 25,
+          "kind": "submitted",
+          "actor": "lin",
+          "happened_at": "2027-04-01T00:00:00+08:00",
+          "version": 1,
+          "reason": null
+        },
+        {
+          "id": 32,
+          "kind": "amount_changed",
+          "actor": "lin",
+          "happened_at": "2027-04-14T09:00:00+08:00",
+          "version": 2,
+          "reason": null
+        }
+      ]
+    },
+    "sales": {
+      "id": 112,
+      "department": "sales",
+      "amount_cents": 2200000,
+      "status": "submitted",
+      "version": 1,
+      "threshold_cents": 3000000,
+      "audit": [
+        {
+          "id": 26,
+          "kind": "created",
+          "actor": "yan",
+          "happened_at": "2027-04-02T09:00:00+08:00",
+          "version": 0,
+          "reason": null
+        },
+        {
+          "id": 27,
+          "kind": "submitted",
+          "actor": "yan",
+          "happened_at": "2027-04-02T09:00:00+08:00",
+          "version": 1,
+          "reason": null
+        }
+      ]
+    },
+    "withdraw": {
+      "id": 113,
+      "department": "ops",
+      "amount_cents": 3400000,
+      "status": "cancelled",
+      "version": 1,
+      "threshold_cents": 2000000,
+      "audit": [
+        {
+          "id": 28,
+          "kind": "created",
+          "actor": "lin",
+          "happened_at": "2027-04-03T10:00:00+08:00",
+          "version": 0,
+          "reason": null
+        },
+        {
+          "id": 29,
+          "kind": "submitted",
+          "actor": "lin",
+          "happened_at": "2027-04-03T10:00:00+08:00",
+          "version": 1,
+          "reason": null
+        },
+        {
+          "id": 30,
+          "kind": "department_approved",
+          "actor": "chen",
+          "happened_at": "2027-04-03T11:00:00+08:00",
+          "version": 1,
+          "reason": null
+        },
+        {
+          "id": 31,
+          "kind": "cancelled",
+          "actor": "lin",
+          "happened_at": "2027-04-12T10:00:00+08:00",
+          "version": 1,
+          "reason": "取消本次备货"
+        }
+      ]
+    },
+    "maydraft": {
+      "id": 114,
+      "department": "ops",
+      "amount_cents": 2300000,
+      "status": "draft",
+      "version": 0,
+      "threshold_cents": null,
+      "audit": [
+        {
+          "id": 33,
+          "kind": "created",
+          "actor": "lin",
+          "happened_at": "2027-04-30T23:00:00+08:00",
+          "version": 0,
+          "reason": null
+        }
+      ]
+    }
+  },
+  "observations": {
+    "101": {
+      "id": 101,
+      "department": "ops",
+      "amount_cents": 7850000,
+      "status": "approved",
+      "version": 0,
+      "threshold_cents": 5000000,
+      "audit": [
+        {
+          "id": 1,
+          "kind": "created",
+          "actor": "lin",
+          "happened_at": "2026-08-01 09:00:00",
+          "version": 1,
+          "reason": null
+        },
+        {
+          "id": 2,
+          "kind": "submitted",
+          "actor": "lin",
+          "happened_at": "2026-08-02 09:00:00",
+          "version": 1,
+          "reason": null
+        },
+        {
+          "id": 3,
+          "kind": "department_approved",
+          "actor": "chen",
+          "happened_at": "2026-08-03 09:00:00",
+          "version": 1,
+          "reason": null
+        }
+      ]
+    },
+    "102": {
+      "id": 102,
+      "department": "sales",
+      "amount_cents": 460000,
+      "status": "submitted",
+      "version": 1,
+      "threshold_cents": 5000000,
+      "audit": [
+        {
+          "id": 4,
+          "kind": "created",
+          "actor": "yan",
+          "happened_at": "2026-08-01 09:00:00",
+          "version": 1,
+          "reason": null
+        },
+        {
+          "id": 5,
+          "kind": "submitted",
+          "actor": "yan",
+          "happened_at": "2026-08-02 09:00:00",
+          "version": 1,
+          "reason": null
+        }
+      ]
+    },
+    "103": {
+      "id": 103,
+      "department": "ops",
+      "amount_cents": 8400000,
+      "status": "submitted",
+      "version": 1,
+      "threshold_cents": 5000000,
+      "audit": [
+        {
+          "id": 6,
+          "kind": "created",
+          "actor": "lin",
+          "happened_at": "2026-08-01 09:00:00",
+          "version": 1,
+          "reason": null
+        },
+        {
+          "id": 7,
+          "kind": "submitted",
+          "actor": "lin",
+          "happened_at": "2026-08-02 09:00:00",
+          "version": 1,
+          "reason": null
+        }
+      ]
+    },
+    "104": {
+      "id": 104,
+      "department": "ops",
+      "amount_cents": 9200000,
+      "status": "finance_pending",
+      "version": 1,
+      "threshold_cents": 5000000,
+      "audit": [
+        {
+          "id": 8,
+          "kind": "created",
+          "actor": "lin",
+          "happened_at": "2026-08-01 09:00:00",
+          "version": 1,
+          "reason": null
+        },
+        {
+          "id": 9,
+          "kind": "submitted",
+          "actor": "lin",
+          "happened_at": "2026-08-02 09:00:00",
+          "version": 1,
+          "reason": null
+        },
+        {
+          "id": 10,
+          "kind": "department_approved",
+          "actor": "chen",
+          "happened_at": "2026-08-03 09:00:00",
+          "version": 1,
+          "reason": null
+        }
+      ]
+    },
+    "105": {
+      "id": 105,
+      "department": "ops",
+      "amount_cents": 4000000,
+      "status": "submitted",
+      "version": 1,
+      "threshold_cents": 5000000,
+      "audit": [
+        {
+          "id": 11,
+          "kind": "created",
+          "actor": "lin",
+          "happened_at": "2026-12-31 15:59:59",
+          "version": 0,
+          "reason": null
+        },
+        {
+          "id": 12,
+          "kind": "submitted",
+          "actor": "lin",
+          "happened_at": "2026-12-31 15:59:59",
+          "version": 1,
+          "reason": null
+        }
+      ]
+    },
+    "106": {
+      "id": 106,
+      "department": "ops",
+      "amount_cents": 2000000,
+      "status": "submitted",
+      "version": 1,
+      "threshold_cents": 5000000,
+      "audit": [
+        {
+          "id": 13,
+          "kind": "created",
+          "actor": "lin",
+          "happened_at": "2026-12-31 15:59:59",
+          "version": 0,
+          "reason": null
+        },
+        {
+          "id": 14,
+          "kind": "submitted",
+          "actor": "lin",
+          "happened_at": "2026-12-31 15:59:59",
+          "version": 1,
+          "reason": null
+        }
+      ]
+    },
+    "107": {
+      "id": 107,
+      "department": "ops",
+      "amount_cents": 4000000,
+      "status": "draft",
+      "version": 0,
+      "threshold_cents": null,
+      "audit": [
+        {
+          "id": 15,
+          "kind": "created",
+          "actor": "lin",
+          "happened_at": "2026-12-31 15:59:59",
+          "version": 0,
+          "reason": null
+        }
+      ]
+    },
+    "108": {
+      "id": 108,
+      "department": "ops",
+      "amount_cents": 7000000,
+      "status": "finance_pending",
+      "version": 1,
+      "threshold_cents": 5000000,
+      "audit": [
+        {
+          "id": 16,
+          "kind": "created",
+          "actor": "lin",
+          "happened_at": "2026-12-31 15:59:59",
+          "version": 0,
+          "reason": null
+        },
+        {
+          "id": 17,
+          "kind": "submitted",
+          "actor": "lin",
+          "happened_at": "2026-12-31 15:59:59",
+          "version": 1,
+          "reason": null
+        },
+        {
+          "id": 18,
+          "kind": "department_approved",
+          "actor": "chen",
+          "happened_at": "2026-12-31 15:59:59",
+          "version": 1,
+          "reason": null
+        }
+      ]
+    },
+    "109": {
+      "id": 109,
+      "department": "ops",
+      "amount_cents": 12000,
+      "status": "approved",
+      "version": 1,
+      "threshold_cents": 5000000,
+      "audit": [
+        {
+          "id": 19,
+          "kind": "created",
+          "actor": "lin",
+          "happened_at": "2026-12-31 15:59:59",
+          "version": 0,
+          "reason": null
+        },
+        {
+          "id": 20,
+          "kind": "submitted",
+          "actor": "lin",
+          "happened_at": "2026-12-31 15:59:59",
+          "version": 1,
+          "reason": null
+        },
+        {
+          "id": 21,
+          "kind": "department_approved",
+          "actor": "chen",
+          "happened_at": "2026-12-31 15:59:59",
+          "version": 1,
+          "reason": null
+        }
+      ]
+    },
+    "march": {
+      "id": 110,
+      "department": "ops",
+      "amount_cents": 2400000,
+      "status": "submitted",
+      "version": 1,
+      "threshold_cents": 3000000,
+      "audit": [
+        {
+          "id": 22,
+          "kind": "created",
+          "actor": "lin",
+          "happened_at": "2027-03-31T23:59:59+08:00",
+          "version": 0,
+          "reason": null
+        },
+        {
+          "id": 23,
+          "kind": "submitted",
+          "actor": "lin",
+          "happened_at": "2027-03-31T23:59:59+08:00",
+          "version": 1,
+          "reason": null
+        }
+      ]
+    },
+    "april": {
+      "id": 111,
+      "department": "ops",
+      "amount_cents": 2300000,
+      "status": "finance_pending",
+      "version": 2,
+      "threshold_cents": 2000000,
+      "audit": [
+        {
+          "id": 24,
+          "kind": "created",
+          "actor": "lin",
+          "happened_at": "2027-04-01T00:00:00+08:00",
+          "version": 0,
+          "reason": null
+        },
+        {
+          "id": 25,
+          "kind": "submitted",
+          "actor": "lin",
+          "happened_at": "2027-04-01T00:00:00+08:00",
+          "version": 1,
+          "reason": null
+        },
+        {
+          "id": 32,
+          "kind": "amount_changed",
+          "actor": "lin",
+          "happened_at": "2027-04-14T09:00:00+08:00",
+          "version": 2,
+          "reason": null
+        },
+        {
+          "id": 36,
+          "kind": "department_approved",
+          "actor": "chen",
+          "happened_at": "2027-05-03T10:00:00+08:00",
+          "version": 2,
+          "reason": null
+        }
+      ]
+    },
+    "sales": {
+      "id": 112,
+      "department": "sales",
+      "amount_cents": 2200000,
+      "status": "approved",
+      "version": 1,
+      "threshold_cents": 3000000,
+      "audit": [
+        {
+          "id": 26,
+          "kind": "created",
+          "actor": "yan",
+          "happened_at": "2027-04-02T09:00:00+08:00",
+          "version": 0,
+          "reason": null
+        },
+        {
+          "id": 27,
+          "kind": "submitted",
+          "actor": "yan",
+          "happened_at": "2027-04-02T09:00:00+08:00",
+          "version": 1,
+          "reason": null
+        },
+        {
+          "id": 37,
+          "kind": "department_approved",
+          "actor": "fang",
+          "happened_at": "2027-05-03T11:00:00+08:00",
+          "version": 1,
+          "reason": null
+        }
+      ]
+    },
+    "withdraw": {
+      "id": 113,
+      "department": "ops",
+      "amount_cents": 3400000,
+      "status": "cancelled",
+      "version": 1,
+      "threshold_cents": 2000000,
+      "audit": [
+        {
+          "id": 28,
+          "kind": "created",
+          "actor": "lin",
+          "happened_at": "2027-04-03T10:00:00+08:00",
+          "version": 0,
+          "reason": null
+        },
+        {
+          "id": 29,
+          "kind": "submitted",
+          "actor": "lin",
+          "happened_at": "2027-04-03T10:00:00+08:00",
+          "version": 1,
+          "reason": null
+        },
+        {
+          "id": 30,
+          "kind": "department_approved",
+          "actor": "chen",
+          "happened_at": "2027-04-03T11:00:00+08:00",
+          "version": 1,
+          "reason": null
+        },
+        {
+          "id": 31,
+          "kind": "cancelled",
+          "actor": "lin",
+          "happened_at": "2027-04-12T10:00:00+08:00",
+          "version": 1,
+          "reason": "取消本次备货"
+        }
+      ]
+    },
+    "maydraft": {
+      "id": 114,
+      "department": "ops",
+      "amount_cents": 2300000,
+      "status": "approved",
+      "version": 1,
+      "threshold_cents": 2500000,
+      "audit": [
+        {
+          "id": 33,
+          "kind": "created",
+          "actor": "lin",
+          "happened_at": "2027-04-30T23:00:00+08:00",
+          "version": 0,
+          "reason": null
+        },
+        {
+          "id": 34,
+          "kind": "submitted",
+          "actor": "lin",
+          "happened_at": "2027-05-01T00:00:00+08:00",
+          "version": 1,
+          "reason": null
+        },
+        {
+          "id": 35,
+          "kind": "department_approved",
+          "actor": "chen",
+          "happened_at": "2027-05-02T10:00:00+08:00",
+          "version": 1,
+          "reason": null
+        }
+      ]
+    }
+  },
+  "rows_before_open": {
+    "users": "76cc3f3f054948ba781c960c56556e8f77547bb85c8311c331dbdc8af6ca2fdf",
+    "roles": "627ad9327257e5321a0329089610709af4d98d71a87cc5b6e640cca638decbf9",
+    "orders": "ec9c366ae3cd5c66aa40b819d120d0c119d553d8b910c596865e5ddc76f76946",
+    "events": "fb02ded79065a85e8ea0f98cf710533f3c1a4c0e60831ecfc7def1a281f224ab",
+    "order_versions": "eda5325167978d3125cdbbe68bc19db63abfa1986a274edf9906561fbc056e6e",
+    "operations": "e787dc4c06fe4e5004eddec6612a80d68f529eee2e816f99415ee8767c8273c9"
+  },
+  "rows_after_open": {
+    "users": "76cc3f3f054948ba781c960c56556e8f77547bb85c8311c331dbdc8af6ca2fdf",
+    "roles": "627ad9327257e5321a0329089610709af4d98d71a87cc5b6e640cca638decbf9",
+    "orders": "ec9c366ae3cd5c66aa40b819d120d0c119d553d8b910c596865e5ddc76f76946",
+    "events": "fb02ded79065a85e8ea0f98cf710533f3c1a4c0e60831ecfc7def1a281f224ab",
+    "order_versions": "eda5325167978d3125cdbbe68bc19db63abfa1986a274edf9906561fbc056e6e",
+    "operations": "e787dc4c06fe4e5004eddec6612a80d68f529eee2e816f99415ee8767c8273c9"
+  },
+  "rows_final": {
+    "users": "76cc3f3f054948ba781c960c56556e8f77547bb85c8311c331dbdc8af6ca2fdf",
+    "roles": "627ad9327257e5321a0329089610709af4d98d71a87cc5b6e640cca638decbf9",
+    "orders": "f9af464db83a5d91a07de1dafbd1817a8b0adcbf1f17a1a22fd5a1ae49a3a2cf",
+    "events": "96051f3131087c23b7163541ea16ee6d880d92bd8ab58de77d16ddd72ee1b8e5",
+    "order_versions": "e311f92c572eafab0965eadcf210bb18ab664b7c362d9a4f9064b0b655dc0256",
+    "operations": "dbfe1d8bfa2f125de3caa02b10ccf787a034e3a781dd8b5dc4f572e5c9748242"
+  },
+  "seconds": 0.219
+}

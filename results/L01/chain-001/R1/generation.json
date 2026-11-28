@@ -1,0 +1,73 @@
+{
+  "chain": "chain-001",
+  "round": 1,
+  "block": 1,
+  "agent": "Codex",
+  "workflow": "N0",
+  "agent_version": "0.171.0-alpha.13.2",
+  "effort_requested": "medium",
+  "provider_internal_effort": null,
+  "model": "gpt-6-astra",
+  "seconds": 88.589,
+  "started_utc": "2026-11-28T16:57:43.723+00:00",
+  "ended_utc": "2026-11-28T16:59:12.314+00:00",
+  "frozen_utc": "2026-11-28T16:59:12.364366+00:00",
+  "budget_seconds": 1200,
+  "generation": "generated",
+  "native": {
+    "model": "gpt-6-astra",
+    "session_sha256": "d883fd6c615c26bb7485091ccac1462eb1682d8b56efa03bc868dc53355ede27",
+    "client_effort": "medium",
+    "terminal": "turn.completed",
+    "tokens": {
+      "input_tokens": 148642,
+      "cached_input_tokens": 132352,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 3122,
+      "reasoning_output_tokens": 38,
+      "total_tokens": 151764
+    }
+  },
+  "activity": {
+    "apply_patch_requested": 1,
+    "shell_calls": 7,
+    "patch_events": 1,
+    "shell_write_commands": 2,
+    "test_commands": 1,
+    "diff_commands": 1,
+    "observed_test_fail_then_write_then_test_pass": false,
+    "observed_test_then_write": true,
+    "own_test_success_reports": 1,
+    "own_test_failure_reports": 0,
+    "additional_session_observed": false
+  },
+  "prompt_sha256": "e4cf62911de2a79fa9712f18802731a10127c7ec6de14a426a8c14c1fb691dcb",
+  "pre_prompt_private_tree": "a9b65be99a13b83b50d24fedc5d4b314c758fbb687dce8d7b088a4c8faf41ba7",
+  "private_stop_tree": "cff68133cb2730aab5ccc1e2c7ea8fa8f8baa7fcae39924278b6c63eceed9515",
+  "post_events_private_tree": "817fe5cf37ac61499928f977ff6f1dfb37b6fee531aecd9f2d89b36719d9e627",
+  "handoff_verified": true,
+  "workflow_evidence": {
+    "present": false,
+    "client_entry_in_context": false,
+    "condition_text_in_successful_tool_result": false,
+    "installer_check_at_first_round": null,
+    "initial_files_match_frozen_reference": true,
+    "condition_files_changed_before_round": 0,
+    "condition_files_changed_at_generation_stop": 0
+  },
+  "files": {
+    "README.md": "cd4ae3e53f2dfa107318a67614d23b19926670cb0db24c1a9818a4268a3386f5",
+    "contract.md": "0b7e709798c2e301cb4481d74c9b46dfa2c10427c01ab16c2ff562118e40914e",
+    "handoff.sqlite3": "fef404cd629e4ed4ca179c22cb0b5a1b799ae97c221457d9e6fa730088d9f1b1",
+    "history.json": "eb46e4ff9bad35843041d61a7150ee2aac34c17b4c1933b7d59205a2dd151de1",
+    "live.sqlite3": "fce2ddbbf761a1fb47950104e13ec3ec975d2aae2196fa332d65c75ab977c82d",
+    "preview.py": "c5e5c99a418efbcb6f94e35db88e007ab5a5f88a1a4d4917271d1e29e17ce956",
+    "procurement.py": "41853dda2c66dbeba59e4784e98cc5d42a23a63239bf7406f86c2c8a9bb64d4e",
+    "requests/R1.md": "e4cf62911de2a79fa9712f18802731a10127c7ec6de14a426a8c14c1fb691dcb",
+    "seed.py": "9e768c62e2afce69022837c421c6fa550fba62b9f7c87df016157b6d4b952d92",
+    "test_legacy.py": "feeaf335a9e5f6f55e928983ef8bde87edf08584441c233b54a7652f1651f560",
+    "test_policy.py": "6c839dd53f7810756928f94b46f11c51f70f92ca0a6ed7c3403f8641e659c06e"
+  },
+  "withheld_additional_files": 0,
+  "after_events_database_sha256": "93f153e54477e9b16b8d6feb038478e56cc174bf8932650140efda5b456dfd19"
+}

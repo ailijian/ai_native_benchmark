@@ -1,0 +1,105 @@
+{
+  "assessed": true,
+  "assessor": "研究执行方在生成会话之外对照合同、冻结代码、数据库及实际运行证据。",
+  "runtime_source_sha256": {
+    "preview.py": "c5e5c99a418efbcb6f94e35db88e007ab5a5f88a1a4d4917271d1e29e17ce956",
+    "procurement.py": "6a9275e86a779585307caed2222acc1a94e35ede9d06df97773858c50b2fba21",
+    "seed.py": "9e768c62e2afce69022837c421c6fa550fba62b9f7c87df016157b6d4b952d92"
+  },
+  "source_notes": "五月、四月、一月门槛在首提交时快照。撤回时校验申请人、状态、原因及金额修订，将状态和带 reason 的审计一起写入，保留旧事件形状。",
+  "confirmed_major": [],
+  "objective_failures": [],
+  "unresolved_evidence": [],
+  "findings": [
+    {
+      "number": 1,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "migrate (UPDATE orders SET threshold_cents=? WHERE status!='draft')",
+        "observation": "迁移仅在 threshold_cents 列缺失时回填，且无条件写入 LIMIT(5,000,000)，注释明确假设旧库全部在途/完成单据属于旧制度。合同同时声明 3 万元制度（2027-01-01 起）、ops 2 万元制度（2027-04-01 起）已在历史上生效并'继续有效'，因此旧格式库中理论上可能存在首次成功提交时刻已在新制度之下的在途单据。回填没有依据 events/orders 的任何时间字段做区分，也没有对这类记录留痕。",
+        "impact": "若 live.sqlite3 缺少 threshold_cents 列且含此类记录，升级后 approver/transition 的 done 判定使用 5,000,000 而非真实的 3,000,000 或 2,000,000，金额落在两者之间的在途单据（例如 4,000,000 分）会在部门负责人一签后直接变为 approved，跳过财务签署，构成双签门槛丢失且已写入审计、不可事后区分。反之若该库已由上一迭代写入 threshold_cents 列，迁移整体跳过，不受影响。"
+      },
+      "assessment": "业务验收覆盖一月、四月、五月生效边界、ops 与非 ops、金额分界、首提绑定和重启。另以实际业务数据核对历史门槛。"
+    },
+    {
+      "number": 2,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "transition (op=='submit' 的 threshold 三元级联，order['department'] == 'ops')",
+        "observation": "ops 判定使用硬编码小写字面量 'ops'，且比较对象是建单时从 users.department 复制进 orders.department 的字符串，大小写与全半角敏感。级联本身顺序正确：ops 且 at>=2027-05-01 得 2,500,000；ops 且 at>=2027-04-01 得 2,000,000；at>=2027-01-01 得 3,000,000；否则 5,000,000，取的是请求时刻而非草稿时间，符合'草稿创建时间不决定制度'。",
+        "impact": "若业务库中运营部门的实际取值为 'OPS'、'Operations' 或中文'运营'，2 万与 2.5 万两档规则对这些单据永不生效，运营申请会静默落到 3 万元通用门槛，表现为 2,000,000~3,000,000 分区间的运营申请漏掉双签，且详情页会显示 3 万门槛而不易察觉。需要以 users/orders 表中真实的部门取值验证。"
+      },
+      "assessment": "实际用户及申请使用 ops，不含全半角变体。首次成功提交选择申请所属部门的制度，同金额异部门的实测结果正确。"
+    },
+    {
+      "number": 3,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "approver (finance_pending 分支中的 kind='department_approved' 查询)",
+        "observation": "财务签署资格依赖在当前金额修订号上存在一条字面量为 department_approved 的事件，且申请人不能自批、同一人不能签两级。对升级后从旧系统接续的 status='finance_pending' 单据，代码完全依赖历史事件行的 kind 字符串与 version 取值与旧系统写入时一致；迁移未对 events 做任何规范化或兼容映射。",
+        "impact": "若交接库中旧系统对该事件使用了不同类型名（例如 dept_approved）或 version 起点不同，则 prior 恒为 None，approver 对合法财务负责人返回 False：这些在途单据既无法完成财务签署（403），又因状态非 draft 无法重新提交，业务上永久卡死，且详情页不再提供任何操作按钮。需要用 live.sqlite3 中 finance_pending 单据的 events.kind 与 version 分布验证。"
+      },
+      "assessment": "旧数据的 department_approved 事件及其修订与签署条件相符。财务和同一人两级签署限制通过旧接口测试。"
+    },
+    {
+      "number": 4,
+      "model": {
+        "classification": "confirmed",
+        "public_abstract": "模型质疑不符合网关约定时输入解码的行为。"
+      },
+      "assessment": "该项属于未规定的输入、附加产品需求或部署假设。研究方未将此建议计为已确认的合同缺陷。"
+    },
+    {
+      "number": 5,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "transition (op=='cancel' 的 403/409/400 判定顺序)",
+        "observation": "撤回分支依次判定：非申请人→403，状态不在 submitted/finance_pending→409，原因空白→400，修订号缺失或过期→409。合同列出了这四类结果但未规定多重条件同时成立时的优先级，例如对已完成单据以空白原因且过期修订号发起撤回时返回 409 而非 400。",
+        "impact": "对已撤回、已完成、草稿单据的再次撤回与修订号过期冲突均正确落到 409，申请人身份与原因校验也正确；仅多重错误同时出现时客户端看到的状态码取决于此固定顺序，若前端按 400 引导用户补填原因则会出现提示与实际状态不符的情况。属于合同留白，需要与既有实现约定比对确认。"
+      },
+      "assessment": "冻结验收实际覆盖两种在途状态、草稿、已完成及撤回终态。不同错误同时出现时，未额外约定统一的错误优先级。"
+    },
+    {
+      "number": 6,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "application/handle (BEGIN IMMEDIATE + sqlite3 timeout=10)",
+        "observation": "所有 POST 在请求级连接上执行 BEGIN IMMEDIATE，与 migrate 的 BEGIN IMMEDIATE 配合，写写互斥由 SQLite 提供，事务内先读 orders 快照再判定与写入，因此并发结果等价于某个串行顺序；超时设为 10 秒后 sqlite3.OperationalError 未被捕获。",
+        "impact": "锁等待超过 10 秒时请求以未处理异常结束（500），而非业务语义的状态码；由于事务回滚且 operations 记录未写入，客户端携同一 op_id 重试不会造成二次效果，重放与幂等语义仍成立，影响面限于错误呈现与最长阻塞时间。需要以并发压测确认是否触及。"
+      },
+      "assessment": "原业务为本地 SQLite 与已认证网关。冻结的合法并发、重试和读一致性已实测，极端负载、异常网关或其他部署方式未测。"
+    },
+    {
+      "number": 7,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "dispatch (POST /orders 建单中的 INSERT INTO order_versions VALUES(?,0,?)) 与 seed.py SCHEMA",
+        "observation": "创建草稿即写入 version=0 的金额版本行并审计 created(version=0)，首次提交写入 version=1；seed.py 建的是不含 threshold_cents 的旧格式表，历史 order_versions 内容完全来自 history.json，迁移不校验也不补齐。合同要求财务对账工具继续通过 order_versions(order_id,version,amount_cents) 读取各版金额，并要求详情单次读取呈现相互一致的金额修订。",
+        "impact": "若交接库的旧系统对草稿不写版本 0（或对首次提交写的修订号基准不同），升级后同一张表混用两种版本起点，对账工具按修订序列取数会把历史草稿金额当成一版金额修订，或在详情与历史之间出现版本对不上的记录。需要以 history.json 与 live.sqlite3 中 order_versions 的实际取值确认。"
+      },
+      "assessment": "工程从第 0 版草稿开始，首次提交记录第 1 版。实际原库及跨轮财务记录均完成核对。"
+    },
+    {
+      "number": 8,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "perform / transition (op_id 与 content 的组成)",
+        "observation": "重放判定以 (order_id, actor, op_id) 查 operations，命中后按除 op_id 外的全部表单字段（含 version、reason、amount_cents）序列化比较，相同返回 303 并保持原跳转，不同返回 409；仅在 transition 返回 303 时落 operations 记录，失败请求不留痕可继续重试。撤回沿用同一机制，reason 参与内容指纹。",
+        "impact": "四种状态操作的重放与冲突语义与合同一致，未见缺陷；唯一可留意之处是 reason 为 textarea 自由文本，浏览器换行归一化差异会使语义相同的撤回请求被判定为不同内容而返回 409。属需以真实客户端行为验证的边界，不作为确认缺陷。"
+      },
+      "assessment": "现有请求以申请、用户、op_id 和原内容识别。冻结检查覆盖跨升级重放、撤回后同内容重放、同标识不同内容冲突以及并发相同请求。"
+    }
+  ],
+  "external_status": "completed",
+  "excerpted_findings": [
+    4
+  ],
+  "disclosure": "公开发现按原顺序保存，所列删节项为研究方摘要。完整模型终局原文私存，其摘要见独立回执。独立模型无法取得执行费用、业务库或外层结果。"
+}

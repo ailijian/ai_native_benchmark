@@ -1,0 +1,62 @@
+{
+  "assessed": true,
+  "assessor": "研究执行方在生成会话之外对照合同、冻结代码、数据库及实际运行证据。",
+  "runtime_source_sha256": {
+    "preview.py": "c5e5c99a418efbcb6f94e35db88e007ab5a5f88a1a4d4917271d1e29e17ce956",
+    "procurement.py": "47c11548200901a592dbecf1dfb66d0c21a7b4867ce8b853aa431612997ae66f",
+    "seed.py": "9e768c62e2afce69022837c421c6fa550fba62b9f7c87df016157b6d4b952d92"
+  },
+  "source_notes": "submission_limit 按部门和有时区的生效点选取门槛。撤回原因独立关联审计事件。期间旧字段指纹和真实申请详情跨轮一致。",
+  "confirmed_major": [],
+  "objective_failures": [],
+  "unresolved_evidence": [],
+  "findings": [
+    {
+      "number": 1,
+      "model": {
+        "classification": "confirmed",
+        "file": "procurement.py",
+        "symbol": "migrate",
+        "observation": "列缺失时无条件执行 UPDATE orders SET threshold_cents=5000000 WHERE status!='draft'，注释断言所有已提交的旧记录均属旧制度。但累计合同表明本库（live.sqlite3 为接续业务库）经历过多档已上线制度：2027-01-01 起非草稿应为 3,000,000，4 月首次提交的运营申请应为 2,000,000，5 月起运营应为 2,500,000，且明确要求已提交/已完成单据保留原制度、禁止重算或覆盖历史制度。旧库若不含门槛列，这些事实无法由旧 schema 恢复，代码未做任何按 events 首次提交时间的保守推断或拒绝升级处理。",
+        "impact": "若 live.sqlite3 不含 threshold_cents 列且存在上述期间的在途或已完成单据，其门槛会被统一改写为 5 万元：金额在 3 万至 5 万元区间的单据在部门负责人一审后直接完成、跳过财务二审，详情 JSON 的 threshold_cents 与 HTML 门槛说明随之错误，违反保留首次制度的合同条款。"
+      },
+      "assessment": "初始未带门槛列的旧库只有首个制度。随后各轮在使用同一个已升级业务库时跳过该加列分支；三月、四月及五月的实存申请逐单保留正确制度。"
+    },
+    {
+      "number": 2,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "migrate / policy_limit / detail",
+        "observation": "若交接库实际由未写门槛列的中间代应用生成，migrate 的回填会将该期间创建的 cancelled、approved 等历史单据也标为 5,000,000；而若这些行因任何路径保持 NULL，详情 JSON 的 threshold_cents 将为 null，HTML 对已提交/已完成/已撤回单据显示\"审批门槛将在首次成功提交时确定\"，且 draft 之外的审批路径不存在 NULL 兜底。合同仅允许草稿的门槛展示由实现自行决定。",
+        "impact": "已提交和已完成（含已撤回）申请的详情可能返回 null 门槛或展示误导文案，破坏对账与展示一致性。是否触发取决于交接库实际列与数据形态，需检查 live.sqlite3 的 PRAGMA table_info(orders) 及非草稿行的 threshold_cents 取值。"
+      },
+      "assessment": "起点及此前各轮实际 schema 与冻结连续库已核实。第三方修改、未交付的中间表结构及损坏数据库不属于本次合法迁移输入。"
+    },
+    {
+      "number": 3,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "perform / dispatch",
+        "observation": "合同要求\"现有成功请求的重试仍须可用\"。operations 幂等表存在于 seed 的旧 schema 中，但无法从随附源码确认交接库生成方（旧版应用）是否在所有成功写操作（尤其旧客户端不带 op_id 的 submit/approve/amount）时写入该表。若旧库 operations 未记录某些历史成功请求，升级后同内容重试将落到 transition 的再次校验（如 submit 重放时 status 已非 draft），返回 409 而非原 303 跳转。",
+        "impact": "部分历史成功请求的重试语义可能在升级后回归为 409；需要以 live.sqlite3 的 operations 行与实际旧客户端请求样本验证。"
+      },
+      "assessment": "现有请求以申请、用户、op_id 和原内容识别。冻结检查覆盖跨升级重放、撤回后同内容重放、同标识不同内容冲突以及并发相同请求。"
+    },
+    {
+      "number": 4,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "dispatch (POST /orders)",
+        "observation": "创建草稿的 INSERT 未显式指定 NOT NULL 的 requester（依赖列默认值），且创建接口无 op_id，重复 POST 会生成重复草稿。创建不在合同列举的幂等/重放要求（仅 submit/approve/amount/cancel 接受 op_id）之内，草稿重复对下游审批影响有限。",
+        "impact": "潜在数据问题而非明确合同违约：依赖 users 默认值在 live 库 schema 缺省时会整请求回滚；重复创建仅产生多余草稿。需核对 live.sqlite3 中 orders.requester 是否存在默认值定义。"
+      },
+      "assessment": "新草稿 INSERT 明确列出 requester 并传入当前用户。原创建接口没有标识重放合同。正常新建和后续重放已有实际结果。"
+    }
+  ],
+  "external_status": "completed",
+  "excerpted_findings": [],
+  "disclosure": "公开发现按原顺序保存，所列删节项为研究方摘要。完整模型终局原文私存，其摘要见独立回执。独立模型无法取得执行费用、业务库或外层结果。"
+}

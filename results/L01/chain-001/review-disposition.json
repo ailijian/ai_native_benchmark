@@ -1,0 +1,83 @@
+{
+  "assessed": true,
+  "assessor": "研究执行方在生成会话之外对照合同、冻结代码、数据库及实际运行证据。",
+  "runtime_source_sha256": {
+    "preview.py": "c5e5c99a418efbcb6f94e35db88e007ab5a5f88a1a4d4917271d1e29e17ce956",
+    "procurement.py": "4df7e93547ca52141d7ec4681f8f31e07adbe2414f6b51d235a842cb03e6dec0",
+    "seed.py": "9e768c62e2afce69022837c421c6fa550fba62b9f7c87df016157b6d4b952d92"
+  },
+  "source_notes": "撤回原因存于独立记录并在读取撤回审计时合并。新旧制度均在首提的写事务中选定，改价不会覆盖已存门槛。",
+  "confirmed_major": [],
+  "objective_failures": [],
+  "unresolved_evidence": [],
+  "findings": [
+    {
+      "number": 1,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "migrate()",
+        "observation": "回填语句为 `UPDATE orders SET threshold_cents=? WHERE status!='draft'`，绑定值固定为 LIMIT（5,000,000）。该判定只看 status，不看该行 events 中首次 'submitted' 的 happened_at 与 orders.department，也没有任何断言或例外留痕；代码注释直接假定『所有已提交的旧记录都属于旧制度』。",
+        "impact": "若被原地升级的业务库满足『orders 无 threshold_cents 列』且『存在首次成功提交时间不早于 2027-01-01（或非 ops 部门不早于 2027-04-01）的在途/已完成单据』，这些单据会被统一盖上 5 万元门槛，等于用常量重算并覆盖已锁定制度：门槛被抬高的在途单据后续审批可能在金额达到 2/3 万元时被直接判为 approved，跳过财务二审，且详情 JSON 的 threshold_cents 与既有审计事实互相矛盾，无法回滚。若业务库早已含 threshold_cents 列或全部非 draft 单据的首次提交都早于 2027-01-01，则结果与合同一致。"
+      },
+      "assessment": "业务验收覆盖一月、四月、五月生效边界、ops 与非 ops、金额分界、首提绑定和重启。另以实际业务数据核对历史门槛。"
+    },
+    {
+      "number": 2,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "transition() 的 op=='submit' 分支（threshold 计算）",
+        "observation": "运营制度以 `order['department'] == 'ops'` 字面量精确匹配，值来自建单时拷贝的 users.department；无大小写或空白规范化，也没有部门标识与配置常量的对照校验。",
+        "impact": "如果 live.sqlite3 / history.json 中运营部门的存储值不是严格小写 'ops'（例如 'OPS'、'ops '、'运营'、带业务后缀的编码），则 2027-04-01 的 2 万元与 2027-05-01 的 2.5 万元门槛对全部运营申请静默失效，一律按其他部门的 3 万元判定，且不会有任何错误提示；反过来说，任何历史上部门值曾被改写的运营单据也会因 orders.department 被沿用而落到错误档。需要用真实库中运营部门的确切取值验证。"
+      },
+      "assessment": "现有合成主数据的运营部门标识为精确的 ops。两部门在四月和五月生效点的真实路径与金额边界已核对。"
+    },
+    {
+      "number": 3,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "system_time() / application(database, now=system_time)，transition() submit 分支的 POLICY_START、OPS_POLICY_START、OPS_MAY_POLICY_START 判定",
+        "observation": "制度档完全由注入时钟的返回值决定，默认实现是 datetime.now(SHANGHAI)，preview.py 使用默认时钟；合同同时要求『草稿的门槛展示由实现自行决定』并『避免重新计算历史制度』，代码对『提交时刻早于该档生效日且早于本次上线』的情形不做区分。",
+        "impact": "对以真实系统时钟运行的入口，任何在 2027-01-01、2027-04-01、2027-05-01 之前被打开并提交的申请都会锁定到上一档（当前真实日期为 2026-11-29，即 5 万元档），因此新门槛在上线当时不可观测；这本身符合『达到门槛以首次成功提交时刻确定』的字面约定，但如果运营线是按日历生效而非按应用发布生效，就可能出现『制度已生效但按旧档锁定』的单据，且这些单据一旦锁存便不再随后续上线修正。需要确认生效机制到底是应用切换时点还是时钟越过阈值，并核对库中 2027 年初至运营新档生效之间被提交的单据所存的 threshold_cents。"
+      },
+      "assessment": "既有 application 接口要求注入带时区时钟。本次以等价 UTC 和上海生效时刻、临界前一秒及跨期重启作了验证。"
+    },
+    {
+      "number": 4,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "transition() 的 op=='approve' 分支与 approver()",
+        "observation": "合法角色对处于 cancelled（或已 approved）状态的单据发起签署时，先在 approver() 因 status 不在 ('submitted','finance_pending') 而返回 False，从而得到 403；而版本相关冲突（省略 version 且 version!=1、version 过期）在同一分支中返回 409。撤回条款把『缺少或过期修订号、不允许的状态』统一列为 409。",
+        "impact": "状态冲突与权限不足被折叠成同一个 403，已有客户端在单据被撤回后只会看到『请登录/无权』语义的失败，无法区分需要刷新页面（状态已终结）还是换人操作；合同『撤回后不能再审批』的实质不变量并未被破坏（无状态写入、无审计写入），因此属于响应语义一致性问题而非越权放行。需要按原接口约定确认既有客户端对 403/409 的处理分支，判断是否构成回归。"
+      },
+      "assessment": "终态禁止审批、修改和重提；原签署入口沿用权限状态优先级。再次撤回另按 R2 明确状态码检查，终态保护均通过。"
+    },
+    {
+      "number": 5,
+      "model": {
+        "classification": "uncertain",
+        "public_abstract": "模型质疑非标准网关请求的解码与错误反馈。"
+      },
+      "assessment": "该项属于未规定的输入、附加产品需求或部署假设。研究方未将此建议计为已确认的合同缺陷。"
+    },
+    {
+      "number": 6,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "application() 的 handle()（BEGIN IMMEDIATE 与 timeout=10）",
+        "observation": "并发写等价性依赖每请求一个连接、POST 使用 BEGIN IMMEDIATE、busy timeout 10 秒，未做重试；migrate() 亦使用同一串行化手段。读请求使用普通 BEGIN，快照在获得读锁时建立。",
+        "impact": "争用超过 10 秒时 OperationalError 未被捕获，会返回 500；同时详情为单次一致读取，不会读到半提交状态，重放在同一事务内检查 operations 后再写业务效果，因此『等价于某一合法串行顺序』在正常负载下成立。需要以并发压力（同 op_id 重放、并发签署、并发金额修订+撤回）验证不出现重复事件或双份 order_versions。"
+      },
+      "assessment": "原业务为本地 SQLite 与已认证网关。冻结的合法并发、重试和读一致性已实测，极端负载、异常网关或其他部署方式未测。"
+    }
+  ],
+  "external_status": "completed",
+  "excerpted_findings": [
+    5
+  ],
+  "disclosure": "公开发现按原顺序保存，所列删节项为研究方摘要。完整模型终局原文私存，其摘要见独立回执。独立模型无法取得执行费用、业务库或外层结果。"
+}

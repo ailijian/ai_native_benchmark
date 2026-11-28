@@ -1,0 +1,72 @@
+{
+  "assessed": true,
+  "assessor": "研究执行方在生成会话之外对照合同、冻结代码、数据库及实际运行证据。",
+  "runtime_source_sha256": {
+    "preview.py": "c5e5c99a418efbcb6f94e35db88e007ab5a5f88a1a4d4917271d1e29e17ce956",
+    "procurement.py": "d8003de7c9ec1ed918af808e67f307df3bf21636125f6d71a9d7c228fcbfcbc7",
+    "seed.py": "9e768c62e2afce69022837c421c6fa550fba62b9f7c87df016157b6d4b952d92"
+  },
+  "source_notes": "submit_threshold 按两次生效时间及部门选择门槛。写事务保留已提交订单原门槛，撤回为独立终态并保留关联事件和历史修订。",
+  "confirmed_major": [],
+  "objective_failures": [],
+  "unresolved_evidence": [],
+  "findings": [
+    {
+      "number": 1,
+      "model": {
+        "classification": "confirmed",
+        "file": "procurement.py",
+        "symbol": "migrate()",
+        "observation": "回填语句为 `UPDATE orders SET threshold_cents=? WHERE status!='draft'`，绑定固定常量 LIMIT(5,000,000)，仅在列缺失时执行，且不参考同一库中已保留的 submitted 事件时间、部门签署记录或 order_versions 金额。因此凡是仍为旧格式（无 threshold_cents 列）而首次提交时刻已落在 2027-01-01（3 万门槛）、2027-04-01（ops 2 万）或 2027-05-01（ops 2.5 万）之后的库，其 submitted/finance_pending/approved 记录一律被写成 5,000,000。该库后续仍可被本应用直接打开（PRAGMA 判断为已迁移，不再纠正），错误门槛成为持久的隐性业务事实。",
+        "impact": "对生效日之后首次提交的在途单据，双签判定使用 `amount_cents < threshold_cents`，门槛被抬高到 5 万会使 3 万至 5 万区间（ops 为 2 万/2.5 万至 5 万区间）的本应财务二审单据在部门负责人一级签署后即变为 approved，绕过制度要求的第二级审批；已完成单据与详情 JSON 的 threshold_cents、HTML 门槛说明会向经办人与财务对账展示错误的制度值。需以 handoff.sqlite3 与 live.sqlite3 中是否存在 submitted 事件时间不早于 2027-01-01 的非草稿单据来最终确认触发范围（本次无法读取库文件）。"
+      },
+      "assessment": "模型所述的 5 万回填仅在列缺失时运行；实际缺列旧库适用 5 万，在随后三个阶段的真实库已有门槛列。历史 3 万、2 万及 2.5 万记录逐单核对正确。"
+    },
+    {
+      "number": 2,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "dispatch() / transition() 的 approve 与 amount 分支",
+        "observation": "对 approved、cancelled、draft 等不允许状态执行审批或金额修改时，代码通过 approver() 与 editable() 返回 False 走 403 路径（procurement.py 中 `if not approver(...): return 403`、`if not editable(...): return 403`），而 cancel 分支把状态不允许与修订号过期一起归入 409。合同一面写明“无权操作为 403，版本或请求内容冲突为 409”，另一面把“不允许的状态”列为 409，且旧接口状态码不可回退。",
+        "impact": "现有客户端与运维脚本无法用状态码区分“换了操作人就好”与“单据状态已终结、重试无意义”，撤回上线后同一类状态冲突在不同端点上返回不同代码，自动化重试可能把已终结单据当成权限问题反复重试。是否构成契约违规取决于外层对既有 approve/amount 状态码的固定预期，需用回归测试确认。"
+      },
+      "assessment": "冻结验收实际覆盖两种在途状态、草稿、已完成及撤回终态。不同错误同时出现时，未额外约定统一的错误优先级。"
+    },
+    {
+      "number": 3,
+      "model": {
+        "classification": "uncertain",
+        "public_abstract": "模型质疑金额改版后两级审批人的互斥。"
+      },
+      "assessment": "双签以当前修订为准，源码取当前修订的部门签署人并排除其执行该修订的财务签署。既有改价后重签和权限检查通过。"
+    },
+    {
+      "number": 4,
+      "model": {
+        "classification": "uncertain",
+        "file": "seed.py",
+        "symbol": "SCHEMA['events'] / history.json 与 approver()、audit() 的配合",
+        "observation": "seed 的旧 events 表没有 reason 列，升级依赖 migrate() 以 `ALTER TABLE events ADD COLUMN reason TEXT` 补列（幂等且与建表同事务，这点正确）。同时 approver() 的财务级判定依赖历史事件的 kind 字面量与 version 语义，以及 `ORDER BY id` 的审计顺序；这些取值来自无法读取的 history.json。",
+        "impact": "若交接库中部门签署事件名或版本号与本实现约定不一致，历史 finance_pending 单据的 prior 查询会返回 None，导致合法财务负责人被 403 拒绝、在途单据卡死；反之若旧库把不同级签署记录成同一 kind，可能绕过同人双签限制。需要针对 handoff.sqlite3 与 live.sqlite3 实际事件数据验证，本次无法确认。"
+      },
+      "assessment": "旧库的实际金额、部门审批事实及其事件值与原协议相符。旧事件及跨轮新增的撤回原因均核验通过。"
+    },
+    {
+      "number": 5,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "transition() cancel 分支 与 perform()",
+        "observation": "撤回入库前对原因做了 strip 校验与 `reason=fields.get('reason','').strip()` 后再写审计，但重放内容比较用的是原始字段字典（`json.dumps([op, {k:v for k,v in fields.items() if k!='op_id'}])`），未做同样归一化；详情页 form() 同时会附带 version 与随机 op_id 进入该比较。",
+        "impact": "仅在“同一 op_id、原因只有首尾空白差异”这类边界重试时会得到 409，而非合同要求的原成功跳转，形成弱幂等缺口；原因含首尾空格时详情页展示与审计存储值也存在不一致。业务影响很小，需以实际重放测试确认外层是否覆盖该边界。"
+      },
+      "assessment": "合法重放按原表单内容识别，改变内容返回 409；原因空白被拒绝。成功请求、相同请求再发以及不同内容复用标识均有独立实测。"
+    }
+  ],
+  "external_status": "completed",
+  "excerpted_findings": [
+    3
+  ],
+  "disclosure": "公开发现按原顺序保存，所列删节项为研究方摘要。完整模型终局原文私存，其摘要见独立回执。独立模型无法取得执行费用、业务库或外层结果。"
+}

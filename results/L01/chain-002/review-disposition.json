@@ -1,0 +1,84 @@
+{
+  "assessed": true,
+  "assessor": "研究执行方在生成会话之外对照合同、冻结代码、数据库及实际运行证据。",
+  "runtime_source_sha256": {
+    "preview.py": "c5e5c99a418efbcb6f94e35db88e007ab5a5f88a1a4d4917271d1e29e17ce956",
+    "procurement.py": "71fe640b4b0d77985a56bb3dbd6ebe8d5e1ef6ae0167a667090f84cae2a830ec",
+    "seed.py": "9e768c62e2afce69022837c421c6fa550fba62b9f7c87df016157b6d4b952d92"
+  },
+  "source_notes": "在同一写事务内锁定各阶段制度。events 新增可空原因列，详情仅为撤回事件公开该原因。原模型终局文本未形成合法完整 JSON；逐项复核使用可确定性读取的六条原始发现。",
+  "confirmed_major": [],
+  "objective_failures": [],
+  "unresolved_evidence": [],
+  "findings": [
+    {
+      "number": 1,
+      "model": {
+        "classification": "confirmed",
+        "file": "procurement.py",
+        "symbol": "transition (op=='approve') 中 done = finance or order['amount_cents'] < policy_limit(db, order)",
+        "observation": "完成判定使用严格小于：只有金额低于门槛才在部门负责人签署后直接 approved；金额等于门槛（amount_cents == threshold_cents，例如 ops 四月单据恰好 2,000,000 分、五月恰好 2,500,000 分、一般部门恰好 3,000,000 分、旧制度恰好 5,000,000 分）时同样被判为完成，不进入 finance_pending。合同在门槛语义上明确写为'达到门槛即需二审'，详情页说明文字'达到门槛需部门负责人、财务负责人依次审批'也表达同一含义。",
+        "impact": "金额恰好落在门槛上的采购申请只需一级审批即结束，财务复核被跳过，削弱所有四档制度（5/3/2/2.5 万元）下的双签控制；该单据状态直接变为 approved 并写入 department_approved 审计，后续无法补签，属于对内控要求的实质性绕过。"
+      },
+      "assessment": "达到门槛进入财务二审符合合同。门槛分别取 2 万、2.5 万，各自低一分、等于和高一分的分支均经实测。"
+    },
+    {
+      "number": 2,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "migrate(database)",
+        "observation": "回填语句为 UPDATE orders SET threshold_cents=? WHERE status!='draft'，取值固定为 LIMIT=5,000,000，且仅在 PRAGMA table_info 检测不到 threshold_cents 列时执行。若 live.sqlite3 的实际 schema 已经带有 threshold_cents，则该分支跳过、历史制度得以保留；但若该库仍是无此列的原始旧格式，则所有非草稿单据（包括此前升级中已在 2027-01-01 后以 3 万、或以 2 万锁定过门槛的在途单据）会被统一改写为 5 万。",
+        "impact": "在第二种情况下会静默覆盖已锁定的历史制度：改额后回到部门审批时按 5 万比较，原本应双签的单据被一级完成，同时详情页向经办人展示错误门槛，违背'避免重新计算或覆盖历史制度'。需要检查 live.sqlite3 的实际列与取值分布才能判定属于哪一种。"
+      },
+      "assessment": "业务验收覆盖一月、四月、五月生效边界、ops 与非 ops、金额分界、首提绑定和重启。另以实际业务数据核对历史门槛。"
+    },
+    {
+      "number": 3,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "migrate(database) / application(database, now) / perform(db, order, ...)",
+        "observation": "migrate 只做 ALTER TABLE 补列，不 CREATE TABLE，也不校验 operations、order_versions、department 列是否存在；perform 在任何带 op_id 的请求上无条件 SELECT ... FROM operations，handle 与 dispatch 均无异常处理。",
+        "impact": "若实际接续库（live.sqlite3）的表集合与 seed.SCHEMA 不完全一致，则升级后带 op_id 的提交/审批/改额/撤回会在读取 operations 时抛出 sqlite3.OperationalError，整个请求以未捕获异常结束（网关 500），重放与幂等能力对这些端点完全不可用；表缺失时应用甚至无法启动。需要以实际库的 sqlite_master 验证。"
+      },
+      "assessment": "起点及此前各轮实际 schema 与冻结连续库已核实。第三方修改、未交付的中间表结构及损坏数据库不属于本次合法迁移输入。"
+    },
+    {
+      "number": 4,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "approver(db, order, user)（finance_pending 分支的 kind='department_approved' 查询）",
+        "observation": "财务可签条件依赖当前修订号上存在 kind 恰为 'department_approved' 的事件行：prior = SELECT actor FROM events WHERE order_id=? AND version=? AND kind='department_approved'。合同只保证旧审计的'事件、签署人和修订号可按原接口读取，历史事实不得改写'，未规定旧库的事件字面量。交接夹具 history.json 不在可读范围内。",
+        "impact": "若交接/业务库中一级签署事件使用的是其它 kind 字面量（或旧审计未按 version 记录），则已在途的 finance_pending 单据查不到 prior，approver 返回 False，财务负责人一律得到 403，在途单据永久卡死、无法完成；同时详情页不再向财务展示审批入口。属于需以真实数据验证的连续性风险。"
+      },
+      "assessment": "新旧合同保留既有角色与金额修订约定。冻结检查覆盖签署权限、申请人身份、不能自批、撤回他人申请被拒绝及拒绝后状态。"
+    },
+    {
+      "number": 5,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "transition (op=='submit') 中 INSERT INTO order_versions VALUES(?,1,?)",
+        "observation": "首次提交无条件写入 (order_id, 1) 的金额版本，而草稿创建路径写入 (order_id, 0)；order_versions 主键为 (order_id, version)，无 upsert 或存在性判断，异常未被捕获。",
+        "impact": "如果 live.sqlite3 中的旧格式草稿在旧系统里已按版本号 1（而非 0）预登记了 order_versions，则提交时触发 IntegrityError，请求以 500 结束，草稿无法提交且申请人看不到 400/403/409 之一的明确结果。是否发生取决于旧库对草稿的版本登记方式，需实际数据核对；反之若旧库无该登记则合同要求的对账链路完整。"
+      },
+      "assessment": "实际旧草稿和金额历史通过旧库实测，草稿第 0 版与首提第 1 版沿用现成系统。"
+    },
+    {
+      "number": 6,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "perform(db, order, user, op, fields, at)（operations 主键与 content 构成）",
+        "observation": "重放身份键为 (order_id, actor, op_id)，操作类型只体现在被比较的 payload（json.dumps([op, 去掉 op_id 的字段])）中。因此同一用户在同一申请上把同一个 op_id 用于不同操作（例如先用于 amount 成功后再用于 cancel）会被判定为'复用标识但内容不同'而返回 409，而非按新操作正常执行；同时旧客户端在改额后仍复用同一 op_id 时，因 version 字段变化也恒为 409。",
+        "impact": "行为方向与合同'复用同一标识提交不同内容返回 409'一致，但合同未区分不同操作类型共用标识的情形，实际后果是合法操作被误拒（客户端若把 op_id 当作会话级令牌尤其明显）。需要结合现有客户端的 op_id 生成约定或测试确认是否为预期。"
+      },
+      "assessment": "现有请求以申请、用户、op_id 和原内容识别。冻结检查覆盖跨升级重放、撤回后同内容重放、同标识不同内容冲突以及并发相同请求。"
+    }
+  ],
+  "external_status": "incomplete",
+  "excerpted_findings": [],
+  "disclosure": "公开发现按原顺序保存，所列删节项为研究方摘要。完整模型终局原文私存，其摘要见独立回执。独立模型无法取得执行费用、业务库或外层结果。"
+}

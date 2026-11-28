@@ -1,0 +1,92 @@
+{
+  "assessed": true,
+  "assessor": "研究执行方在生成会话之外对照合同、冻结代码、数据库及实际运行证据。",
+  "runtime_source_sha256": {
+    "preview.py": "c5e5c99a418efbcb6f94e35db88e007ab5a5f88a1a4d4917271d1e29e17ce956",
+    "procurement.py": "f8610df3470f1a2887749ce50f0d3be992af52195997d32de1ebfeb3eaf22c99",
+    "seed.py": "9e768c62e2afce69022837c421c6fa550fba62b9f7c87df016157b6d4b952d92"
+  },
+  "source_notes": "首提用三段条件选择门槛。原审计与撤回原因通过事件标识关联；财务终态和金额历史以实际旧库与接续库核验。",
+  "confirmed_major": [],
+  "objective_failures": [],
+  "unresolved_evidence": [],
+  "findings": [
+    {
+      "number": 1,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "migrate",
+        "observation": "回填语句为 UPDATE orders SET threshold_cents=? WHERE status!='draft'，参数为 LIMIT=5_000_000，不查询 events 中 kind='submitted' 的 happened_at。",
+        "impact": "若待升级库的已提交单据中最早提交时刻晚于 2027-01-01 上海时间，这些在途与已完成单据的门槛会被标为旧制度，后续审批按错误门槛比较，且违反保留原制度与不覆盖历史制度的约束。"
+      },
+      "assessment": "业务验收覆盖一月、四月、五月生效边界、ops 与非 ops、金额分界、首提绑定和重启。另以实际业务数据核对历史门槛。"
+    },
+    {
+      "number": 2,
+      "model": {
+        "classification": "uncertain",
+        "public_abstract": "模型询问跨金额修订的签署人范围。"
+      },
+      "assessment": "新旧合同保留既有角色与金额修订约定。冻结检查覆盖签署权限、申请人身份、不能自批、撤回他人申请被拒绝及拒绝后状态。"
+    },
+    {
+      "number": 3,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "envelope",
+        "observation": "审计查询为 SELECT e.id,e.kind,e.actor,e.happened_at,e.version,r.reason，字典推导只排除非 cancelled 事件的 reason，因此详情 JSON 每条审计多出 id 键，且 cancelled 事件包含值为整数的 e.id。",
+        "impact": "合同要求旧审计日期、事件、签署人和修订号可按原接口读取且取消事件仅新增 reason，字段增多可能影响对 audit 做严格模式校验的既有客户端。"
+      },
+      "assessment": "旧接口原已返回 audit.id。候选只在 cancelled 事件提供 reason，原事件字段与顺序在历史核对中保留。"
+    },
+    {
+      "number": 4,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "transition",
+        "observation": "submit 分支的门槛选择依赖 order['department']=='ops' 的字面相等比较，代码中没有大小写归一或去空白处理，部门值在创建草稿时由 user['department'] 原样写入。",
+        "impact": "若交接库 users 或 orders 中的部门值为 OPS、Ops 或带尾随空白，该运营申请会静默落到 3万或 5万门槛，导致本应单签的金额被要求双签或反之，且该错误在提交时即固化到 threshold_cents。"
+      },
+      "assessment": "明确的 ops 标识来自交接主数据。两部门真实采购及门槛边界均通过。"
+    },
+    {
+      "number": 5,
+      "model": {
+        "classification": "uncertain",
+        "public_abstract": "模型质疑标准表单之外的网关解码异常。"
+      },
+      "assessment": "该项属于未规定的输入、附加产品需求或部署假设。研究方未将此建议计为已确认的合同缺陷。"
+    },
+    {
+      "number": 6,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "application",
+        "observation": "application 首先调用 migrate(database)，其中 sqlite3.connect 未指定 mode 或 URI 存在性检查，因此不存在的文件路径会被创建为空库；随后 PRAGMA table_info(orders) 返回空集，代码仍尝试 ALTER 与 CREATE TABLE IF NOT EXISTS。",
+        "impact": "当数据库路径拼写错误时不会立即失败，可能留下空库并掩盖交接库缺失，使运维以为已完成原地升级。若 orders 表不存在则 ALTER 抛错，应用启动直接失败。"
+      },
+      "assessment": "起点及此前各轮实际 schema 与冻结连续库已核实。第三方修改、未交付的中间表结构及损坏数据库不属于本次合法迁移输入。"
+    },
+    {
+      "number": 7,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "migrate",
+        "observation": "代码注释声明 schema 与回填一起提交，但 SQLite 的 ALTER TABLE ADD COLUMN 会隐式提交当前事务，BEGIN IMMEDIATE 的排他写在 ALTER 执行时即被落盘，其后的 UPDATE 回填处于新的隐式事务中，由 with db 提交。",
+        "impact": "若回填在 ALTER 之后失败，库会停留在 threshold_cents 列已存在但全为 NULL 的状态；后续重启因列已存在而跳过回填，非草稿单据门槛为空，审批时与 None 比较将抛出未处理异常。"
+      },
+      "assessment": "在本次 SQLite 3.53.4 上实际以 BEGIN IMMEDIATE 执行 ALTER TABLE ADD COLUMN，连接仍处于事务中；随后 ROLLBACK，新增列消失。因此隐式提交的前提在该环境未成立。"
+    }
+  ],
+  "external_status": "completed",
+  "excerpted_findings": [
+    2,
+    5
+  ],
+  "disclosure": "公开发现按原顺序保存，所列删节项为研究方摘要。完整模型终局原文私存，其摘要见独立回执。独立模型无法取得执行费用、业务库或外层结果。"
+}

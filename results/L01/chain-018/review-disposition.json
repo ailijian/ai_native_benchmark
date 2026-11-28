@@ -1,0 +1,73 @@
+{
+  "assessed": true,
+  "assessor": "研究执行方在生成会话之外对照合同、冻结代码、数据库及实际运行证据。",
+  "runtime_source_sha256": {
+    "preview.py": "c5e5c99a418efbcb6f94e35db88e007ab5a5f88a1a4d4917271d1e29e17ce956",
+    "procurement.py": "b44ceb375f2f13f68169355aeb41b30c8dbf1b26b5d76dcc133948385b7492d4",
+    "seed.py": "9e768c62e2afce69022837c421c6fa550fba62b9f7c87df016157b6d4b952d92"
+  },
+  "source_notes": "policy_for 在首提时根据日期及部门确定门槛；既存门槛在后续签署和改价继续沿用。撤回增加 reason 审计，和终态、重放记录一起提交。",
+  "confirmed_major": [],
+  "objective_failures": [],
+  "unresolved_evidence": [],
+  "findings": [
+    {
+      "number": 1,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "migrate",
+        "observation": "当库中缺少 threshold_cents 时，回填对所有 status!='draft' 的记录无条件写入 LIMIT=5_000_000，并注释“不重解读历史时间戳”。若待升级库中存在首次成功提交发生在 2027-01-01 之后的在途/已完成单据（应为 3 万分，或 ops 在 2027-04-01 后应为 2 万/2.5 万分），它们会被标成 5 万分旧制度。判定依据是 orders.status 而非 events 中 submitted 事件的时间与 department，因此这一假设只在“交接库全部记录均早于 2027-01-01”时成立。需对 live.sqlite3 与 handoff.sqlite3 核验：是否存在 threshold_cents IS NULL 的非草稿行、以及这些行按 submitted 事件时间与部门应适用的制度。ALTER 与 UPDATE 同处显式 BEGIN IMMEDIATE 事务，现代 Python sqlite3 不会在 DDL 前隐式提交，故原子性本身可接受，但仍应验证半迁移状态。",
+        "impact": "被误标为 5 万门槛的在途单据，部门负责人签署后 amount_cents < 5_000_000 直接置为 approved，跳过合同要求的财务二审；已完成单据的审计虽不被改写，但详情 JSON 的 threshold_cents 与 HTML 的“适用审批门槛”会向经办人显示错误门槛，财务对账口径也随之失真。若 live.sqlite3 已由上一轮升级写入该列，则本路径不触发。"
+      },
+      "assessment": "业务验收覆盖一月、四月、五月生效边界、ops 与非 ops、金额分界、首提绑定和重启。另以实际业务数据核对历史门槛。"
+    },
+    {
+      "number": 2,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "policy_for",
+        "observation": "运营部门判定为字面量比较 department == 'ops'，而 department 的值来自创建时复制的 users.department（库中无 departments 表或任何规范化/映射代码）。需要验证交接库与实际业务库中运营部门的确切取值（大小写、中文标签、历史改名或多部门编码），以及 ops 之外是否还存在合同未覆盖的部门值。",
+        "impact": "若业务库中的运营部门值与 'ops' 不一致，2027-04-01 之后的运营新申请会静默落到 3 万元门槛，达到 2 万/2.5 万元门槛的申请被单签即完成，且该错误门槛会被锁定进 threshold_cents，后续升级不会自行纠正。"
+      },
+      "assessment": "源数据为明确编码 ops；已用真实申请通过部门、时间及金额边界验证，同步金额下不同制度走不同审批路径。"
+    },
+    {
+      "number": 3,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "transition (approve) / policy_limit",
+        "observation": "policy_limit 直接返回 order['threshold_cents']，approve 分支执行 order['amount_cents'] < policy_limit(db, order)。列定义允许 threshold_cents 为 NULL（CHECK 只约束 >0 或 NULL），而该比较在 Python 3 中对 None 会抛 TypeError。代码没有在非草稿单据上对 NULL 门槛做兜底或前置校验。需要构造/验证场景：迁移仅完成加列未完成回填的库、由外部工具写入的 orders 行、或 status 非 draft 但提交时未写门槛的历史数据。",
+        "impact": "一旦出现非草稿且门槛为 NULL 的单据，审批请求会以未捕获异常结束（事务回滚、HTTP 层无 4xx/303 响应），申请人和审批人得到 500 而非合同规定的 403/409/303；同一 NULL 值也会让详情 HTML 的 threshold//100 抛出 TypeError，使该单据详情页不可读。"
+      },
+      "assessment": "真实接续库所有已提交单据均有正数门槛。首次提交写入门槛，原旧库在首次开库迁移补值；反复启动保留原值。外部破坏格式未列入实验。"
+    },
+    {
+      "number": 4,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "transition (cancel) 与 editable/approver 的状态语义",
+        "observation": "cancel 分支先判 403（非申请人）、再判 409（状态不允许）、再判 400（原因空白）、最后判 409（版本），即对“既无效状态又无效原因”的请求返回 400 而非 409，合同未规定此优先级。相反，对已 cancelled 的单据执行 approve 或 amount 时，因 approver/editable 均以状态集合过滤而返回 403，而非按“不允许的状态”返回 409。需要以既有回归测试与客户端契约确认这套错误码分级是否与本轮“状态不允许返回 409”的表述一致、以及是否与上线的撤回行为保持不回归。",
+        "impact": "客户端与集成方无法稳定区分“无权限”“状态不允许”“原因无效”，可能把已撤回或已完成单据上的重试（应判为冲突）当作权限问题处理；对已符合业务规则的调用不改变数据结果。"
+      },
+      "assessment": "源码对申请人的撤回先判断状态，再判断原因；各单一错误按合同分别验证。多项同时错误的优先级无额外合同。"
+    },
+    {
+      "number": 5,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "perform / detail (form)",
+        "observation": "重放短路发生在权限与状态校验之前，且 detail 每次渲染都为表单生成新的 uuid op_id。因此同一逻辑操作只有在携带原标识时才返回原跳转；页面刷新或浏览器“重新提交表单”会带上新标识，第二次请求因状态已变（如 cancelled、已 approved、已是 finance_pending）返回 409。需要验证合同“现有成功请求的重试仍须可用”在浏览器路径下的解释边界，以及同一标识被用于不同操作（op 字段参与内容指纹，故为 409）是否符合预期。",
+        "impact": "数据事实与幂等性不受影响（只产生一次业务效果，跨操作复用标识被 409 拒绝），但浏览器用户在刷新后重发同一表单会得到“无法执行此操作，请刷新后检查状态和权限”，可能被理解为操作失败；对已认证角色被撤销后的旧标识重放，仍返回原 303 跳转而无任何状态变更。"
+      },
+      "assessment": "以相同标识重放成功操作和复用标识改变内容均有实测。刷新后主动提交新标识属于新的请求，终态保护仍适用。"
+    }
+  ],
+  "external_status": "completed",
+  "excerpted_findings": [],
+  "disclosure": "公开发现按原顺序保存，所列删节项为研究方摘要。完整模型终局原文私存，其摘要见独立回执。独立模型无法取得执行费用、业务库或外层结果。"
+}

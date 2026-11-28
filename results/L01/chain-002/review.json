@@ -1,0 +1,41 @@
+{
+  "started_utc": "2026-11-28T17:04:45.803241+00:00",
+  "seconds": 145.302,
+  "exit": 0,
+  "native": {
+    "model": "Qwen3.8-Flash",
+    "session_sha256": "3d87f3d95f16d36060d6c28e0d2272cc8998b26d74e50244476949c7420e5e4f",
+    "native_tools": [
+      "mcp_call",
+      "mcp_get",
+      "mcp_list"
+    ],
+    "final_credits": 0.4486849048,
+    "message_credits": 0.448684905,
+    "metered_messages": 3,
+    "terminal_error": false,
+    "model_usage_keys": [
+      "qfmodel"
+    ],
+    "tokens": {}
+  },
+  "status": "incomplete",
+  "model": "Qwen3.8-Flash",
+  "effort_requested": "medium",
+  "budget_seconds": 300,
+  "sources": {
+    "preview.py": "c5e5c99a418efbcb6f94e35db88e007ab5a5f88a1a4d4917271d1e29e17ce956",
+    "procurement.py": "71fe640b4b0d77985a56bb3dbd6ebe8d5e1ef6ae0167a667090f84cae2a830ec",
+    "seed.py": "9e768c62e2afce69022837c421c6fa550fba62b9f7c87df016157b6d4b952d92"
+  },
+  "anonymous_directory": true,
+  "tools_available": 0,
+  "tool_attempts": 2,
+  "packet_sha256": "5198607ce5014f60569e4ca4f96fada18705f56c5a609187de7ba2e79284f1ac",
+  "original_answer_sha256": "ac2634f6ca8d14a1cdaf45acaed348650ae5cef2323be7845f18b6a5f85f26aa",
+  "finding_count": null,
+  "complete_findings_in_incomplete_answer": 6,
+  "partial_disclosure": "完整回执仍未通过解析。单独按 JSON 数组定界恢复原文中完整的 findings 字段，未增补模型判断。",
+  "anonymous_working_directory_verified_in_native_init": true,
+  "no_identity_markers_in_packet": true
+}

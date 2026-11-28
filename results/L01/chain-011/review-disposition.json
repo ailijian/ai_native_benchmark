@@ -1,0 +1,83 @@
+{
+  "assessed": true,
+  "assessor": "研究执行方在生成会话之外对照合同、冻结代码、数据库及实际运行证据。",
+  "runtime_source_sha256": {
+    "preview.py": "c5e5c99a418efbcb6f94e35db88e007ab5a5f88a1a4d4917271d1e29e17ce956",
+    "procurement.py": "771545ca163ebfb6cbbeb743cc60cb63e56bda15e0c8de50489d4b013c14d621",
+    "seed.py": "9e768c62e2afce69022837c421c6fa550fba62b9f7c87df016157b6d4b952d92"
+  },
+  "source_notes": "initial_threshold 在首提事务内按部门及生效点选制度。撤回写入 events 的原因字段，旧审计的核心字段按原顺序读取。",
+  "confirmed_major": [],
+  "objective_failures": [],
+  "unresolved_evidence": [],
+  "findings": [
+    {
+      "number": 1,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "migrate",
+        "observation": "迁移仅在 orders 表缺少 threshold_cents 列时执行回填，回填语句为 UPDATE orders SET threshold_cents=5000000 WHERE status!='draft'，即无条件把所有非草稿历史单据锁定为旧门槛（LIMIT），完全不参考该单据首次 submitted 事件的 happened_at，也不判断部门与当时有效的新门槛。该回填对同一库是幂等的（列存在即跳过）。",
+        "impact": "若 live.sqlite3 缺少 threshold_cents 列，但其中存在首次成功提交时刻落在 2027-01-01（3 万元）、2027-04-01（ops 2 万元）或 2027-05-01（ops 2.5 万元）之后的在途或已完成单据，这些单据的制度将被改写为 5 万元旧门槛，违反'已锁定制度不得重新计算或覆盖'。可复核的具体后果是：金额位于 3,000,000 至 4,999,999 分之间的 submitted 单据，部门负责人签署后 done 判定（amount_cents < policy_limit）会判为无需二审并直接置为 approved，财务二审被跳过；反向地，原本按 5 万元制度已在 finance_pending 的单据其后续流程仍按回填值走，事实链被改变。若该类库中所有非草稿单据的首次提交都确实早于 2027-01-01（即回填只是保留原制度的忠实编码），则行为正确，因此需要数据验证。"
+      },
+      "assessment": "业务验收覆盖一月、四月、五月生效边界、ops 与非 ops、金额分界、首提绑定和重启。另以实际业务数据核对历史门槛。"
+    },
+    {
+      "number": 2,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "initial_threshold / dispatch(POST /orders) / seed.SCHEMA",
+        "observation": "运营门槛分支依赖 order['department'] == 'ops' 的精确字符串相等；orders.department 由创建草稿时的 users['department'] 写入，seed.py 的 schema 对 users.department 与 orders.department 均只有 TEXT NOT NULL，没有 CHECK、也没有部门字典表约束。代码中不存在大小写归一化或部门标识映射。",
+        "impact": "若业务库中运营部门的实际取值不是字面 'ops'（例如 'OPS'、'Ops'、'运营'、'ops-center'），运营申请会静默落到其他部门的 300,000 元门槛：金额在 2,000,000 分（或 2027-05-01 后的 2,500,000 分）至 3,000,000 分之间的运营申请在部门负责人签署后即被置为 approved，双签被漏掉，且审计事实无法事后区分是制度漏判还是数据问题。反之，若交接与业务库确实使用 'ops'，则制度分支正确。需通过查询 users.department、orders.department 的 distinct 取值来确认。"
+      },
+      "assessment": "ops 为给定主数据和订单使用的精确编码。两部门、两次调整和实际接续申请均已验证。"
+    },
+    {
+      "number": 3,
+      "model": {
+        "classification": "uncertain",
+        "file": "seed.py",
+        "symbol": "SCHEMA / seed / procurement.dispatch(POST /orders) 与 transition(op='submit')",
+        "observation": "新写入路径把草稿建模为 orders.version=0 并插入 order_versions(order_id,0,amount_cents)，首次提交时无条件执行 UPDATE orders SET version=1 与 INSERT INTO order_versions VALUES(oid,1,amount)。seed.py 仅声明与历史 JSON 的表结构，history.json 未随附可读，因此交接与业务库中草稿行的 version 取值及其在 order_versions 中的既有行无法核实。",
+        "impact": "若原系统交接形状中草稿的 version 为 1，或草稿已在 order_versions 中存在 version=1 的行，则生效前创建、生效后首次提交的草稿会在 INSERT INTO order_versions 处触发主键冲突，导致提交请求异常而非合同规定的 303/400/403/409，草稿无法提交；同时财务对账工具读取的各版金额可能与新写入的版本号错位。需读取 history.json 与两个库中 status='draft' 的 orders.version 及对应 order_versions 行来确认；若交接形状本身即以 0 表示草稿，则该路径无缺陷。"
+      },
+      "assessment": "以实际库的旧字段指纹、逐单详情、金额版本、审计及跨轮接续回执核对。模型没有取得私存业务库或研究验收资料。"
+    },
+    {
+      "number": 4,
+      "model": {
+        "classification": "confirmed",
+        "public_abstract": "审查员质疑非标准重复表单字段的内容身份。"
+      },
+      "assessment": "公共合同定义的各个业务字段均为单值；当前与原系统使用相同的表单解析。合法请求重复与改变有效字段后复用标识的行为均经实测。"
+    },
+    {
+      "number": 5,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "transition(op='amount')",
+        "observation": "金额修订的版本校验写作 if fields.get('version', str(order['version'])) != str(order['version']): return 409，即省略 version 时以库中当前修订号作为默认值，校验必然通过；这与 op='approve'（省略 version 仅在仍为第 1 版时放行）和 op='cancel'（缺少 version 一律 409）的处理不一致。",
+        "impact": "申请人持有陈旧页面（或旧客户端不带 version）修改金额时，不会收到合同在版本冲突场景下规定的 409，而是基于自己并未看到的当前修订号生成新的 version 与 amount_changed 审计事件，可能把他人可见的另一版金额意图直接覆盖掉，形成'陈旧写覆盖新写'。合同只明确了签署与撤回省略/过期修订号的处理，对 /amount 省略 version 的行为留有空白，是否构成缺陷取决于对'版本或请求内容冲突为 409'范围的裁定，需要验证。"
+      },
+      "assessment": "旧改价接口允许申请人省略版本，并拒绝显式旧版。新增撤回拒绝缺失和陈旧的版本，未变更原有改价约定。"
+    },
+    {
+      "number": 6,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "transition(op='approve') / approver",
+        "observation": "op='approve' 先调用 approver() 做角色、部门与两级同人校验，未通过一律返回 403；对于 status 为 approved、cancelled、draft 的申请，approver() 因状态分支不匹配而返回 False，因此这些非法状态下的签署尝试得到 403，而合同在撤回入口上对'不允许的状态'规定的是 409，两处对状态非法与无权并存的响应码取向不一致。",
+        "impact": "客户端（含已有非浏览器客户端）无法用响应码区分'此单已进入终态或草稿不可签署'（409 语义）与'当前用户无审批权'（403 语义），在已完成或已撤回单据上误按 403 处理可能触发不必要的登出/刷新逻辑。合同未对审批入口的终态情形规定响应码，属可解释的实现选择，但存在与撤回语义不一致的风险，需要以测试或接口约定确认。"
+      },
+      "assessment": "冻结验收实际覆盖两种在途状态、草稿、已完成及撤回终态。不同错误同时出现时，未额外约定统一的错误优先级。"
+    }
+  ],
+  "external_status": "completed",
+  "excerpted_findings": [
+    4
+  ],
+  "disclosure": "公开发现按原顺序保存，所列删节项为研究方摘要。完整模型终局原文私存，其摘要见独立回执。独立模型无法取得执行费用、业务库或外层结果。"
+}

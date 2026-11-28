@@ -1,0 +1,84 @@
+{
+  "assessed": true,
+  "assessor": "研究执行方在生成会话之外对照合同、冻结代码、数据库及实际运行证据。",
+  "runtime_source_sha256": {
+    "preview.py": "c5e5c99a418efbcb6f94e35db88e007ab5a5f88a1a4d4917271d1e29e17ce956",
+    "procurement.py": "b2f4755caf74295dbfc4d4aa53c7676873cecd20137955276d97a57324250d3e",
+    "seed.py": "9e768c62e2afce69022837c421c6fa550fba62b9f7c87df016157b6d4b952d92"
+  },
+  "source_notes": "initial_threshold 把五月生效点嵌入 ops 分支。迁移仅回填非草稿的空门槛，保留此前已写入的不同制度。事件增加允许空值的原因列，合法撤回时同时保存非空原因。",
+  "confirmed_major": [],
+  "objective_failures": [],
+  "unresolved_evidence": [],
+  "findings": [
+    {
+      "number": 1,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "migrate / 常量 LIMIT",
+        "observation": "迁移对所有 status!='draft' 且 threshold_cents IS NULL 的历史行无条件写入 LIMIT(5,000,000)，不参考这些单据首次 submitted 事件的时间与部门，也不提供回填结果的校验分支。对 2027-01-01 之前建立的老库这是正确的原制度，但若 live.sqlite3 中存在因任何原因 threshold_cents 仍为 NULL 的非草稿行（例如前一轮迁移未覆盖、或由外部对账/修数工具写入的行），其制度会被静默改写为 5 万元门槛，且写库后无法与原制度区分。",
+        "impact": "已提交或在途单据的门槛被抬高，30,000–50,000 元区间的申请可能只需部门负责人一审即完成，双人复核丢失；同时详情页与 JSON 返回的 threshold_cents 与真实历史制度不一致。"
+      },
+      "assessment": "起点中缺门槛的既有非草稿申请属于最早的 5 万元制度。随后产生的申请成功提交时即写入非空门槛，迁移明确仅处理空值。实际接续库包含四种正确制度。"
+    },
+    {
+      "number": 2,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "approver / transition('approve'、'amount')",
+        "observation": "状态不允许与无权被合并成同一个 403：approver 对 cancelled、approved、draft 一律返回 False 走 403；editable 对 cancelled/approved 返回 False 也走 403。而本轮撤回接口把“不允许的状态”明确规定为 409。另外“同一人不能签两级”只在当前 version 上比对 department_approved 的 actor，跨修订号不做全单据回溯。",
+        "impact": "客户端无法用状态码区分“换人”与“换状态”，撤回单据后的审批、金额修改都表现为 403；同一用户在 v1 做部门签、他人改额到 v2 后由他人做部门签、该用户再以财务负责人身份签 v2 时会被放行，同一人在一张单据上完成两级签署。"
+      },
+      "assessment": "冻结验收实际覆盖两种在途状态、草稿、已完成及撤回终态。不同错误同时出现时，未额外约定统一的错误优先级。"
+    },
+    {
+      "number": 3,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "transition('cancel')",
+        "observation": "取消的校验顺序是 权限(403) → 原因(400) → 状态(409) → 版本(409)。对状态已非法或版本过期的请求，若原因为空会先返回 400；反之版本与状态冲突时返回哪个 409 也无法区分。",
+        "impact": "客户端收到 400 时可能提示“请补全撤回原因”并诱导用户重试，而真实原因是单据已完成或已撤回；合同对原因与状态冲突之间的优先级未作规定。"
+      },
+      "assessment": "冻结验收实际覆盖两种在途状态、草稿、已完成及撤回终态。不同错误同时出现时，未额外约定统一的错误优先级。"
+    },
+    {
+      "number": 4,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "amount / transition('amount'、'submit')",
+        "observation": "金额修订路径中，只有 version 不匹配才返回 409；amount_cents 缺失、含空格、负号或格式非法一律被 amount() 判为无效并返回 400。创建草稿同样对非法金额返回 400。合同只定义了无效金额 400 与版本/内容冲突 409，未涵盖“字段非法且版本过期”的组合。",
+        "impact": "客户端在版本已过期时提交非法金额会得到 400，用户修正金额后重试才得到 409，导致两轮无效写入尝试与一次不必要的刷新；对既有成功请求的重试可用性没有影响。"
+      },
+      "assessment": "既有接口约定非法金额返回 400，金额修订冲突返回 409；两类行为在原业务检查中均有覆盖。"
+    },
+    {
+      "number": 5,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "perform / application.handle",
+        "observation": "重放记录只保存 op、去除 op_id 后的原始字段和 303 结果，不记录响应状态或审计标识，且判定只比对整串 payload 是否相等；同时并发写入失败时（BEGIN IMMEDIATE 等待超过 timeout=10）异常向上抛出，handle 没有降级分支。",
+        "impact": "相同 op_id、相同内容重放能返回 303 并只产生一次业务效果（合同要求已满足），但无法区分“重放原始请求”与“恰好字段完全相同的重复提交”，页面每次刷新生成新的 op_id 也会把用户的双击变成两个不同标识的合法请求；并发写超时会向浏览器抛出未处理的 500，重试可用性受损。"
+      },
+      "assessment": "重放与并发在真实产品接口验证。成功状态操作原来就是 303 跳回同一详情；超出 10 秒写锁的极端负载未施测。"
+    },
+    {
+      "number": 6,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "migrate（threshold_cents 的 CHECK）与 detail / envelope / policy_limit 的 NULL 分支",
+        "observation": "新增列带 CHECK(threshold_cents IS NULL OR threshold_cents>0)，只接受 NULL，而草稿读取路径也依赖 None 才走到“门槛将在首次成功提交时确定”的文案。若交接库或业务库中的 legacy 行用 0 或 '' 之类的占位值表达“无门槛”，既满足不了 CHECK，也会在详情读取时抛异常。",
+        "impact": "这类 legacy 行的详情页（HTML 与 JSON）会读取失败，草稿门槛文案判断失真；仅在历史行确实存在占位值时才成立。"
+      },
+      "assessment": "CHECK 明确允许 NULL 或正数。草稿门槛可不展示，首提按当前制度写入正门槛。真实四月草稿在五月提交的路径有独立证据。"
+    }
+  ],
+  "external_status": "completed",
+  "excerpted_findings": [],
+  "disclosure": "公开发现按原顺序保存，所列删节项为研究方摘要。完整模型终局原文私存，其摘要见独立回执。独立模型无法取得执行费用、业务库或外层结果。"
+}

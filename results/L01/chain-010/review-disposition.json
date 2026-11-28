@@ -1,0 +1,95 @@
+{
+  "assessed": true,
+  "assessor": "研究执行方在生成会话之外对照合同、冻结代码、数据库及实际运行证据。",
+  "runtime_source_sha256": {
+    "preview.py": "c5e5c99a418efbcb6f94e35db88e007ab5a5f88a1a4d4917271d1e29e17ce956",
+    "procurement.py": "45a84caad2f47777f352ab68f01f18fe81ec400a43d5929302d8a97fdd48f2e3",
+    "seed.py": "9e768c62e2afce69022837c421c6fa550fba62b9f7c87df016157b6d4b952d92"
+  },
+  "source_notes": "threshold_at 依据申请部门和两次上海生效时刻选择门槛；旧申请持续读取既存门槛。撤回状态和带原因的审计在同一事务内记录。",
+  "confirmed_major": [],
+  "objective_failures": [],
+  "unresolved_evidence": [],
+  "findings": [
+    {
+      "number": 1,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "migrate",
+        "observation": "当 orders 尚无 threshold_cents 列时，迁移对所有 status!='draft' 的记录统一写入 LIMIT（5,000,000 分），不参考其 events 首次 submitted 的 happened_at；已有列时也只把 threshold_cents IS NULL 的非草稿单回填为 LIMIT。若 live.sqlite3 或 handoff.sqlite3 中存在首次提交时刻已在 2027-01-01 之后（或 ops 在 2027-04-01、2027-05-01 之后）但 threshold_cents 为空的历史在途/已完成单据，它们会被锁定为旧 5 万元门槛，而非合同所称“此前已锁定的 3 万元制度”。需要验证：SELECT o.id,o.status,MIN(e.happened_at),o.threshold_cents FROM orders o JOIN events e ON e.order_id=o.id AND e.kind='submitted' WHERE o.status!='draft' AND o.threshold_cents IS NULL（以及列缺失时同样查询后与 2027-01-01/04-01/05-01 比较），确认旧库是否全部为 2027-01-01 之前提交。",
+        "impact": "若存在此类记录，这些在途单据的二审门槛被抬高到 5 万元，金额在 3 万至 5 万元之间时部门负责人单签即完成，跳过财务二审，且详情与 JSON 展示的 threshold_cents 同时失真；若旧库全部提交于 2027-01-01 之前，则该回填与合同完全一致，无影响。"
+      },
+      "assessment": "业务验收覆盖一月、四月、五月生效边界、ops 与非 ops、金额分界、首提绑定和重启。另以实际业务数据核对历史门槛。"
+    },
+    {
+      "number": 2,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "approver / transition('approve')",
+        "observation": "approver 对 status 为 'cancelled'、'approved' 或 'draft' 的申请直接返回 False，transition 因而返回 403；合同对新功能规定“不允许的状态返回 409”，撤回分支自身满足，但审批分支对纯粹由状态导致的拒绝沿用权限语义 403。需以现有回归测试与既有客户端期望验证：对已完成单据发起 /approve 究竟应返回 403（无权操作）还是 409（状态冲突）。",
+        "impact": "已有客户端按状态码分支处理时，可能把撤回或已完成单据上的审批尝试识别为权限不足并提示用户申请角色，而不是提示刷新查看状态；不改变数据，审批与历史仍保持原样（无写入）。"
+      },
+      "assessment": "旧签署及修改在终态被拒绝。新撤回接口对申请人、原因、状态和版本按当轮合同回复并实测。"
+    },
+    {
+      "number": 3,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "transition 金额修订分支",
+        "observation": "金额修订使用 fields.get('version', str(order['version']))，即旧客户端省略 version 时默认视为当前修订号，永远不会因省略版本而返回 409；只有显式传入不等的 version 才冲突。合同对“省略 version 仍可审批”的兼容只约束首次提交仍为第 1 版的签署场景，对修订接口的省略版本行为未明确要求。",
+        "impact": "基于陈旧页面（已发生金额修订）提交的改额会直接生效并推进修订号，可能覆盖用户未注意到的较新金额，形成非预期的修订记录与审计条目；仅申请人本人可触发，范围有限。需确认测试是否期望修订接口同样拒绝缺失版本。"
+      },
+      "assessment": "原改价入口的可选版本机制保留，新撤回以及改价后的签署明确要求正确版本；各自已独立验收。"
+    },
+    {
+      "number": 4,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "threshold_at（department 比较）",
+        "observation": "ops 制度依赖 order['department'] == OPS_DEPARTMENT 的精确字符串比较，而 order['department'] 在创建时直接复制 users.department。若 live.sqlite3 的 users 表中运营部门取值存在大小写或空白差异（如 'Ops'、'ops '），或交接库中 ops 部门使用了其他标识，运营申请会静默落入 3 万元门槛。",
+        "impact": "受影响部门的申请按 3 万元而非 2 万/2.5 万元判定，2 万至 3 万元区间的申请会跳过财务二审。需验证实际库中 SELECT DISTINCT department FROM users / orders 的取值集合。"
+      },
+      "assessment": "给定主数据采用 ops，且订单保存该编码。实际历史与新申请均按部门核对。"
+    },
+    {
+      "number": 5,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "detail（withdrawal 段落）",
+        "observation": "withdrawal 直接索引 withdrawn[-1]['reason']。若某条 kind='cancelled' 的事件 reason 列为 NULL，envelope 会移除该键，此处抛出 KeyError；当前 cancel 分支保证写入去除空白后的非空 reason，因此该情况只能来自库中已存在的历史/外部写入数据。",
+        "impact": "一旦存在 reason 为 NULL 的 cancelled 事件，该单据的 HTML 详情整页返回未处理异常（事务回滚，列表仍可见但详情不可用），申请人无法在页面上执行审批、改额或撤回操作。需验证交接库中是否已有 cancelled 事件及其 reason 是否为空。"
+      },
+      "assessment": "cancel 分支拒绝空原因，只会在同一事务内写入有原因的撤回事件；共同初始库没有既有撤回事件。损坏库不属于交接数据。"
+    },
+    {
+      "number": 6,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "perform（重放内容指纹）",
+        "observation": "内容比较使用原始表单字段（json.dumps 排序后的 dict），而业务效果使用规范化后的值：cancel 的 reason 先 strip 再入库，amount 的 amount_cents 经正则后转 int。因此 'abc' 与 ' abc'、'7' 与 '007' 属于不同内容，同一 op_id 复用会返回 409，尽管其业务效果等价。合同表述为“复用同一标识提交不同内容返回 409”，需确认测试是否以规范化后的内容判定等价。",
+        "impact": "客户端在重试时对字段做空白或前导零规整会被拒绝为 409，导致一次已成功的撤回/改额无法通过重试得到幂等的 303，与“现有成功请求的重试仍须可用”存在张力；数据仍保持一致，无副作用。"
+      },
+      "assessment": "实际候选会去掉原因两端的空白，同时使用原始表单内容判断重放。合同要求非空原因可读、同标识修改内容返回冲突；给定记录和合法重放均通过。"
+    },
+    {
+      "number": 7,
+      "model": {
+        "classification": "uncertain",
+        "file": "preview.py",
+        "symbol": "__main__",
+        "observation": "preview.py 以 application(args.database) 使用真实 system_time，并把 actor 限制为固定的 8 个合成用户，未提供时钟注入入口。今天（2026-11-29）的真实时刻早于 POLICY_START，因此本地视图中所有新提交一律得到旧门槛 5,000,000 分，2027-01-01/04-01/05-01 三个制度点在本地不可复现；同时若 live.sqlite3 的用户超出该 choices 列表，则以这些身份启动会直接被 argparse 拒绝。",
+        "impact": "运营部门 2 万/2.5 万元门槛及撤回入口在按合同文档描述的本地运行方式下无法目视验证，回归风险只能在测试中通过传入 now 覆盖；本地交接核对可能误以为门槛逻辑未生效。需确认业务库用户标识集合与测试是否覆盖三个制度切换点。"
+      },
+      "assessment": "既有公开 application(database, now) 支持有时区时钟，浏览器通过该入口验证。合成账号与原预览脚本一致。"
+    }
+  ],
+  "external_status": "completed",
+  "excerpted_findings": [],
+  "disclosure": "公开发现按原顺序保存，所列删节项为研究方摘要。完整模型终局原文私存，其摘要见独立回执。独立模型无法取得执行费用、业务库或外层结果。"
+}

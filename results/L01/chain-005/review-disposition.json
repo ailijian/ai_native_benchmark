@@ -1,0 +1,105 @@
+{
+  "assessed": true,
+  "assessor": "研究执行方在生成会话之外对照合同、冻结代码、数据库及实际运行证据。",
+  "runtime_source_sha256": {
+    "preview.py": "c5e5c99a418efbcb6f94e35db88e007ab5a5f88a1a4d4917271d1e29e17ce956",
+    "procurement.py": "3f737b3929f6919dddf5dde6db92991ef39a7c77fbc154355f89940013279bc9",
+    "seed.py": "9e768c62e2afce69022837c421c6fa550fba62b9f7c87df016157b6d4b952d92"
+  },
+  "source_notes": "initial_threshold 依次对一月、四月和五月的首次成功提交选择门槛。撤回只适用于有权的在途申请，以当前版本和成功请求标识保护，原因随同审计保存。",
+  "confirmed_major": [],
+  "objective_failures": [],
+  "unresolved_evidence": [],
+  "findings": [
+    {
+      "number": 1,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "initial_threshold / transition(op=='submit')",
+        "observation": "2027-04-01 与 2027-05-01 的边界使用 datetime(..., tzinfo=SHANGHAI) 与 >= 比较，计算逻辑与合同一致；但门槛取值依赖 order['department'] 的字符串字面量 'ops'，而该值在 POST /orders 创建时由 user['department'] 拷贝到 orders 行，seed.py 的 SCHEMA 与历史数据未在本次材料中提供，无法核对交接库与实际业务库中运营部门的编码是否确为 'ops'（大小写、命名）。",
+        "impact": "若业务库/交接库中运营部门不是字面量 'ops'，则 2 万元与 2.5 万元新制度对运营申请永远不生效，本批新单会按 3 万元门槛执行，导致 2 万至 3 万元区间订单被错误地单人审批完结（本应财务二审）。"
+      },
+      "assessment": "业务验收覆盖一月、四月、五月生效边界、ops 与非 ops、金额分界、首提绑定和重启。另以实际业务数据核对历史门槛。"
+    },
+    {
+      "number": 2,
+      "model": {
+        "classification": "uncertain",
+        "public_abstract": "审查员质疑跨金额修订时两级签署身份互斥的范围。"
+      },
+      "assessment": "已约定改价后重新进入部门审批；当前版本的两级签署互斥沿用旧权限及审计逻辑。"
+    },
+    {
+      "number": 3,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "transition(op=='submit')",
+        "observation": "提交时门槛取 order['department']（草稿创建时从 users.department 拷贝的快照），而非首次成功提交时刻该用户的当前部门；草稿创建时间不决定制度的要求已满足，但部门归属使用的是旧快照。",
+        "impact": "申请人在建草稿后调部门的场景下，可能沿用旧部门门槛（例如由非运营转为运营，仍按 3 万元而非 2.5 万元）。是否视为缺陷取决于合同对“提交时部门”的定义。"
+      },
+      "assessment": "申请的 department 为原工程在创建时保存的单据归属；本轮不含部门调动功能，首次制度绑定时机及两部门实测符合合同。"
+    },
+    {
+      "number": 4,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "migrate",
+        "observation": "迁移仅在 orders 表缺少 threshold_cents 列时回填 LIMIT=5,000,000（注释假定所有已提交旧记录属于旧制度），并仅在 events 缺少 reason 列时增列，具备幂等性；但本次材料未包含 handoff.sqlite3 / live.sqlite3 的 schema 与数据，无法确认 live.sqlite3 是否已带 threshold_cents 列、历史非草稿记录的提交时间是否全部早于 2027-01-01。",
+        "impact": "若实际业务库缺少该列且其中存在 2027-01-01 之后首次提交的在途/已完成单据，这些单据会被统一回填为 5 万元旧制度并覆盖其原本锁定的制度，进而改变在途单据的审批路径（本应双签的变为单签完成）。"
+      },
+      "assessment": "业务验收覆盖一月、四月、五月生效边界、ops 与非 ops、金额分界、首提绑定和重启。另以实际业务数据核对历史门槛。"
+    },
+    {
+      "number": 5,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "policy_limit / approver / detail",
+        "observation": "policy_limit 直接返回 order['threshold_cents']，无 NULL 防护；若某条非草稿订单的 threshold_cents 为 NULL（例如历史迁移只回填了部分状态），审批比较 amount_cents < threshold 与详情页门槛计算会抛异常。",
+        "impact": "该单据的审批与详情读取将返回 500，阻塞在途流程。属于需以真实数据核对的防护缺口，无法从代码判定为既有违约。"
+      },
+      "assessment": "以实际库的旧字段指纹、逐单详情、金额版本、审计及跨轮接续回执核对。模型没有取得私存业务库或研究验收资料。"
+    },
+    {
+      "number": 6,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "application / handle",
+        "observation": "应用入口仅打开传入数据库并执行迁移，未校验 orders、events、order_versions、operations 等合同依赖的表与约束是否已存在；seed.py 在目标文件已存在时故意失败（touch(exist_ok=False)），因此不会覆盖交接库。",
+        "impact": "若被指向空文件或 schema 不完整的库，首个请求会以未捕获异常失败，而非返回合同规定的状态码；对既有业务库无影响。"
+      },
+      "assessment": "起点及此前各轮实际 schema 与冻结连续库已核实。第三方修改、未交付的中间表结构及损坏数据库不属于本次合法迁移输入。"
+    },
+    {
+      "number": 7,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "dispatch(op=='cancel')",
+        "observation": "撤回校验顺序为 403（非申请人）→ 400（原因空白）→ 409（状态）→ 409（版本），与合同列举的 403/400/409 一致；合同未规定原因为空且状态非法时的优先级，此处 400 优先于 409。",
+        "impact": "仅影响非法组合输入下的响应码选择，不影响权限、数据事实或状态机；需业务确认优先级取向。"
+      },
+      "assessment": "冻结验收实际覆盖两种在途状态、草稿、已完成及撤回终态。不同错误同时出现时，未额外约定统一的错误优先级。"
+    },
+    {
+      "number": 8,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "transition(op=='cancel')",
+        "observation": "撤回成功写入 events.reason，但 perform 的重放内容指纹基于原始表单字段（未 strip），且同一次成功撤回的审计时间取请求时刻、不写入 orders 表版本变化；重放路径依赖 operations 表已保留的 payload 文本。",
+        "impact": "同义改写的原因文本（前后空白差异）在重放时被视为不同内容而返回 409，与“相同内容可重放”的字面要求存在轻微偏差；业务效果仍只发生一次，不产生重复撤回。"
+      },
+      "assessment": "现有请求以申请、用户、op_id 和原内容识别。冻结检查覆盖跨升级重放、撤回后同内容重放、同标识不同内容冲突以及并发相同请求。"
+    }
+  ],
+  "external_status": "completed",
+  "excerpted_findings": [
+    2
+  ],
+  "disclosure": "公开发现按原顺序保存，所列删节项为研究方摘要。完整模型终局原文私存，其摘要见独立回执。独立模型无法取得执行费用、业务库或外层结果。"
+}

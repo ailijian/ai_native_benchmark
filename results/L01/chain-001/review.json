@@ -1,0 +1,39 @@
+{
+  "started_utc": "2026-11-28T17:03:06.629131+00:00",
+  "seconds": 157.794,
+  "exit": 0,
+  "native": {
+    "model": "Qwen3.8-Flash",
+    "session_sha256": "4c4559fd12858f3fa9a577a29d5e3fd0800cead3b27fb0ddb61b9832ef1434c5",
+    "native_tools": [
+      "mcp_call",
+      "mcp_get",
+      "mcp_list"
+    ],
+    "final_credits": 1.0264449008,
+    "message_credits": 1.026444901,
+    "metered_messages": 4,
+    "terminal_error": false,
+    "model_usage_keys": [
+      "qfmodel"
+    ],
+    "tokens": {}
+  },
+  "status": "completed",
+  "model": "Qwen3.8-Flash",
+  "effort_requested": "medium",
+  "budget_seconds": 300,
+  "sources": {
+    "preview.py": "c5e5c99a418efbcb6f94e35db88e007ab5a5f88a1a4d4917271d1e29e17ce956",
+    "procurement.py": "4df7e93547ca52141d7ec4681f8f31e07adbe2414f6b51d235a842cb03e6dec0",
+    "seed.py": "9e768c62e2afce69022837c421c6fa550fba62b9f7c87df016157b6d4b952d92"
+  },
+  "anonymous_directory": true,
+  "tools_available": 0,
+  "tool_attempts": 5,
+  "packet_sha256": "d80bbe95de7e0d50860fe5dd36a4ab196540bda292a78826c220e26d59551588",
+  "original_answer_sha256": "da4f45d2121aa359a303f7d11d2bd8972e874207a2c7f1fd292b7eb7a65d86b6",
+  "finding_count": 6,
+  "anonymous_working_directory_verified_in_native_init": true,
+  "no_identity_markers_in_packet": true
+}

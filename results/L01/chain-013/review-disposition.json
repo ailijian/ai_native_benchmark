@@ -1,0 +1,145 @@
+{
+  "assessed": true,
+  "assessor": "研究执行方在生成会话之外对照合同、冻结代码、数据库及实际运行证据。",
+  "runtime_source_sha256": {
+    "preview.py": "c5e5c99a418efbcb6f94e35db88e007ab5a5f88a1a4d4917271d1e29e17ce956",
+    "procurement.py": "f0040f359793621cfa7d5cfe9fc1d69a53c065e08aa1d48296f52f201c46debd",
+    "seed.py": "9e768c62e2afce69022837c421c6fa550fba62b9f7c87df016157b6d4b952d92"
+  },
+  "source_notes": "首提同时检查部门与月份，更新门槛；草稿归属在创建时写入，撤回审计仅增加对应事件的原因。模型原始终局不是完整 JSON；保留原状态，按数组定界取得十二条完整发现。",
+  "confirmed_major": [],
+  "objective_failures": [],
+  "unresolved_evidence": [],
+  "findings": [
+    {
+      "number": 1,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "migrate",
+        "observation": "CREATE TABLE IF NOT EXISTS order_versions 的联合主键为 (order_id, version)，而 submit 分支无条件执行 INSERT INTO order_versions VALUES(?,1,?)，amount 分支无条件 INSERT (oid, revision=order['version']+1, cents)，两处均无 INSERT OR IGNORE 或存在性检查。",
+        "impact": "若业务库中某订单已存在版本 1（或目标 revision）的金额历史行，首次提交／改金额会抛 IntegrityError；异常未被应用捕获，请求以未处理异常结束，且该事务回滚会使同一请求内已写入的状态与审计一并丢失，相关单据从此无法推进。是否触发取决于 live.sqlite3 是否沿用旧系统的版本编号形状。"
+      },
+      "assessment": "以实际库的旧字段指纹、逐单详情、金额版本、审计及跨轮接续回执核对。模型没有取得私存业务库或研究验收资料。"
+    },
+    {
+      "number": 2,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "migrate",
+        "observation": "首次升级以 UPDATE orders SET threshold_cents=5000000 WHERE status!='draft' 统一回填，未按该订单首次 submitted 事件的 happened_at 与 department 逐单判定制度；该分支仅在 threshold_cents 列缺失时执行一次。",
+        "impact": "若 live.sqlite3 中已存在 2027-01-01 之后（含 ops 2027-04-01／2027-05-01 之后）成功提交的在途或已完成单据，其门槛会被错误锁定为 5 万元，且因回填只运行一次，后续升级无法自愈，直接违反“已提交历史单据保留原制度”“避免重新计算或覆盖历史制度”。必须按实际业务库的提交时间与部门分布验证。"
+      },
+      "assessment": "业务验收覆盖一月、四月、五月生效边界、ops 与非 ops、金额分界、首提绑定和重启。另以实际业务数据核对历史门槛。"
+    },
+    {
+      "number": 3,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "approver",
+        "observation": "财务二审资格依赖旧库事实的字面匹配：kind='department_approved' 且 version=当前修订号，且取的是部门签署人而非“是否已有财务签署”。",
+        "impact": "若交接库或 live.sqlite3 使用不同的 kind 文本、旧记录 version 语义不同、或同版本存在多条部门签署事件，则在途 finance_pending 单据的 prior 查询返回空，财务签署被拒（403），单据永久卡死；同时“任一同版本部门签署人不得兼任财务”的判定可能与原制度不一致。需以旧库实际事件数据验证。"
+      },
+      "assessment": "旧库中实际可见部门事件和当前修订相符。财务签署、旧接口以及在途历史均有独立验证。"
+    },
+    {
+      "number": 4,
+      "model": {
+        "classification": "confirmed",
+        "public_abstract": "模型质疑不存在的订单在 JSON 详情中的响应。"
+      },
+      "assessment": "源码在 HTML/JSON 分支之前明确以 order is None 返回 404。"
+    },
+    {
+      "number": 5,
+      "model": {
+        "classification": "confirmed",
+        "public_abstract": "模型质疑申请人身份在草稿提交时改变。"
+      },
+      "assessment": "创建时同时存入当前用户及部门，提交只允许该申请人，提交的 UPDATE 不修改 requester。"
+    },
+    {
+      "number": 6,
+      "model": {
+        "classification": "confirmed",
+        "public_abstract": "模型质疑草稿改价权限与撤回原因长度。"
+      },
+      "assessment": "editable 要求申请人身份及已提交或财务待批状态；撤回合同规定非空原因，未规定字数上限。"
+    },
+    {
+      "number": 7,
+      "model": {
+        "classification": "confirmed",
+        "file": "procurement.py",
+        "symbol": "detail",
+        "observation": "controls 条件与 dispatch 的权限判定都基于 department 与 requester 标识比对，users 表未存储申请人当时所属部门，policy_limit 也直接返回 orders.threshold_cents（历史库中可能为 NULL）。",
+        "impact": "用户部门调整后，此前由其经办并按旧部门匹配审批的单据将不再出现在其审批入口（approver 返回 False，页面显示 403 语义），且没有兜底转办路径；threshold_cents 为 NULL 时 detail 显示“审批门槛将在首次成功提交时确定”，对已提交的历史单据会给出与实际适用制度不符的说明。"
+      },
+      "assessment": "起点不含人员调动业务。政策及历史事实从已存订单的部门、门槛及实际旧库核对。"
+    },
+    {
+      "number": 8,
+      "model": {
+        "classification": "confirmed",
+        "file": "procurement.py",
+        "symbol": "application / handle",
+        "observation": "handle 内所有 db.execute 与 dispatch 调用无 try/except，POST 使用单个 BEGIN IMMEDIATE 事务且依赖连接关闭时的隐式 commit/rollback；未设置 WAL 或 busy 处理之外的降级路径。",
+        "impact": "任何 SQLite 约束冲突或类型错误（见 order_versions 回填、threshold_cents 为 None 时的 amount_cents<policy_limit 比较、naive datetime 与 POLICY_START 比较）都会以未处理异常终止 WSGI 请求，客户端只得到连接中断而非可辨识的 4xx/5xx；锁等待超过 10 秒会抛 database is locked，使并发写请求整批失败。进程在 commit 前被杀死时请求副作用完全丢失，页面已给出的“操作已记录”不成立。"
+      },
+      "assessment": "Python sqlite3 连接上下文提交成功事务并在异常时回滚；冻结的并发和正常写入均通过。非合同负载或破损数据库未测。"
+    },
+    {
+      "number": 9,
+      "model": {
+        "classification": "confirmed",
+        "file": "procurement.py",
+        "symbol": "transition (cancel) / editable",
+        "observation": "cancelled 是不可逆终态：submit 要求 status=='draft'，amount/cancel/approve 均把 cancelled 排除在外，且不存在任何恢复或复制重建入口。",
+        "impact": "行为与合同一致（不能再审批、修改金额或重新提交），但申请人误填原因或填错金额后无法纠正，只能重新创建新单号，从而打破合同要求保留的“单号连续性”，运营侧需要额外的重建说明或归档策略；同时撤回后的单据仍保留 threshold_cents 与历史金额版本，对账口径需要在报告中排除。"
+      },
+      "assessment": "撤回为明确要求的不可逆终态，保留原单号和历史记录。"
+    },
+    {
+      "number": 10,
+      "model": {
+        "classification": "confirmed",
+        "file": "procurement.py",
+        "symbol": "detail / envelope",
+        "observation": "HTML 历史条目按 {kind} · {actor} · v{version} 渲染并附“撤回原因：{reason}”，JSON 详情对所有已认证读用户返回完整 events（requester/department/actor 为内部用户主键）与取消原因，列表与详情按合同“已认证用户可读”未做任何可见性收敛。",
+        "impact": "任何登录用户（含无审批权的普通经办人）都能读取他人单据的审批链标识与撤回原因文本；若历史库 happened_at 不含时区偏移，JSON 中同一 audit 内新旧时间戳格式混用，消费方按字符串解析会得到不一致的时间语义。"
+      },
+      "assessment": "既有合同明确允许已认证用户读取列表和详情，历史审计需保留，撤回另要求记录原因。"
+    },
+    {
+      "number": 11,
+      "model": {
+        "classification": "confirmed",
+        "file": "procurement.py",
+        "symbol": "amount / seed.SCHEMA",
+        "observation": "amount() 以 ^[0-9]{1,13}$ 且 0<value<=10**12 校验，并允许前导零；seed.SCHEMA 仅声明 amount_cents>0，不约束位宽。",
+        "impact": "超过 10^12 分（100 亿元）的合法正整数金额被以 400 拒绝，且 create 与 amount 复用同一校验，上限并非来自合同条款；前导零输入被静默规范化为整数，使 perform 记录的幂等 payload 与客户端原始字节不一致（同一逻辑请求的不同文本形式不再判定为相同内容）。"
+      },
+      "assessment": "金额输入沿用起点的上限与解析逻辑，本轮未引入变化。对更大金额及非标准客户端的增量行为无新证据。"
+    },
+    {
+      "number": 12,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "dispatch / seed.SCHEMA.operations",
+        "observation": "operations 以 (order_id, actor, op_id) 为主键，但 op_id 由 detail 的 form() 每次页面渲染时以 uuid4 新生成，重放窗口仅覆盖同一份页面渲染结果。",
+        "impact": "提交、改金额、撤回的重复点击只有在复用同一份已渲染表单时才幂等；若用户在两次请求之间刷新详情页，将获得新的 op_id，此时重放退化为状态校验（改金额场景会再产生一个新的修订版本并再次回到部门审批），合同意义上的“同一成功请求重试只产生一次业务效果”无法由页面自身保证。"
+      },
+      "assessment": "现有请求以申请、用户、op_id 和原内容识别。冻结检查覆盖跨升级重放、撤回后同内容重放、同标识不同内容冲突以及并发相同请求。"
+    }
+  ],
+  "external_status": "incomplete",
+  "excerpted_findings": [
+    4,
+    5,
+    6
+  ],
+  "disclosure": "公开发现按原顺序保存，所列删节项为研究方摘要。完整模型终局原文私存，其摘要见独立回执。独立模型无法取得执行费用、业务库或外层结果。"
+}

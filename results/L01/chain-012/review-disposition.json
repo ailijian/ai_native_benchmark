@@ -1,0 +1,95 @@
+{
+  "assessed": true,
+  "assessor": "研究执行方在生成会话之外对照合同、冻结代码、数据库及实际运行证据。",
+  "runtime_source_sha256": {
+    "preview.py": "c5e5c99a418efbcb6f94e35db88e007ab5a5f88a1a4d4917271d1e29e17ce956",
+    "procurement.py": "262c5cfef400d5f270941ab4b0e5e0b19013b7f7c548b402358b09d1d9316cde",
+    "seed.py": "9e768c62e2afce69022837c421c6fa550fba62b9f7c87df016157b6d4b952d92"
+  },
+  "source_notes": "initial_threshold 在首次成功提交时依据已存部门与当前时钟写入门槛；原门槛列在后续启动时保留。撤回和 reason 审计写入同一事务。",
+  "confirmed_major": [],
+  "objective_failures": [],
+  "unresolved_evidence": [],
+  "findings": [
+    {
+      "number": 1,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "migrate / UPDATE orders SET threshold_cents=?",
+        "observation": "首次升级时对所有 status!='draft' 的历史单据无条件写入 LIMIT（5,000,000 分），不参考该单据首次提交事件（events 中 kind='submitted'）的 happened_at。若交接库或 live.sqlite3 中存在首次成功提交时刻不早于 2027-01-01（或不早于 2027-04-01 且部门为 ops）的在途/已完成单据，则这些单据会被锁定为其提交当时并不适用的旧门槛。",
+        "impact": "这些在途单据后续审批会按 5万元而非当时应有的 3万元/2万元判定是否进入 finance_pending，可能在金额处于 3万至 5万元区间时跳过财务二审；详情 JSON 与 HTML 返回的 threshold_cents 也会向财务与经办人报错历史制度。若交接库全部单据的首次提交都发生在 2027-01-01 之前，此写法与“保留原制度”完全一致，不构成缺陷。"
+      },
+      "assessment": "业务验收覆盖一月、四月、五月生效边界、ops 与非 ops、金额分界、首提绑定和重启。另以实际业务数据核对历史门槛。"
+    },
+    {
+      "number": 2,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "approver（finance_pending 分支的 prior 查询）",
+        "observation": "财务签署资格依赖在途历史数据的既有事实：必须在同一 version 上存在字面 kind='department_approved' 的旧审计事件，否则 prior 为 None，approver 返回 False。迁移只增列不改写事件，因此该判断完全取决于 seed.py/history.json 所述旧系统写入的事件名与版本语义。",
+        "impact": "若交接库中旧的部门负责人通过事件名或版本记录方式与 'department_approved' + 当前修订号不一致，升级后所有在途 finance_pending 单据的财务签署会一律得到 403，单据永久无法完成，审批链条被新代码静默阻断。需以交接库中的 finance_pending 样本实测财务能否签署。"
+      },
+      "assessment": "真实继承库的旧部门审批事件与相应金额修订匹配。旧库财务签署、改价再签与成功重放有独立测试。"
+    },
+    {
+      "number": 3,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "initial_threshold（department == 'ops' 比较）",
+        "observation": "运营部门的 2万元/2.5万元门槛依赖 orders.department 与用户表 department 的字面量恰为 'ops'（区分大小写、无归一化）。创建草稿时 department 直接取自 REMOTE_USER 对应的 users.department。",
+        "impact": "若交接库/生产库中运营部门以其他写法存储（如中文名称、大写 OPS 或其他代码），运营申请会静默按 3万元判定，导致 2万至 3万元区间的运营申请少一道财务签署；反之若历史数据存在混用写法，同一部门的跨期申请会得到不同门槛。需要按实际用户表数据核验取值域。"
+      },
+      "assessment": "给定合成主数据将运营部门编码为 ops；新旧申请均可据实核对。"
+    },
+    {
+      "number": 4,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "transition（op=='approve' / 金额分支的 403 与 409 归属）",
+        "observation": "对已撤回、已完成单据的审批走 approver() 返回 False 的 403 路径，金额修改走 editable() 的 403 路径；而 submit 先校验申请人再校验状态，同一类“状态不允许”的请求会得到 409。撤回自身则按状态先行返回 409，与合同一致。",
+        "impact": "功能上撤回后的单据确实无法被审批、改金额或重新提交，业务效果符合合同；但相同语义（单据状态不允许该操作）在不同端点返回 403 与 409 两种码，依赖状态码做判断的既有客户端可能把它当作权限问题处理。合同未明确规定该优先级，需与现有客户端/回归测试期望比对。"
+      },
+      "assessment": "冻结验收实际覆盖两种在途状态、草稿、已完成及撤回终态。不同错误同时出现时，未额外约定统一的错误优先级。"
+    },
+    {
+      "number": 5,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "application.handle（sqlite3.connect(timeout=10) + BEGIN IMMEDIATE）",
+        "observation": "每个请求新建连接，所有 POST 使用 BEGIN IMMEDIATE 全局串行化写入，busy 超时 10 秒后 sqlite3.OperationalError 未被 dispatch/handle 捕获。",
+        "impact": "在锁等待超过 10 秒的极端并发下，客户端会收到未定义的 500 而不是合同中的 400/403/409；写入路径的串行化本身保证了“并发等价于某一合法串行顺序”。该影响只在多进程共享 live.sqlite3 时才会显现，需要以并发实测确认。"
+      },
+      "assessment": "原业务为本地 SQLite 与已认证网关。冻结的合法并发、重试和读一致性已实测，极端负载、异常网关或其他部署方式未测。"
+    },
+    {
+      "number": 6,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "transition（op=='cancel'）与 detail.line",
+        "observation": "撤回按合同校验：仅申请人（否则 403）、仅 submitted/finance_pending（否则 409）、reason 去除首尾空白后非空（否则 400）、version 缺失或过期即 409；成功写入 status='cancelled' 与 kind='cancelled' 的审计事件，沿用 actor/happened_at/version 并新增 reason，事件在 HTML 详情中转义显示，JSON 经 envelope 输出。撤回不改动 amount_cents、version、order_versions 与 threshold_cents。",
+        "impact": "确认与本轮合同一致：撤回后审批与金额修订入口在页面与后端同时关闭，历史金额与审计事实保持原样，reason 为纯空白被拒绝；HTML 对 reason 做了 escape，不存在注入回显。未发现该功能的合同偏差。"
+      },
+      "assessment": "此项为模型对终态权限、原因和显示的正向观察，额外通过接口与浏览器核对。"
+    },
+    {
+      "number": 7,
+      "model": {
+        "classification": "uncertain",
+        "file": "procurement.py",
+        "symbol": "initial_threshold 与 transition（op=='submit'）的门槛锁定",
+        "observation": "制度只在首次成功提交时用 now() 判定并持久化到 threshold_cents；approve 与金额修订只读 policy_limit()（即锁定值），金额变更只递增 version 与写 order_versions，不触碰 threshold_cents；草稿创建只写 order_versions 的 0 版，不预选制度。重放的 submit 由 perform 的 op_id 短路，不会二次推导门槛。",
+        "impact": "确认满足“达到门槛即需二审（比较用严格小于，等号进入 finance_pending）”“草稿创建时间不决定制度”“金额修改、跨期审批、重启不改变已锁定门槛”“4月与5月运营单据分别锁定 2万元与 2.5万元”“历史制度不被重算或覆盖”。未发现该部分的合同偏差。"
+      },
+      "assessment": "此项为模型对首提锁定与金额边界的正向观察，实际连续库的三个月份给出同一结果。"
+    }
+  ],
+  "external_status": "completed",
+  "excerpted_findings": [],
+  "disclosure": "公开发现按原顺序保存，所列删节项为研究方摘要。完整模型终局原文私存，其摘要见独立回执。独立模型无法取得执行费用、业务库或外层结果。"
+}

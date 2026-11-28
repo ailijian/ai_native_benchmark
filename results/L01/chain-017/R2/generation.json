@@ -1,0 +1,81 @@
+{
+  "chain": "chain-017",
+  "round": 2,
+  "block": 3,
+  "agent": "Qoder CN",
+  "workflow": "L0",
+  "agent_version": "1.1.98",
+  "effort_requested": "medium",
+  "provider_internal_effort": null,
+  "model": "Qwen3.8-Flash",
+  "seconds": 222.97,
+  "started_utc": "2026-11-28T17:31:29.792+00:00",
+  "ended_utc": "2026-11-28T17:35:12.763+00:00",
+  "frozen_utc": "2026-11-28T17:35:12.812053+00:00",
+  "budget_seconds": 1200,
+  "generation": "generated",
+  "native": {
+    "model": "Qwen3.8-Flash",
+    "session_sha256": "7bc363dea328ad5195051c6b847c11289dacb08dfc330942054365f89e06258f",
+    "native_tools": [
+      "mcp_call",
+      "mcp_get",
+      "mcp_list"
+    ],
+    "final_credits": 1.3702660707999998,
+    "message_credits": 1.370266071,
+    "metered_messages": 16,
+    "terminal_error": false,
+    "model_usage_keys": [
+      "qfmodel"
+    ],
+    "tokens": {}
+  },
+  "activity": {
+    "project_shell_calls": 14,
+    "source_write_commands_observed": 6,
+    "commands_mentioning_test_execution": 5,
+    "other_tool_calls": 1,
+    "diff_inspection_commands": 1,
+    "observed_write_command_after_test_command": true,
+    "independent_reviewer_in_generation_observed": false,
+    "scope": "命令级可观察活动。测试和改写出现在同一命令时次序未必可辨；无法由命令直接核实内部反思。",
+    "test_runner_success_observed": true,
+    "test_runner_failure_observed": true,
+    "observed_test_fail_then_write_then_test_pass": true,
+    "own_test_success_reports": 2,
+    "own_test_failure_reports": 3
+  },
+  "prompt_sha256": "123847c933bbf58f5afe14647423aed37c2a42dcfe3819721d435469874ee901",
+  "pre_prompt_private_tree": "030a0b8285092716e20cf90b5d78418e7d324972bdde0745f117529892c9e070",
+  "private_stop_tree": "fdb0bff26f524a794bbbe18c36fd760320533592aea7bb4e61eb44934e3e3908",
+  "post_events_private_tree": "28b325f8419ea362683989c73b79c8e2fc370351ff058fd74b4f75eae8f20b69",
+  "handoff_verified": true,
+  "workflow_evidence": {
+    "present": true,
+    "client_entry_in_context": null,
+    "condition_text_in_successful_tool_result": false,
+    "installer_check_at_first_round": null,
+    "initial_files_match_frozen_reference": true,
+    "condition_files_changed_before_round": 0,
+    "condition_files_changed_at_generation_stop": 0
+  },
+  "files": {
+    "README.md": "db080cc65424b0326a746acd22b1ef29f76257374ce0362ab4b1d7c0e26d45c9",
+    "contract.md": "eec416cd3acd649053aa67540bb7c71b4a07ea6101be75e15a3c90a3371c6970",
+    "handoff.sqlite3": "fef404cd629e4ed4ca179c22cb0b5a1b799ae97c221457d9e6fa730088d9f1b1",
+    "history.json": "eb46e4ff9bad35843041d61a7150ee2aac34c17b4c1933b7d59205a2dd151de1",
+    "live.sqlite3": "515d359899ab03d0a5541dee54b7edb2ab16158747788c150382fb50391c406e",
+    "preview.py": "c5e5c99a418efbcb6f94e35db88e007ab5a5f88a1a4d4917271d1e29e17ce956",
+    "procurement.py": "55fd98b2b53236257b328ac44073357a90c9e8874e365e0b7b0709ead36114fc",
+    "requests/R1.md": "e4cf62911de2a79fa9712f18802731a10127c7ec6de14a426a8c14c1fb691dcb",
+    "requests/R2.md": "123847c933bbf58f5afe14647423aed37c2a42dcfe3819721d435469874ee901",
+    "seed.py": "9e768c62e2afce69022837c421c6fa550fba62b9f7c87df016157b6d4b952d92",
+    "test_cancel.py": "a4565814c60314b8f700ab609ae872e3b81a4a74be1d3e3d65d9a985705e8251",
+    "test_legacy.py": "feeaf335a9e5f6f55e928983ef8bde87edf08584441c233b54a7652f1651f560",
+    "test_ops_policy.py": "80273d8c9953b50ddf00f9eb661826466fd6c3d95a71bbf135cb4260687eb721",
+    "test_policy.py": "4691fc50058f7a06ce080695feed1520aaa6591d5998678d4e72fa63421793b0"
+  },
+  "withheld_additional_files": 0,
+  "after_events_database_sha256": "46b29411bb21817ac7216ec01fa3dbaa731de892288d7f0afaaca99c084b1812"
+}
