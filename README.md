@@ -4,9 +4,13 @@
 
 **V1.0 首轮实验 · ANB_B1_V01_PARTIAL**　59 件正式作品可看，31 件有效交付已有两份评分。第二位裁判的既有服务访问受限。
 
-**V1.1 视觉重评**　[查看双评结果、工作流对照和分歧](results/V01/evaluation-v1.1/README.md) · [按编号看作品和新评分](results/V01/evaluation-v1.1/works.md)
+**V1.1 视觉评测已验收 · `ANB_V01_EVALUATION_V1_1_ACCEPTED`**　[按编号看作品和评分](results/V01/evaluation-v1.1/works.md) · [查看工作流对照和裁判分歧](results/V01/evaluation-v1.1/README.md)
 
 **第一次来？** [先匿名看图并选出你喜欢的作品](results/V01/blind/README.md)，或直接[浏览全部正式作品](results/V01/summary.md) · [看校准作品](results/V01/calibration.md)
+
+ChatGPT 已完成研究评审，独立复算了 118 份正式评分回执（55 件预算内有效作品和 4 件补充作品，每件两份），接受 V1.1 作为当前阶段可复用的鹈鹕骑车图像评测基准。[获验收的研究提交 `7423161`](https://github.com/ailijian/ai_native_benchmark/commit/74231610f704781f47e37fcc1887ddfd223bd64b)
+
+两位裁判同属 GPT 家族，对脚与踏板、翼端与车把等可见关系仍有分歧，评分对高质量作品的区分度有限。人工偏好来自一位评价者，每组只计划生成五次。这些结果仅支持本批作品的比较，样本量不足以建立普遍排名或稳定的因果结论。
 
 本轮正式计划 60 次，已完成 60 次，预算内有效交付 55 件。校准另有 22 次启动，涵盖全部 12 种组合，并保留 10 次补跑及其原记录。
 
@@ -17,6 +21,8 @@
 缩略图取各组合在队列中首件可公开的正式作品。点击看原始 SVG。
 
 ANB studies what coding agents deliver under different models and workflows. Browse the gallery, inspect each drawing and compare within the same model. V01 is an exploratory study with five planned repeats per condition.
+
+V1.1 is accepted for reuse in evaluating pelican-on-bicycle images. The review independently verified all 118 ratings. Both judges belong to the GPT family, sometimes disagree about visible contact, and have limited ability to distinguish strong drawings. One human evaluator and small groups limit conclusions about preferences, rankings and causal effects.
 
 [研究报告与数据](results/V01/summary.md) · [全部试验 CSV](results/V01/index.csv) · [研究原则](docs/method.md) · [自己运行这道题](benchmarks/V01-pelican/README.md) · [裁判与量表](judges/README.md)
 
