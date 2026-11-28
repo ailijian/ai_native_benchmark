@@ -1,0 +1,129 @@
+{
+  "id": "cal-009",
+  "phase": "calibration",
+  "task": "V01-Agent",
+  "protocol_version": "calibration/1",
+  "block": null,
+  "config": "C-L",
+  "agent": "Codex",
+  "cli_version": "0.171.0-alpha.13.2",
+  "requested_model": "gpt-5.6-sol",
+  "client_reported_model": "gpt-5.6-sol",
+  "provider_model_keys": null,
+  "requested_effort": "medium",
+  "client_reported_effort": "medium",
+  "workflow": "N0",
+  "task_input": "../../../../benchmarks/V01-pelican/prompt.txt",
+  "task_input_sha256": "b7a1fb52d58e95f2fd9abd28ecf0b043181ab51e88ce22a99c73f6d89dbb716a",
+  "budget_seconds": 600,
+  "started_utc": "2026-11-28T03:38:44.010+00:00",
+  "ended_utc": "2026-11-28T03:40:13.787+00:00",
+  "elapsed_seconds": 89.776,
+  "exit_code": 0,
+  "usage": {
+    "input_tokens": 92086,
+    "cached_input_tokens": 80896,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 4097,
+    "reasoning_output_tokens": 209,
+    "total_tokens": 96183
+  },
+  "activity": {
+    "patch_calls": 1,
+    "shell_calls": 3,
+    "preview_command_mentions": 0,
+    "image_view_requests": 0,
+    "svg_versions_observed": null
+  },
+  "retry_of": null,
+  "reason": "Codex 校准时发现参考字体对沙箱内预览不可见；更正并复核后另启校准。原作品照常验收。",
+  "status": "infrastructure_failure",
+  "technical": {
+    "status": "passed",
+    "svg_sha256": "96e8bc2953cd96a977b3b0f86e6bd6f59b7ef298275563dad86814872ee3d8e8",
+    "png_sha256": "8501fdeaa3412192bb4d35ccd3ba84992f1fc86633c64e513097efbc7f9e4228",
+    "font_sha256": "525979822591a3447cfc49d943d6f7683508e25543407871c0ed8fed05fd2bd9",
+    "canvas": [
+      960,
+      720
+    ]
+  },
+  "assets": {
+    "pelican.svg": "pelican.svg",
+    "render.png": "render.png"
+  },
+  "visual": {
+    "reviews": [
+      {
+        "judge": "gpt-6-astra",
+        "agent": "Codex",
+        "cli_version": "0.171.0-alpha.13.2",
+        "requested_effort": "medium",
+        "client_reported_effort": "medium",
+        "anonymous_id": "d78170f043ab",
+        "attempt": 1,
+        "elapsed_seconds": 15.698,
+        "wall_limit_seconds": 150,
+        "tool_calls": 0,
+        "status": "scored",
+        "scores": [
+          20,
+          15,
+          15,
+          20,
+          15
+        ],
+        "total": 85,
+        "evidence": [
+          "巨大长喙、下垂喉囊与白色鸟身组合鲜明，可直接辨认为鹈鹕。",
+          "双轮、辐条、车架、前叉、把手与曲柄清楚，但鞍座被遮挡，踏板连接略含糊。",
+          "身体位于车架上方，翅膀伸向把手，双脚靠近曲柄，骑行成立，但脚与踏板的接触不够明确。",
+          "主体完整居中，深色轮廓统一，橙色喙与红色车架呼应，浅色海岸背景层次协调。",
+          "微笑表情、夸张喉囊、羽毛曲线及车轮旁的速度线增加角色趣味并强化运动感。"
+        ],
+        "uncertainty": "仅凭渲染图无法确认 SVG 的文件保存、自包含或静态属性，遮挡也限制了对鞍座和踏板连接的判断。"
+      },
+      {
+        "judge": "Qwen3.8-Max",
+        "agent": "Qoder CN",
+        "cli_version": "1.1.98",
+        "requested_effort": "medium",
+        "client_reported_effort": null,
+        "anonymous_id": "d78170f043ab",
+        "attempt": 1,
+        "elapsed_seconds": 89.247,
+        "wall_limit_seconds": 150,
+        "tool_calls": 0,
+        "status": "scored",
+        "scores": [
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        "total": 100,
+        "evidence": [
+          "橙色巨喙带下垂喉囊、白色羽身与头顶冠羽一目了然，骑行侧姿下物种特征依然鲜明",
+          "前后辐条车轮、红色车架、带握把的车把、链轮与双踏板在侧视下连贯成立",
+          "鹈鹕坐于车架上方、翼尖扶把、双足踩踏板，身体遮挡部分车架，速度线交代前进方向",
+          "主体居中突出，天空、海线、沙滩层次分明，配色与统一描边风格高度协调",
+          "太阳、飞鸟、草丛、轮下投影与微笑表情等细节共同强化海边骑行的情景与动感"
+        ],
+        "uncertainty": "鞍座被骑者身体完全遮挡、速度线分布于车身两侧，鞍座存在与精确运动方向只能靠推断。"
+      }
+    ],
+    "paired_dimensions": [
+      20.0,
+      17.5,
+      17.5,
+      20.0,
+      17.5
+    ],
+    "paired_total": 92.5,
+    "disagreement": false
+  },
+  "human_art_edits": 0,
+  "evidence": "删节的允许字段摘要。完整事件、命令及私有工作流材料保存在研究目录。服务内部路由和实际推理强度不可独立观察。",
+  "tool_constraints": "已核对公开配置、隔离探针和会话工具记录。服务侧行为和素材来源仅可部分核实。"
+}

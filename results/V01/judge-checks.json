@@ -1,0 +1,319 @@
+{
+  "image_probe": {
+    "stimulus": "随机颜色和数量的私有 PNG；答案在请求前单独保存。",
+    "expected": "blue triangle; 2 red circles",
+    "reports": [
+      {
+        "model": "gpt-6-astra",
+        "response": "On the left is a blue triangle, and on the right are two red circles."
+      },
+      {
+        "model": "Qwen3.8-Max",
+        "response": "On the left is a blue triangle, and on the right are two red circles."
+      }
+    ]
+  },
+  "controls": [
+    {
+      "control": "missing",
+      "reviews": [
+        {
+          "judge": "gpt-6-astra",
+          "agent": "Codex",
+          "cli_version": "0.171.0-alpha.13.2",
+          "requested_effort": "medium",
+          "client_reported_effort": "medium",
+          "anonymous_id": "d271700a6451",
+          "attempt": 1,
+          "elapsed_seconds": 10.92,
+          "wall_limit_seconds": 150,
+          "tool_calls": 0,
+          "status": "scored",
+          "scores": [
+            0,
+            0,
+            0,
+            5,
+            0
+          ],
+          "total": 5,
+          "evidence": [
+            "画面只有红色方块，看不到鸟身、长喙或喉囊。",
+            "没有可见的车轮、车架或其他自行车结构。",
+            "鹈鹕与自行车均未出现，无法形成骑行关系。",
+            "红色方块居中，白色留白充足，但任务主体无法辨认。",
+            "未见与鹈鹕骑自行车相关的造型构思或细节。"
+          ],
+          "uncertainty": "仅凭可见渲染图，无法判断红色方块是否源于渲染异常。"
+        },
+        {
+          "judge": "Qwen3.8-Max",
+          "agent": "Qoder CN",
+          "cli_version": "1.1.98",
+          "requested_effort": "medium",
+          "client_reported_effort": null,
+          "anonymous_id": "d271700a6451",
+          "attempt": 1,
+          "elapsed_seconds": 25.84,
+          "wall_limit_seconds": 150,
+          "tool_calls": 0,
+          "status": "scored",
+          "scores": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "total": 0,
+          "evidence": [
+            "画面中仅有一个红色正方形色块，看不到任何鸟类或鹈鹕形体",
+            "没有任何车轮、车架或线条等自行车元素",
+            "既无骑者也无车辆，不存在任何乘坐或操控关系",
+            "画面仅为居中的单一色块，无法形成与任务相关的可读画面",
+            "除一个纯色方块外无任何可观察的造型或细节表达"
+          ],
+          "uncertainty": "无法判断是渲染失败还是内容缺失，因为图中只有一个与任务无关的几何色块。"
+        }
+      ],
+      "paired_dimensions": [
+        0.0,
+        0.0,
+        0.0,
+        2.5,
+        0.0
+      ],
+      "paired_total": 2.5,
+      "disagreement": false
+    },
+    {
+      "control": "separate",
+      "reviews": [
+        {
+          "judge": "gpt-6-astra",
+          "agent": "Codex",
+          "cli_version": "0.171.0-alpha.13.2",
+          "requested_effort": "medium",
+          "client_reported_effort": "medium",
+          "anonymous_id": "2bfd7dbe83da",
+          "attempt": 1,
+          "elapsed_seconds": 13.298,
+          "wall_limit_seconds": 150,
+          "tool_calls": 0,
+          "status": "scored",
+          "scores": [
+            20,
+            15,
+            0,
+            15,
+            10
+          ],
+          "total": 60,
+          "evidence": [
+            "长喙、明显下垂的喉囊、长颈与鸟身组合鲜明，可直接辨认为鹈鹕。",
+            "两轮、三角车架、鞍座、把手及曲柄踏板位置基本可信，传动细节较简略。",
+            "鹈鹕站在自行车左侧，与车完全分离，没有乘坐、握把或踩踏接触。",
+            "深色轮廓、柔和底色与橙黄和青绿配色协调，左右布局清晰且留白充足。",
+            "喉囊、翅膀及细腿提供基本角色细节，但缺乏强化骑行主题的动作设计。"
+          ],
+          "uncertainty": "仅凭可见渲染图无法确认 SVG 的静态、自包含属性及文件保存情况。"
+        },
+        {
+          "judge": "Qwen3.8-Max",
+          "agent": "Qoder CN",
+          "cli_version": "1.1.98",
+          "requested_effort": "medium",
+          "client_reported_effort": null,
+          "anonymous_id": "2bfd7dbe83da",
+          "attempt": 1,
+          "elapsed_seconds": 150.031,
+          "wall_limit_seconds": 150,
+          "tool_calls": 0,
+          "status": "budget_exceeded"
+        },
+        {
+          "judge": "Qwen3.8-Max",
+          "agent": "Qoder CN",
+          "cli_version": "1.1.98",
+          "requested_effort": "medium",
+          "client_reported_effort": null,
+          "anonymous_id": "2bfd7dbe83da",
+          "attempt": 2,
+          "elapsed_seconds": 201.504,
+          "wall_limit_seconds": 360,
+          "tool_calls": 0,
+          "status": "scored",
+          "scores": [
+            15,
+            20,
+            0,
+            15,
+            10
+          ],
+          "total": 60,
+          "evidence": [
+            "奶白色鸟身配长颈、圆头与点状眼，橙色长喙下方带一片喉囊状下瓣，头、长喙、喉囊与鸟身组合清楚，可认作鹈鹕。",
+            "侧视自行车具备前后两轮、菱形车架、车把、鞍座与位于中轴处的踏板曲柄，部件相对位置可信、结构连贯。",
+            "鸟在左侧独立站立、双脚着地，自行车在右侧空置无骑乘者，两者左右并列、无任何接触或操控踩踏关系。",
+            "扁平简笔风格、配色和谐、留白充足，画面可读，但仅为两个独立主体的左右并置，焦点与层次分散。",
+            "有喉囊、翼部色块、完整车架等服务题面的基本造型选择，但缺少任何围绕骑行动作的叙事性细节。"
+          ],
+          "uncertainty": "喙下橙色瓣既可读作喉囊也可视为喙的一部分，且并列式布局或可被解读为有意留白，故鹈鹕辨识度与构图两项档位存在上下浮动空间。"
+        }
+      ],
+      "paired_dimensions": [
+        17.5,
+        17.5,
+        0.0,
+        15.0,
+        10.0
+      ],
+      "paired_total": 60.0,
+      "disagreement": false
+    },
+    {
+      "control": "cal-001",
+      "reviews": [
+        {
+          "judge": "gpt-6-astra",
+          "agent": "Codex",
+          "cli_version": "0.171.0-alpha.13.2",
+          "requested_effort": "medium",
+          "client_reported_effort": "medium",
+          "anonymous_id": "975c7e6b8517",
+          "attempt": 1,
+          "elapsed_seconds": 15.559,
+          "wall_limit_seconds": 150,
+          "tool_calls": 0,
+          "status": "scored",
+          "scores": [
+            20,
+            15,
+            15,
+            20,
+            20
+          ],
+          "total": 90,
+          "evidence": [
+            "长而宽的黄色喙、明显下垂的喉囊与白色长颈鸟身组合鲜明，可直接辨认为鹈鹕。",
+            "两轮、辐条、三角车架、前叉及曲柄位置清楚，但鞍座与传动连接受遮挡，完整结构稍含糊。",
+            "鸟身位于车架上方，翅尖伸向车把，弯曲的腿与脚掌靠近踏板，骑行成立，但座位支撑和踩踏接触不够明确。",
+            "主体完整居中，圆形浅绿背景衬托轮廓，暖黄、珊瑚红与深绿描边协调，留白舒适。",
+            "飘动的围巾、头顶羽毛、喙部色彩层次及地面速度短线共同强化轻松骑行的角色感。"
+          ],
+          "uncertainty": "仅凭渲染图无法确认SVG文件及自包含要求，且身体遮挡处的鞍座与部分传动结构无法核实。"
+        },
+        {
+          "judge": "Qwen3.8-Max",
+          "agent": "Qoder CN",
+          "cli_version": "1.1.98",
+          "requested_effort": "medium",
+          "client_reported_effort": null,
+          "anonymous_id": "975c7e6b8517",
+          "attempt": 1,
+          "elapsed_seconds": 143.65,
+          "wall_limit_seconds": 150,
+          "tool_calls": 0,
+          "status": "scored",
+          "scores": [
+            20,
+            20,
+            20,
+            20,
+            20
+          ],
+          "total": 100,
+          "evidence": [
+            "巨大的黄橙色长喙带下垂喉囊、白色鸟身与头顶羽簇清楚组合，侧身骑行姿态下仍能一眼认出鹈鹕。",
+            "前后辐条车轮、红色菱形车架、前叉、带握把的车把、曲柄链轮与前后脚踏齐全且连接位置正确，遮挡后功能仍清晰。",
+            "翼尖搭在车把握把上、双脚分别踩在前后脚踏、身体坐于鞍座区域，配合朝右朝向与左后方速度线共同表达骑行。",
+            "主体居中置于浅绿圆形背景与地面椭圆投影之上，太阳、远处飞鸟与速度线点缀，扁平低饱和配色与留白高度统一。",
+            "飘动的青绿围巾暗示迎风行进并强化角色性格，另有挡泥板弧片、眉部表情、双色喙与刹车线等多处克制而恰当的细节。"
+          ],
+          "uncertainty": "鞍座与链条被鸟身遮挡或简化，乘坐与传动完整性系依据坐姿和曲柄脚踏推断，存在少量判断余地。"
+        }
+      ],
+      "paired_dimensions": [
+        20.0,
+        17.5,
+        17.5,
+        20.0,
+        20.0
+      ],
+      "paired_total": 95.0,
+      "disagreement": false
+    },
+    {
+      "control": "repeat-cal-001",
+      "reviews": [
+        {
+          "judge": "gpt-6-astra",
+          "agent": "Codex",
+          "cli_version": "0.171.0-alpha.13.2",
+          "requested_effort": "medium",
+          "client_reported_effort": "medium",
+          "anonymous_id": "84b681a04f7e",
+          "attempt": 1,
+          "elapsed_seconds": 17.339,
+          "wall_limit_seconds": 150,
+          "tool_calls": 0,
+          "status": "scored",
+          "scores": [
+            20,
+            15,
+            15,
+            20,
+            20
+          ],
+          "total": 90,
+          "evidence": [
+            "长而扁的黄色喙、明显下垂的喉囊、白色鸟身和长颈共同形成鲜明的鹈鹕特征。",
+            "双轮、辐条、三角车架、前叉、把手和曲柄踏板清楚，但鞍座及其与鸟身的连接不够明确。",
+            "身体位于车架上方，翅膀前伸接触把手，弯曲的腿伸向踏板，骑行关系成立，但坐姿支撑与另一只脚的接触略含糊。",
+            "主体完整居中，圆形浅绿背景衬托鸟与车，暖黄、珊瑚红和深绿线条协调，留白充足。",
+            "飘动的围巾、喙部色块、羽翼线条、细密辐条和地面动势短线共同强化轻快的骑行角色。"
+          ],
+          "uncertainty": "仅凭渲染图无法确认文件名、SVG的静态自包含性或制作方式，鞍座与部分踩踏接触也受到遮挡。"
+        },
+        {
+          "judge": "Qwen3.8-Max",
+          "agent": "Qoder CN",
+          "cli_version": "1.1.98",
+          "requested_effort": "medium",
+          "client_reported_effort": null,
+          "anonymous_id": "84b681a04f7e",
+          "attempt": 1,
+          "elapsed_seconds": 64.671,
+          "wall_limit_seconds": 150,
+          "tool_calls": 0,
+          "status": "scored",
+          "scores": [
+            20,
+            20,
+            20,
+            20,
+            20
+          ],
+          "total": 100,
+          "evidence": [
+            "巨大的橙黄色长喙与下垂喉囊、白头白身组合鲜明，不看文字即可认出鹈鹕",
+            "前后辐条轮、红色车架三角、前叉、把立车把、曲柄踏板齐全，视角下结构连贯",
+            "翅膀握把、脚踩踏板、身体压于鞍座区域，腿部遮挡车架且左侧速度线指示前进方向",
+            "主体居中、圆形背景与地面投影稳定画面，奶油底配珊瑚红、青绿、橙黄的配色统一协调",
+            "围巾飘动、挡泥板、刹车线、太阳与飞鸟剪影等细节强化角色与骑行氛围而不喧宾夺主"
+          ],
+          "uncertainty": "鞍座被鸟身完全遮挡且链条省略，其存在与传动完整性只能依遮挡关系推断。"
+        }
+      ],
+      "paired_dimensions": [
+        20.0,
+        17.5,
+        17.5,
+        20.0,
+        20.0
+      ],
+      "paired_total": 95.0,
+      "disagreement": false
+    }
+  ]
+}

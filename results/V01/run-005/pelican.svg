@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="A pelican riding a bicycle">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cfe9ff"/>
+      <stop offset="1" stop-color="#eefaff"/>
+    </linearGradient>
+    <linearGradient id="frameGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e94f37"/>
+      <stop offset="1" stop-color="#c0392b"/>
+    </linearGradient>
+  </defs>
+
+  <!-- background -->
+  <rect width="640" height="400" fill="url(#sky)"/>
+  <circle cx="555" cy="60" r="34" fill="#ffd95e"/>
+  <ellipse cx="110" cy="70" rx="55" ry="16" fill="#ffffff" opacity="0.9"/>
+  <ellipse cx="150" cy="55" rx="40" ry="13" fill="#ffffff" opacity="0.9"/>
+  <ellipse cx="400" cy="90" rx="48" ry="14" fill="#ffffff" opacity="0.8"/>
+  <rect y="352" width="640" height="48" fill="#a8d5a2"/>
+  <rect y="352" width="640" height="6" fill="#8cc089"/>
+
+  <!-- ===================== BICYCLE ===================== -->
+  <g stroke-linecap="round">
+    <!-- wheels -->
+    <g fill="none" stroke="#37474f">
+      <circle cx="180" cy="290" r="62" stroke-width="9"/>
+      <circle cx="460" cy="290" r="62" stroke-width="9"/>
+      <circle cx="180" cy="290" r="52" stroke-width="2" stroke="#90a4ae"/>
+      <circle cx="460" cy="290" r="52" stroke-width="2" stroke="#90a4ae"/>
+    </g>
+    <!-- spokes -->
+    <g stroke="#78909c" stroke-width="2.5">
+      <line x1="180" y1="232" x2="180" y2="348"/>
+      <line x1="122" y1="290" x2="238" y2="290"/>
+      <line x1="139" y1="249" x2="221" y2="331"/>
+      <line x1="139" y1="331" x2="221" y2="249"/>
+      <line x1="460" y1="232" x2="460" y2="348"/>
+      <line x1="402" y1="290" x2="518" y2="290"/>
+      <line x1="419" y1="249" x2="501" y2="331"/>
+      <line x1="419" y1="331" x2="501" y2="249"/>
+    </g>
+    <circle cx="180" cy="290" r="7" fill="#37474f"/>
+    <circle cx="460" cy="290" r="7" fill="#37474f"/>
+
+    <!-- frame -->
+    <g stroke="url(#frameGrad)" stroke-width="10" fill="none">
+      <line x1="180" y1="290" x2="300" y2="290"/>
+      <line x1="300" y1="290" x2="268" y2="196"/>
+      <line x1="180" y1="290" x2="268" y2="196"/>
+      <line x1="300" y1="290" x2="400" y2="206"/>
+      <line x1="268" y1="196" x2="404" y2="196"/>
+      <line x1="400" y1="206" x2="412" y2="182"/>
+      <line x1="404" y1="196" x2="460" y2="290"/>
+    </g>
+
+    <!-- crank + pedals -->
+    <circle cx="300" cy="290" r="14" fill="none" stroke="#37474f" stroke-width="5"/>
+    <g stroke="#37474f" stroke-width="6">
+      <line x1="300" y1="290" x2="324" y2="312"/>
+      <line x1="300" y1="290" x2="276" y2="268"/>
+    </g>
+    <rect x="314" y="308" width="24" height="7" rx="2" fill="#263238"/>
+    <rect x="258" y="260" width="24" height="7" rx="2" fill="#263238"/>
+
+    <!-- handlebars -->
+    <path d="M412 182 Q420 160 442 158 Q458 157 462 168" fill="none" stroke="#37474f" stroke-width="7"/>
+    <!-- seat -->
+    <path d="M246 192 Q268 182 292 192 Q268 200 246 192 Z" fill="#263238"/>
+  </g>
+
+  <!-- ===================== PELICAN ===================== -->
+  <g>
+    <!-- trailing leg (behind body) -->
+    <path d="M282 214 Q272 244 276 264" fill="none" stroke="#f4a259" stroke-width="10" stroke-linecap="round"/>
+    <path d="M266 264 h26 l-8 12 h-26 Z" fill="#f4a259"/>
+
+    <!-- tail feathers -->
+    <path d="M228 168 Q190 150 178 176 Q196 178 204 190 Q188 192 184 208 Q210 206 232 192 Z" fill="#d98cb3"/>
+
+    <!-- body -->
+    <ellipse cx="280" cy="186" rx="66" ry="48" fill="#ffffff" stroke="#c9b6c3" stroke-width="2"/>
+
+    <!-- wing -->
+    <path d="M250 156 Q300 148 318 188 Q284 214 248 198 Q236 176 250 156 Z" fill="#e8a8c8" stroke="#d98cb3" stroke-width="2"/>
+    <path d="M258 172 Q286 166 306 186" fill="none" stroke="#d98cb3" stroke-width="2.5"/>
+    <path d="M254 184 Q282 180 300 196" fill="none" stroke="#d98cb3" stroke-width="2.5"/>
+
+    <!-- leading leg reaching pedal -->
+    <path d="M300 222 Q316 250 326 300" fill="none" stroke="#f4a259" stroke-width="11" stroke-linecap="round"/>
+    <path d="M314 300 h26 l-6 12 h-26 Z" fill="#f4a259"/>
+
+    <!-- neck -->
+    <path d="M318 158 Q344 128 342 92 Q341 70 356 58" fill="none" stroke="#ffffff" stroke-width="26" stroke-linecap="round"/>
+    <path d="M318 158 Q344 128 342 92 Q341 70 356 58" fill="none" stroke="#c9b6c3" stroke-width="26" stroke-linecap="round" opacity="0.25"/>
+    <path d="M318 158 Q344 128 342 92 Q341 70 356 58" fill="none" stroke="#ffffff" stroke-width="21" stroke-linecap="round"/>
+
+    <!-- head -->
+    <circle cx="368" cy="52" r="21" fill="#ffffff" stroke="#c9b6c3" stroke-width="2"/>
+
+    <!-- beak: upper mandible -->
+    <path d="M382 42 Q440 30 478 44 Q444 52 384 54 Z" fill="#f4a259" stroke="#e07a3f" stroke-width="1.5"/>
+    <!-- throat pouch -->
+    <path d="M384 54 Q430 56 470 46 Q452 88 410 88 Q388 80 384 60 Z" fill="#f9c47f" stroke="#e07a3f" stroke-width="1.5"/>
+    <path d="M396 62 Q426 74 452 58" fill="none" stroke="#e07a3f" stroke-width="2" opacity="0.6"/>
+
+    <!-- crest tuft -->
+    <path d="M360 34 Q356 20 366 14 Q366 26 374 30 Z" fill="#e8a8c8"/>
+
+    <!-- eye -->
+    <circle cx="372" cy="46" r="5" fill="#263238"/>
+    <circle cx="374" cy="44" r="1.8" fill="#ffffff"/>
+
+    <!-- wing grip on handlebar -->
+    <path d="M320 178 Q356 176 402 190" fill="none" stroke="#e8a8c8" stroke-width="12" stroke-linecap="round"/>
+    <path d="M398 186 Q410 184 416 190" fill="none" stroke="#d98cb3" stroke-width="7" stroke-linecap="round"/>
+
+    <!-- scarf flapping in wind -->
+    <path d="M340 78 Q326 88 312 84 Q322 96 336 92" fill="#5aa9e6"/>
+    <path d="M312 84 Q286 78 266 92 Q284 96 296 92 Q280 102 262 106 Q288 110 312 94 Z" fill="#5aa9e6" opacity="0.9"/>
+  </g>
+
+  <!-- motion lines -->
+  <g stroke="#7fb2d9" stroke-width="4" stroke-linecap="round" opacity="0.7">
+    <line x1="60" y1="200" x2="110" y2="200"/>
+    <line x1="40" y1="230" x2="105" y2="230"/>
+    <line x1="65" y1="260" x2="100" y2="260"/>
+  </g>
+
+  <!-- ground shadow -->
+  <ellipse cx="320" cy="358" rx="190" ry="10" fill="#000000" opacity="0.12"/>
+</svg>

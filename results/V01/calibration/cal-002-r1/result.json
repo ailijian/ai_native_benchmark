@@ -1,0 +1,104 @@
+{
+  "id": "cal-002-r1",
+  "phase": "calibration",
+  "task": "V01-Agent",
+  "protocol_version": "calibration/1",
+  "block": null,
+  "config": "Q-H",
+  "agent": "Qoder CN",
+  "cli_version": "1.1.98",
+  "requested_model": "Qwen3.8-Max",
+  "client_reported_model": "Qwen3.8-Max",
+  "provider_model_keys": [
+    "qmodel_38max"
+  ],
+  "requested_effort": "medium",
+  "client_reported_effort": null,
+  "workflow": "PB1",
+  "task_input": "../../../../benchmarks/V01-pelican/prompt.txt",
+  "task_input_sha256": "b7a1fb52d58e95f2fd9abd28ecf0b043181ab51e88ce22a99c73f6d89dbb716a",
+  "budget_seconds": 600,
+  "started_utc": "2026-11-28T03:36:28.144+00:00",
+  "ended_utc": "2026-11-28T03:39:51.947+00:00",
+  "elapsed_seconds": 203.8,
+  "exit_code": 0,
+  "usage": {
+    "credits": 16.372909212
+  },
+  "activity": {
+    "shell_calls": 4,
+    "image_view_requests": 2,
+    "preview_command_mentions": 2,
+    "patch_calls": 0,
+    "svg_versions_observed": null
+  },
+  "retry_of": "cal-002",
+  "reason": null,
+  "status": "valid_delivery",
+  "technical": {
+    "status": "passed",
+    "svg_sha256": "e5b17ef58c6d8f707936d787ee4f68393deaa7face188da3d956f000c1c1e49f",
+    "png_sha256": "bcae8c3316efc28d4030f0d81674787f7f551b059265f41f290800482b1b819f",
+    "font_sha256": "525979822591a3447cfc49d943d6f7683508e25543407871c0ed8fed05fd2bd9",
+    "canvas": [
+      960,
+      720
+    ]
+  },
+  "assets": {
+    "pelican.svg": "pelican.svg",
+    "render.png": "render.png"
+  },
+  "visual": {
+    "reviews": [
+      {
+        "judge": "gpt-6-astra",
+        "agent": "Codex",
+        "cli_version": "0.171.0-alpha.13.2",
+        "requested_effort": "medium",
+        "client_reported_effort": "medium",
+        "anonymous_id": "58cb36452ee4",
+        "attempt": 1,
+        "elapsed_seconds": 16.095,
+        "wall_limit_seconds": 150,
+        "tool_calls": 0,
+        "status": "scored",
+        "scores": [
+          20,
+          20,
+          15,
+          20,
+          15
+        ],
+        "total": 90,
+        "evidence": [
+          "长而宽的橙黄色喙、明显下垂的喉囊与弯曲长颈组合，鲜明呈现鹈鹕特征。",
+          "双轮、辐条、三角车架、鞍座、车把及曲柄踏板齐备，传动线与后轮连接清楚。",
+          "鸟身位于鞍座上方，两脚分别接触高低踏板；但伸向车把的白色长条与翅膀衔接较含糊。",
+          "主体完整居中，浅蓝背景与红色车架、橙黄色喙和腿形成协调对比，线条风格统一。",
+          "喉囊弧线、翅膀羽线、头顶短羽及交错踩踏的长腿增加角色特点和动作感。"
+        ],
+        "uncertainty": "仅凭渲染图无法核实 SVG 文件及自包含要求，翅膀与车把之间的具体接触关系也不够明确。"
+      },
+      {
+        "judge": "Qwen3.8-Max",
+        "agent": "Qoder CN",
+        "cli_version": "1.1.98",
+        "requested_effort": "medium",
+        "client_reported_effort": null,
+        "anonymous_id": "58cb36452ee4",
+        "attempt": 1,
+        "elapsed_seconds": 150.026,
+        "wall_limit_seconds": 150,
+        "tool_calls": 0,
+        "status": "budget_exceeded"
+      }
+    ],
+    "paired_dimensions": null,
+    "paired_total": null,
+    "disagreement": null
+  },
+  "human_art_edits": 0,
+  "evidence": "删节的允许字段摘要。完整事件、命令及私有工作流材料保存在研究目录。服务内部路由和实际推理强度不可独立观察。",
+  "tool_constraints": "已核对公开配置、隔离探针和会话工具记录。服务侧行为和素材来源仅可部分核实。"
+}

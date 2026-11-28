@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="900" viewBox="0 0 1000 900" role="img" aria-labelledby="title desc">
+  <title id="title">Pelican on a bicycle</title>
+  <desc id="desc">A cheerful ivory pelican with a long golden bill and a fluttering coral scarf pedals a teal bicycle along a sunny coastal path.</desc>
+  <defs>
+    <pattern id="spokes" width="1" height="1" patternContentUnits="objectBoundingBox">
+      <g stroke="#adc3bc" stroke-width=".006">
+        <path d="M.5 .03V.97M.03 .5H.97M.168 .168L.832 .832M.168 .832L.832 .168M.32 .066L.68 .934M.066 .32L.934 .68M.066 .68L.934 .32M.32 .934L.68 .066"/>
+      </g>
+    </pattern>
+  </defs>
+
+  <!-- Warm paper, sea air, and a small sun. -->
+  <path fill="#faf3df" d="M0 0H1000V900H0z"/>
+  <circle cx="505" cy="405" r="323" fill="#e2eee3"/>
+  <circle cx="750" cy="196" r="57" fill="#efbf63"/>
+  <g fill="none" stroke="#bacfc4" stroke-width="5" stroke-linecap="round">
+    <path d="M171 309h96m-120 20h58m553 178h73m-39 22h64"/>
+    <path d="M217 211q13-14 26 0q13-14 26 0m333-75q11-12 22 0q11-12 22 0"/>
+  </g>
+  <path d="M123 762q357-26 750 0" fill="none" stroke="#c6cdb6" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="511" cy="768" rx="325" ry="19" fill="#dedbc5"/>
+  <g stroke="#7f9b7a" stroke-width="4" fill="none" stroke-linecap="round">
+    <path d="M139 756l-7-24m7 24 12-17m710 22 4-29m-4 29-13-16"/>
+  </g>
+
+  <!-- The wheels and their fine, crossed spokes. -->
+  <g stroke="#263e40" stroke-width="13" fill="#faf3df">
+    <circle cx="292" cy="635" r="124"/>
+    <circle cx="723" cy="635" r="124"/>
+  </g>
+  <g fill="url(#spokes)" stroke="#d6b989" stroke-width="4">
+    <circle cx="292" cy="635" r="113"/>
+    <circle cx="723" cy="635" r="113"/>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Far leg and pedal, behind the frame. -->
+    <path d="M483 466q52 38 72 77l-27 39" stroke="#b67d35" stroke-width="17"/>
+    <path d="M529 575l27 10-48 8 8-17" fill="#e4a64d" stroke="#263e40" stroke-width="4"/>
+    <path d="M508 596h54" stroke="#263e40" stroke-width="9"/>
+    <!-- Teal diamond frame. -->
+    <path d="M292 635l108-176 87 176H292l-1-1m109-175 241 3-154 173m-87-176 87 176" stroke="#263e40" stroke-width="16"/>
+    <path d="M292 635l108-176 87 176H292m108-176 241 3-154 173" stroke="#329b91" stroke-width="10"/>
+    <path d="M723 635l-94-215-7-40" stroke="#263e40" stroke-width="16"/>
+    <path d="M723 635l-94-215-7-40" stroke="#329b91" stroke-width="9"/>
+    <path d="M622 380h52q22 0 20 21q-1 15-16 16" stroke="#263e40" stroke-width="9"/>
+    <path d="M400 459l-14-40" stroke="#263e40" stroke-width="11"/>
+    <path d="M361 418q28-10 66-2" stroke="#263e40" stroke-width="17"/>
+    <!-- Chain guard and cranks. -->
+    <path d="M294 620l189-17a32 32 0 0 1 0 64l-189-18a15 15 0 0 1 0-29Z" fill="#e9ddba" stroke="#263e40" stroke-width="4"/>
+    <circle cx="487" cy="635" r="24" fill="#faf3df" stroke="#329b91" stroke-width="6"/>
+    <path d="M487 635l45-43m-45 43-35 45" stroke="#263e40" stroke-width="7"/>
+    <path d="M427 684h54" stroke="#263e40" stroke-width="9"/>
+  </g>
+  <g fill="#263e40">
+    <circle cx="292" cy="635" r="10"/>
+    <circle cx="723" cy="635" r="10"/>
+    <circle cx="487" cy="635" r="7"/>
+  </g>
+
+  <!-- One bent leg reaches the near pedal. -->
+  <path d="M431 460q-25 56 12 92l43 43-36 75" fill="none" stroke="#263e40" stroke-width="22" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M431 460q-25 56 12 92l43 43-36 75" fill="none" stroke="#e7a847" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M447 661q-14 7-23 18l59 1-18-10-6-12" fill="#efb650" stroke="#263e40" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- Tail, rounded body, and the tall curved pelican neck. -->
+  <path d="M349 397l-70-49 21 48-37-12q28 47 80 55" fill="#fdfbf0" stroke="#263e40" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M333 366q45-48 112-23q44 14 51-10q8-25-1-65q-11-54 15-79q27-28 65-8q31 16 26 48q-3 26-31 41q-20 11-11 43q18 57-6 102q-22 49-86 65q-72 18-115-27q-35-36-19-87Z" fill="#fffdf3" stroke="#263e40" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M516 271q24 65 1 107q-25 41-74 50q-58 9-96-20q13 47 61 58q75 18 121-40q37-44 24-95q-10-37-5-58Z" fill="#dce5d8"/>
+  <path d="M369 371q33-25 82 2q33 17 57 12q-11 42-57 50q-46 8-82-26q32 7 53 3q-30-8-46-22q33 12 59 8" fill="#eeeedd" stroke="#263e40" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- The forward wing holds the handlebar. -->
+  <path d="M505 340q39 15 69 31q30 15 64 10q13-1 12 10q-1 11-18 13q-45 8-83-9" fill="#fffdf3" stroke="#263e40" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M622 386l11 12m-1-14 10 11" stroke="#9aafa4" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- The enormous bill and deep, soft throat pouch. -->
+  <path d="M570 225l239 15q-53 59-120 70q-72 12-115-52Z" fill="#edb757" stroke="#263e40" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M586 251q41 50 101 42q50-8 87-36q-98 22-188-6Z" fill="#e99a50"/>
+  <path d="M569 221q82-9 244 16q12 2 7 9q-2 4-15 4l-235-8" fill="#f8ce6b" stroke="#263e40" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M594 230l176 11" stroke="#fff0b7" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="559" cy="213" r="15" fill="#f2dba5"/>
+  <circle cx="561" cy="212" r="7" fill="#263e40"/>
+  <circle cx="563" cy="209" r="2.2" fill="#fffdf3"/>
+  <path d="M545 188q13-7 24-1m-46-13-9-15m21 11-1-18" fill="none" stroke="#263e40" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- A scarf flying in the breeze. -->
+  <path d="M503 302q-44 9-81-24q-26-22-54-9l20 17-23 10q35-6 63 16q37 30 78 9" fill="#d9644e" stroke="#263e40" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M503 303q-32 23-64 14q-31-8-52 8l24 5-10 21q34-21 60-15q32 7 52-14" fill="#ef8060" stroke="#263e40" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M497 295q28 13 57 3l5 22q-34 14-59-2Z" fill="#e77658" stroke="#263e40" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M509 303l2 11m11-8 2 11" stroke="#f8b384" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- A little brass bell. -->
+  <path d="M659 378a12 12 0 0 1 24 0Z" fill="#eebc58" stroke="#263e40" stroke-width="3"/>
+  <path d="M671 364v-4" stroke="#263e40" stroke-width="3" stroke-linecap="round"/>
+</svg>

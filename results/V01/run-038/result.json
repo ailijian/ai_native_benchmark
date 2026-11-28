@@ -1,0 +1,40 @@
+{
+  "id": "run-038",
+  "phase": "formal",
+  "task": "V01-Agent",
+  "protocol_version": "1.0",
+  "block": 4,
+  "config": "C-H",
+  "agent": "Codex",
+  "cli_version": "0.171.0-alpha.13.2",
+  "requested_model": "gpt-6-astra",
+  "client_reported_model": null,
+  "provider_model_keys": null,
+  "requested_effort": "medium",
+  "client_reported_effort": null,
+  "workflow": "PB1",
+  "task_input": "../../../benchmarks/V01-pelican/prompt.txt",
+  "task_input_sha256": "b7a1fb52d58e95f2fd9abd28ecf0b043181ab51e88ce22a99c73f6d89dbb716a",
+  "budget_seconds": 600,
+  "started_utc": null,
+  "ended_utc": null,
+  "elapsed_seconds": null,
+  "exit_code": null,
+  "usage": {},
+  "activity": {},
+  "retry_of": null,
+  "reason": "截至本次快照未完成。",
+  "status": "not_started",
+  "technical": {
+    "status": "not_run"
+  },
+  "assets": {},
+  "visual": {
+    "reviews": [],
+    "paired_dimensions": null,
+    "paired_total": null,
+    "disagreement": null
+  },
+  "human_art_edits": 0,
+  "evidence": "删节的允许字段摘要。完整事件、命令及私有工作流材料保存在研究目录。服务内部路由和实际推理强度不可独立观察。"
+}

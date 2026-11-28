@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="A pelican riding a bicycle">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dff1fb"/>
+      <stop offset="1" stop-color="#f7fbfd"/>
+    </linearGradient>
+    <g id="wheel">
+      <circle r="68" fill="none" stroke="#2b2b2b" stroke-width="8"/>
+      <circle r="59" fill="none" stroke="#cfd6dc" stroke-width="3"/>
+      <g stroke="#9aa5b1" stroke-width="2.5">
+        <line x1="-59" y1="0" x2="59" y2="0"/>
+        <line x1="-59" y1="0" x2="59" y2="0" transform="rotate(45)"/>
+        <line x1="-59" y1="0" x2="59" y2="0" transform="rotate(90)"/>
+        <line x1="-59" y1="0" x2="59" y2="0" transform="rotate(135)"/>
+      </g>
+      <circle r="7" fill="#5a5a5a"/>
+    </g>
+  </defs>
+
+  <rect x="0" y="0" width="640" height="480" fill="url(#sky)"/>
+  <ellipse cx="305" cy="446" rx="230" ry="14" fill="#000" opacity="0.08"/>
+
+  <!-- wheels -->
+  <use href="#wheel" x="150" y="370"/>
+  <use href="#wheel" x="460" y="370"/>
+
+  <!-- chain -->
+  <g fill="none" stroke="#6b6b6b" stroke-width="3">
+    <circle cx="295" cy="370" r="20"/>
+    <circle cx="150" cy="370" r="11"/>
+    <line x1="150" y1="359" x2="295" y2="350"/>
+    <line x1="150" y1="381" x2="295" y2="390"/>
+  </g>
+
+  <!-- frame -->
+  <g fill="none" stroke="#e63946" stroke-width="9" stroke-linecap="round">
+    <path d="M150,370 L295,370"/>
+    <path d="M150,370 L268,238"/>
+    <path d="M295,370 L268,238"/>
+    <path d="M295,370 L437,262"/>
+    <path d="M270,240 L428,236"/>
+    <path d="M425,231 L438,264"/>
+    <path d="M438,264 L460,370"/>
+  </g>
+
+  <!-- crank and pedals -->
+  <g stroke="#444" stroke-width="6" stroke-linecap="round">
+    <line x1="295" y1="370" x2="322" y2="348"/>
+    <line x1="295" y1="370" x2="268" y2="392"/>
+  </g>
+  <g fill="#333">
+    <rect x="310" y="343" width="24" height="8" rx="3"/>
+    <rect x="256" y="389" width="24" height="8" rx="3"/>
+  </g>
+
+  <!-- saddle -->
+  <path d="M240,236 Q268,220 296,236 L288,244 Q268,234 248,244 Z" fill="#3d3d3d"/>
+
+  <!-- handlebar -->
+  <g fill="none" stroke="#555" stroke-width="6" stroke-linecap="round">
+    <path d="M425,231 L417,208"/>
+    <path d="M417,208 Q436,202 442,216 Q445,226 437,231"/>
+  </g>
+
+  <!-- far leg -->
+  <g fill="none" stroke="#e8912d" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M272,238 L252,310 L268,388"/>
+    <path d="M268,388 L258,398 M268,388 L276,398" stroke-width="4"/>
+  </g>
+
+  <!-- tail -->
+  <path d="M242,182 L200,166 L218,190 L196,196 L232,212 Z" fill="#eef0e9" stroke="#cfd3c6" stroke-width="2" stroke-linejoin="round"/>
+
+  <!-- neck -->
+  <path d="M320,190 Q338,114 404,94" fill="none" stroke="#cfd3c6" stroke-width="28" stroke-linecap="round"/>
+  <path d="M320,190 Q338,114 404,94" fill="none" stroke="#f7f8f2" stroke-width="23" stroke-linecap="round"/>
+
+  <!-- body -->
+  <ellipse cx="285" cy="205" rx="58" ry="40" fill="#f7f8f2" stroke="#cfd3c6" stroke-width="3" transform="rotate(-8 285 205)"/>
+
+  <!-- near leg -->
+  <g fill="none" stroke="#f2a541" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M298,240 L322,305 L320,345"/>
+    <path d="M320,345 L308,352 M320,345 L330,353" stroke-width="4.5"/>
+  </g>
+
+  <!-- wing reaching the handlebar -->
+  <path d="M300,178 Q362,162 430,204 L434,218 Q362,198 302,206 Z" fill="#eef0e9" stroke="#cfd3c6" stroke-width="3" stroke-linejoin="round"/>
+  <g fill="none" stroke="#cfd3c6" stroke-width="2">
+    <path d="M326,176 Q344,186 340,198"/>
+    <path d="M358,178 Q374,190 372,200"/>
+    <path d="M390,186 Q404,196 402,206"/>
+  </g>
+
+  <!-- head -->
+  <circle cx="408" cy="92" r="17" fill="#f7f8f2" stroke="#cfd3c6" stroke-width="3"/>
+
+  <!-- beak with pouch -->
+  <path d="M420,86 Q476,80 504,106 Q478,98 420,100 Z" fill="#f2a541" stroke="#d9822b" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M419,98 Q448,148 496,112 Q458,130 422,112 Z" fill="#eda24a" stroke="#d9822b" stroke-width="2.5" stroke-linejoin="round"/>
+
+  <!-- eye -->
+  <circle cx="412" cy="87" r="3.5" fill="#2b2b2b"/>
+  <circle cx="413.2" cy="85.8" r="1.2" fill="#fff"/>
+</svg>

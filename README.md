@@ -1,9 +1,19 @@
 # AI Native Benchmark
 
-给 AI 编程助手同一道题，看它实际交付了什么。第一题要求它用 SVG 画一只骑自行车的鹈鹕。点击作品图片可查看原图，每件作品都附有独立记录。
+让 AI 编程助手画一只骑自行车的鹈鹕。你可以直接看画，再看同一个模型采用不同工作方法时，画得怎样、花了多久。
 
-[浏览鹈鹕作品与研究报告](results/V01/summary.md) · [完整试验索引](results/V01/index.csv) · [自己运行这道题](benchmarks/V01-pelican/README.md)
+**直接看作品**　[浏览全部正式作品](results/V01/summary.md) · [看校准作品](results/V01/calibration.md)
 
-ANB compares what coding agents actually deliver. V01 asks each agent to draw a pelican riding a bicycle. The gallery links each submitted drawing to its original SVG, standardized PNG, runtime evidence and available blind reviews.
+本轮正式计划 60 次，已完成 9 次，预算内有效交付 9 件。校准另有 22 次启动，涵盖全部 12 种组合，并保留 10 次补跑及其原记录。
 
-[研究原则 · Research principles](docs/method.md) · [盲评方法 · Judging](judges/README.md) · [仓库许可 · License](LICENSE)
+[<img src="results/V01/run-002/render.png" width="184" alt="gpt-6-astra 鹈鹕作品 run-002">](results/V01/run-002/pelican.svg)
+[<img src="results/V01/run-003/render.png" width="184" alt="gpt-5.6-sol 鹈鹕作品 run-003">](results/V01/run-003/pelican.svg)
+[<img src="results/V01/run-001/render.png" width="184" alt="Qwen3.8-Flash 鹈鹕作品 run-001">](results/V01/run-001/pelican.svg)
+
+缩略图取各组合在队列中首件可公开的正式作品。点击看原始 SVG。
+
+ANB studies what coding agents deliver under different models and workflows. Browse the gallery, inspect each drawing and compare within the same model. V01 is an exploratory study with five planned repeats per condition.
+
+[研究报告与数据](results/V01/summary.md) · [全部试验 CSV](results/V01/index.csv) · [研究原则](docs/method.md) · [自己运行这道题](benchmarks/V01-pelican/README.md) · [裁判与量表](judges/README.md)
+
+仓库已有 [Apache-2.0 LICENSE](LICENSE)。公开的第三方题目来源单独注明，当前仓库未列出独立的数据或作品许可声明。

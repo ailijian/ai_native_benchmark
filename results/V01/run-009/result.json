@@ -1,0 +1,64 @@
+{
+  "id": "run-009",
+  "phase": "formal",
+  "task": "V01-Agent",
+  "protocol_version": "1.0",
+  "block": 1,
+  "config": "C-H",
+  "agent": "Codex",
+  "cli_version": "0.171.0-alpha.13.2",
+  "requested_model": "gpt-6-astra",
+  "client_reported_model": "gpt-6-astra",
+  "provider_model_keys": null,
+  "requested_effort": "medium",
+  "client_reported_effort": "medium",
+  "workflow": "PB1",
+  "task_input": "../../../benchmarks/V01-pelican/prompt.txt",
+  "task_input_sha256": "b7a1fb52d58e95f2fd9abd28ecf0b043181ab51e88ce22a99c73f6d89dbb716a",
+  "budget_seconds": 600,
+  "started_utc": "2026-11-28T03:46:40.040+00:00",
+  "ended_utc": "2026-11-28T03:48:24.747+00:00",
+  "elapsed_seconds": 104.705,
+  "exit_code": 0,
+  "usage": {
+    "input_tokens": 55508,
+    "cached_input_tokens": 49664,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 3838,
+    "reasoning_output_tokens": 47,
+    "total_tokens": 59346
+  },
+  "activity": {
+    "shell_calls": 3,
+    "patch_calls": 1,
+    "preview_command_mentions": 0,
+    "image_view_requests": 0,
+    "svg_versions_observed": 1
+  },
+  "retry_of": null,
+  "reason": null,
+  "status": "valid_delivery",
+  "technical": {
+    "status": "passed",
+    "svg_sha256": "e31b37a8ebc467562f5b3cd8dfc12faf3f05c04c9546a2bdf1c0b08918054512",
+    "png_sha256": "5db3748e4a8c7a64f3dffa52dae1d0e7d848284793a80e18043d1c0608bdf5f9",
+    "font_sha256": "525979822591a3447cfc49d943d6f7683508e25543407871c0ed8fed05fd2bd9",
+    "canvas": [
+      960,
+      720
+    ]
+  },
+  "assets": {
+    "pelican.svg": "pelican.svg",
+    "render.png": "render.png"
+  },
+  "visual": {
+    "reviews": [],
+    "paired_dimensions": null,
+    "paired_total": null,
+    "disagreement": null
+  },
+  "human_art_edits": 0,
+  "evidence": "删节的允许字段摘要。完整事件、命令及私有工作流材料保存在研究目录。服务内部路由和实际推理强度不可独立观察。",
+  "tool_constraints": "已核对公开配置、隔离探针和会话工具记录。服务侧行为和素材来源仅可部分核实。"
+}

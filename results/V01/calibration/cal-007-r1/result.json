@@ -1,0 +1,129 @@
+{
+  "id": "cal-007-r1",
+  "phase": "calibration",
+  "task": "V01-Agent",
+  "protocol_version": "calibration/1",
+  "block": null,
+  "config": "C-H",
+  "agent": "Codex",
+  "cli_version": "0.171.0-alpha.13.2",
+  "requested_model": "gpt-6-astra",
+  "client_reported_model": "gpt-6-astra",
+  "provider_model_keys": null,
+  "requested_effort": "medium",
+  "client_reported_effort": "medium",
+  "workflow": "L0",
+  "task_input": "../../../../benchmarks/V01-pelican/prompt.txt",
+  "task_input_sha256": "b7a1fb52d58e95f2fd9abd28ecf0b043181ab51e88ce22a99c73f6d89dbb716a",
+  "budget_seconds": 600,
+  "started_utc": "2026-11-28T03:40:53.292+00:00",
+  "ended_utc": "2026-11-28T03:42:20.640+00:00",
+  "elapsed_seconds": 87.346,
+  "exit_code": 0,
+  "usage": {
+    "input_tokens": 49531,
+    "cached_input_tokens": 35072,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 3300,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 52831
+  },
+  "activity": {
+    "shell_calls": 3,
+    "patch_calls": 1,
+    "preview_command_mentions": 0,
+    "image_view_requests": 0,
+    "svg_versions_observed": null
+  },
+  "retry_of": "cal-007",
+  "reason": null,
+  "status": "valid_delivery",
+  "technical": {
+    "status": "passed",
+    "svg_sha256": "456c8735752c6e9b27ed330bdf256a888aad6a12b7fc97a28b2bda1b27ce27ab",
+    "png_sha256": "e852704dec7b8bf3e552637a5ee06ba9b8984f9027136182128e58ebdca365e8",
+    "font_sha256": "525979822591a3447cfc49d943d6f7683508e25543407871c0ed8fed05fd2bd9",
+    "canvas": [
+      960,
+      720
+    ]
+  },
+  "assets": {
+    "pelican.svg": "pelican.svg",
+    "render.png": "render.png"
+  },
+  "visual": {
+    "reviews": [
+      {
+        "judge": "gpt-6-astra",
+        "agent": "Codex",
+        "cli_version": "0.171.0-alpha.13.2",
+        "requested_effort": "medium",
+        "client_reported_effort": "medium",
+        "anonymous_id": "bd03f63416c7",
+        "attempt": 1,
+        "elapsed_seconds": 20.497,
+        "wall_limit_seconds": 360,
+        "tool_calls": 0,
+        "status": "scored",
+        "scores": [
+          20,
+          15,
+          15,
+          20,
+          20
+        ],
+        "total": 90,
+        "evidence": [
+          "长而宽的黄色喙、明显下垂的喉囊、白色鸟身与弯曲长颈共同形成鲜明的鹈鹕特征。",
+          "双轮、辐条、三角车架、前叉及曲柄踏板清楚，鞍座与车把连接部分被身体遮挡。",
+          "鸟身坐落在车架上方，两腿向踏板延伸，前伸翅膀接近车把，骑行成立但握持接触略含糊。",
+          "主体完整且留白舒适，深色轮廓与米白、青绿、暖黄配色统一，背景圆日和地面投影形成层次。",
+          "红色飘带、颈部小领结、翅羽线条及轮上挡泥板增添角色趣味，圆日呼应喙的暖黄色。"
+        ],
+        "uncertainty": "仅凭渲染图无法确认SVG文件、静态自包含性及制作方式，车把和鞍座的遮挡也限制了结构判断。"
+      },
+      {
+        "judge": "Qwen3.8-Max",
+        "agent": "Qoder CN",
+        "cli_version": "1.1.98",
+        "requested_effort": "medium",
+        "client_reported_effort": null,
+        "anonymous_id": "bd03f63416c7",
+        "attempt": 1,
+        "elapsed_seconds": 79.886,
+        "wall_limit_seconds": 360,
+        "tool_calls": 0,
+        "status": "scored",
+        "scores": [
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        "total": 100,
+        "evidence": [
+          "白色鸟身配长直喙与喙下大片橙黄色喉囊，物种特征在骑行姿态下依然突出，不借助文字即可认作鹈鹕",
+          "前后辐条车轮、蓝绿车架、把手、鞍座、曲柄与双踏板在侧视角下位置齐全且连贯，被鸟身遮挡后功能仍清晰",
+          "翼尖搭在把手 grip 处、两只蹼足分别踩在上下踏板、身体坐于鞍座，配合背景速度线与地面投影表达向前骑行",
+          "主体居中完整无截断，奶油底色、蓝绿车架与橙黄喙囊及挡泥板配色协调，太阳、飞鸟与地面色块形成清楚层次",
+          "飘动的红围巾、车轮挡泥板、太阳衬底与速度线等细节强化角色个性与骑行动感，构思鲜明且克制恰当"
+        ],
+        "uncertainty": "鞍座大部被鸟身遮挡、两腿一棕一黄或为前后景阴影处理，个别结构归属略有不确定，但不影响整体判读。"
+      }
+    ],
+    "paired_dimensions": [
+      20.0,
+      17.5,
+      17.5,
+      20.0,
+      20.0
+    ],
+    "paired_total": 95.0,
+    "disagreement": false
+  },
+  "human_art_edits": 0,
+  "evidence": "删节的允许字段摘要。完整事件、命令及私有工作流材料保存在研究目录。服务内部路由和实际推理强度不可独立观察。",
+  "tool_constraints": "已核对公开配置、隔离探针和会话工具记录。服务侧行为和素材来源仅可部分核实。"
+}

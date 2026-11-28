@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="A pelican riding a bicycle on a sunny day">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8ecdf2"/>
+      <stop offset="1" stop-color="#dff2fc"/>
+    </linearGradient>
+    <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#16a08c"/>
+      <stop offset="1" stop-color="#0e7566"/>
+    </linearGradient>
+    <radialGradient id="body" cx="0.4" cy="0.35" r="0.9">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#d8dee6"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#sky)"/>
+  <circle cx="95" cy="90" r="45" fill="#ffd75e" stroke="#f0b93b" stroke-width="4"/>
+  <g fill="#ffffff" opacity="0.9">
+    <ellipse cx="620" cy="90" rx="55" ry="20"/>
+    <ellipse cx="665" cy="75" rx="38" ry="16"/>
+    <ellipse cx="250" cy="60" rx="42" ry="15"/>
+  </g>
+  <rect y="500" width="800" height="100" fill="#a8d18d"/>
+  <line x1="0" y1="500" x2="800" y2="500" stroke="#8ab86f" stroke-width="4"/>
+
+  <g stroke="#7db8de" stroke-width="5" stroke-linecap="round" opacity="0.7">
+    <line x1="60" y1="250" x2="130" y2="250"/>
+    <line x1="40" y1="300" x2="125" y2="300"/>
+    <line x1="70" y1="350" x2="135" y2="350"/>
+  </g>
+
+  <g stroke-linecap="round">
+    <g fill="none" stroke="#37424d">
+      <circle cx="230" cy="410" r="88" stroke-width="12"/>
+      <circle cx="585" cy="410" r="88" stroke-width="12"/>
+    </g>
+    <g stroke="#93a2b0" stroke-width="3">
+      <g>
+        <line x1="230" y1="410" x2="230" y2="328"/><line x1="230" y1="410" x2="230" y2="492"/>
+        <line x1="230" y1="410" x2="301" y2="369"/><line x1="230" y1="410" x2="159" y2="451"/>
+        <line x1="230" y1="410" x2="301" y2="451"/><line x1="230" y1="410" x2="159" y2="369"/>
+      </g>
+      <g>
+        <line x1="585" y1="410" x2="585" y2="328"/><line x1="585" y1="410" x2="585" y2="492"/>
+        <line x1="585" y1="410" x2="656" y2="369"/><line x1="585" y1="410" x2="514" y2="451"/>
+        <line x1="585" y1="410" x2="656" y2="451"/><line x1="585" y1="410" x2="514" y2="369"/>
+      </g>
+    </g>
+    <circle cx="230" cy="410" r="9" fill="#37424d"/>
+    <circle cx="585" cy="410" r="9" fill="#37424d"/>
+
+    <g stroke="url(#frame)" stroke-width="13" fill="none">
+      <path d="M 230 410 L 390 424 L 362 268 Z"/>
+      <path d="M 390 424 L 540 292 L 362 268"/>
+      <path d="M 540 292 L 585 410"/>
+    </g>
+    <line x1="362" y1="268" x2="356" y2="240" stroke="url(#frame)" stroke-width="10"/>
+    <path d="M 318 236 Q 356 222 396 236 Q 388 248 356 246 Q 330 246 318 236 Z" fill="#37424d"/>
+    <path d="M 540 292 L 534 250 Q 533 238 546 236 L 566 234" stroke="url(#frame)" stroke-width="10" fill="none"/>
+    <path d="M 566 234 q 14 -2 20 8" stroke="#37424d" stroke-width="11" fill="none"/>
+    <circle cx="390" cy="424" r="24" fill="none" stroke="#37424d" stroke-width="6"/>
+    <line x1="390" y1="424" x2="428" y2="452" stroke="#37424d" stroke-width="8"/>
+    <line x1="390" y1="424" x2="352" y2="396" stroke="#37424d" stroke-width="8"/>
+    <rect x="414" y="448" width="30" height="10" rx="4" fill="#37424d" transform="rotate(12 429 453)"/>
+    <rect x="330" y="388" width="30" height="10" rx="4" fill="#37424d" transform="rotate(12 345 393)"/>
+    <path d="M 230 400 L 368 416 M 230 420 L 374 436" stroke="#5c6772" stroke-width="4" fill="none"/>
+  </g>
+
+  <g>
+    <!-- far leg -->
+    <path d="M 378 272 Q 350 330 349 378" stroke="#d97f28" stroke-width="10" fill="none" stroke-linecap="round"/>
+    <path d="M 351 374 L 324 381 Q 330 393 352 390 Q 359 385 356 377 Z" fill="#e8913a" stroke="#d97f28" stroke-width="2.5" stroke-linejoin="round"/>
+
+    <!-- tail -->
+    <path d="M 316 232 L 258 210 L 272 238 L 246 240 L 300 258 Z" fill="#c3ccd6" stroke="#a5b0bd" stroke-width="3" stroke-linejoin="round"/>
+
+    <!-- body -->
+    <ellipse cx="390" cy="232" rx="82" ry="58" transform="rotate(-12 390 232)" fill="url(#body)" stroke="#aab4c0" stroke-width="3"/>
+    <path d="M 330 250 Q 380 292 448 264" fill="none" stroke="#c3ccd6" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- near leg -->
+    <path d="M 406 278 Q 432 348 428 436" stroke="#e8913a" stroke-width="11" fill="none" stroke-linecap="round"/>
+    <path d="M 428 432 L 456 440 Q 450 453 427 450 Q 419 445 422 435 Z" fill="#f2a33f" stroke="#e8913a" stroke-width="2.5" stroke-linejoin="round"/>
+
+    <!-- neck -->
+    <path d="M 436 214 Q 456 150 508 122 Q 532 110 546 128 L 526 166 Q 494 178 476 226 Q 458 240 436 214 Z" fill="url(#body)" stroke="#aab4c0" stroke-width="3" stroke-linejoin="round"/>
+
+    <!-- head -->
+    <circle cx="540" cy="128" r="34" fill="url(#body)" stroke="#aab4c0" stroke-width="3"/>
+    <path d="M 512 108 Q 524 98 540 100" fill="none" stroke="#c3ccd6" stroke-width="3.5" stroke-linecap="round"/>
+
+    <!-- beak: upper mandible + throat pouch -->
+    <path d="M 566 112 Q 650 116 700 138 Q 704 144 694 146 Q 640 142 574 142 Z" fill="#f2a33f" stroke="#d9821f" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M 572 142 Q 640 142 692 146 Q 668 196 612 198 Q 570 196 556 160 Z" fill="#f8bc55" stroke="#d9821f" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M 588 158 Q 620 182 664 162" fill="none" stroke="#e8913a" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M 584 168 Q 608 190 642 180" fill="none" stroke="#e8913a" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- eye -->
+    <circle cx="548" cy="120" r="7.5" fill="#37424d"/>
+    <circle cx="550.5" cy="117.5" r="2.5" fill="#ffffff"/>
+
+    <!-- wing reaching the handlebar grip -->
+    <path d="M 420 208 Q 470 210 520 232 Q 546 242 556 238 Q 542 258 508 254 Q 456 248 424 240 Q 406 228 420 208 Z" fill="#e6ebf1" stroke="#aab4c0" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M 452 238 q 10 8 24 8 M 480 242 q 9 8 22 8" stroke="#c3ccd6" stroke-width="4" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>

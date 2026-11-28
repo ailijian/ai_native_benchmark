@@ -1,0 +1,38 @@
+{
+  "protocol": "V01-Agent/1.0",
+  "frozen_utc": "2026-11-28T03:45:06.146+00:00",
+  "phase": "formal",
+  "models": {
+    "C-H": "gpt-6-astra",
+    "C-L": "gpt-5.6-sol",
+    "Q-H": "Qwen3.8-Max",
+    "Q-L": "Qwen3.8-Flash"
+  },
+  "requested_reasoning": "medium",
+  "seconds_per_generation": 600,
+  "max_concurrent_generation": 6,
+  "trials_per_cell": 5,
+  "order": "five complete hash-ordered blocks",
+  "image_judges": [
+    "gpt-6-astra",
+    "Qwen3.8-Max"
+  ],
+  "judge_seconds": 360,
+  "disagreement": {
+    "absolute_total_strictly_greater_than": 15,
+    "any_dimension_at_least": 10
+  },
+  "human_sampling": "For each config and workflow select the valid formal ID with smallest SHA-256 of blind-v1|ID. Order by SHA-256 of show-v1|ID; pair adjacent works. Keep mapping private until ballots close.",
+  "exhibit": "960 x 720, white, centered, original aspect ratio",
+  "calibration_slots": 12,
+  "calibration_processes": 22,
+  "limits": "Service-side routing and internal inference are not independently observable. Human preference pending.",
+  "file_sha256": {
+    "benchmarks/V01-pelican/prompt.txt": "b7a1fb52d58e95f2fd9abd28ecf0b043181ab51e88ce22a99c73f6d89dbb716a",
+    "benchmarks/V01-pelican/order.csv": "b1a43ec96a9074afbbe10c8dbb21a4d9a752f55e6f64da1e65b251bcaf055ec8",
+    "judges/rubric.md": "90658fafba733b2b25a2156400715ad1940086620d285b6a8cdb6bbc38eab4d0",
+    "judges/response.txt": "a577c96fc060775543bd86f09f0d26083503f53f926abcbe26e0c3f4268929a3",
+    "runners/render.py": "78bd1363da9bced0e00bf42fd1b2b732de952459af84f46afe9a3dcd39c9cab6",
+    "runners/requirements.txt": "3bbcdbc86f25bc845f0feff6546854cd44efae623f2d5484129e0439922aec92"
+  }
+}

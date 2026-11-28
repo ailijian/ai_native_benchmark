@@ -1,0 +1,94 @@
+{
+  "id": "run-003",
+  "phase": "formal",
+  "task": "V01-Agent",
+  "protocol_version": "1.0",
+  "block": 1,
+  "config": "C-L",
+  "agent": "Codex",
+  "cli_version": "0.171.0-alpha.13.2",
+  "requested_model": "gpt-5.6-sol",
+  "client_reported_model": "gpt-5.6-sol",
+  "provider_model_keys": null,
+  "requested_effort": "medium",
+  "client_reported_effort": "medium",
+  "workflow": "PB1",
+  "task_input": "../../../benchmarks/V01-pelican/prompt.txt",
+  "task_input_sha256": "b7a1fb52d58e95f2fd9abd28ecf0b043181ab51e88ce22a99c73f6d89dbb716a",
+  "budget_seconds": 600,
+  "started_utc": "2026-11-28T03:45:07.191+00:00",
+  "ended_utc": "2026-11-28T03:46:39.268+00:00",
+  "elapsed_seconds": 92.076,
+  "exit_code": 0,
+  "usage": {
+    "input_tokens": 71273,
+    "cached_input_tokens": 65408,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 3946,
+    "reasoning_output_tokens": 271,
+    "total_tokens": 75219
+  },
+  "activity": {
+    "shell_calls": 3,
+    "patch_calls": 1,
+    "preview_command_mentions": 0,
+    "image_view_requests": 0,
+    "svg_versions_observed": 1
+  },
+  "retry_of": null,
+  "reason": null,
+  "status": "valid_delivery",
+  "technical": {
+    "status": "passed",
+    "svg_sha256": "2ce4432ae96411a99ea73874f20c714edc75fca15eb45e84b14083ab1795e79d",
+    "png_sha256": "dfe382e9c8a671328c6fa755c84773d65a18910d95d9ddba163738c67d8f1a0f",
+    "font_sha256": "525979822591a3447cfc49d943d6f7683508e25543407871c0ed8fed05fd2bd9",
+    "canvas": [
+      960,
+      720
+    ]
+  },
+  "assets": {
+    "pelican.svg": "pelican.svg",
+    "render.png": "render.png"
+  },
+  "visual": {
+    "reviews": [
+      {
+        "judge": "gpt-6-astra",
+        "agent": "Codex",
+        "cli_version": "0.171.0-alpha.13.2",
+        "requested_effort": "medium",
+        "client_reported_effort": "medium",
+        "anonymous_id": "8998b1b85fd5",
+        "attempt": 1,
+        "elapsed_seconds": 16.44,
+        "wall_limit_seconds": 360,
+        "tool_calls": 0,
+        "status": "scored",
+        "scores": [
+          20,
+          15,
+          15,
+          20,
+          15
+        ],
+        "total": 85,
+        "evidence": [
+          "长而宽的橙色喙、明显下垂的喉囊与白色鸟身组合，鲜明地表现出鹈鹕特征。",
+          "两轮、辐条、车架、把手和曲柄踏板清楚可见，但鞍座与鸟身的连接被遮挡，链条路径略含糊。",
+          "鸟身位于车架上方，前伸翅膀接触把手，两条腿伸向踏板，骑行动作成立，但脚与踏板的界限不够明确。",
+          "主体完整居中，长喙与双轮形成均衡布局，柔和背景与深色轮廓协调，画面层次清楚。",
+          "夸张长喙、翅膀操控车把及弯曲鸟腿赋予角色趣味，辐条、羽毛线和起伏地景丰富画面。"
+        ],
+        "uncertainty": "仅凭渲染图无法确认 SVG 的静态、自包含及制作方式要求，鞍座和部分传动结构也因遮挡难以判断。"
+      }
+    ],
+    "paired_dimensions": null,
+    "paired_total": null,
+    "disagreement": null
+  },
+  "human_art_edits": 0,
+  "evidence": "删节的允许字段摘要。完整事件、命令及私有工作流材料保存在研究目录。服务内部路由和实际推理强度不可独立观察。",
+  "tool_constraints": "已核对公开配置、隔离探针和会话工具记录。服务侧行为和素材来源仅可部分核实。"
+}
