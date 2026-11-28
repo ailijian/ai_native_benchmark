@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>家庭记账本</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+
+  <aside class="sidenav" aria-label="主导航">
+    <div class="brand"><span class="brand-mark">家</span><span class="brand-name">家庭记账本</span></div>
+    <nav>
+      <button class="nav-btn" data-view="add" type="button"><span class="nav-ico" data-icon="plus"></span>记账</button>
+      <button class="nav-btn" data-view="ledger" type="button"><span class="nav-ico" data-icon="list"></span>账单</button>
+      <button class="nav-btn" data-view="overview" type="button"><span class="nav-ico" data-icon="chart"></span>概览</button>
+    </nav>
+    <button class="nav-btn nav-gear" data-view="settings" type="button"><span class="nav-ico" data-icon="gear"></span>设置</button>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div class="topbar-brand"><span class="brand-mark">家</span><span>家庭记账本</span></div>
+      <button class="icon-btn" data-view="settings" type="button" aria-label="设置"><span class="nav-ico" data-icon="gear"></span></button>
+    </header>
+
+    <!-- 记账 -->
+    <section id="view-add" class="view" aria-label="记账">
+      <h1 class="view-title" id="add-title">记一笔</h1>
+      <div id="edit-banner" class="edit-banner" hidden>
+        <span id="edit-banner-text"></span>
+        <span class="edit-banner-actions">
+          <button id="btn-edit-delete" class="link-danger" type="button">删除这笔</button>
+          <button id="btn-cancel-edit" class="link-plain" type="button">取消修改</button>
+        </span>
+      </div>
+
+      <div class="card form-card">
+        <p class="field-label">金额</p>
+        <div class="amount-field" id="wrap-amount">
+          <span class="amount-unit">¥</span>
+          <input id="f-amount" type="text" inputmode="decimal" autocomplete="off" placeholder="0.00" aria-label="金额（元）">
+        </div>
+        <p class="err" id="err-amount" role="alert"></p>
+
+        <p class="field-label">谁花的</p>
+        <div class="chips" id="chips-member"></div>
+        <div class="inline-add" id="add-member-row" hidden>
+          <input id="new-member" type="text" maxlength="10" placeholder="成员称呼，如：奶奶">
+          <button id="btn-new-member" type="button">确定</button>
+        </div>
+        <p class="err" id="err-member" role="alert"></p>
+
+        <p class="field-label">花在哪</p>
+        <div class="chips chips-wrap" id="chips-category"></div>
+        <div class="inline-add" id="add-category-row" hidden>
+          <input id="new-category" type="text" maxlength="10" placeholder="类别名称，如：宠物">
+          <button id="btn-new-category" type="button">确定</button>
+        </div>
+        <p class="err" id="err-category" role="alert"></p>
+
+        <p class="field-label">日期</p>
+        <input id="f-date" class="text-input" type="date">
+        <p class="err" id="err-date" role="alert"></p>
+
+        <p class="field-label">备注（可选）</p>
+        <input id="f-note" class="text-input" type="text" maxlength="60" placeholder="买了什么、和谁…" autocomplete="off">
+        <p class="err" id="err-note" role="alert"></p>
+
+        <button id="btn-save" class="primary-btn" type="button">保存</button>
+      </div>
+    </section>
+
+    <!-- 账单 -->
+    <section id="view-ledger" class="view" hidden aria-label="账单">
+      <h1 class="view-title">账单</h1>
+      <div class="filter-bar">
+        <div class="search-wrap">
+          <span class="search-ico" data-icon="search"></span>
+          <input id="f-search" type="search" placeholder="搜索备注 / 成员 / 类别" autocomplete="off">
+        </div>
+        <div class="filter-selects">
+          <select id="flt-month" aria-label="按月份筛选"></select>
+          <select id="flt-member" aria-label="按成员筛选"></select>
+          <select id="flt-category" aria-label="按类别筛选"></select>
+        </div>
+        <button id="btn-clear-filters" class="link-plain" type="button" hidden>清除筛选</button>
+      </div>
+      <div class="card list-card" id="ledger-list"></div>
+      <p class="empty-state" id="ledger-empty" hidden>没有找到符合条件的账单，试试调整筛选或记一笔新的。</p>
+    </section>
+
+    <!-- 概览 -->
+    <section id="view-overview" class="view" hidden aria-label="概览">
+      <div class="ov-head">
+        <h1 class="view-title">月度概览</h1>
+        <div class="month-switch">
+          <button id="ov-prev" class="icon-btn" type="button" aria-label="上一月">‹</button>
+          <span id="ov-month-label"></span>
+          <button id="ov-next" class="icon-btn" type="button" aria-label="下一月">›</button>
+        </div>
+      </div>
+      <div class="card total-card" id="ov-total"></div>
+      <div class="card" id="ov-donut-card">
+        <h2 class="card-title">钱花在哪里</h2>
+        <div class="donut-flex">
+          <svg id="ov-donut" viewBox="0 0 140 140" role="img" aria-label="类别占比图"></svg>
+          <div class="legend" id="ov-legend"></div>
+        </div>
+      </div>
+      <div class="card" id="ov-member-card">
+        <h2 class="card-title">谁花得多</h2>
+        <div id="ov-members"></div>
+      </div>
+      <div class="card" id="ov-trend-card">
+        <h2 class="card-title">近几个月支出</h2>
+        <div id="ov-trend"></div>
+      </div>
+      <p class="empty-state" id="ov-empty" hidden>这个月还没有账单。</p>
+    </section>
+
+    <!-- 设置 -->
+    <section id="view-settings" class="view" hidden aria-label="设置">
+      <h1 class="view-title">设置</h1>
+      <div class="card">
+        <h2 class="card-title">家庭成员</h2>
+        <div class="manage-list" id="set-members"></div>
+        <div class="inline-add">
+          <input id="set-member-input" type="text" maxlength="10" placeholder="新成员称呼">
+          <button id="set-member-add" type="button">添加</button>
+        </div>
+        <p class="err" id="set-member-err" role="alert"></p>
+      </div>
+      <div class="card">
+        <h2 class="card-title">支出类别</h2>
+        <div class="manage-list" id="set-categories"></div>
+        <div class="inline-add">
+          <input id="set-category-input" type="text" maxlength="10" placeholder="新类别名称">
+          <button id="set-category-add" type="button">添加</button>
+        </div>
+        <p class="err" id="set-category-err" role="alert"></p>
+      </div>
+      <div class="card">
+        <h2 class="card-title">演示数据</h2>
+        <p class="hint">重置将清除本机上的全部记账修改，恢复为最初的 24 条示例账单。</p>
+        <button id="btn-reset" class="danger-btn" type="button">重置为示例数据</button>
+      </div>
+    </section>
+  </main>
+</div>
+
+<nav class="bottomnav" aria-label="主导航">
+  <button class="bnav-btn" data-view="add" type="button"><span class="nav-ico" data-icon="plus"></span><span>记账</span></button>
+  <button class="bnav-btn" data-view="ledger" type="button"><span class="nav-ico" data-icon="list"></span><span>账单</span></button>
+  <button class="bnav-btn" data-view="overview" type="button"><span class="nav-ico" data-icon="chart"></span><span>概览</span></button>
+</nav>
+
+<div id="toast" class="toast" hidden></div>
+
+<div id="confirm-mask" class="confirm-mask" hidden>
+  <div class="confirm-box" role="dialog" aria-modal="true" aria-labelledby="confirm-title">
+    <h3 id="confirm-title"></h3>
+    <p id="confirm-body"></p>
+    <div class="confirm-actions">
+      <button id="confirm-no" type="button">取消</button>
+      <button id="confirm-yes" class="danger-btn-solid" type="button">确定删除</button>
+    </div>
+  </div>
+</div>
+
+<script src="core.js"></script>
+<script src="seed-data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

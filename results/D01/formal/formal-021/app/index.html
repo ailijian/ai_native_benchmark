@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#F4F1EA" />
+<title>我们家的账本 · 简单记录，月底一看就懂</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="app">
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 7.5A2.5 2.5 0 0 1 6.5 5H19a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H6.5A2.5 2.5 0 0 1 4 16.5z"/>
+          <path d="M4 16.6A2.4 2.4 0 0 1 6.4 14.2H20"/>
+          <circle cx="16.4" cy="10.4" r="1.1"/>
+        </svg>
+      </span>
+      <div class="brand-text">
+        <strong>我们家的账本</strong>
+        <small id="today-label">账本今天更新</small>
+      </div>
+    </div>
+    <nav class="nav-desktop" aria-label="主导航">
+      <button type="button" class="nav-btn is-active" data-view="record">记一笔</button>
+      <button type="button" class="nav-btn" data-view="report">月度总览</button>
+      <button type="button" class="nav-btn" data-view="bills">账单</button>
+    </nav>
+  </header>
+
+  <main class="views">
+
+    <!-- ============ 记一笔 ============ -->
+    <section class="view is-active" id="view-record">
+      <div class="mini-total" id="mini-total"></div>
+      <div class="edit-banner" id="edit-banner" hidden>
+        <span>正在修改一笔已记的账</span>
+        <button type="button" class="link-btn" id="cancel-edit">取消修改</button>
+      </div>
+
+      <div class="card record-card">
+        <div class="field">
+          <label class="field-label" for="amount">花了多少钱</label>
+          <div class="amount-line" id="amount-line">
+            <span class="cny" aria-hidden="true">¥</span>
+            <input id="amount" class="amount-input" type="text" inputmode="decimal" autocomplete="off"
+                   spellcheck="false" placeholder="0.00" aria-describedby="err-amount" />
+            <span class="unit">元</span>
+          </div>
+          <p class="err" id="err-amount" role="alert" aria-live="polite"></p>
+        </div>
+
+        <div class="field">
+          <div class="label-row">
+            <span class="field-label">花在什么上面</span>
+            <button type="button" class="link-btn" id="cat-add-toggle">+ 新类别</button>
+          </div>
+          <div class="chips" id="cat-chips"></div>
+          <div class="add-row" id="cat-add-row" hidden>
+            <input id="cat-add-input" type="text" maxlength="6" placeholder="类别名称，2-4 个字" autocomplete="off" />
+            <button type="button" class="btn-mini" id="cat-add-save">添加</button>
+          </div>
+          <p class="err" id="err-category" role="alert" aria-live="polite"></p>
+        </div>
+
+        <div class="field">
+          <div class="label-row">
+            <span class="field-label">谁花的钱</span>
+            <button type="button" class="link-btn" id="member-add-toggle">+ 新成员</button>
+          </div>
+          <div class="chips" id="member-chips"></div>
+          <div class="add-row" id="member-add-row" hidden>
+            <input id="member-add-input" type="text" maxlength="6" placeholder="成员昵称，2-6 个字" autocomplete="off" />
+            <button type="button" class="btn-mini" id="member-add-save">添加</button>
+          </div>
+          <p class="err" id="err-member" role="alert" aria-live="polite"></p>
+        </div>
+
+        <div class="field">
+          <div class="label-row">
+            <span class="field-label">什么时候</span>
+            <span class="date-quick">
+              <button type="button" class="chip-mini" data-quick="0">今天</button>
+              <button type="button" class="chip-mini" data-quick="1">昨天</button>
+              <button type="button" class="chip-mini" data-quick="2">前天</button>
+            </span>
+          </div>
+          <input id="date" class="text-input" type="date" />
+          <p class="err" id="err-date" role="alert" aria-live="polite"></p>
+        </div>
+
+        <div class="field">
+          <div class="label-row">
+            <span class="field-label">备注 <small class="optional">可以留空</small></span>
+            <span class="note-count" id="note-count">0/20</span>
+          </div>
+          <input id="note" class="text-input" type="text" maxlength="20" placeholder="例如：周末买菜" autocomplete="off" />
+        </div>
+
+        <div class="record-actions">
+          <button type="button" class="btn-primary" id="save-btn">记住这笔</button>
+          <button type="button" class="btn-ghost" id="reset-btn">清空</button>
+        </div>
+        <p class="save-hint" id="save-hint" aria-live="polite"></p>
+      </div>
+
+      <div class="card recent-card">
+        <div class="card-head">
+          <h2>刚刚记的</h2>
+          <button type="button" class="link-btn" data-view="bills">看全部账单 ›</button>
+        </div>
+        <div id="recent-list"></div>
+      </div>
+    </section>
+
+    <!-- ============ 月度总览 ============ -->
+    <section class="view" id="view-report">
+      <div class="month-bar">
+        <button type="button" class="round-btn" id="prev-month" aria-label="上个月">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>
+        </button>
+        <strong class="month-label" id="month-label">2026年11月</strong>
+        <button type="button" class="round-btn" id="next-month" aria-label="下个月">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+      <div id="report-body"></div>
+    </section>
+
+    <!-- ============ 账单 ============ -->
+    <section class="view" id="view-bills">
+      <div class="card bills-tools">
+        <div class="search-line">
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/></svg>
+          <input id="search" type="search" placeholder="搜备注、成员、类别、金额或日期" autocomplete="off" />
+          <button type="button" class="link-btn" id="clear-search" hidden>清除</button>
+        </div>
+        <div class="filter-line">
+          <select id="f-month" class="select"><option value="">全部月份</option></select>
+          <select id="f-member" class="select"><option value="">全部成员</option></select>
+          <select id="f-cat" class="select"><option value="">全部类别</option></select>
+          <button type="button" class="link-btn" id="filter-reset">重置</button>
+        </div>
+        <p class="bills-summary" id="bills-summary"></p>
+      </div>
+      <div id="bills-list"></div>
+    </section>
+
+  </main>
+
+  <nav class="tabbar" aria-label="底部导航">
+    <button type="button" class="tab is-active" data-view="record">
+      <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>
+      <span>记一笔</span>
+    </button>
+    <button type="button" class="tab" data-view="report">
+      <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V9M10 19V5M16 19v-6M22 19H2"/></svg>
+      <span>总览</span>
+    </button>
+    <button type="button" class="tab" data-view="bills">
+      <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg>
+      <span>账单</span>
+    </button>
+  </nav>
+</div>
+
+<div class="toast" id="toast" hidden>
+  <span id="toast-msg"></span>
+  <button type="button" id="toast-action" hidden></button>
+</div>
+
+<script type="application/json" id="seed-fallback">
+{
+  "business_date": "2026-11-28",
+  "currency": "CNY",
+  "members": ["林岚", "陈宇", "小禾"],
+  "categories": ["餐饮", "日用", "交通", "教育", "健康", "居住"],
+  "expenses": [
+    {"id":"E001","date":"2026-10-02","member":"林岚","category":"餐饮","amount_fen":3250,"note":"早餐"},
+    {"id":"E002","date":"2026-10-04","member":"陈宇","category":"日用","amount_fen":8620,"note":"家庭日用品"},
+    {"id":"E003","date":"2026-10-05","member":"小禾","category":"交通","amount_fen":1200,"note":"公交充值"},
+    {"id":"E004","date":"2026-10-08","member":"小禾","category":"教育","amount_fen":18900,"note":"绘画课程"},
+    {"id":"E005","date":"2026-10-11","member":"林岚","category":"健康","amount_fen":6850,"note":"门诊"},
+    {"id":"E006","date":"2026-10-12","member":"陈宇","category":"居住","amount_fen":21680,"note":"水电费"},
+    {"id":"E007","date":"2026-10-15","member":"陈宇","category":"餐饮","amount_fen":14650,"note":"周末聚餐"},
+    {"id":"E008","date":"2026-10-18","member":"林岚","category":"日用","amount_fen":4399,"note":"清洁用品"},
+    {"id":"E009","date":"2026-10-21","member":"陈宇","category":"交通","amount_fen":5600,"note":"加油"},
+    {"id":"E010","date":"2026-10-24","member":"小禾","category":"教育","amount_fen":3580,"note":"练习册"},
+    {"id":"E011","date":"2026-10-26","member":"林岚","category":"餐饮","amount_fen":9735,"note":"蔬菜采购"},
+    {"id":"E012","date":"2026-10-30","member":"陈宇","category":"居住","amount_fen":12000,"note":"网络费"},
+    {"id":"E013","date":"2026-11-01","member":"林岚","category":"日用","amount_fen":5680,"note":"纸巾补货"},
+    {"id":"E014","date":"2026-11-03","member":"陈宇","category":"餐饮","amount_fen":4835,"note":"周二晚餐"},
+    {"id":"E015","date":"2026-11-04","member":"小禾","category":"交通","amount_fen":1800,"note":"交通卡"},
+    {"id":"E016","date":"2026-11-06","member":"林岚","category":"健康","amount_fen":9750,"note":"配药"},
+    {"id":"E017","date":"2026-11-07","member":"小禾","category":"教育","amount_fen":26800,"note":"游泳课"},
+    {"id":"E018","date":"2026-11-10","member":"陈宇","category":"居住","amount_fen":23860,"note":"水电费"},
+    {"id":"E019","date":"2026-11-12","member":"林岚","category":"餐饮","amount_fen":12345,"note":"家庭买菜"},
+    {"id":"E020","date":"2026-11-15","member":"陈宇","category":"交通","amount_fen":8800,"note":"加油"},
+    {"id":"E021","date":"2026-11-18","member":"小禾","category":"教育","amount_fen":6580,"note":"故事书"},
+    {"id":"E022","date":"2026-11-20","member":"林岚","category":"日用","amount_fen":7450,"note":"厨具"},
+    {"id":"E023","date":"2026-11-23","member":"陈宇","category":"餐饮","amount_fen":17590,"note":"家庭聚餐"},
+    {"id":"E024","date":"2026-11-26","member":"林岚","category":"居住","amount_fen":9900,"note":"物业维修"}
+  ]
+}
+</script>
+<script src="core.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
