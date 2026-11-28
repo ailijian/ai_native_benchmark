@@ -46,7 +46,21 @@
           "limitation": "A-side mobile entry screenshot missing"
         }
       ]
+    },
+    {
+      "respondent": "Founder",
+      "verbatim": "无法判断",
+      "material_revision": "dfaefd8",
+      "choices": [
+        {
+          "pair": 3,
+          "choice": "无法判断",
+          "status": "valid",
+          "reason": null,
+          "limitation": "B 侧缺少手机记账及纠错截图。"
+        }
+      ]
     }
   ],
-  "scope": "1 位评价者、5 个有效选择（A 2 次、B 3 次）。第 3 组原票留档、待另行看图作答。评价者未给选择理由。"
+  "scope": "1 位评价者，6 组均已获得针对实际图册的回答。5 个方向性选择中 A 2 次、B 3 次；第 3 组有效回答为“无法判断”。早于作品的原票 A 独立保留，不计入有效统计。评价者未提供理由。"
 }
