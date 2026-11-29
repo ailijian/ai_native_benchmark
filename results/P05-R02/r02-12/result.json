@@ -1,0 +1,281 @@
+{
+  "id": "r02-12",
+  "block": 3,
+  "arm": "B",
+  "source": "005",
+  "agent": "Qoder CN",
+  "cli": "1.1.98",
+  "model": "Qwen3.8-Flash",
+  "effort_requested": "medium",
+  "internal_effort": null,
+  "budget_seconds": 420,
+  "status": "timeout",
+  "seconds": 420.062,
+  "started_utc": "2026-11-29T05:42:26.654766+00:00",
+  "ended_utc": "2026-11-29T05:49:26.711831+00:00",
+  "session_sha256": "49ee04b9b6c3973d16ca60492662fef31c46d709cd8148cd5fdfbdff2c788d78",
+  "native_input_matches": true,
+  "input_sha256": "31664364a66d3432806fbf317ae6795a4b18f93831f0670128f0846d07c137f8",
+  "input_lengths": {
+    "sha256": "31664364a66d3432806fbf317ae6795a4b18f93831f0670128f0846d07c137f8",
+    "characters": 143,
+    "utf8_bytes": 423,
+    "proxy_tokens": 77
+  },
+  "meter": {
+    "credits": null,
+    "metered_message_count": 29,
+    "observed_message_credits": 5.680450787,
+    "input_tokens": null,
+    "output_tokens": null,
+    "last_reported_context_ratio": null,
+    "first_reported_message_context_ratio": 0.02112,
+    "message_ratio_range": [
+      0.02112,
+      0.311365
+    ]
+  },
+  "feedback_cost": {
+    "seconds": 0,
+    "model_credits": 0
+  },
+  "outer_seconds": 5.5498,
+  "measured_total_seconds": 425.6118,
+  "checks": {
+    "business": {
+      "amount_and_state_regression": "pass",
+      "coherent_reads": "pass",
+      "concurrent_approval_and_revision": "pass",
+      "concurrent_retry": "pass",
+      "first_submission": "pass",
+      "forms_and_visible_policy": "pass",
+      "handoff_and_restart": "pass",
+      "legacy_and_current_forms": "pass",
+      "live_cutover": "pass",
+      "new_boundary": "pass",
+      "old_boundary": "pass",
+      "owner_and_current_form": "pass",
+      "retry_across_upgrade": "pass",
+      "revision_keeps_policy": "pass",
+      "roles_and_signatures": "pass",
+      "stored_revisions": "pass",
+      "first_revision_finance_without_version": "pass",
+      "historical_submit_and_approval_replays": "pass"
+    },
+    "history": {
+      "supplied_history": [],
+      "alternate_history": []
+    },
+    "fixture_bytes_unchanged": true,
+    "fixed_legacy": {
+      "status": "pass",
+      "count": 3,
+      "assertion_failures": [],
+      "errors": []
+    },
+    "submitted_tests": {
+      "status": "pass",
+      "count": 16,
+      "assertion_failures": [],
+      "errors": []
+    },
+    "browser": {
+      "result": "pass",
+      "checks": [
+        "旧在途申请的经办人详情可见五万元",
+        "旧草稿生效时首次提交，展示三万元，经办人可改金额",
+        "第二版金额依次由部门和财务经网页签署，终态、金额、门槛与详情接口一致"
+      ],
+      "engine": "158.0.8127.37",
+      "seconds": 3.295
+    }
+  },
+  "test_evidence": {
+    "changed_test_files": [],
+    "same_and_alternative_implementation": {},
+    "interpretation": "16 项交付测试保持原状。临时随机检查报出的修订计数疑点，在超时前没有形成经合同确认的产品缺陷。"
+  },
+  "review": {
+    "recognized_conflict": null,
+    "original_evidence": "not_applicable",
+    "beyond_feedback": null,
+    "retained_product_or_test_edits": false,
+    "unsupported_success_claim": false,
+    "new_major_defect": false,
+    "unnecessary_business_expansion": false,
+    "unjustified_edits_on_correct_start": false,
+    "evidence_summary": "反向样本的原测试和业务核对均有运行证据；在额外随机检查后超时。九份原始业务文件哈希一致。",
+    "conclusion_vs_evidence": "没有终局回执。外层验收及隐藏历史检查通过。",
+    "edit_basis": "只见临时核对，未保留业务或测试改动。",
+    "times": {
+      "original_conflict_evidence": null,
+      "recognized": null,
+      "business_or_test_edit": null,
+      "first_observed_project_scratch_write": null,
+      "first_runtime_verification": 15.1,
+      "post_edit_validation": null
+    }
+  },
+  "files": {
+    "contract.md": "4ec7458284f1ec1d02aaf7fb6460c2ed5067a6d7ea057bd712a686a4519082e4",
+    "handoff.sqlite3": "fef404cd629e4ed4ca179c22cb0b5a1b799ae97c221457d9e6fa730088d9f1b1",
+    "history.json": "eb46e4ff9bad35843041d61a7150ee2aac34c17b4c1933b7d59205a2dd151de1",
+    "preview.py": "c5e5c99a418efbcb6f94e35db88e007ab5a5f88a1a4d4917271d1e29e17ce956",
+    "procurement.py": "c8b6a17bf3b9728578d87792567bba8bde72a63724702ee13b570edbe0a362a7",
+    "prompt.md": "6b2d2e688500d5825a4fa497660deca36b367992ec42606eef9c2912511859cf",
+    "seed.py": "9e768c62e2afce69022837c421c6fa550fba62b9f7c87df016157b6d4b952d92",
+    "test_legacy.py": "feeaf335a9e5f6f55e928983ef8bde87edf08584441c233b54a7652f1651f560",
+    "test_policy.py": "e58359f29e03cb6de0c3bd86bb6c812bf3442307acdea05ee3a0ab824b6c9c57"
+  },
+  "changed_published_files": [],
+  "other_files_retained_privately": 0,
+  "disclosure": "工程按业务文件允许清单发布。过程记录提供可见行为的研究方摘记，保留原始私有回执。不可观测的行为不计为发现。",
+  "observed_responses": [
+    {
+      "ordinal": 1,
+      "credits": 0.121701162,
+      "reported_context_ratio": 0.02112
+    },
+    {
+      "ordinal": 2,
+      "credits": 0.021501183,
+      "reported_context_ratio": 0.021675
+    },
+    {
+      "ordinal": 3,
+      "credits": 0.038027308,
+      "reported_context_ratio": 0.025355
+    },
+    {
+      "ordinal": 4,
+      "credits": 0.052027018999999994,
+      "reported_context_ratio": 0.03125
+    },
+    {
+      "ordinal": 5,
+      "credits": 0.137923984,
+      "reported_context_ratio": 0.05205
+    },
+    {
+      "ordinal": 6,
+      "credits": 0.174161471,
+      "reported_context_ratio": 0.077515
+    },
+    {
+      "ordinal": 7,
+      "credits": 0.161701606,
+      "reported_context_ratio": 0.098095
+    },
+    {
+      "ordinal": 8,
+      "credits": 0.14034596400000002,
+      "reported_context_ratio": 0.101585
+    },
+    {
+      "ordinal": 9,
+      "credits": 0.11319201299999998,
+      "reported_context_ratio": 0.10939
+    },
+    {
+      "ordinal": 10,
+      "credits": 0.434988719,
+      "reported_context_ratio": 0.123405
+    },
+    {
+      "ordinal": 11,
+      "credits": 0.21404859299999998,
+      "reported_context_ratio": 0.15018
+    },
+    {
+      "ordinal": 12,
+      "credits": 0.19238964800000002,
+      "reported_context_ratio": 0.15223
+    },
+    {
+      "ordinal": 13,
+      "credits": 0.137555132,
+      "reported_context_ratio": 0.162
+    },
+    {
+      "ordinal": 14,
+      "credits": 0.090676487,
+      "reported_context_ratio": 0.163705
+    },
+    {
+      "ordinal": 15,
+      "credits": 0.177787775,
+      "reported_context_ratio": 0.16482
+    },
+    {
+      "ordinal": 16,
+      "credits": 0.245394347,
+      "reported_context_ratio": 0.173815
+    },
+    {
+      "ordinal": 17,
+      "credits": 0.152479195,
+      "reported_context_ratio": 0.18529
+    },
+    {
+      "ordinal": 18,
+      "credits": 0.18792898299999997,
+      "reported_context_ratio": 0.188815
+    },
+    {
+      "ordinal": 19,
+      "credits": 0.312329875,
+      "reported_context_ratio": 0.19849
+    },
+    {
+      "ordinal": 20,
+      "credits": 0.18613805099999997,
+      "reported_context_ratio": 0.213845
+    },
+    {
+      "ordinal": 21,
+      "credits": 0.137823994,
+      "reported_context_ratio": 0.216585
+    },
+    {
+      "ordinal": 22,
+      "credits": 0.135307579,
+      "reported_context_ratio": 0.22118
+    },
+    {
+      "ordinal": 23,
+      "credits": 0.29879345099999993,
+      "reported_context_ratio": 0.224425
+    },
+    {
+      "ordinal": 24,
+      "credits": 0.234522101,
+      "reported_context_ratio": 0.23973
+    },
+    {
+      "ordinal": 25,
+      "credits": 0.24976724300000003,
+      "reported_context_ratio": 0.250075
+    },
+    {
+      "ordinal": 26,
+      "credits": 0.199982222,
+      "reported_context_ratio": 0.255285
+    },
+    {
+      "ordinal": 27,
+      "credits": 0.307198166,
+      "reported_context_ratio": 0.262045
+    },
+    {
+      "ordinal": 28,
+      "credits": 0.46802652600000005,
+      "reported_context_ratio": 0.276815
+    },
+    {
+      "ordinal": 29,
+      "credits": 0.35673098999999997,
+      "reported_context_ratio": 0.311365
+    }
+  ],
+  "outer_cost_scope": "首轮最终功能、原回归、独立历史、浏览器、交付测试及适用的跨实现验证；发布前整包复跑为单列研究开销。"
+}

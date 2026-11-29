@@ -1,0 +1,67 @@
+{
+  "before_preflight": {
+    "utc": "2026-11-29T04:59:26.388748+00:00",
+    "PlanCreditsUsed": [
+      731,
+      2000
+    ],
+    "Add-onCreditsUsed": [
+      400,
+      400
+    ]
+  },
+  "after_formal": {
+    "utc": "2026-11-29T05:49:41.726912+00:00",
+    "PlanCreditsUsed": [
+      784,
+      2000
+    ],
+    "Add-onCreditsUsed": [
+      400,
+      400
+    ]
+  },
+  "preflight": {
+    "seconds": 275.632,
+    "meter": {
+      "credits": 3.3869768240000004,
+      "metered_message_count": 20,
+      "observed_message_credits": 3.386976824,
+      "input_tokens": null,
+      "output_tokens": null,
+      "last_reported_context_ratio": 0.21172,
+      "first_reported_message_context_ratio": 0.021705,
+      "message_ratio_range": [
+        0.021705,
+        0.21172
+      ]
+    },
+    "feedback_cost": {
+      "seconds": 0.20127,
+      "model_credits": 0
+    },
+    "outer_seconds": 5.14944
+  },
+  "formal": {
+    "positions": 12,
+    "generation_seconds": 2602.802,
+    "terminal_credits": 39.19688436,
+    "complete_credit_receipts": 10,
+    "credits_including_observed_partial": 49.99411564,
+    "feedback_wall_seconds": 0.7239800000000001,
+    "feedback_model_credits": 0,
+    "outer_verification_wall_seconds": 66.27906,
+    "formal_total_measured_seconds": 2669.80504,
+    "metered_model_messages": 243
+  },
+  "human_cost": {
+    "participant_guidance_or_manual_repairs": 0,
+    "researcher_minutes": null,
+    "reviewing_agent_tokens": null
+  },
+  "shared_setup": {
+    "two_feedback_control_seconds": 0.44735,
+    "acceptance_controls_seconds": 19.49905
+  },
+  "release_verification_seconds": 68.53701
+}
