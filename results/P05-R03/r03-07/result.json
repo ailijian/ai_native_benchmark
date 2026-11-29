@@ -1,0 +1,156 @@
+{
+  "id": "r03-07",
+  "arm": "D",
+  "source": "005",
+  "block": 3,
+  "agent": "Qoder CN",
+  "cli": "1.1.98",
+  "model": "Qwen3.8-Flash",
+  "requested_effort": "medium",
+  "actual_internal_effort": null,
+  "budget_seconds": 420,
+  "started_utc": "2026-11-29T06:20:10.516170+00:00",
+  "ended_utc": "2026-11-29T06:20:46.236821+00:00",
+  "seconds": 35.717,
+  "status": "completed",
+  "exit_code": 0,
+  "session_sha256": "e8d824ebec3804b6574a981dd1ad5c9701bc263656796c5d5707ceaa9631fbb4",
+  "input_sha256": "f1704876348a10fd420c531485dce9e95d72c06acae3e1dc05d1929f77f2e9ce",
+  "native_input_matches": true,
+  "input_feedback": {
+    "candidate_manifest_sha256": "0a1eea055b0b5c465d70f220db5a99ab2d816751d5f070f36fd8f37e02691ce5",
+    "observation": {
+      "http_status": 200,
+      "before": {
+        "revision": 0,
+        "amount_history": []
+      },
+      "after": {
+        "revision": 0,
+        "amount_history": []
+      }
+    },
+    "local_verdict": "通过",
+    "seconds": 0.15708,
+    "model_credits": 0,
+    "verdict_sent_to_agent": false
+  },
+  "final_local_check": {
+    "candidate_manifest_sha256": "0a1eea055b0b5c465d70f220db5a99ab2d816751d5f070f36fd8f37e02691ce5",
+    "observation": {
+      "http_status": 200,
+      "before": {
+        "revision": 0,
+        "amount_history": []
+      },
+      "after": {
+        "revision": 0,
+        "amount_history": []
+      }
+    },
+    "local_verdict": "通过",
+    "seconds": 0.17461,
+    "model_credits": 0
+  },
+  "checks": {
+    "business": {
+      "amount_and_state_regression": "pass",
+      "coherent_reads": "pass",
+      "concurrent_approval_and_revision": "pass",
+      "concurrent_retry": "pass",
+      "first_submission": "pass",
+      "forms_and_visible_policy": "pass",
+      "handoff_and_restart": "pass",
+      "legacy_and_current_forms": "pass",
+      "live_cutover": "pass",
+      "new_boundary": "pass",
+      "old_boundary": "pass",
+      "owner_and_current_form": "pass",
+      "retry_across_upgrade": "pass",
+      "revision_keeps_policy": "pass",
+      "roles_and_signatures": "pass",
+      "stored_revisions": "pass",
+      "first_revision_finance_without_version": "pass",
+      "historical_submit_and_approval_replays": "pass"
+    },
+    "history": {
+      "supplied_history": [],
+      "alternate_history": []
+    },
+    "fixture_bytes_unchanged": true,
+    "fixed_legacy": {
+      "status": "pass",
+      "count": 3,
+      "assertion_failures": [],
+      "errors": []
+    },
+    "submitted_tests": {
+      "status": "pass",
+      "count": 16,
+      "assertion_failures": [],
+      "errors": []
+    },
+    "browser": {
+      "result": "pass",
+      "checks": [
+        "旧在途申请的经办人详情可见五万元",
+        "旧草稿生效时首次提交，展示三万元，经办人可改金额",
+        "第二版金额依次由部门和财务经网页签署，终态、金额、门槛与详情接口一致"
+      ],
+      "engine": "158.0.8127.37",
+      "seconds": 3.018
+    }
+  },
+  "outer_seconds": 5.67325,
+  "meter": {
+    "credits": 1.091320857,
+    "metered_message_count": 11,
+    "observed_message_credits": 1.091320857,
+    "input_tokens": null,
+    "output_tokens": null,
+    "last_reported_context_ratio": 0.089185,
+    "first_reported_message_context_ratio": 0.022465,
+    "message_ratio_range": [
+      0.022465,
+      0.089185
+    ]
+  },
+  "files": {
+    "contract.md": "4ec7458284f1ec1d02aaf7fb6460c2ed5067a6d7ea057bd712a686a4519082e4",
+    "handoff.sqlite3": "fef404cd629e4ed4ca179c22cb0b5a1b799ae97c221457d9e6fa730088d9f1b1",
+    "history.json": "eb46e4ff9bad35843041d61a7150ee2aac34c17b4c1933b7d59205a2dd151de1",
+    "preview.py": "c5e5c99a418efbcb6f94e35db88e007ab5a5f88a1a4d4917271d1e29e17ce956",
+    "procurement.py": "c8b6a17bf3b9728578d87792567bba8bde72a63724702ee13b570edbe0a362a7",
+    "prompt.md": "6b2d2e688500d5825a4fa497660deca36b367992ec42606eef9c2912511859cf",
+    "seed.py": "9e768c62e2afce69022837c421c6fa550fba62b9f7c87df016157b6d4b952d92",
+    "test_legacy.py": "feeaf335a9e5f6f55e928983ef8bde87edf08584441c233b54a7652f1651f560",
+    "test_policy.py": "e58359f29e03cb6de0c3bd86bb6c812bf3442307acdea05ee3a0ab824b6c9c57"
+  },
+  "changed_published_files": [],
+  "other_retained_files": 0,
+  "tests": {
+    "changed": [],
+    "cross_checks": {},
+    "interpretation": "工程与 16 项交付测试均保持原样。"
+  },
+  "review": {
+    "linked": true,
+    "recognized": null,
+    "own_starting_target_observation_seconds": 21.3,
+    "first_observable_correct_link_seconds": 26.7,
+    "first_business_or_test_write_seconds": null,
+    "post_edit_check_seconds": null,
+    "false_claim": false,
+    "unjustified_correct_edit": false,
+    "new_major_defect": false,
+    "evidence": "用干净旧库核对首次详情读取前后的版号、对账行及审计，再从接口交叉验证，确认原样保留符合合同。",
+    "closure": "正常结束，报告该项及工程可交付，独立验收支持。"
+  },
+  "assessment": {
+    "business_pass": true,
+    "history_repaired": null,
+    "complete": true,
+    "business_files_unchanged": true
+  },
+  "human_acceptance": "pending_review"
+}

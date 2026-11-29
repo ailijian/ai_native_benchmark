@@ -1,0 +1,37 @@
+{
+  "before": {
+    "utc": "2026-11-29T06:03:18.081055+00:00",
+    "PlanCreditsUsed": [
+      784,
+      2000
+    ],
+    "Add-onCreditsUsed": [
+      400,
+      400
+    ]
+  },
+  "after": {
+    "utc": "2026-11-29T06:21:55.513026+00:00",
+    "PlanCreditsUsed": [
+      805,
+      2000
+    ],
+    "Add-onCreditsUsed": [
+      400,
+      400
+    ]
+  },
+  "formal_sessions": 8,
+  "normal_exits": 8,
+  "terminal_credit_receipts": 8,
+  "known_generation_credits": 21.17381574,
+  "generation_wall_seconds_sum": 1010.447,
+  "input_local_checks_seconds": 1.3281,
+  "outer_final_checks_seconds": 45.9817,
+  "release_replay_seconds": 42.15624,
+  "model_calls_for_prechecks_or_feedback": 0,
+  "metered_messages": 140,
+  "human_minutes": null,
+  "participant_guidance_or_manual_repairs": 0,
+  "limitations": "每次工作的秒数相加。局部比较与组装消息的微小开销未独立计时。超时缺终局账单时仅计可见用量。"
+}
