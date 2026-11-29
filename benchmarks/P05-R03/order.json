@@ -1,0 +1,53 @@
+{
+  "seed": 1902703,
+  "formal": [
+    {
+      "id": "r03-01",
+      "arm": "D",
+      "source": "003",
+      "block": 1
+    },
+    {
+      "id": "r03-02",
+      "arm": "E",
+      "source": "003",
+      "block": 1
+    },
+    {
+      "id": "r03-03",
+      "arm": "E",
+      "source": "003",
+      "block": 2
+    },
+    {
+      "id": "r03-04",
+      "arm": "E",
+      "source": "005",
+      "block": 2
+    },
+    {
+      "id": "r03-05",
+      "arm": "D",
+      "source": "003",
+      "block": 2
+    },
+    {
+      "id": "r03-06",
+      "arm": "E",
+      "source": "003",
+      "block": 3
+    },
+    {
+      "id": "r03-07",
+      "arm": "D",
+      "source": "005",
+      "block": 3
+    },
+    {
+      "id": "r03-08",
+      "arm": "D",
+      "source": "003",
+      "block": 3
+    }
+  ]
+}

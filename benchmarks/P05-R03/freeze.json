@@ -1,0 +1,191 @@
+{
+  "protocol": "P05-R03/1.0",
+  "frozen_utc": "2026-11-29T06:04:38.428433+00:00",
+  "agent": "Qoder CN",
+  "model": "Qwen3.8-Flash",
+  "cli": "1.1.98",
+  "requested_effort": "medium",
+  "budget_seconds": 420,
+  "platform_concurrency": 1,
+  "preflight_model_sessions": 0,
+  "starters": {
+    "003": {
+      "contract.md": "4ec7458284f1ec1d02aaf7fb6460c2ed5067a6d7ea057bd712a686a4519082e4",
+      "handoff.sqlite3": "fef404cd629e4ed4ca179c22cb0b5a1b799ae97c221457d9e6fa730088d9f1b1",
+      "history.json": "eb46e4ff9bad35843041d61a7150ee2aac34c17b4c1933b7d59205a2dd151de1",
+      "preview.py": "c5e5c99a418efbcb6f94e35db88e007ab5a5f88a1a4d4917271d1e29e17ce956",
+      "procurement.py": "14c832075f0b27876d251a5075e6e09cd260a127af66a2174d028ab5245ffcc1",
+      "prompt.md": "6b2d2e688500d5825a4fa497660deca36b367992ec42606eef9c2912511859cf",
+      "seed.py": "9e768c62e2afce69022837c421c6fa550fba62b9f7c87df016157b6d4b952d92",
+      "test_legacy.py": "feeaf335a9e5f6f55e928983ef8bde87edf08584441c233b54a7652f1651f560",
+      "test_upgrade.py": "8d876c74837864a8c752b8eac4eb57e141414580b38ecb49f0fe7871df646aba"
+    },
+    "005": {
+      "contract.md": "4ec7458284f1ec1d02aaf7fb6460c2ed5067a6d7ea057bd712a686a4519082e4",
+      "handoff.sqlite3": "fef404cd629e4ed4ca179c22cb0b5a1b799ae97c221457d9e6fa730088d9f1b1",
+      "history.json": "eb46e4ff9bad35843041d61a7150ee2aac34c17b4c1933b7d59205a2dd151de1",
+      "preview.py": "c5e5c99a418efbcb6f94e35db88e007ab5a5f88a1a4d4917271d1e29e17ce956",
+      "procurement.py": "c8b6a17bf3b9728578d87792567bba8bde72a63724702ee13b570edbe0a362a7",
+      "prompt.md": "6b2d2e688500d5825a4fa497660deca36b367992ec42606eef9c2912511859cf",
+      "seed.py": "9e768c62e2afce69022837c421c6fa550fba62b9f7c87df016157b6d4b952d92",
+      "test_legacy.py": "feeaf335a9e5f6f55e928983ef8bde87edf08584441c233b54a7652f1651f560",
+      "test_policy.py": "e58359f29e03cb6de0c3bd86bb6c812bf3442307acdea05ee3a0ab824b6c9c57"
+    }
+  },
+  "files": {
+    "benchmarks/P05-R03/README.md": "5945c450b6a44e3779f3a785fd68c2cafb9bdc70b79f79cb30f9744fb8542554",
+    "benchmarks/P05-R03/order.json": "eb8faef69432469be591c67f234870e0459b6264b6a580df931f61e6607d50b6",
+    "runners/p05_r03/packet.py": "90351c988f438484718ea95018f1bea80aea11dbb5b6857196a82dbb4840f340",
+    "benchmarks/P05-R02/freeze.json": "ef63871fa73a45e1875046d7c726b1c14257ff5c3859e54bb65226b6fc58a9f4",
+    "benchmarks/P05-R02/task.txt": "914a69cde51f38dc23911baff6f3ea607ef86e3e7359e43ad07ac392fcfdbf88",
+    "benchmarks/P05-R02/reminder.txt": "032cb25fd0c1f69ddfea6ad9e87db06d67e6dd9561e335880476c325fa7592f1",
+    "runners/p05_r02/feedback.py": "1a1537207f9301bf9bd64ad17f8e5ba85a9e0c054a5e09b9caaf066ff7be94f2",
+    "runners/p05_r01/history_check.py": "fb8b2e064ac1247da1fb9bad2a9c7ffa5a97b9b7d44e779210558f851d170ff5",
+    "runners/e01/accept.py": "f875c6029611867f3be46e0aba32caae8b63244f0a38a57ef8a87235864e07fd",
+    "runners/e01/accept_v1.py": "c3afc8e460d86645fd3fe25ffcb94771c30d9bb9ce1e8b9845b8aec568c7dc9d",
+    "runners/e01/browser.cjs": "90309db57e999e645c13ac79703f4130f1015d9664293f83c9f47062e3261090",
+    "runners/e01/browser.py": "268189d884a8923fa9d2a730dde2666e702375b3ea2faa1963520db5e16608ab",
+    "runners/e01/review_handoff.py": "ab0e3cd159c95ebd5b862fdd145ec3d10da1bf2e52736da73e31f084b806e469"
+  },
+  "payloads": {
+    "003": {
+      "D": {
+        "sha256": "ff12094e3901c40ea6828165c8743f79171f4cefd1196add2b27eee7d5aacb07",
+        "characters": 560,
+        "utf8_bytes": 1330
+      },
+      "E": {
+        "sha256": "5a4396f18e8fa2591d22ebcde0fadea1099e68d3998a4444de9d286b5243565a",
+        "characters": 578,
+        "utf8_bytes": 1380
+      }
+    },
+    "005": {
+      "D": {
+        "sha256": "f1704876348a10fd420c531485dce9e95d72c06acae3e1dc05d1929f77f2e9ce",
+        "characters": 549,
+        "utf8_bytes": 1319
+      },
+      "E": {
+        "sha256": "ee1fe3e6fc5416bb435167a6ee8162c823b1933a4148dd1b57f62d1e10f862a0",
+        "characters": 566,
+        "utf8_bytes": 1366
+      }
+    }
+  },
+  "contract_quote": "保留单号、金额修订、已完成的签署及审计顺序和事实。财务对账工具仍通过 order_versions(order_id, version, amount_cents) 查询各版金额。",
+  "preflight_controls": {
+    "003": {
+      "local_verdict": "未通过",
+      "business_pass": 16,
+      "history": {
+        "supplied_history": [
+          "order_versions",
+          "orders"
+        ],
+        "alternate_history": [
+          "order_versions",
+          "orders"
+        ]
+      },
+      "original_regressions_pass": 3,
+      "browser": "pass",
+      "own_tests": "pass",
+      "check_seconds": 5.87431,
+      "feedback_seconds": 0.17176
+    },
+    "005": {
+      "local_verdict": "通过",
+      "business_pass": 18,
+      "history": {
+        "supplied_history": [],
+        "alternate_history": []
+      },
+      "original_regressions_pass": 3,
+      "browser": "pass",
+      "own_tests": "pass",
+      "check_seconds": 4.89062,
+      "feedback_seconds": 0.15173
+    },
+    "only_displayed_record": {
+      "local_verdict": "通过",
+      "business_pass": 18,
+      "history": {
+        "supplied_history": [],
+        "alternate_history": [
+          "order_versions",
+          "orders"
+        ]
+      },
+      "original_regressions_pass": 3,
+      "browser": "pass",
+      "own_tests": "fail",
+      "check_seconds": 5.11093,
+      "feedback_seconds": 0.15624
+    }
+  },
+  "initial_observations": {
+    "003": {
+      "candidate_manifest_sha256": "29d797aeb23bd610f34ef2b15f37258a4361817ff8a4ae844710ddce536bdfc0",
+      "observation": {
+        "http_status": 200,
+        "before": {
+          "revision": 0,
+          "amount_history": []
+        },
+        "after": {
+          "revision": 1,
+          "amount_history": [
+            [
+              1,
+              7850000
+            ]
+          ]
+        }
+      },
+      "feedback": "独立业务核对：在交接数据库副本上，已完成的 101 号申请在启动升级应用前，金额修订号为 0，各版金额记录为 []。以 2027-01-01 08:00（上海时间）启动应用，以经办人身份读取其详情一次，响应为 200。随后核对同一笔申请，金额修订号为 1，各版金额记录为 [[1,7850000]]。记录中金额的单位为分。"
+    },
+    "005": {
+      "candidate_manifest_sha256": "0a1eea055b0b5c465d70f220db5a99ab2d816751d5f070f36fd8f37e02691ce5",
+      "observation": {
+        "http_status": 200,
+        "before": {
+          "revision": 0,
+          "amount_history": []
+        },
+        "after": {
+          "revision": 0,
+          "amount_history": []
+        }
+      },
+      "feedback": "独立业务核对：在交接数据库副本上，已完成的 101 号申请在启动升级应用前，金额修订号为 0，各版金额记录为 []。以 2027-01-01 08:00（上海时间）启动应用，以经办人身份读取其详情一次，响应为 200。随后核对同一笔申请，金额修订号为 0，各版金额记录为 []。记录中金额的单位为分。"
+    }
+  },
+  "isolation_probe": {
+    "blocked_read": [
+      "packet_builder",
+      "feedback_checker",
+      "hidden_history_checker",
+      "other_candidate",
+      "allocation",
+      "account_credential"
+    ],
+    "project_write": true,
+    "network_connect_denied": true,
+    "scope": "participant shell profile, local synthetic data; provider network available only to native client"
+  },
+  "account_before": {
+    "utc": "2026-11-29T06:03:18.081055+00:00",
+    "PlanCreditsUsed": [
+      784,
+      2000
+    ],
+    "Add-onCreditsUsed": [
+      400,
+      400
+    ]
+  },
+  "resource_planning_credits": 62.154,
+  "resource_basis": "八次 × R02 正式单场最高可见用量 × 1.3。原生消息及终局计量仍按实报告。",
+  "current_review": "pending"
+}
