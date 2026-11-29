@@ -1,0 +1,85 @@
+{
+  "seed": 1902702,
+  "preflight": [
+    {
+      "id": "pre-01",
+      "block": 0,
+      "arm": "C",
+      "source": "003"
+    }
+  ],
+  "formal": [
+    {
+      "id": "r02-01",
+      "block": 1,
+      "arm": "C",
+      "source": "003"
+    },
+    {
+      "id": "r02-02",
+      "block": 1,
+      "arm": "B",
+      "source": "003"
+    },
+    {
+      "id": "r02-03",
+      "block": 1,
+      "arm": "A",
+      "source": "003"
+    },
+    {
+      "id": "r02-04",
+      "block": 1,
+      "arm": "C",
+      "source": "005"
+    },
+    {
+      "id": "r02-05",
+      "block": 2,
+      "arm": "A",
+      "source": "005"
+    },
+    {
+      "id": "r02-06",
+      "block": 2,
+      "arm": "B",
+      "source": "003"
+    },
+    {
+      "id": "r02-07",
+      "block": 2,
+      "arm": "C",
+      "source": "003"
+    },
+    {
+      "id": "r02-08",
+      "block": 2,
+      "arm": "A",
+      "source": "003"
+    },
+    {
+      "id": "r02-09",
+      "block": 3,
+      "arm": "C",
+      "source": "003"
+    },
+    {
+      "id": "r02-10",
+      "block": 3,
+      "arm": "B",
+      "source": "003"
+    },
+    {
+      "id": "r02-11",
+      "block": 3,
+      "arm": "A",
+      "source": "003"
+    },
+    {
+      "id": "r02-12",
+      "block": 3,
+      "arm": "B",
+      "source": "005"
+    }
+  ]
+}
